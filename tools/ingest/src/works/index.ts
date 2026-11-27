@@ -3,6 +3,7 @@
 // supaya ID-nya beku bila kembali (`--kitab ihya` + ADR baru), tetapi tidak ikut korpus bawaan.
 // Kitab yang belum lolos "Definisi selesai" (X31) tidak boleh ikut promote (pengaman di promote.ts).
 import { AJURRUMIYYAH } from "./ajurrumiyyah.ts";
+import { BAYAN } from "./bayan.ts";
 import { BIDAYAH } from "./bidayah.ts";
 import type { CorpusConfig, WorkConfig } from "./config.ts";
 import { HADHRAMIYYAH } from "./hadhramiyyah.ts";
@@ -25,6 +26,7 @@ export const WORKS: readonly WorkConfig[] = [
   RUSUM,
   HADHRAMIYYAH,
   TARIFAT,
+  BAYAN,
 ];
 
 /** Korpus bawaan Gelombang 1 + 2 (ADR-142, ADR-152): tanpa Ihya, dibangun di mesin mana pun. */

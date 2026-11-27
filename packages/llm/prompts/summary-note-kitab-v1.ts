@@ -46,4 +46,9 @@ export const SUMMARY_NOTES = {
     "Nihayat az-Zain, syarah Qurrat al-'Ain dalam fiqh mazhab Syafi'i",
     "Syaikh Nawawi al-Bantani (w. 1316 H)",
   ),
+  bayan: identity(
+    "kitab-bayan@1",
+    "al-Bayan wa at-Tabyin, antologi adab dan retorika yang menghimpun khutbah, syair, dan ucapan banyak pembicara",
+    "al-Jahiz (w. 255 H)",
+  ),
 } as const;

@@ -1,0 +1,9 @@
+# Patch daftar isi al-Bayan wa at-Tabyin (Shamela 10614, ADR-152 tambahan). Hanya ID dan struktur.
+shamela_book: 10614
+
+move:
+  # Title 1, 103, dan 160 hanya label jilid Shamela ("juz pertama/kedua/ketiga") yang menaungi bab-bab
+  # jilid itu. Juz sudah tercatat per halaman (kolom `part`), jadi bab dinaikkan ke tingkat teratas
+  # (pola at-Ta'rifat). Title 2 (mukadimah umum penyunting) ikut dinaikkan lalu dibuang (ADR-150).
+  - titles: [2, 3, 16, 20, 51, 53, 55, 56, 104, 105, 146, 148, 150, 151, 152, 161, 178, 179]
+    parent: 0

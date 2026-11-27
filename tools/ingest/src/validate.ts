@@ -220,10 +220,17 @@ export function validate(input: ValidateInput): Validation {
     footClassOk,
     `${sourceNotes} catatan di sumber; ${footPassages} paragraf catatan dan ${rows.footnote_ref.length} footnote_ref dimuat`,
   );
+  // Halaman yang tidak ada di OpenITI hanya diterima bila seluruh halamannya teks penyunting yang
+  // tidak dimuat (ADR-150; al-Bayan: mukadimah umum penyunting juga tidak ada di berkas OpenITI).
+  const loadedPages = new Set(rows.page.map((p) => p.source_page_id));
+  const missingLoaded = matan.missing.filter((i) => loadedPages.has(pages[i]!.source.id)).length;
   check(
     `Matan = OpenITI (≥${String(MATAN_THRESHOLD).replace(".", ",")} per halaman)`,
-    matan.passed >= exp.matanMinPages && matan.missing.length === 0,
-    `${matan.passed}/${pages.length} halaman (gerbang ≥${exp.matanMinPages}); ${matan.missing.length} halaman tidak ada di OpenITI`,
+    matan.passed >= exp.matanMinPages && missingLoaded === 0,
+    `${matan.passed}/${pages.length} halaman (gerbang ≥${exp.matanMinPages}); ${matan.missing.length} halaman tidak ada di OpenITI` +
+      (matan.missing.length > 0
+        ? ` (${missingLoaded} dimuat; sisanya teks penyunting yang dibuang, ADR-150)`
+        : ""),
   );
 
   // Ayat (S12): sumber Qur'an lengkap dan konsisten, rujukan menunjuk potongan teks yang sah.

@@ -1,0 +1,25 @@
+# Teks badan bukan karya al-Jahiz di al-Bayan wa at-Tabyin (Shamela 10614; edisi Dar wa Maktabat
+# al-Hilal, Beirut 1423 H) yang TIDAK dimuat ke korpus (ADR-150, ADR-152 tambahan al-Bayan).
+# Hanya ID dan kunci, tanpa teks kitab. `judul` = title.id Shamela (node dan semua paragrafnya
+# dibuang); `halaman` = page.id Shamela yang ikut dibuang. `paragraf_id` wajib sama persis dengan
+# hitungan kode.
+# Diperiksa dengan membaca sumber Shamela (2026-11-28). Yang sengaja TETAP dimuat: pembuka jilid 2
+# (title 104) dan jilid 3 (title 162), keduanya kalimat al-Jahiz sendiri ("ammā ba'du" jilid baru);
+# judul bab berkurung siku dari penyunting tetap menjadi judul daftar isi (label pendek).
+shamela_book: 10614
+
+bagian:
+  - nama: Label jilid Shamela
+    alasan: >-
+      Title 1, 103, dan 160 hanya label jilid ("juz pertama/kedua/ketiga") dari Shamela. Semua bab
+      dinaikkan ke tingkat teratas lewat patch daftar isi, sehingga node ini hanya berisi label itu.
+    judul: [1, 103, 160]
+    paragraf_id: [130000001, 130003417, 130005898]
+  - nama: Mukadimah umum penyunting
+    alasan: >-
+      "Muqaddimah 'Ammah" penyunting modern edisi Dar al-Hilal (halaman cetak 5–25 jilid 1): kajian
+      tentang al-Jahiz dan kitab ini, cara penyunting membagi bab dan memberi judul, bertanda catatan
+      kakinya sendiri. Teks al-Jahiz baru dimulai di halaman cetak 27.
+    judul: [2]
+    halaman: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21]
+    paragraf_id: [[130000002, 130000098]]

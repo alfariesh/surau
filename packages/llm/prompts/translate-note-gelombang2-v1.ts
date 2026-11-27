@@ -41,3 +41,12 @@ export const TRANSLATE_NOTE_NIHAYAH_V1 = identity(
   `- Teks ini syarah: kata-kata matan Qurrat al-'Ain dan penjelasan Syaikh Nawawi bisa bercampur dalam satu paragraf; terjemahkan berurutan tanpa memisahkan atau menandainya, dan jangan menyebut sesuatu sebagai matan bila <teks> tidak jelas menandainya. Pendapat yang dinukil (mis. "qala fulan", "wa qila", "al-mu'tamad") tetap diatribusikan kepada pemiliknya. Istilah fiqh baku ditulis dalam transliterasi dengan padanan Indonesia boleh sekali dalam kurung.
 `,
 );
+
+export const TRANSLATE_NOTE_BAYAN_V1 = identity(
+  "kitab-bayan@1",
+  "al-Bayan wa at-Tabyin karya al-Jahiz (w. 255 H), antologi adab dan retorika Arab",
+  `- Kitab ini menghimpun khutbah, syair, wasiat, dan ucapan dari banyak pembicara (Nabi, sahabat, khalifah, khatib, penyair, orang Arab badui). Pertahankan setiap atribusi persis seperti di <teks> ("qala fulan", "wa qala al-akhar", "qala asy-sya'ir"): jangan memindahkan ucapan ke pembicara lain, menggabungkan pembicara, atau menebak nama yang tidak disebut. Komentar al-Jahiz sendiri tetap komentarnya.
+- Syair dan rajaz diterjemahkan maknanya dalam prosa Indonesia, baris demi baris bila perlu (pemisah "..." boleh diganti garis miring); jangan menyalin bait dalam huruf Arab dan jangan berusaha membuat rima.
+- Nama orang, kabilah, dan tempat ditulis dalam transliterasi Latin; kata langka yang dijelaskan al-Jahiz ditulis dalam transliterasi dengan maknanya.
+`,
+);

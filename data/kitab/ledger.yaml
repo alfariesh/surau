@@ -166,3 +166,14 @@ kitab:
         29,
         30,
       ]
+  - slug: al-bayan-wa-at-tabyin
+    shamela: 10614
+    openiti:
+      uri: 0255Jahiz.BayanWaTabyin.Shamela0010614-ara1.completed
+      rilis: "2025.1.9"
+      repo: OpenITI/0275AH
+    edisi: "Dar wa Maktabat al-Hilal, Beirut, 1423 H, 3 jilid (penomoran sesuai cetakan)"
+    wafat_h: 255
+    lisensi: CC BY-NC-SA 4.0
+    catatan_kaki: none
+    status: staging
