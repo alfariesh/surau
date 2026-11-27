@@ -54,6 +54,17 @@ describe("translatePromptFor (ADR-149)", () => {
     expect(note.maxLengthRatio).toBeUndefined();
   });
 
+  test("petunjuk al-Mustashfa: penulis al-Ghazali, bukan Ihya', tanpa huruf Arab", () => {
+    const note = TRANSLATE_NOTES.mustashfa;
+    const p = translatePromptFor(TRANSLATE_PROMPT, note);
+    expect(p.id).toBe(`${TRANSLATE_PROMPT.id}+kitab-mustashfa@1`);
+    expect(note.text).toMatch(/al-Mustashfa/);
+    expect(note.text).toMatch(/bukan Ihya'/);
+    expect(note.text).not.toMatch(/bukan karya al-Ghazali/);
+    expect(note.text).toMatch(/transliterasi/);
+    expect(note.text).not.toMatch(/[\u0600-\u06FF]/);
+  });
+
   test("id atau teks petunjuk tidak sah ditolak", () => {
     expect(() => translatePromptFor(TRANSLATE_PROMPT, { id: "Nahwu 1", text: "x" })).toThrow(
       /tidak sah/,

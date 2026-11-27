@@ -166,3 +166,16 @@ kitab:
         29,
         30,
       ]
+  - slug: al-mustashfa
+    shamela: 5459
+    openiti:
+      uri: 0505Ghazali.Mustasfa.Shamela0005459-ara1
+      rilis: "2025.1.9"
+      repo: OpenITI/0525AH
+    edisi: "Dar al-Kutub al-'Ilmiyyah, cetakan pertama 1413 H / 1993 M, tahqiq Muhammad 'Abd as-Salam 'Abd asy-Syafi, 1 jilid (halaman cetak 3–383)"
+    wafat_h: 505
+    lisensi: CC BY-NC-SA 4.0
+    catatan_kaki: none
+    status: staging
+    # 294 judul, 7 tingkat teratas (khutbah, shadr al-kitab, muqaddimah mantiq, empat quthb), pohon
+    # sampai tingkat 7. intisari_bab ditetapkan di sesi Intisari (quthb besar mungkin dipecah, ADR baru).
