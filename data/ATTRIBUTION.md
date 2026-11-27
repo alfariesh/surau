@@ -77,6 +77,23 @@ Perubahan yang dilakukan Surau atas teks tersebut:
 - Shamela memecah satu halaman cetak menjadi beberapa halaman per bab. Potongan berurutan dengan nomor cetak yang sama digabung menjadi satu halaman (31 halaman Shamela menjadi 19 halaman cetak; ADR-139). Urutan dan isi paragraf tidak berubah.
 - Catatan kaki penyunting **tidak disertakan** (ADR-138): catatan itu karya penyunting modern di luar rilis OpenITI. Penanda nomor catatan di teks utama tetap ada sebagai teks biasa tanpa tautan.
 
+## Nihayat az-Zain fi Irsyad al-Mubtadi'in (Syaikh Nawawi al-Bantani al-Jawi, w. 1316 H)
+
+Korpus `kitab-v11` (X32, Gelombang 2, ADR-152), status `staging` (belum tayang). Kalimat atribusi:
+
+> Teks: OpenITI 2025.1.9 (CC BY-NC-SA 4.0), versi Shamela0006146; digitalisasi asal: al-Maktaba al-Shamela; edisi: Dar al-Fikr, Beirut, cetakan pertama
+
+| Pihak | Peran | Rujukan |
+|---|---|---|
+| **OpenITI** (Open Islamicate Texts Initiative), rilis 2025.1.9 | Rilis berlisensi CC BY-NC-SA 4.0 yang menjadi dasar hak pakai teks. Versi `1316IbnCumarBantaniJawi.NihayatZayn.Shamela0006146-ara1` (matan) | Zenodo: https://zenodo.org/records/17767721 · repo `OpenITI/1325AH` commit `27121bbd8fd95b1c755758d0a5b2eecd418d8ba2` |
+| **al-Maktaba al-Shamela** | Digitalisasi asal edisi ini (kitab no. 6146). Matan dan struktur judul dibangun dari salinan lokal Shamela, lalu diverifikasi identik dengan rilis OpenITI di atas (laporan: [reports/nihayat-az-zain-6146-openiti.md](reports/nihayat-az-zain-6146-openiti.md)) | https://shamela.ws/book/6146 |
+| **Dar al-Fikr, Beirut** | Penerbit edisi cetak: satu jilid, cetakan pertama. Nomor halaman di Surau mengikuti cetakan ini (halaman 3–402) | – |
+
+Perubahan yang dilakukan Surau atas teks tersebut:
+
+- HTML Shamela dibersihkan secara deterministik dan teks dipecah per paragraf; isi teks tidak diubah.
+- Edisi ini tanpa catatan kaki dan tanpa teks badan penyunting modern. Kitab ini syarah atas *Qurrat al-'Ain bi Muhimmat ad-Din* (Zain ad-Din al-Malibari); lafaz matan ditandai kurung di dalam paragraf syarah, seperti di sumbernya.
+
 ## Ayat Al-Qur'an (sejak korpus `ihya-v3`, S12)
 
 Kutipan ayat di dalam kitab dikenali otomatis dan ditautkan ke surah:ayat. Teks ayat, terjemahan, dan transliterasi yang tampil di Surau disalin **verbatim** dari sumber berikut. Model AI tidak pernah menulis, mengubah, atau menerjemahkan ayat (ADR-020, ADR-040).
