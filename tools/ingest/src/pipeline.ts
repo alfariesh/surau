@@ -145,7 +145,7 @@ export interface Prepared {
 
 /** Baca sumber, pecah halaman, dan jalankan QA OpenITI (dipakai build dan `verify-openiti`). */
 export function prepare(config: WorkConfig, paths: PipelinePaths, corpusVersion: string): Prepared {
-  const source = readShamelaBook(paths.shamela, config.shamelaBook);
+  const source = readShamelaBook(paths.shamela, config.shamelaBook, config.pageNoFill);
   // Catatan penyunting modern tidak dimuat sama sekali (ADR-138 butir 3): dibuang sebelum daftar
   // isi, QA, dan alokasi ID, jadi tidak ada paragraf, footnote_ref, maupun ID untuknya.
   const parsed = source.pages

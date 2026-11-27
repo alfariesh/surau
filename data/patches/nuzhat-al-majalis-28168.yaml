@@ -1,0 +1,25 @@
+# Patch daftar isi Nuzhat al-Majalis (Shamela 28168, ADR-152 tambahan). Hanya ID dan struktur.
+shamela_book: 28168
+
+move:
+  # Shamela memecah judul bab yang panjang menjadi beberapa `title` berurutan di halaman yang sama
+  # (baris kedua dan seterusnya tanpa isi). Baris lanjutan dijadikan anak baris pertama, seperti
+  # title 67 di bawah 66 di sumber, supaya satu bab = satu node tingkat teratas.
+  - titles: [44, 45, 46]
+    parent: 43
+  - titles: [61]
+    parent: 60
+  - titles: [65]
+    parent: 64
+  - titles: [72]
+    parent: 71
+  - titles: [75]
+    parent: 74
+  - titles: [88, 89, 90]
+    parent: 87
+  - titles: [96]
+    parent: 95
+  # Title 59 bukan judul: potongan kalimat badan (di tengah sebuah "mas'alah") yang ditandai judul di
+  # Shamela. Teksnya tidak diubah; node-nya diturunkan ke bawah bab sebelumnya (title 58).
+  - titles: [59]
+    parent: 58

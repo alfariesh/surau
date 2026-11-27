@@ -26,6 +26,11 @@ export interface WorkConfig {
    * menggagalkan gerbang "(juz, halaman) unik".
    */
   mergeSamePrintPage?: boolean;
+  /**
+   * Nomor cetak untuk halaman Shamela yang kolom `page`-nya kosong (ADR-152, Nuzhat al-Majalis:
+   * halaman terakhir). Tanpa entri = halaman tanpa nomor menggagalkan ingest.
+   */
+  pageNoFill?: { pageId: number; juz: number; page: number }[];
   /** Patch daftar isi (path relatif ke root repo); tanpa berkas = tanpa patch. */
   patch?: string;
   /** Daftar kurasi subjudul pembaca (X04, ADR-074): sumber subjudul untuk judul daftar isi Indonesia. */

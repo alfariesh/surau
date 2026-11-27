@@ -17,7 +17,9 @@ const pageRow = z.object({
   // Kitab satu jilid di Shamela mengosongkan `part` (NULL atau ""): dibaca sebagai juz 1 (ADR-029).
   // Gerbang "Halaman per juz" di ingest tetap menangkap kitab berjilid yang `part`-nya hilang.
   part: z.union([digits, z.literal(""), z.null()]),
-  page: digits,
+  // Halaman tanpa nomor cetak (NULL) hanya boleh bila nomornya ditetapkan konfigurasi
+  // (`pageNoFill`, ADR-152 Nuzhat al-Majalis); selain itu galat.
+  page: z.union([digits, z.null()]),
   content: z.string().nullable(),
 });
 
@@ -88,8 +90,24 @@ function sha256File(path: string): string {
   return createHash("sha256").update(readFileSync(path)).digest("hex");
 }
 
+/**
+ * Nomor cetak untuk halaman Shamela yang kolom `page`-nya kosong (NULL), per `page.id`. Hanya untuk
+ * halaman yang memang tanpa nomor; halaman bernomor yang disebut di sini = galat (tidak menimpa).
+ */
+export interface PageNoFill {
+  pageId: number;
+  juz: number;
+  page: number;
+}
+
 /** Baca kitab + metadata Shamela. Baris yang ditandai terhapus (`is_deleted` ≠ 0) dilewati. */
-export function readShamelaBook(root: string, bookId: number): ShamelaSource {
+export function readShamelaBook(
+  root: string,
+  bookId: number,
+  pageNoFill: readonly PageNoFill[] = [],
+): ShamelaSource {
+  const fills = new Map(pageNoFill.map((f) => [f.pageId, f]));
+  const used = new Set<number>();
   const path = bookDbPath(root, bookId);
   const db = openReadOnly(path);
   let pages: ShamelaPage[];
@@ -109,12 +127,28 @@ export function readShamelaBook(root: string, bookId: number): ShamelaSource {
       .all()
       .map((r) => {
         const p = pageRow.parse(r);
-        return {
-          id: p.id,
-          juz: p.part === null || p.part === "" ? 1 : Number(p.part),
-          pageNo: Number(p.page),
-          content: p.content ?? "",
-        };
+        const juz = p.part === null || p.part === "" ? 1 : Number(p.part);
+        const fill = fills.get(p.id);
+        if (fill !== undefined) {
+          if (p.page !== null) {
+            throw new Error(
+              `Shamela ${bookId} page.id ${p.id}: bernomor ${p.page}, pageNoFill ditolak`,
+            );
+          }
+          if (fill.juz !== juz) {
+            throw new Error(
+              `Shamela ${bookId} page.id ${p.id}: juz ${juz}, pageNoFill juz ${fill.juz}`,
+            );
+          }
+          used.add(p.id);
+          return { id: p.id, juz, pageNo: fill.page, content: p.content ?? "" };
+        }
+        if (p.page === null) {
+          throw new Error(
+            `Shamela ${bookId} page.id ${p.id}: tanpa nomor halaman cetak (pageNoFill)`,
+          );
+        }
+        return { id: p.id, juz, pageNo: Number(p.page), content: p.content ?? "" };
       });
     titles = db
       .prepare(`SELECT id, content, page, parent FROM title ${live("title")} ORDER BY id`)
@@ -125,6 +159,12 @@ export function readShamelaBook(root: string, bookId: number): ShamelaSource {
       });
   } finally {
     db.close();
+  }
+  const unused = pageNoFill.filter((f) => !used.has(f.pageId));
+  if (unused.length > 0) {
+    throw new Error(
+      `Shamela ${bookId}: pageNoFill untuk page.id yang tidak ada: ${unused.map((f) => f.pageId).join(", ")}`,
+    );
   }
 
   const master = join(root, "update", "master");

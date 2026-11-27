@@ -10,6 +10,7 @@ import { TRANSLATE_NOTE_AJURRUMIYYAH_V1 } from "../prompts/translate-note-ajurru
 import {
   TRANSLATE_NOTE_HADHRAMIYYAH_V1,
   TRANSLATE_NOTE_NIHAYAH_V1,
+  TRANSLATE_NOTE_NUZHAH_V1,
   TRANSLATE_NOTE_RUSUM_V1,
   TRANSLATE_NOTE_WARAQAT_V1,
 } from "../prompts/translate-note-gelombang2-v1.ts";
@@ -37,6 +38,7 @@ export const TRANSLATE_NOTES = {
   rusum: TRANSLATE_NOTE_RUSUM_V1,
   hadhramiyyah: TRANSLATE_NOTE_HADHRAMIYYAH_V1,
   nihayah: TRANSLATE_NOTE_NIHAYAH_V1,
+  nuzhah: TRANSLATE_NOTE_NUZHAH_V1,
 } as const;
 export type TranslatePrompt = (typeof TRANSLATE_PROMPTS)[keyof typeof TRANSLATE_PROMPTS];
 export type TranslateEffort = "low" | "medium" | "high";
