@@ -5,9 +5,12 @@
 import { AJURRUMIYYAH } from "./ajurrumiyyah.ts";
 import { BIDAYAH } from "./bidayah.ts";
 import type { CorpusConfig, WorkConfig } from "./config.ts";
+import { HADHRAMIYYAH } from "./hadhramiyyah.ts";
 import { IHYA } from "./ihya.ts";
 import { MUNQIDZ } from "./munqidz.ts";
 import { NIHAYAH } from "./nihayah.ts";
+import { RUSUM } from "./rusum.ts";
+import { TARIFAT } from "./tarifat.ts";
 import { TIBYAN } from "./tibyan.ts";
 import { WARAQAT } from "./waraqat.ts";
 
@@ -20,6 +23,9 @@ export const WORKS: readonly WorkConfig[] = [
   AJURRUMIYYAH,
   MUNQIDZ,
   WARAQAT,
+  RUSUM,
+  HADHRAMIYYAH,
+  TARIFAT,
   NIHAYAH,
 ];
 
@@ -27,7 +33,8 @@ export const WORKS: readonly WorkConfig[] = [
 export const CORPUS: CorpusConfig = {
   version: "kitab-v11",
   output: "surau-corpus-kitab-v11.sqlite",
-  works: [BIDAYAH, TIBYAN, AJURRUMIYYAH, MUNQIDZ, WARAQAT, NIHAYAH],
+  // at-Ta'rifat menyusul di kitab-v12 (terjemahan + Intisari belum lengkap); tetap di WORKS.
+  works: [BIDAYAH, TIBYAN, AJURRUMIYYAH, MUNQIDZ, WARAQAT, RUSUM, HADHRAMIYYAH, NIHAYAH],
 };
 
 /** Konfigurasi kitab menurut slug karya; galat yang menyebut slug yang tersedia. */

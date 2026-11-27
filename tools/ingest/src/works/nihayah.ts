@@ -2,6 +2,8 @@
 // (Shamela 6146; Gelombang 2, ADR-152). Teks Arab (judul, nama penulis, penerbit) TIDAK ditulis di
 // sini: semuanya disalin dari Shamela. Slug `nihayat-az-zain` sama dengan daftar "Segera hadir"
 // (ADR-115), beku saat tayang.
+import { SUMMARY_NOTES, TRANSLATE_NOTES } from "@surau/llm";
+
 import type { WorkConfig } from "./config.ts";
 
 export const NIHAYAH: WorkConfig = {
@@ -13,7 +15,15 @@ export const NIHAYAH: WorkConfig = {
   ids: "data/ids/nihayat-az-zain-6146.json",
   reportPrefix: "data/reports/nihayat-az-zain-6146",
   // Folder kerja LLM per kitab (ADR-137 butir 8); Sonnet seperti Gelombang 1.
-  llm: { dir: "nihayat-az-zain", intisari: "nihayat-az-zain/intisari", model: "sonnet" },
+  llm: {
+    dir: "nihayat-az-zain",
+    intisari: "nihayat-az-zain/intisari",
+    model: "sonnet",
+    // Identitas kitab: prompt dasar menyebut Ihya' (ADR-152 tambahan).
+    translateNote: TRANSLATE_NOTES.nihayah,
+    // Identitas kitab untuk ringkasan (ADR-152 tambahan).
+    summaryNote: SUMMARY_NOTES.nihayah,
+  },
   expect: {
     pages: 400,
     // Satu jilid (kolom `part` Shamela kosong → juz 1, ADR-029); halaman cetak 3–402, unik
