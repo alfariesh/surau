@@ -41,3 +41,12 @@ export const TRANSLATE_NOTE_NIHAYAH_V1 = identity(
   `- Teks ini syarah: kata-kata matan Qurrat al-'Ain dan penjelasan Syaikh Nawawi bisa bercampur dalam satu paragraf; terjemahkan berurutan tanpa memisahkan atau menandainya, dan jangan menyebut sesuatu sebagai matan bila <teks> tidak jelas menandainya. Pendapat yang dinukil (mis. "qala fulan", "wa qila", "al-mu'tamad") tetap diatribusikan kepada pemiliknya. Istilah fiqh baku ditulis dalam transliterasi dengan padanan Indonesia boleh sekali dalam kurung.
 `,
 );
+
+export const TRANSLATE_NOTE_UYUN_V1 = identity(
+  "kitab-uyun@1",
+  "'Uyun al-Akhbar karya Ibnu Qutaibah ad-Dinawari (w. 276 H), antologi adab berisi riwayat, ucapan, syair, dan kisah dari banyak tokoh",
+  `- Isinya kumpulan riwayat dari banyak orang (Nabi, sahabat, raja, hakim Persia dan India, penyair, orang Arab badui, dan lain-lain). Pertahankan setiap atribusi apa adanya ("qala fulan", "haddatsani fulan", "fi kitab al-Hind"): jangan menggabungkan, menghapus, atau menyebutnya ucapan Ibnu Qutaibah bila <teks> menisbatkannya kepada orang lain. Sanad (rantai perawi) diterjemahkan berurutan.
+- Jangan menilai derajat hadits atau keshahihan riwayat; terjemahkan apa adanya.
+- Syair diterjemahkan maknanya dalam prosa atau baris bebas, tanpa memaksakan rima. Nama orang, kabilah, dan tempat ditulis dalam transliterasi.
+`,
+);

@@ -1,0 +1,10 @@
+# Patch daftar isi 'Uyun al-Akhbar (Shamela 23790, ADR-152 tambahan). Hanya ID dan struktur.
+shamela_book: 23790
+
+move:
+  # Title 1, 77, 210, 273 adalah label jilid Shamela ("juz pertama" … "juz keempat") yang menaungi
+  # mukadimah penulis (3) dan sepuluh "kitab" Ibnu Qutaibah (4, 24, 44, 78, 115, 180, 211, 230, 243,
+  # 274). Label jilid bukan bagian struktur karya: semuanya dinaikkan menjadi node tingkat teratas.
+  # Title 2 (mukadimah penyunting) dibuang lewat berkas pentahqiq (ADR-150).
+  - titles: [2, 3, 4, 24, 44, 78, 115, 180, 211, 230, 243, 274]
+    parent: 0

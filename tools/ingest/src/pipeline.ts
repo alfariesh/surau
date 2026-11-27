@@ -34,7 +34,7 @@ import {
   mergeSamePageMarkers,
   parseOpenitiPages,
 } from "./openiti/markdown.ts";
-import { checkMatan, checkTakhrij, noTakhrijCheck } from "./openiti/verify.ts";
+import { checkMatan, checkTakhrij, excuseEditorPages, noTakhrijCheck } from "./openiti/verify.ts";
 import type { MatanCheck, TakhrijCheck } from "./openiti/verify.ts";
 import { readStrictYaml, readTocPatch } from "./patch.ts";
 import { ayatReport } from "./quran/report.ts";
@@ -163,7 +163,17 @@ export function prepare(config: WorkConfig, paths: PipelinePaths, corpusVersion:
   const openitiRaw = parseOpenitiPages(readOpenitiFile(paths.openiti, config.openiti.matan));
   const openitiMatan =
     config.openiti.fillZeroPageMarkers === true ? fillZeroPageMarkers(openitiRaw) : openitiRaw;
-  const matan = checkMatan(pages, merge ? mergeSamePageMarkers(openitiMatan) : openitiMatan);
+  // Halaman yang seluruhnya dibuang sebagai teks penyunting (ADR-150) boleh tidak ada di OpenITI.
+  const editorPageIds = new Set(
+    config.editorText === undefined
+      ? []
+      : readEditorText(join(paths.repo, config.editorText)).bagian.flatMap((b) => b.halaman),
+  );
+  const matan = excuseEditorPages(
+    checkMatan(pages, merge ? mergeSamePageMarkers(openitiMatan) : openitiMatan),
+    pages,
+    editorPageIds,
+  );
   const takhrij =
     config.openiti.takhrij === undefined
       ? noTakhrijCheck(pages)

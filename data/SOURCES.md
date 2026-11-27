@@ -107,6 +107,18 @@ Repo `OpenITI/0825AH`, commit `2630748a4754b509908048087e569ccc8dd251ce` (`maste
 curl -fLO "https://raw.githubusercontent.com/OpenITI/0825AH/2630748a4754b509908048087e569ccc8dd251ce/data/0816IbnMuhammadSharifJurjani/0816IbnMuhammadSharifJurjani.Tacrifat/0816IbnMuhammadSharifJurjani.Tacrifat.Shamela0007312-ara1"
 ```
 
+### 'Uyun al-Akhbar (Gelombang 2, ADR-152, diunduh 2026-11-28)
+
+Repo `OpenITI/0300AH`, commit `01a1544130e0236850ef2698923ad01575c5bd7c` (`master` saat diunduh). Berkas dimulai di halaman cetak 37 jilid 1: mukadimah penyunting (halaman 3–37) tidak ada, dan memang tidak dimuat (ADR-150).
+
+| Berkas | Byte | sha256 |
+|---|---|---|
+| `0276IbnQutaybaDinawari.CuyunAkhbar.Shamela0023790-ara1.completed` | 2.161.456 | `63feaf90aae159bae10e1e371cb1233933f88525599b8fc5af5a11391738bee5` |
+
+```bash
+curl -fLO "https://raw.githubusercontent.com/OpenITI/0300AH/01a1544130e0236850ef2698923ad01575c5bd7c/data/0276IbnQutaybaDinawari/0276IbnQutaybaDinawari.CuyunAkhbar/0276IbnQutaybaDinawari.CuyunAkhbar.Shamela0023790-ara1.completed"
+```
+
 ## Shamela lokal (drive pemilik, hanya-baca, T-09)
 
 Lokasi `/Volumes/Elfariesh/database`. Tidak didistribusikan; dipakai untuk struktur dan diverifikasi terhadap OpenITI (ADR-018).
@@ -122,6 +134,7 @@ Lokasi `/Volumes/Elfariesh/database`. Tidak didistribusikan; dipakai untuk struk
 | `book/173/8173.db` (Rusum Dar al-Khilafah, dicek 2026-11-28) | 360.448 | `25b73e7f119c9b4fae7316fe87b1e9e76e24dc8d49f953b5e27c46126cdba16c` |
 | `book/125/6125.db` (al-Muqaddimah al-Hadhramiyyah, dicek 2026-11-28) | 225.280 | `799a724bfaaecf4c1bd3f32b2fd042bf7fa967c2f8d221430e2cc32b439dcaf1` |
 | `book/312/7312.db` (at-Ta'rifat, dicek 2026-11-28) | 782.336 | `42fc284c431b3d6267e63345f83959248574f42b1b8c265d49397531bdd553b9` |
+| `book/790/23790.db` ('Uyun al-Akhbar, dicek 2026-11-28) | 2.998.272 | `2b7d0ff0616ba936be1188f6ae3d1b373f9679e963c68c59174c85359f75fe94` |
 | `update/master/book.sqlite` | 11.882.496 | `acccdb02d46b80e21eab5da4127bf42b46020f5d09e727c477d1095eb8aa8794` |
 | `update/master/author.sqlite` | 8.933.376 | `0397cfc1f0c8d6dc61e13c0688e089d33f97aac6be981e3588368f49295a8a54` |
 

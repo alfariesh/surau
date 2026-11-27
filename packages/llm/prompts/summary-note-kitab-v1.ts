@@ -41,6 +41,11 @@ export const SUMMARY_NOTES = {
     "at-Ta'rifat, kamus istilah",
     "asy-Syarif al-Jurjani (w. 816 H)",
   ),
+  uyun: identity(
+    "kitab-uyun@1",
+    "'Uyun al-Akhbar, antologi adab berisi riwayat, ucapan, syair, dan kisah dari banyak tokoh; setiap riwayat tetap dinisbatkan kepada orang yang disebut teks",
+    "Ibnu Qutaibah ad-Dinawari (w. 276 H)",
+  ),
   nihayah: identity(
     "kitab-nihayah@1",
     "Nihayat az-Zain, syarah Qurrat al-'Ain dalam fiqh mazhab Syafi'i",
