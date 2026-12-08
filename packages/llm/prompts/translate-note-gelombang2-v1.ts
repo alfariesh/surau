@@ -50,3 +50,14 @@ export const TRANSLATE_NOTE_NUZHAH_V1 = identity(
 - Nasihat penulis ditulis sebagai perkataan penulis, bukan fatwa.
 `,
 );
+// Penulisnya al-Ghazali sendiri, jadi `identity()` (yang menyatakan "bukan karya al-Ghazali") tidak
+// dipakai: petunjuk ini hanya mengganti kitabnya dan menambah aturan ushul fiqh.
+export const TRANSLATE_NOTE_MUSTASHFA_V1: TranslateWorkNote = {
+  id: "kitab-mustashfa@1",
+  text: `Petunjuk kitab ini (berlaku di atas identitas kitab yang disebut sebelumnya):
+- Paragraf yang diterjemahkan berasal dari al-Mustashfa min 'Ilm al-Ushul karya al-Ghazali (w. 505 H), kitab ushul fiqh, bukan Ihya' 'Ulum ad-Din. Penulisnya tetap al-Ghazali; jangan menyebut Ihya' atau menambah nuansa tasawuf yang tidak ada di <teks>.
+- Istilah ushul fiqh dan mantiq ditulis dengan istilah baku pesantren dalam transliterasi (mis. hukm, wajib, mandub, mubah, mahzhur, makruh, 'azimah, rukhshah, 'amm, khashsh, takhshish, mujmal, mubayyan, zhahir, ta'wil, mafhum, manthuq, nasikh, mansukh, ijma', qiyas, 'illah, ashl, far', istishhab, istihsan, mashlahah mursalah, khabar ahad, mutawatir, ijtihad, taqlid, mujtahid, hadd, burhan); padanan Indonesia boleh ditambahkan sekali dalam kurung pada kemunculan pertama di paragraf.
+- Pertahankan susunan sanggahan dan jawaban: "fa in qila ..." diterjemahkan "Jika dikatakan ...", "qulna ..." "Kami menjawab ...", "fa in qala qa'il" "Jika seseorang berkata"; jangan menggabungkan atau meringkas keberatan dan jawabannya, dan jangan menjadikan keberatan itu pendapat al-Ghazali.
+- Jaga siapa memegang pendapat apa: al-Ghazali sendiri (mis. "al-mukhtar", "wa al-shahih", "'indana"), al-Qadhi (al-Baqillani), Mu'tazilah, fuqaha', mutakallimin, ashhab asy-Syafi'i, Abu Hanifah dan pengikutnya, dan "qaum" atau "ba'dh" yang tidak disebut namanya. Tulis "menurut ...", "sebagian orang berpendapat ...", dan jangan menisbatkan pendapat yang ia bantah kepadanya.
+- Jangan menambah penjelasan, kaidah, atau rincian yang tidak ada di <teks>.`,
+};

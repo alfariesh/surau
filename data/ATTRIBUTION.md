@@ -111,6 +111,23 @@ Perubahan yang dilakukan Surau atas teks tersebut:
 - Label jilid Shamela di puncak daftar isi tidak dimuat, dan bab-bab di bawahnya menjadi judul tingkat teratas (patch daftar isi, ADR-152).
 - Daftar isi penerbit di akhir edisi (halaman cetak 261–262) **tidak disertakan** (ADR-150): bukan teks al-Jurjani. Daftar persisnya: [patches/at-tarifat-7312-pentahqiq.yaml](patches/at-tarifat-7312-pentahqiq.yaml).
 
+## al-Mustashfa min 'Ilm al-Ushul (al-Ghazali, w. 505 H)
+
+Korpus `kitab-v11` (Gelombang 2, ADR-152), status `staging` (belum tayang). Kalimat atribusi:
+
+> Teks: OpenITI 2025.1.9 (CC BY-NC-SA 4.0), versi Shamela0005459; digitalisasi asal: al-Maktaba al-Shamela; edisi: Dar al-Kutub al-'Ilmiyyah, cetakan pertama 1413 H / 1993 M, tahqiq Muhammad 'Abd as-Salam 'Abd asy-Syafi
+
+| Pihak | Peran | Rujukan |
+|---|---|---|
+| **OpenITI** (Open Islamicate Texts Initiative), rilis 2025.1.9 | Rilis berlisensi CC BY-NC-SA 4.0 yang menjadi dasar hak pakai teks. Versi `0505Ghazali.Mustasfa.Shamela0005459-ara1` (matan) | Zenodo: https://zenodo.org/records/17767721 · repo `OpenITI/0525AH` commit `6290621b58e063ed1aa47ffd0a6fc1630191e7cb` |
+| **al-Maktaba al-Shamela** | Digitalisasi asal edisi ini (kitab no. 5459). Matan dan struktur judul dibangun dari salinan lokal Shamela, lalu diverifikasi identik dengan rilis OpenITI di atas (laporan: [reports/al-mustashfa-5459-openiti.md](reports/al-mustashfa-5459-openiti.md)) | https://shamela.ws/book/5459 |
+| **Dar al-Kutub al-'Ilmiyyah**, tahqiq **Muhammad 'Abd as-Salam 'Abd asy-Syafi** | Penerbit edisi cetak: satu jilid, cetakan pertama 1413 H / 1993 M. Nomor halaman di Surau mengikuti cetakan ini (halaman 3–383). Hanya teks al-Ghazali yang dimuat | – |
+
+Perubahan yang dilakukan Surau atas teks tersebut:
+
+- HTML Shamela dibersihkan secara deterministik dan teks dipecah per paragraf; isi teks tidak diubah.
+- Edisi digital ini tidak memuat teks catatan kaki, mukadimah, atau indeks pentahqiq; judul berkurung siku dari edisi tetap dimuat sebagai daftar isi.
+
 ## al-Muqaddimah al-Hadhramiyyah (Bafadl al-Hadrami, w. 918 H)
 
 Korpus `kitab-v11` (X32, ADR-152). Rinciannya juga di halaman `/lisensi`. Kalimat atribusi:

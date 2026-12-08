@@ -51,4 +51,12 @@ export const SUMMARY_NOTES = {
     "Nuzhat al-Majalis, himpunan nasihat dan kisah untuk majelis (raqa'iq) yang menukil hadits, atsar, dan kisah tanpa menilai derajatnya",
     "ash-Shafuri (w. 894 H)",
   ),
+  // Penulisnya al-Ghazali sendiri: `identity()` ("bukan al-Ghazali") tidak dipakai.
+  mustashfa: {
+    id: "kitab-mustashfa@1",
+    text: `Petunjuk kitab ini (berlaku di atas identitas kitab yang disebut sebelumnya):
+- Bagian yang diringkas berasal dari al-Mustashfa min 'Ilm al-Ushul, kitab ushul fiqh karya al-Ghazali (w. 505 H), bukan Ihya' 'Ulum ad-Din. Tulis "Menurut al-Ghazali dalam al-Mustashfa ...", bukan "dalam Ihya'".
+- Bedakan pendapat al-Ghazali, pendapat yang ia nukil (mis. al-Qadhi, Mu'tazilah, fuqaha'), dan pendapat yang ia bantah; keberatan "jika dikatakan ..." bukan pendapatnya. Istilah ushul fiqh ditulis dalam transliterasi baku.
+- Untuk ringkasan bahasa Inggris, atribusinya memakai al-Ghazali dan al-Mustashfa juga.`,
+  },
 } as const;
