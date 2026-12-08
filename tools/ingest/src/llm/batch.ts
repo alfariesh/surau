@@ -1641,5 +1641,5 @@ export async function runRetry(
   return 0;
 }
 
-export { readAccepted };
+export { printRebuild, r1Request, r2Request, readAccepted, translationRequest, workOf };
 export type { Accepted };

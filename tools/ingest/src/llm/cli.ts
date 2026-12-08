@@ -55,6 +55,7 @@ import { runReport } from "./report.ts";
 import { runRetranslateInfo } from "./retranslate-info.ts";
 import { readSubheadings, runTitleJob, titleUnits } from "./titles.ts";
 import { runSample } from "./sample.ts";
+import { runSessionExport, runSessionImport } from "./session.ts";
 import { batchKind } from "./store.ts";
 import { z } from "zod";
 import { runMcpTokens } from "./mcp-tokens.ts";
@@ -159,6 +160,9 @@ async function main(argv: string[]): Promise<number> {
       stage: { type: "string" },
       lang: { type: "string" },
       banding: { type: "boolean", default: false },
+      // Sesi Claude (ADR-153)
+      huruf: { type: "string" },
+      judul: { type: "boolean", default: false },
     },
   });
   const ctx = context(values.shamela, values.karya);
@@ -198,6 +202,13 @@ async function main(argv: string[]): Promise<number> {
       return runCollect(ctx);
     case "rejudge":
       return runRejudge(ctx);
+    case "sesi-bahan":
+      return runSessionExport(ctx, round, {
+        chars: positiveInt.parse(values.huruf ?? 12_000),
+        titles: values.judul,
+      });
+    case "sesi-impor":
+      return runSessionImport(ctx, z.string().min(1).parse(values.from));
     case "retry": {
       const budget = z.coerce.number().positive().optional().parse(values.budget);
       return runRetry(ctx, values.confirm, budget === undefined ? {} : { budget });
@@ -240,7 +251,7 @@ async function main(argv: string[]): Promise<number> {
     }
     default:
       console.error(
-        "Pakai: pnpm llm tokens|mcp-tokens|sample|plan|submit|status|reconcile|wait|collect|rejudge|retry|report|terjemah-ulang|judul|glosarium [--round 1|2] [--kind …] [--limit N] [--budget USD] [--confirm]",
+        "Pakai: pnpm llm tokens|mcp-tokens|sample|plan|submit|status|reconcile|wait|collect|rejudge|retry|report|terjemah-ulang|judul|glosarium|sesi-bahan|sesi-impor [--round 1|2] [--kind …] [--limit N] [--budget USD] [--confirm]",
       );
       console.error(INTISARI_USAGE);
       return 2;
