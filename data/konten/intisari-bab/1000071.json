@@ -1,0 +1,165 @@
+{
+  "format": "surau-konten/1",
+  "edition_id": 10,
+  "section_id": 1000071,
+  "lang": "id",
+  "versi": 1,
+  "menggantikan": null,
+  "status": "draf",
+  "asal": {
+    "pembuat": "claude-code",
+    "model": "claude-opus-5-5",
+    "plugin": "surau-redaksi@0.2.3",
+    "skill": "intisari-bab@1",
+    "operator": "agen",
+    "dibuat": "2026-11-28T04:30:00+07:00"
+  },
+  "periksa": {
+    "mandiri": [
+      {
+        "ke": 1,
+        "nilai": "benar",
+        "catatan": "p3356-p3367: satu laki-laki untuk hilal, empat untuk zina, dua untuk had, tanpa perempuan dalam hak Allah, tiga pilihan untuk harta, dua laki-laki untuk bukan harta, dan perkara perempuan sesuai teks."
+      },
+      {
+        "ke": 2,
+        "nilai": "benar",
+        "catatan": "p3382-p3393: sepuluh syarat dalam bait, contoh gugurnya muru'ah, contoh dosa besar, ghibah ahli ilmu, dan hitungan ketaatan sepanjang umur sesuai teks."
+      },
+      {
+        "ke": 3,
+        "nilai": "benar",
+        "catatan": "p3399-p3405: manfaat dan mudarat bagi saksi, kerabat, wali dan wakil, musuh, saksi yang mendahului, dan hisbah dalam hak Allah dan hak kuat sesuai teks."
+      },
+      {
+        "ke": 4,
+        "nilai": "benar",
+        "catatan": "p3407-p3413: batas sakaratul maut, empat unsur tobat, pernyataan untuk dosa ucapan, masa uji kira-kira setahun dengan alasan empat musim, dan batas fungsinya sesuai teks dan kutipan."
+      },
+      {
+        "ke": 5,
+        "nilai": "benar",
+        "catatan": "p3415-p3436: melihat untuk perbuatan, melihat dan mendengar untuk ucapan, berita tersebar, tangan dan penggunaan lama, serta syarat kesaksian atas kesaksian sesuai teks."
+      },
+      {
+        "ke": 6,
+        "nilai": "benar",
+        "catatan": "p3443-p3457: ibadah pada asalnya, syarat orang yang memerdekakan, kandungan ikut, sirayah sebatas kemampuan, memiliki kerabat inti, dan tadbir dari sepertiga sesuai teks."
+      },
+      {
+        "ke": 7,
+        "nilai": "benar",
+        "catatan": "p3458-p3478: sunah dengan dua syarat atau mubah, dua angsuran, pengurangan seperempat lebih utama, umm walad merdeka dari seluruh harta, dan enam pengecualian penjualan sesuai teks dan kutipan."
+      }
+    ],
+    "independen": null,
+    "kode": {
+      "aturan": "konten@1",
+      "lolos": true,
+      "sumber_sha256": "eb5ca3de693f478833c5ff77576a2643c813b339a96cb475d7051eeddfb3820b",
+      "draf_sha256": "4a2924eb7bbcebc29f86294a354ca37f2ac87cef3a673cbc719ec8ef73b75d1a",
+      "waktu": "2026-11-27T20:37:35.480Z"
+    }
+  },
+  "jenis": "intisari-bab",
+  "isi": {
+    "inti": "Menurut Syaikh Nawawi, jumlah dan jenis saksi berbeda menurut perkara yang disaksikan, saksi harus memenuhi sepuluh syarat termasuk adil dan bebas dari tuduhan, lalu kitab ditutup dengan memerdekakan budak, tadbir, kitabah, dan umm walad.",
+    "ringkasan": "Syaikh Nawawi membagi perkara yang disaksikan menjadi tujuh macam beserta jumlah saksinya, lalu menyebut sepuluh syarat saksi, terutama adil dengan menjauhi dosa besar dan tidak terus-menerus dalam dosa kecil, serta sebab-sebab tuduhan yang membuat kesaksian ditolak. Ia menjelaskan tobat orang fasik, dasar kesaksian berupa penglihatan dan pendengaran, kesaksian karena berita yang tersebar, kesaksian atas kesaksian, dan memberatkan sumpah. Bab terakhir membahas memerdekakan budak, sirayah pada budak milik bersama, tadbir, kitabah, umm walad, dan anak yang mengikuti ayah, ibu, atau salah satunya. Penulis menyebut matan ditutup dengan bab memerdekakan budak sebagai harapan dibebaskan dari neraka.",
+    "gagasan": [
+      {
+        "judul": "Jumlah saksi berbeda menurut perkara yang disaksikan, menurut penulis",
+        "isi": "Penulis menyebut hilal Ramadan cukup disaksikan satu laki-laki, zina, liwath, dan mendatangi hewan butuh empat laki-laki yang menyebut melihat masuknya kepala zakar, dan sebab-sebab had lainnya cukup dua laki-laki, tanpa kesaksian perempuan sama sekali dalam hak Allah. Harta dan yang dimaksudkan untuk harta, seperti jual beli, gadai, dan khiyar, cukup dua laki-laki, satu laki-laki dan dua perempuan, atau satu laki-laki dengan sumpah penggugat. Perkara yang bukan harta dan biasa diketahui laki-laki, seperti qishash, nikah, talak, dan rujuk, butuh dua laki-laki. Perkara yang biasa diketahui perempuan, seperti kelahiran, haid, dan susuan, cukup empat perempuan, dua laki-laki, atau satu laki-laki dan dua perempuan.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [100003356, 100003358, 100003359, 100003361, 100003362, 100003367],
+        "soal": {
+          "tanya": "Berapa saksi yang cukup untuk perkara kelahiran dan haid menurut penulis?",
+          "jawab": "Empat perempuan, dua laki-laki, atau satu laki-laki dan dua perempuan."
+        }
+      },
+      {
+        "judul": "Keadilan saksi berarti menjauhi dosa besar dan tidak terus-menerus berdosa kecil, menurut penulis",
+        "isi": "Menurut penulis, saksi disyaratkan sepuluh hal yang ia nukil dalam bait syair: baligh, berakal, Muslim, dapat berbicara, adil, merdeka, punya muru'ah, sadar dan tidak lalai, tidak dicekal, dan tidak tertuduh. Muru'ah gugur antara lain karena makan di pasar bagi yang bukan orang pasar dan sering bermain catur. Keadilan terwujud dengan menjauhi dosa besar, seperti mengakhirkan shalat dari waktunya tanpa uzur, menolak zakat, durhaka kepada orang tua, dan namimah, serta tidak terus-menerus melakukan dosa kecil sehingga ketaatannya tidak mengalahkan maksiatnya, dihitung jumlahnya sepanjang umur. Ghibah terhadap ahli ilmu dan penghafal Al-Qur'an ia sebut dosa besar, selain itu dosa kecil.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [100003382, 100003388, 100003390, 100003391, 100003392, 100003393],
+        "soal": {
+          "tanya": "Bagaimana penulis mengukur ketaatan yang mengalahkan maksiat dalam syarat keadilan saksi?",
+          "jawab": "Dengan menghitung jumlah kebaikan dan keburukan sepanjang umur, bukan hari demi hari."
+        }
+      },
+      {
+        "judul": "Kesaksian yang mendatangkan manfaat bagi saksi ditolak karena tuduhan, menurut penulis",
+        "isi": "Penulis menjelaskan kesaksian ditolak bila menarik manfaat atau menolak mudarat bagi saksi, seperti kesaksian untuk budaknya, untuk orang tua atau anaknya, dalam perkara yang ia urus sebagai wali, wasi, atau wakil, dan kesaksian musuh atas musuhnya dalam permusuhan duniawi yang nyata. Kesaksian atas orang tua atau anak, dan kesaksian suami istri, saudara, atau sahabat untuk yang lain diterima karena tidak ada tuduhan. Kesaksian orang yang mendahului sebelum diminta juga ditolak, kecuali kesaksian hisbah, yaitu yang diniatkan karena Allah dalam hak Allah dan hak yang kuat seperti talak, memerdekakan budak, dan nasab, yang diterima tanpa gugatan.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [100003399, 100003400, 100003401, 100003403, 100003404, 100003405],
+        "soal": {
+          "tanya": "Kesaksian mendahului permintaan mana yang tetap diterima menurut penulis?",
+          "jawab": "Kesaksian hisbah dalam hak Allah dan hak yang kuat seperti talak dan nasab."
+        }
+      },
+      {
+        "judul": "Tobat orang fasik dari dosa perbuatan butuh masa uji setahun, menurut penulis",
+        "isi": "Menurut penulis, kesaksian orang fasik diterima sesudah tobat sebelum sakaratul maut dan sebelum matahari terbit dari barat. Tobat adalah menyesali maksiat karena kemaksiatannya, berhenti darinya, bertekad tidak kembali, dan keluar dari kezaliman terhadap manusia, termasuk meminta halal atas ghibah yang sampai kepada orangnya. Dosa ucapan seperti qadzaf dan kesaksian palsu butuh pernyataan bahwa ucapannya batil, sedangkan dosa perbuatan butuh masa uji kira-kira setahun, karena empat musim berpengaruh pada gejolak nafsu. Syarat ucapan dan masa uji itu hanya untuk diterimanya kesaksian dan kembalinya wilayah, bukan untuk gugurnya dosa.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [100003407, 100003409, 100003410, 100003411, 100003412, 100003413],
+        "soal": {
+          "tanya": "Untuk apa syarat masa uji setahun dalam tobat menurut penulis?",
+          "jawab": "Untuk diterimanya kesaksian dan kembalinya wilayah, bukan untuk gugurnya dosa."
+        }
+      },
+      {
+        "judul": "Kesaksian atas perbuatan disyaratkan melihat, atas ucapan melihat dan mendengar, menurut penulis",
+        "isi": "Penulis menyebut kesaksian atas perbuatan seperti zina, ghashab, dan kelahiran disyaratkan melihat perbuatan dan pelakunya, sedangkan atas ucapan seperti akad dan pengakuan disyaratkan melihat yang berbicara dan mendengar ucapannya, kecuali ia yakin suara itu dari orang yang sendirian di rumah. Nasab, memerdekakan, nikah, wala', asal wakaf, kematian, dan susuan boleh disaksikan berdasarkan berita yang tersebar dari banyak orang yang aman dari dusta, dan kepemilikan dengan tangan dan penggunaan dalam waktu lama tanpa penentang. Kesaksian atas kesaksian diterima di luar hukuman hak Allah dan ihshan, bila saksi asal meninggal, berhalangan, atau jauh melebihi jarak 'adwa.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [100003415, 100003416, 100003418, 100003421, 100003423, 100003436],
+        "soal": {
+          "tanya": "Perkara apa yang menurut penulis tidak menerima kesaksian atas kesaksian?",
+          "jawab": "Hukuman hak Allah seperti zina, minum khamar, dan pencurian, serta ihshan."
+        }
+      },
+      {
+        "judul": "Memerdekakan bagian budak milik bersama menjalar ke bagian sekutu, menurut penulis",
+        "isi": "Penulis menyebut memerdekakan dengan ucapan pada asalnya adalah ibadah, dan sah dari pemilik yang bebas bertindak, merdeka penuh, dan tidak dipaksa, dengan lafaz tegas atau sindiran yang diniatkan. Memerdekakan budak perempuan hamil membebaskan kandungannya. Bila seseorang memerdekakan budak milik bersama atau bagiannya, bagiannya merdeka dan kemerdekaan menjalar ke bagian sekutu sebatas kemampuannya membayar nilainya. Orang yang memiliki orang tua atau anaknya otomatis memerdekakannya. Budak yang ditadbir, yaitu yang tuannya nyatakan merdeka sesudah kematian tuannya, merdeka sesudah tuannya wafat dari sepertiga harta, dan tadbir batal bila budak dijual tetapi tidak batal dengan rujuk lisan.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [100003443, 100003449, 100003452, 100003454, 100003455, 100003457],
+        "soal": {
+          "tanya": "Dari bagian harta mana budak mudabbar merdeka sesudah tuannya wafat menurut penulis?",
+          "jawab": "Dari sepertiga harta sesudah utang dan pemberian yang sudah dilaksanakan."
+        }
+      },
+      {
+        "judul": "Kitabah disunahkan bagi budak yang amanah dan mampu bekerja, menurut penulis",
+        "isi": "Menurut penulis, kitabah disunahkan bila diminta budak yang amanah dan mampu bekerja; bila salah satunya tidak ada, hukumnya mubah. Kitabah disyaratkan dengan lafaz, kabul, dan tebusan yang dibayar paling sedikit dalam dua angsuran berjangka. Tuan wajib mengurangi atau memberikan sebagian tebusan, dan lebih utama seperempat pada angsuran terakhir. Budak perempuan yang melahirkan anak dari tuannya menjadi umm walad dan merdeka dari seluruh harta ketika tuannya wafat. Umm walad diperlakukan seperti budak biasa kecuali dalam hal yang memindahkan kepemilikan, sehingga ia tidak boleh dijual, dihibahkan, atau digadaikan, kecuali enam keadaan yang ia sebutkan.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [100003458, 100003459, 100003463, 100003466, 100003472, 100003478],
+        "soal": {
+          "tanya": "Berapa paling sedikit angsuran tebusan dalam kitabah menurut penulis?",
+          "jawab": "Dua angsuran berjangka, walaupun keduanya pendek."
+        }
+      }
+    ],
+    "kutipan": [
+      {
+        "gagasan": 4,
+        "passage_id": 100003412,
+        "char_start": 274,
+        "char_end": 450,
+        "terjemahan": "Masa uji itu ditetapkan setahun karena empat musim berpengaruh nyata dalam membangkitkan nafsu kepada apa yang diinginkannya; bila setahun berlalu dengan selamat, hal itu menunjukkan baiknya batin."
+      },
+      {
+        "gagasan": 7,
+        "passage_id": 100003478,
+        "char_start": 0,
+        "char_end": 105,
+        "terjemahan": "Kesimpulannya, hukum umm walad sama dengan hukum budak biasa, kecuali dalam hal yang memindahkan kepemilikan atau mengarah kepada perpindahannya."
+      }
+    ],
+    "istilah": []
+  }
+}

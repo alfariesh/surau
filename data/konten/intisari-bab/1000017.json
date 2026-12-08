@@ -1,0 +1,158 @@
+{
+  "format": "surau-konten/1",
+  "edition_id": 10,
+  "section_id": 1000017,
+  "lang": "id",
+  "versi": 1,
+  "menggantikan": null,
+  "status": "draf",
+  "asal": {
+    "pembuat": "claude-code",
+    "model": "claude-opus-5-5",
+    "plugin": "surau-redaksi@0.2.3",
+    "skill": "intisari-bab@1",
+    "operator": "agen",
+    "dibuat": "2026-11-28T03:30:00+07:00"
+  },
+  "periksa": {
+    "mandiri": [
+      {
+        "ke": 1,
+        "nilai": "benar",
+        "catatan": "p1574-p1584: taubat segera, makruh mengharap mati kecuali takut atas agama, talqin tidak diulang kecuali ia berbicara, penalqin yang tidak dicurigai sesuai teks."
+      },
+      {
+        "ke": 2,
+        "nilai": "benar",
+        "catatan": "p1594-p1599: lima fardu kifayah dengan pengecualian syahid dan janin gugur, dzimmi dikafani dan dikubur tetapi haram dishalati, mandi tanpa niat wajib, mandi malaikat tidak cukup sesuai teks."
+      },
+      {
+        "ke": 3,
+        "nilai": "benar",
+        "catatan": "p1601-p1605: suami-istri, sejenis kecuali mahram, tayamum bila hanya orang asing, ar-Ramli dan Ibnu Hajar soal kulup dinukil terpisah, larangan menyebut tanda buruk kecuali ahli bid'ah yang terang sesuai teks."
+      },
+      {
+        "ke": 4,
+        "nilai": "benar",
+        "catatan": "p1607-p1613: tiga tingkat hak (Allah, pemberi utang, ahli waris), tiga lembar laki-laki dan lima perempuan, lebih dari lima makruh dengan pendapat haram, larangan menulis Al-Qur'an pada kafan sesuai teks."
+      },
+      {
+        "ke": 5,
+        "nilai": "benar",
+        "catatan": "p1614-p1642: dua tiang lebih utama dengan khilaf, lubang yang mencegah bau dan binatang, empat setengah hasta, wajib menghadap kiblat, makruh di tanah milik dan haram di pemakaman umum, lima sebab membongkar sesuai teks."
+      },
+      {
+        "ke": 6,
+        "nilai": "benar",
+        "catatan": "p1655-p1684: tujuh rukun, doa khusus mayit sebagai tujuan terbesar, shalat ghaib di luar negeri, kubur nabi dikecualikan, gugur dengan satu laki-laki walau mumayiz sesuai teks."
+      },
+      {
+        "ke": 7,
+        "nilai": "benar",
+        "catatan": "p1685-p1701: tiga macam syahid dan contohnya, haram mandi dan shalat bagi dua yang terakhir, batas hidup stabil sesudah perang, talqin bagi yang baligh berbeda dengan asy-Syihab ar-Ramli sesuai teks."
+      }
+    ],
+    "independen": null,
+    "kode": {
+      "aturan": "konten@1",
+      "lolos": true,
+      "sumber_sha256": "b69c7238d0156279b48ad4c70bca9c754a7c6f2db0da98deb5b9b4b3f56d9ba0",
+      "draf_sha256": "2ef9b9afd4f89118f041cee5bd10ce8e034b411a6fecd11630b86e7b678443f6",
+      "waktu": "2026-11-27T20:37:15.263Z"
+    }
+  },
+  "jenis": "intisari-bab",
+  "isi": {
+    "inti": "Menurut Syaikh Nawawi, memandikan, mengafani, menshalati, membawa, dan menguburkan jenazah muslim adalah fardu kifayah dengan rincian masing-masing, sedangkan syahid peperangan tidak dimandikan dan tidak dishalati.",
+    "ringkasan": "Penulis membuka fasal dengan kewajiban segera bertaubat, adab orang sakit dan yang menjelang wafat, tanda-tanda husnul khatimah, menghadapkannya ke kiblat, dan talqin. Ia lalu menguraikan lima kewajiban atas jenazah muslim: memandikan beserta siapa yang boleh memandikan, mengafani dengan batas paling sedikit dan paling sempurna, membawa dan mengantar, menguburkan beserta larangan membangun dan membongkar kubur, serta menshalati dengan tujuh rukun dan syaratnya. Sesudah itu ia membahas janin gugur, tiga macam syahid, talqin sesudah dikubur, ziarah kubur, biaya pengurusan jenazah, menangisi mayit, dan takziah.",
+    "gagasan": [
+      {
+        "judul": "Taubat wajib disegerakan dan orang sakit dianjurkan menunaikan hak, menurut penulis",
+        "isi": "Penulis menyebut setiap mukallaf wajib segera bertaubat sebelum kematian datang, dan orang sakit lebih ditekankan. Mengharap mati makruh kecuali karena takut atas agamanya. Orang sakit dianjurkan memperbanyak tilawah dan zikir, menunaikan hak dan titipan, meminta halal dari keluarga dan kenalannya, serta berbaik sangka kepada Allah Swt. Yang dianjurkan dari orang yang menjelang wafat adalah tenang, lisannya mengucap dua kalimat syahadat, dan hatinya kuat berharap. Ia dihadapkan ke kiblat di atas lambung kanan bila mungkin, dan ditalqin dengan lembut tanpa diulang kecuali bila ia berbicara lagi, oleh orang yang tidak ia curigai, seperti bukan ahli waris atau musuh.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [100001574, 100001575, 100001578, 100001584],
+        "soal": {
+          "tanya": "Kapan talqin kepada orang yang menjelang wafat diulang menurut penulis?",
+          "jawab": "Hanya bila ia berbicara dengan perkataan lain sesudah mengucapkannya."
+        }
+      },
+      {
+        "judul": "Lima kewajiban atas jenazah muslim bersifat fardu kifayah, menurut Syaikh Nawawi",
+        "isi": "Menurut Syaikh Nawawi, atas jenazah muslim yang bukan syahid peperangan dan bukan janin gugur wajib lima hal secara fardu kifayah: dimandikan, dikafani, dishalati, dibawa, dan dikuburkan; bila hanya satu orang yang tahu, kewajiban itu tertentu atasnya. Kafir dzimmi wajib dikafani dan dikuburkan, tetapi haram dishalati. Mandi paling sedikit meratakan air ke seluruh badan sekali, tanpa wajib niat karena tujuannya kebersihan, tetapi harus dilakukan oleh manusia mukallaf atau sejenisnya, sehingga mayit yang tenggelam atau dimandikan malaikat tetap wajib dimandikan. Ia merinci cara mandi yang paling sempurna, termasuk wudu dengan niat dan basuhan bersidr lalu air berkapur barus.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [100001594, 100001595, 100001596, 100001597, 100001599],
+        "soal": {
+          "tanya": "Mengapa mayit yang tenggelam tetap wajib dimandikan menurut Syaikh Nawawi?",
+          "jawab": "Karena yang diperintahkan adalah perbuatan manusia mukallaf, sehingga kewajiban tidak gugur tanpa dilakukan."
+        }
+      },
+      {
+        "judul": "Pemandi harus sejenis dengan mayit kecuali suami istri dan mahram, menurut penulis",
+        "isi": "Penulis membolehkan suami memandikan istri dan budak perempuannya, dan istri memandikan suaminya. Selain itu pemandi harus sejenis dengan mayit kecuali mahram, dan bila hanya ada orang asing berlainan jenis, mayit ditayamumkan. Anak kecil yang belum mencapai batas syahwat boleh dimandikan laki-laki dan perempuan. Bila mandi tidak mungkin, seperti karena terbakar, mayit ditayamumkan; untuk orang yang belum berkhitan dengan najis di bawah kulupnya, ia menukil ar-Ramli yang memakamkannya tanpa dishalati dan Ibnu Hajar yang mentayamumkan bagian itu lalu menshalatinya. Pemandi dianjurkan menyebut tanda baik yang ia lihat dan haram menyebut tanda buruk, kecuali pada ahli bid'ah yang menampakkan bid'ahnya.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [100001599, 100001601, 100001603, 100001604, 100001605],
+        "soal": {
+          "tanya": "Apa yang dilakukan bila hanya ada laki-laki asing untuk jenazah perempuan menurut penulis?",
+          "jawab": "Jenazah itu ditayamumkan, tidak dimandikan."
+        }
+      },
+      {
+        "judul": "Kafan paling sedikit menutup aurat dan paling sempurna tiga lapis, menurut Syaikh Nawawi",
+        "isi": "Syaikh Nawawi menyebut batas paling sedikit kafan untuk hak Allah Swt. adalah penutup aurat, untuk hak pemberi utang satu kain yang menutup seluruh badan, dan untuk hak ahli waris dan mayit tiga lapis yang tidak boleh dihalangi ahli waris, bila dari harta peninggalan. Yang paling sempurna bagi laki-laki tiga kain putih berupa lembaran tanpa gamis dan serban, dan bagi perempuan lima: kain bawah, gamis, kerudung, dan dua lembaran. Lebih dari lima makruh, bahkan ada yang mengharamkan. Menulis ayat Al-Qur'an atau nama yang diagungkan pada kafan haram, dan kafan yang terlalu mahal makruh, bahkan haram bila ada ahli waris yang di bawah perwalian.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [100001607, 100001608, 100001609, 100001611, 100001613],
+        "soal": {
+          "tanya": "Berapa kafan paling sempurna bagi perempuan menurut Syaikh Nawawi?",
+          "jawab": "Lima, yaitu kain bawah, gamis, kerudung, dan dua lembaran."
+        }
+      },
+      {
+        "judul": "Kubur wajib mencegah bau dan binatang buas, dan dilarang dibongkar menurut penulis",
+        "isi": "Penulis menyebut jenazah dibawa laki-laki, dan membawa di antara dua tiang lebih utama daripada empat sudut, walau ada pendapat sebaliknya. Ia dikuburkan sesudah dishalati, di lubang yang mencegah bau dan galian binatang buas, karena hikmah penguburan menjaga jasad dan baunya; meletakkan mayit di atas tanah lalu dibangun di atasnya tidak cukup bila menggali mungkin. Kedalaman sempurna kira-kira empat setengah hasta menurut al-mu'tamad, dan mayit wajib dibaringkan di atas lambungnya menghadap kiblat. Membangun kubur di tanah milik makruh, di pemakaman umum haram dan dibongkar. Kubur tidak boleh dibongkar sebelum jasad hancur kecuali karena lima sebab, seperti belum dimandikan atau tidak menghadap kiblat.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [100001614, 100001625, 100001628, 100001633, 100001635, 100001642],
+        "soal": {
+          "tanya": "Apa hukum membangun di atas kubur di pemakaman umum menurut penulis?",
+          "jawab": "Haram, dan bangunannya dibongkar, sedangkan di tanah milik hanya makruh."
+        }
+      },
+      {
+        "judul": "Shalat jenazah punya tujuh rukun dan sah atas mayit yang jauh, menurut penulis",
+        "isi": "Penulis menyebut shalat jenazah wajib didahulukan atas penguburan, dan rukunnya tujuh: niat fardu, berdiri bagi yang mampu, empat takbir, al-Fatihah, shalawat sesudah takbir kedua, doa khusus untuk mayit sesudah takbir ketiga, dan salam sesudah takbir keempat. Doa untuk mayit ia sebut tujuan terbesar shalat ini, dan doa untuk kaum mukmin saja tidak cukup. Shalat sah atas mayit yang berada di luar negeri, berdasar shalat Nabi saw. atas an-Najasyi, tetapi tidak atas mayit di negeri yang sama bila hadir mudah. Shalat di atas kubur sah kecuali kubur nabi, dan kewajiban gugur dengan shalat satu laki-laki walau anak mumayiz.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [100001655, 100001656, 100001659, 100001663, 100001679, 100001684],
+        "soal": {
+          "tanya": "Apakah doa untuk kaum mukmin secara umum cukup dalam shalat jenazah menurut penulis?",
+          "jawab": "Tidak cukup; doa harus dikhususkan untuk mayit itu."
+        }
+      },
+      {
+        "judul": "Hanya syahid peperangan yang tidak dimandikan dan tidak dishalati, menurut penulis",
+        "isi": "Penulis membagi syahid menjadi tiga: syahid akhirat saja, seperti yang wafat karena sakit perut, tenggelam, wabah, melahirkan, terbunuh secara zalim, dan menuntut ilmu, yang diperlakukan seperti mayit biasa; syahid dunia saja, yaitu yang terbunuh melawan kafir tetapi berkhianat dalam rampasan atau berperang karena riya; dan syahid dunia dan akhirat, yang berperang agar kalimat Allah tinggi. Dua yang terakhir haram dimandikan dan dishalati, tetapi tetap dikafani dan dikuburkan. Syahid peperangan adalah yang wafat dalam perang melawan kafir karena sebab perang, bukan yang masih hidup stabil sesudah perang usai. Talqin sesudah dikubur dianjurkan bagi yang baligh, walau syahid, berbeda dengan pendapat asy-Syihab ar-Ramli.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [100001685, 100001691, 100001692, 100001693, 100001696, 100001701],
+        "soal": {
+          "tanya": "Siapa saja contoh syahid akhirat saja yang diperlakukan seperti mayit biasa menurut penulis?",
+          "jawab": "Yang wafat karena sakit perut, tenggelam, wabah, melahirkan, atau terbunuh secara zalim."
+        }
+      }
+    ],
+    "kutipan": [
+      {
+        "gagasan": 5,
+        "passage_id": 100001625,
+        "char_start": 448,
+        "char_end": 532,
+        "terjemahan": "Hikmah penguburan adalah menjaganya dari terusiknya jasad dan tersebarnya bau, maka harus ada lubang yang mencegah keduanya."
+      }
+    ],
+    "istilah": []
+  }
+}

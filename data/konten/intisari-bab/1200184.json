@@ -1,0 +1,165 @@
+{
+  "format": "surau-konten/1",
+  "jenis": "intisari-bab",
+  "lang": "id",
+  "edition_id": 12,
+  "section_id": 1200184,
+  "versi": 1,
+  "menggantikan": null,
+  "status": "draf",
+  "isi": {
+    "inti": "Menurut al-Ghazali, perintah semata hanya menuntut satu kali pelaksanaan tanpa ketentuan segera, tidak berulang karena syarat, dan tidak membuat qadha wajib tanpa dalil baru.",
+    "ringkasan": "Al-Ghazali membahas tuntutan perintah dari segi jumlah, waktu, dan akibatnya. Menurutnya perintah tidak menunjukkan pengulangan, perintah bersyarat tidak berulang dengan berulangnya syarat, dan perintah hanya menuntut pelaksanaan, baik segera maupun ditunda. Qadha wajib dengan perintah baru, dan perintah menunjukkan cukupnya amal bila dikerjakan sempurna. Perintah untuk memerintahkan orang lain bukan perintah kepada orang itu, fardu kifayah wajib atas semua, dan ia membantah Mu'tazilah yang berkata orang yang diperintah tidak tahu dirinya diperintah sebelum mampu melaksanakan.",
+    "gagasan": [
+      {
+        "judul": "Perintah semata tidak menunjukkan pengulangan, dan satu kali sudah membebaskan tanggungan, menurut al-Ghazali",
+        "isi": "Sebagian kaum menganggap perintah untuk satu kali dan sebagian untuk berulang. Al-Ghazali memilih bahwa satu kali sudah pasti, sedangkan lafaz tidak menafikan atau menetapkan tambahan; lafaz itu diam tentang jumlah, bukan ragu seperti lafaz musytarak yang menjadi dasar tawaqquf menurut kias mazhab waqifiyyah. Karena itu tanggungan bebas dengan satu kali, seperti sumpah akan berpuasa yang terpenuhi dengan sehari. Ia membantah kias kepada perintah membunuh kaum musyrik dan kepada larangan; menurutnya larangan menuntut ketiadaan mutlak yang mencakup semua, sedangkan wujud mutlak terpenuhi dengan sekali.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [120001811, 120001812, 120001813, 120001818, 120001820, 120001824],
+        "soal": {
+          "tanya": "Mengapa satu kali pelaksanaan sudah membebaskan tanggungan menurut al-Ghazali?",
+          "jawab": "Satu kali sudah pasti wajib, sedangkan tambahan tidak disinggung lafaz sehingga tidak ada dalil kewajibannya."
+        }
+      },
+      {
+        "judul": "Perintah bersyarat tidak berulang karena berulangnya syarat, menurut pilihan al-Ghazali",
+        "isi": "Di antara yang menolak pengulangan, sebagian menganggap syarat tidak berpengaruh dan sebagian berkata perintah berulang dengan berulangnya syarat. Al-Ghazali memilih syarat tidak berpengaruh, seperti perintah kepada wakil untuk menceraikan istri bila masuk rumah yang tidak berulang dengan berulangnya masuk. Ia menjawab bahwa illat syar'i tidak membuat hukum berulang kecuali ada perintah mengikuti illat, dan perintah syariat yang berulang karena sebab berulang berdasar dalil syar'i, sebab kewajiban haji tidak berulang dengan berulangnya kemampuan.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [120001831, 120001832, 120001833, 120001834],
+        "soal": {
+          "tanya": "Mengapa kewajiban haji dijadikan bukti oleh al-Ghazali bahwa syarat tidak membuat perintah berulang?",
+          "jawab": "Haji dikaitkan dengan kemampuan, tetapi kewajibannya tidak berulang dengan berulangnya kemampuan."
+        }
+      },
+      {
+        "judul": "Perintah tidak menuntut segera, sehingga bersegera dan menunda sama-sama melaksanakan, menurut al-Ghazali",
+        "isi": "Ada yang menganggap perintah menuntut segera, ada yang tidak, dan sebagian kaum waqifiyyah tawaqquf, bahkan ada yang berlebihan tawaqquf pada orang yang bersegera. Al-Ghazali memilih perintah hanya menuntut pelaksanaan, dan bersegera atau menunda sama saja. Tawaqquf pada yang bersegera menyalahi ijmak bahwa yang bersegera sangat taat. Waktu adalah keharusan perbuatan seperti tempat, dan lafaz diam tentangnya. Pengklaim segera tidak punya nukilan, dan ia menjawab bahwa kewajiban yang luas waktunya tidak bertentangan dengan wajib.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [120001836, 120001837, 120001838, 120001839],
+        "soal": {
+          "tanya": "Mengapa menurut al-Ghazali tawaqquf pada orang yang bersegera melaksanakan perintah itu batil?",
+          "jawab": "Karena menyalahi ijmak umat bahwa yang bersegera sangat taat dan layak dipuji."
+        }
+      },
+      {
+        "judul": "Qadha butuh perintah baru, dan perintah menunjukkan cukupnya amal yang sempurna, menurut penulis",
+        "isi": "Penulis mengikuti para muhashshilin bahwa perintah ibadah pada suatu waktu tidak menuntut qadha, berbeda dengan sebagian fuqaha. Waktu adalah sifat yang membatasi yang diperintahkan, seperti tempat dan orang, bukan seperti tempo utang. Qadha wajib lewat nash atau kias, misalnya puasa yang terlupa dikiaskan kepada shalat yang terlupa, tetapi Jumat dan kurban tidak diqadha. Tentang ijza', ia merinci: perintah menunjukkan cukupnya amal bila dikerjakan lengkap dengan sifat dan syaratnya; bila ada cacat seperti haji yang rusak atau shalat tanpa bersuci karena lupa, perintah tidak mencegah wajibnya qadha.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [120001841, 120001842, 120001845, 120001846],
+        "soal": {
+          "tanya": "Apa beda waktu ibadah dan tempo utang menurut penulis?",
+          "jawab": "Tempo hanya menunda tagihan, sedangkan waktu ibadah menjadi sifat bagi yang diwajibkan."
+        }
+      },
+      {
+        "judul": "Perintah untuk memerintah orang lain bukan perintah kepada orang itu, menurut al-Ghazali",
+        "isi": "Menurut al-Ghazali, perintah kepada seseorang untuk memerintahkan orang lain tidak dengan sendirinya mewajibkan orang lain itu, kecuali ada dalil. Contohnya perintah kepada Nabi saw. untuk mengambil zakat tidak dengan sendirinya mewajibkan umat menyerahkannya; kewajiban itu datang dari dalil syariat bahwa perintah Nabi wajib ditaati. Demikian pula sabda tentang menyuruh anak shalat pada usia tujuh tahun bukan khitab kepada anak, walau wajib atas walinya. Tidak mustahil seorang tuan mewajibkan satu budak memerintah budak lain dan mewajibkan budak lain itu tidak menaatinya.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [120001849, 120001850, 120001851],
+        "soal": {
+          "tanya": "Mengapa sabda tentang menyuruh anak shalat bukan kewajiban atas anak itu menurut al-Ghazali?",
+          "jawab": "Karena perintah untuk memerintah tidak menjadi perintah kepada yang diperintah; kewajibannya ada pada wali."
+        }
+      },
+      {
+        "judul": "Fardu kifayah diwajibkan atas semua lalu gugur oleh sebagian, menurut al-Ghazali",
+        "isi": "Perintah kepada sekelompok orang secara lahir mewajibkan setiap orang, kecuali ada dalil bahwa kewajiban gugur dengan perbuatan satu orang atau lafaznya tidak mencakup semua. Ditanyakan apakah fardu kifayah wajib atas semua lalu gugur, wajib atas satu orang tak tertentu, atau hanya atas yang hadir. Al-Ghazali memilih yang pertama: bila semuanya mengerjakan, setiap orang mendapat pahala fardu, dan bila semuanya menolak, semuanya berdosa. Mewajibkan satu orang tak tertentu mustahil, karena mukallaf harus tahu bahwa dirinya dibebani.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [120001854, 120001855],
+        "soal": {
+          "tanya": "Apa alasan al-Ghazali bahwa fardu kifayah wajib atas semua orang?",
+          "jawab": "Bila semua mengerjakan, setiap orang mendapat pahala fardu, dan bila semua menolak, dosa meliputi semuanya."
+        }
+      },
+      {
+        "judul": "Mu'tazilah keliru berkata orang yang diperintah tak tahu dirinya diperintah sebelum mampu, menurut al-Ghazali",
+        "isi": "Mu'tazilah berpendapat orang yang diperintah tidak tahu dirinya diperintah sebelum mampu melaksanakan, karena perintah bersyarat menurut mereka hanya sah bila syaratnya tidak diketahui pemerintah, sedangkan Allah tahu akibat segala perkara. Al-Qadhi dan mayoritas ahli kebenaran berpendapat ia tahu, dan al-Ghazali membela pendapat ini: yang disyaratkan hanya ketidaktahuan orang yang diperintah. Dalilnya ijmak tentang anak yang baru balig, niat fardu di awal waktu, dan wajibnya memulai puasa Ramadan. Ia menjawab syubhat terkuat mereka: makna perintah adalah tuntutan demi kebaikan hamba, bukan kehendak.",
+        "sikap": "refuted",
+        "jenis": "idea",
+        "dasar": [120001857, 120001858, 120001859, 120001861, 120001863, 120001875],
+        "soal": {
+          "tanya": "Ketidaktahuan siapa yang menjadi syarat perintah bersyarat menurut al-Ghazali?",
+          "jawab": "Hanya ketidaktahuan orang yang diperintah, bukan ketidaktahuan yang memerintah."
+        }
+      }
+    ],
+    "kutipan": [
+      {
+        "gagasan": 3,
+        "passage_id": 120001836,
+        "char_start": 349,
+        "char_end": 451,
+        "terjemahan": "Yang terpilih adalah bahwa perintah tidak menuntut kecuali pelaksanaan, dan bersegera serta menunda sama saja di dalamnya."
+      },
+      {
+        "gagasan": 6,
+        "passage_id": 120001854,
+        "char_start": 912,
+        "char_end": 1080,
+        "terjemahan": "Yang benar dari bagian-bagian ini adalah yang pertama, yaitu kefarduan yang umum, sebab gugurnya kewajiban tanpa pelaksanaan bisa terjadi, entah dengan nasakh atau dengan sebab lain."
+      }
+    ],
+    "istilah": []
+  },
+  "asal": {
+    "pembuat": "claude-code",
+    "model": "claude-opus-5-5",
+    "plugin": "surau-redaksi@0.2.3",
+    "skill": "intisari-bab@1",
+    "operator": "agen",
+    "dibuat": "2026-11-28T12:25:00+07:00"
+  },
+  "periksa": {
+    "mandiri": [
+      {
+        "ke": 1,
+        "nilai": "benar",
+        "catatan": "p1811-p1824: dua pendapat, pilihan penulis (sekali pasti, lafaz diam tentang tambahan), bantahan atas qiyas waqifiyyah, contoh sumpah, dan jawaban syubhat pertama dan kedua (beda nafi mutlak dan wujud mutlak) sesuai teks."
+      },
+      {
+        "ke": 2,
+        "nilai": "benar",
+        "catatan": "p1831-p1834: dua pendapat, pilihan penulis, contoh wakil talak, jawaban illat dan syubhat sebab-sebab syariat dengan contoh haji sesuai teks; isi ayat tidak ditulis."
+      },
+      {
+        "ke": 3,
+        "nilai": "benar",
+        "catatan": "p1836-p1839: tiga pendapat termasuk dua cabang waqifiyyah, pilihan penulis, dalil ijmak, waktu seperti tempat, dan jawaban dua syubhat setia; kutipan tepat."
+      },
+      {
+        "ke": 4,
+        "nilai": "benar",
+        "catatan": "p1841-p1846: penulis mengikuti muhashshilin melawan sebagian fuqaha, jawaban tempo utang, qadha lewat nash/kias dengan contoh Jumat dan kurban, serta perincian ijza' sesuai teks."
+      },
+      {
+        "ke": 5,
+        "nilai": "benar",
+        "catatan": "p1849-p1851: perintah mengambil zakat, dalil syariat tentang wajib taat kepada Nabi, sabda tujuh tahun, dan contoh dua budak sesuai teks."
+      },
+      {
+        "ke": 6,
+        "nilai": "benar",
+        "catatan": "p1854-p1855: kecuali ada dalil gugur atau lafaz tidak umum, tiga kemungkinan fardu kifayah, pilihan yang pertama dengan alasan pahala dan dosa, dan mustahilnya wajib atas satu tak tertentu; kutipan tepat."
+      },
+      {
+        "ke": 7,
+        "nilai": "benar",
+        "catatan": "p1857-p1875: pendapat Mu'tazilah dan alasannya, al-Qadhi dan mayoritas yang dibela penulis, syarat ketidaktahuan orang yang diperintah, tiga dari lima maslak, dan jawaban syubhat kedua (tuntutan bukan kehendak) sesuai teks."
+      }
+    ],
+    "independen": null,
+    "kode": {
+      "aturan": "konten@1",
+      "lolos": true,
+      "sumber_sha256": "684508f8ab46b78a496b61baabe61bbc505944de2c2023aa3c9cb67999628d7a",
+      "draf_sha256": "a8e8c82d654711642f178c60405a46bfddf051cc0b4777953a7889749a79da56",
+      "waktu": "2026-11-27T20:41:42.687Z"
+    }
+  }
+}

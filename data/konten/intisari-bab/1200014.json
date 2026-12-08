@@ -1,0 +1,158 @@
+{
+  "format": "surau-konten/1",
+  "jenis": "intisari-bab",
+  "lang": "id",
+  "edition_id": 12,
+  "section_id": 1200014,
+  "versi": 1,
+  "menggantikan": null,
+  "status": "draf",
+  "isi": {
+    "inti": "Menurut al-Ghazali, siapa pun yang ingin memahami burhan harus mulai dari lafal tunggal, makna tunggal, lalu hukum proposisi, sebab bagian selalu mendahului susunan.",
+    "ringkasan": "Al-Ghazali membuka pembahasan burhan dengan pendahuluan. Ia menjelaskan bahwa burhan tersusun dari premis, dan cacatnya bisa pada premis, susunan, atau keduanya, seperti rumah. Fasal pertama membahas lafal: tiga cara penunjukan, lafal mu'ayyan dan muthlaq, serta lafal sinonim, berbeda, mutawathi', dan musytarak, dengan contoh kekeliruan pada kata mukhtar. Fasal kedua membahas makna tunggal dan daya-daya penangkapnya sampai akal yang menangkap makna kulli. Fasal ketiga membahas proposisi: empat macamnya dan enam syarat kontradiksi.",
+    "gagasan": [
+      {
+        "judul": "Burhan harus dipahami dari bagian tunggalnya lebih dulu, menurut al-Ghazali",
+        "isi": "Al-Ghazali menjelaskan bahwa burhan adalah ucapan tertentu yang disusun dengan cara dan syarat tertentu sehingga melahirkan kesimpulan yang dicari; ucapan itu disebut muqaddimah. Cacatnya bisa pada premis, pada susunan, atau keduanya, seperti rumah yang rusak karena dindingnya bengkok atau kayunya lapuk. Sebagaimana pembangun rumah menyiapkan bahan tunggal lebih dulu, pencari burhan harus memahami lafal tunggal dan makna tunggal, lalu proposisi, lalu susunan dua premis. Siapa yang mencari jalan lain ibarat ingin menulis kalimat tanpa bisa menulis huruf.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [120000148, 120000149, 120000151, 120000152, 120000153, 120000154],
+        "soal": {
+          "tanya": "Mengapa pembahasan burhan dimulai dari lafal dan makna tunggal, menurut al-Ghazali?",
+          "jawab": "Karena bagian suatu susunan pasti mendahului susunannya, seperti huruf sebelum kalimat."
+        }
+      },
+      {
+        "judul": "Lafal yang menunjuk lewat iltizam dihindari dalam nalar akal, menurut penulis",
+        "isi": "Penulis membagi penunjukan lafal atas makna menjadi tiga: muthabaqah, tadhammun, dan iltizam. Kata rumah menunjuk rumah secara muthabaqah, menunjuk atapnya secara tadhammun karena atap bagian rumah, dan kata atap menunjuk dinding secara iltizam karena dinding bukan bagiannya tetapi tidak terpisah darinya. Penulis berpesan agar dalam nalar akal hanya dipakai lafal yang menunjuk secara muthabaqah dan tadhammun, sebab penunjukan iltizam tidak punya batas: atap menuntut dinding, dinding menuntut fondasi, fondasi menuntut tanah, dan seterusnya.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [120000157],
+        "soal": {
+          "tanya": "Mengapa penunjukan iltizam sebaiknya tidak dipakai dalam nalar akal, menurut penulis?",
+          "jawab": "Karena penunjukan iltizam tidak terbatas, seperti atap menuntut dinding lalu fondasi lalu tanah."
+        }
+      },
+      {
+        "judul": "Kata seperti matahari tetap muthlaq walau wujudnya satu, menurut al-Ghazali",
+        "isi": "Al-Ghazali membagi lafal menjadi mu'ayyan, yang maknanya hanya satu benda tertentu seperti Zaid, dan muthlaq, yang maknanya tidak mencegah persekutuan seperti hitam dan manusia. Terhadap sanggahan bahwa al-ilah, matahari, dan bumi menunjuk satu hal saja, ia menjawab bahwa tercegahnya persekutuan di situ bukan karena makna lafal, tetapi karena mustahilnya tuhan kedua atau karena matahari memang hanya satu di alam; bila diandaikan banyak alam, kata matahari mencakup semuanya. Ia menyebut orang yang tidak membedakan hitam dengan hitam ini akan banyak keliru dalam nalar.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [120000158, 120000159, 120000161, 120000162],
+        "soal": {
+          "tanya": "Mengapa kata matahari tetap tergolong muthlaq walau matahari hanya satu, menurut al-Ghazali?",
+          "jawab": "Karena tercegahnya persekutuan disebabkan kenyataan di alam, bukan oleh makna lafalnya."
+        }
+      },
+      {
+        "judul": "Tercampurnya musytarak dengan mutawathi' melahirkan banyak kekeliruan, menurut penulis",
+        "isi": "Penulis membagi hubungan lafal dengan makna menjadi empat: mutaradif, yaitu nama berbeda untuk satu hal seperti khamar dan 'uqar; mutabayin, nama berbeda untuk makna berbeda; mutawathi', satu nama untuk banyak hal yang sama maknanya seperti jisim bagi langit dan manusia; dan musytarak, satu nama untuk hal-hal yang tidak sama hakikatnya seperti 'ain, bahkan untuk dua lawan seperti quru'. Sebagian orang lemah akalnya mengira hitam dan putih hanya sama nama warnanya. Ada pula musytarak yang samar seperti cahaya bagi sinar dan akal, dan hidup bagi tumbuhan dan hewan.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [120000163, 120000164, 120000165, 120000166, 120000167, 120000168],
+        "soal": {
+          "tanya": "Apa kekeliruan orang yang lemah akalnya tentang hitam dan putih, menurut penulis?",
+          "jawab": "Mereka mengira hitam dan putih hanya bersekutu pada nama warna, seperti makna ganda kata 'ain."
+        }
+      },
+      {
+        "judul": "Kata mukhtar bermakna ganda sehingga dua pendapat fuqaha tentang mukrah sama benar, menurut al-Ghazali",
+        "isi": "Dalam masalah orang yang dipaksa membunuh, asy-Syafi'i berkata ia wajib diqishash karena mukhtar, dan ulama Hanafi berkata tidak karena ia dipaksa dan bukan mukhtar. Al-Ghazali menjelaskan bahwa para fuqaha tersandung karena kata mukhtar musytarak. Dalam satu makna, mukhtar berarti yang mampu berbuat dan meninggalkan, dan itu benar bagi orang yang dipaksa. Dalam makna lain, mukhtar berarti yang bergerak dari dorongan dirinya tanpa dorongan dari luar, dan itu tidak benar baginya. Ia juga menyebut nama berbeda untuk satu hal karena sudut pandang, seperti dakwa, qadhiyyah, mathlub, natijah, dan muqaddimah.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [120000169, 120000170, 120000171, 120000172],
+        "soal": {
+          "tanya": "Mengapa orang yang dipaksa bisa disebut mukhtar dan bukan mukhtar sekaligus, menurut al-Ghazali?",
+          "jawab": "Karena kata mukhtar punya dua makna berbeda, sehingga yang ditetapkan dan yang dinafikan tidak sama."
+        }
+      },
+      {
+        "judul": "Akal menangkap makna kulli yang tidak terjangkau daya khayal, menurut penulis",
+        "isi": "Penulis menjelaskan daya-daya penangkap makna. Daya penglihatan butuh benda yang dilihat; daya khayal menyimpan gambarnya walau benda hilang, dan daya ini dimiliki hewan juga, seperti kuda yang mengenali jelai. Daya pikir memotong dan menyusun gambar dalam khayal, tetapi tidak bisa menciptakan gambar yang tidak punya contoh. Akal, yang membedakan manusia dari hewan, menangkap makna terlepas dari ukuran, warna, dan tempat, seperti kekudaan yang mutlak. Makna itu disebut ahwal oleh ahli kalam dan kulliyyat di benak oleh ahli mantiq, dan menurut penulis para pendukung ahwal kebingungan tentangnya.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [120000175, 120000177, 120000179, 120000180, 120000182, 120000184],
+        "soal": {
+          "tanya": "Apa yang membedakan tangkapan akal dari tangkapan daya khayal, menurut penulis?",
+          "jawab": "Akal menangkap makna terlepas dari ukuran, warna, dan tempat, sedangkan khayal selalu menyertakannya."
+        }
+      },
+      {
+        "judul": "Proposisi muhmal dipakai para pengecoh dan kontradiksi butuh enam syarat, menurut al-Ghazali",
+        "isi": "Proposisi tersusun dari subjek dan predikat, yang dinamai berbeda oleh ahli nahwu, kalam, mantiq, dan fikih. Menurut subjeknya, proposisi ada empat: tentang satu benda, khusus, umum, dan muhmal tanpa kata semua atau sebagian. Para pengecoh memakai yang muhmal seolah umum, seperti pengikut asy-Syafi'i yang berkata makanan adalah ribawi lalu menyimpulkan buah safarjal ribawi; ia harus ditanya: semua makanan atau sebagian? Dua proposisi baru bertentangan bila subjek, predikat, sandaran, potensi dan aktual, bagian dan keseluruhan, serta tempat dan waktunya sama.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [120000187, 120000188, 120000192, 120000193, 120000196, 120000204],
+        "soal": {
+          "tanya": "Mengapa kesimpulan bahwa safarjal ribawi belum tentu sah, menurut al-Ghazali?",
+          "jawab": "Karena premis makanan adalah ribawi muhmal; bila sebagian, kesimpulan tidak lahir, bila semua, belum terbukti."
+        }
+      }
+    ],
+    "kutipan": [
+      {
+        "gagasan": 1,
+        "passage_id": 120000153,
+        "char_start": 283,
+        "char_end": 385,
+        "terjemahan": "Setiap orang yang ingin mengenal burhan tanpa jalan ini sungguh telah menginginkan hal yang mustahil."
+      }
+    ],
+    "istilah": []
+  },
+  "asal": {
+    "pembuat": "claude-code",
+    "model": "claude-opus-5-5",
+    "plugin": "surau-redaksi@0.2.3",
+    "skill": "intisari-bab@1",
+    "operator": "agen",
+    "dibuat": "2026-11-28T03:35:00+07:00"
+  },
+  "periksa": {
+    "mandiri": [
+      {
+        "ke": 1,
+        "nilai": "benar",
+        "catatan": "p148-p154: definisi burhan, tiga pintu cacat, perumpamaan rumah dan penulis huruf; kutipan p153 tepat."
+      },
+      {
+        "ke": 2,
+        "nilai": "benar",
+        "catatan": "p157: tiga penunjukan dan pesan menghindari iltizam beserta alasannya sesuai teks."
+      },
+      {
+        "ke": 3,
+        "nilai": "benar",
+        "catatan": "p158-p162: mu'ayyan dan muthlaq, sanggahan tentang al-ilah, matahari, bumi dan jawabannya sesuai teks."
+      },
+      {
+        "ke": 4,
+        "nilai": "benar",
+        "catatan": "p163-p168: empat hubungan lafal, kekeliruan tentang hitam dan putih, musytarak yang samar sesuai teks."
+      },
+      {
+        "ke": 5,
+        "nilai": "benar",
+        "catatan": "p169-p172: dua makna mukhtar pada masalah mukrah, pendapat asy-Syafi'i dan Hanafi dinisbahkan dengan benar."
+      },
+      {
+        "ke": 6,
+        "nilai": "benar",
+        "catatan": "p175-p184: daya penglihatan, khayal, pikir, dan akal, penamaan ahli kalam dan ahli mantiq sesuai teks."
+      },
+      {
+        "ke": 7,
+        "nilai": "benar",
+        "catatan": "p187-p204: unsur proposisi, empat macam, contoh safarjal, enam syarat kontradiksi sesuai teks; ayat dan iqtibas tidak disentuh."
+      }
+    ],
+    "independen": null,
+    "kode": {
+      "aturan": "konten@1",
+      "lolos": true,
+      "sumber_sha256": "286b2596c9b8495b8355fd64a91d537d6726158c11c0c51fe42cedb19b118dfb",
+      "draf_sha256": "084490a9ba8eee321cdeebef87cf3bfeb509116114ea88f327f3ccd2cec1293b",
+      "waktu": "2026-11-27T20:39:05.689Z"
+    }
+  }
+}

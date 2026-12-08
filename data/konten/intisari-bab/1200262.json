@@ -1,0 +1,105 @@
+{
+  "format": "surau-konten/1",
+  "jenis": "intisari-bab",
+  "lang": "id",
+  "edition_id": 12,
+  "section_id": 1200262,
+  "versi": 1,
+  "menggantikan": null,
+  "status": "draf",
+  "isi": {
+    "inti": "Menurut al-Ghazali, pokok qiyas punya delapan syarat, dan ungkapan fuqaha bahwa yang keluar dari qiyas tidak boleh diqiyaskan harus dirinci menjadi empat bagian.",
+    "ringkasan": "Al-Ghazali menyebut empat rukun qiyas: pokok, cabang, illat, dan hukum, lalu membahas syarat pokok. Hukumnya harus tetap, berdasar dalil syariat, illatnya dikenal lewat dalil syariat, pokok bukan cabang dari pokok lain, dan dalil illatnya tidak mencakup cabang. Ia menolak syarat adanya dalil khusus yang membolehkan qiyas atas pokok. Syarat ketujuh dan kedelapan menyangkut berubahnya hukum pokok dan pokok yang keluar dari qiyas; yang terakhir ia rinci menjadi empat bagian dengan banyak contoh.",
+    "gagasan": [
+      {
+        "judul": "Hukum pokok harus tetap dan dikenal lewat dalil syariat, menurut al-Ghazali",
+        "isi": "Rukun qiyas ada empat: pokok, cabang, illat, dan hukum, dan al-Ghazali membahas syarat setiap rukun. Pokok punya delapan syarat. Pertama, hukum pokok harus tetap, sebab bila masih bisa dibantah, qiyas tidak berguna sebelum hukum itu dibuktikan. Kedua, hukum itu tetap lewat jalan syariat yang didengar; yang tetap lewat akal atau bahasa bukan hukum syariat dan tidak menjadi dasar qiyas menurut penulis. Ketiga, jalan untuk mengetahui bahwa sifat yang digali dari pokok adalah illat juga harus dari syariat, karena menjadikan sifat sebagai illat adalah ketetapan syariat.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [120002697, 120002698, 120002699, 120002700],
+        "soal": {
+          "tanya": "Mengapa hukum yang tetap lewat akal tidak bisa menjadi pokok qiyas menurut al-Ghazali?",
+          "jawab": "Karena hukum seperti itu bukan hukum syariat, sedangkan qiyas hanya dibangun di atas hukum syariat."
+        }
+      },
+      {
+        "judul": "Pokok tidak boleh berupa cabang dari pokok lain, menurut al-Ghazali",
+        "isi": "Syarat keempat: pokok tidak boleh cabang dari pokok lain, tetapi hukumnya harus tetap dengan nash atau ijmak. Mengqiyaskan jagung kepada nasi lalu nasi kepada gandum tidak bermakna: bila sifat penghubung ada pada pokok pertama, memanjangkan jalan adalah sia-sia; bila tidak ada, illatnya tidak bisa dikenal. Dalam syabah, rantai seperti itu berakhir pada sesuatu yang tidak lagi menyerupai yang pertama, seperti kerikil yang dicari kemiripannya berulang kali. Kesepakatan lawan debat atas cabang tidak menjadikannya pokok kecuali bila ijmak mutlak. Syarat kelima: dalil illat pada pokok tidak boleh juga mencakup cabang, karena itu sama dengan mengqiyaskan yang dinash kepada yang dinash.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [120002701, 120002703, 120002704, 120002705, 120002706, 120002707],
+        "soal": {
+          "tanya": "Perumpamaan apa yang dipakai al-Ghazali untuk menolak qiyas berantai dari cabang ke cabang?",
+          "jawab": "Kerikil yang dicari kemiripannya berulang kali sampai yang kesepuluh tidak lagi mirip dengan yang pertama."
+        }
+      },
+      {
+        "judul": "Syarat adanya dalil khusus yang membolehkan qiyas atas pokok ditolak al-Ghazali",
+        "isi": "Sebagian kaum mensyaratkan adanya dalil yang membolehkan qiyas atas suatu pokok, dan sebagian lagi dalil bahwa pokok itu wajib diberi illat. Al-Ghazali menyebutnya ucapan rancu tanpa dasar, karena para sahabat mengqiyaskan lafaz haram kepada zhihar, talak, atau sumpah tanpa dalil seperti itu. Yang benar menurutnya: bila tampak makna yang meyakinkan, ia diikuti dan kekhususan tempat diabaikan. Bila sifat itu dari jenis syabah seperti makanan, bisa dikatakan illat itu digali karena terpaksa, sebab riba berlaku pada tepung dan adonan sehingga tidak bisa dibatasi dengan nama gandum; maksud itu ada dasarnya, selain itu tidak.",
+        "sikap": "refuted",
+        "jenis": "idea",
+        "dasar": [120002708, 120002709, 120002710],
+        "soal": {
+          "tanya": "Apa bukti al-Ghazali bahwa qiyas tidak butuh dalil khusus yang membolehkannya atas suatu pokok?",
+          "jawab": "Para sahabat mengqiyaskan lafaz haram kepada zhihar, talak, atau sumpah tanpa dalil seperti itu."
+        }
+      },
+      {
+        "judul": "Pengecualian yang tidak dipahami maknanya tidak diqiyaskan, menurut al-Ghazali",
+        "isi": "Syarat ketujuh: hukum pokok tidak berubah karena pemberian illat. Syarat kedelapan: pokok tidak menyimpang dari jalan qiyas. Ungkapan fuqaha ini menurut al-Ghazali perlu dirinci, karena keluar dari qiyas punya empat makna: pengecualian dari kaidah umum atau kaidah baru yang berdiri sendiri, masing-masing bisa dipahami maknanya atau tidak. Bagian pertama, pengecualian yang tidak dipahami, tidak diqiyaskan karena qiyas akan membatalkan kekhususan yang dikenal dari nash, seperti kekhususan Nabi saw. dengan sembilan istri, kesaksian Khuzaimah, dan kambing muda Abu Burdah. Kekhususan ini kadang pasti dan kadang hanya diduga, seperti pada kafarat Arab badui yang menurut kebanyakan ulama khusus baginya.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [120002711, 120002712, 120002713, 120002714, 120002715, 120002718],
+        "soal": {
+          "tanya": "Mengapa pengecualian khusus seperti kesaksian Khuzaimah tidak diqiyaskan menurut al-Ghazali?",
+          "jawab": "Qiyas atasnya akan membatalkan kekhususan yang dikenal dari nash, padahal nash tidak bisa dibatalkan dengan qiyas."
+        }
+      },
+      {
+        "judul": "Yang dikecualikan dengan makna yang dipahami boleh diqiyaskan, menurut al-Ghazali",
+        "isi": "Bagian kedua adalah pengecualian dari kaidah sebelumnya yang maknanya bisa dipahami. Menurut al-Ghazali, setiap masalah yang berada di antara yang dikecualikan dan yang tetap, lalu sama dalam illat pengecualian, diqiyaskan kepadanya. Contohnya 'araya yang dikecualikan dari riba karena kebutuhan, sehingga anggur diqiyaskan kepada kurma basah, dan satu sha' kurma untuk susu hewan musharrat. Tanpa mencium makna, penulis tidak berani menyamakan, seperti beda air kencing bayi laki-laki dan perempuan yang tidak diqiyaskan kepada hewan. Tentang puasa orang lupa, Abu Hanifah tidak mengqiyaskan bicara orang lupa dalam shalat, sedangkan asy-Syafi'i mengqiyaskannya.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [120002719, 120002720],
+        "soal": {
+          "tanya": "Mengapa anggur diqiyaskan kepada kurma basah dalam 'araya menurut al-Ghazali?",
+          "jawab": "Karena 'araya dikecualikan dari riba demi kebutuhan, dan anggur dipandang semakna dengannya."
+        }
+      },
+      {
+        "judul": "Kaidah mandiri tanpa illat atau tanpa padanan tidak diqiyaskan, menurut al-Ghazali",
+        "isi": "Bagian ketiga adalah kaidah baru yang tidak dipahami maknanya, seperti jumlah rakaat, nisab zakat, dan ukuran hudud; ia tidak diqiyaskan karena illatnya tidak diketahui, dan disebut keluar dari qiyas hanya secara majaz. Bagian keempat adalah kaidah baru yang dipahami maknanya tetapi tidak berpadanan, seperti mengusap khuf, rukhsah safar, bangkai bagi orang terdesak, diyat atas 'aqilah, dan qasamah. Menurut al-Ghazali kaidah-kaidah ini tidak diqiyaskan karena tidak ada yang menyamainya dalam seluruh maknanya, bukan karena keluar dari qiyas. Karena itu ia menilai keliru ucapan fuqaha bahwa jangka waktu ijarah keluar dari qiyas jual beli.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [120002721, 120002722, 120002724, 120002725, 120002726],
+        "soal": {
+          "tanya": "Mengapa mengusap khuf tidak diqiyaskan kepada sorban menurut al-Ghazali?",
+          "jawab": "Karena tidak ada yang menyamainya dalam kebutuhan, sulitnya melepas, dan luasnya kejadian, bukan karena keluar dari qiyas."
+        }
+      }
+    ],
+    "kutipan": [
+      {
+        "gagasan": 3,
+        "passage_id": 120002709,
+        "char_start": 0,
+        "char_end": 215,
+        "terjemahan": "Ini ucapan rancu yang tidak berdasar, sebab ketika para sahabat mengqiyaskan lafaz haram kepada zhihar, talak, atau sumpah, tidak ada pada mereka dalil tentang wajibnya pemberian illat atau bolehnya."
+      }
+    ],
+    "istilah": []
+  },
+  "asal": {
+    "pembuat": "claude-code",
+    "model": "claude-opus-5-5",
+    "plugin": "surau-redaksi@0.2.3",
+    "skill": "intisari-bab@1",
+    "operator": "agen",
+    "dibuat": "2026-11-28T03:55:31+07:00"
+  },
+  "periksa": {
+    "mandiri": [],
+    "independen": null,
+    "kode": null
+  }
+}

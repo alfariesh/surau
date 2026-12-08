@@ -1,0 +1,165 @@
+{
+  "format": "surau-konten/1",
+  "jenis": "intisari-bab",
+  "lang": "id",
+  "edition_id": 12,
+  "section_id": 1200131,
+  "versi": 1,
+  "menggantikan": null,
+  "status": "draf",
+  "isi": {
+    "inti": "Menurut al-Ghazali, hukum ijma' adalah wajib diikuti dan haram diselisihi, termasuk dilarang memunculkan pendapat ketiga, karena umat tidak mungkin menyia-nyiakan kebenaran.",
+    "ringkasan": "Al-Ghazali menyatakan hukum ijma': wajib diikuti, haram diselisihi, dan tidak boleh ada yang menisbahkan umat kepada penyia-nyiaan kebenaran. Ia membahas larangan pendapat ketiga sesudah umat terbagi dua pendapat, penyelisihan satu atau dua orang, kesepakatan tabi'in atas salah satu pendapat sahabat, dan umat yang berselisih lalu kembali ke satu pendapat. Lalu ia membahas hadits yang muncul sesudah ijma', menolak penetapan ijma' dengan kabar perorangan, dan menjelaskan bahwa mengambil pendapat paling sedikit bukan berpegang pada ijma'.",
+    "gagasan": [
+      {
+        "judul": "Pendapat ketiga sesudah umat terbagi dua pendapat merusak ijma', menurut al-Ghazali",
+        "isi": "Hukum ijma', menurut al-Ghazali, adalah wajib diikuti dan haram diselisihi. Bila umat terbagi dua pendapat, misalnya budak perempuan yang digauli pembelinya lalu ditemukan cacat, dikembalikan bersama 'uqr atau tidak dikembalikan, maka pendapat mengembalikan tanpa ganti merusak ijma' menurut jumhur, kecuali segelintir ahli zhahir. Asy-Syafi'i berpendapat demikian karena seluruh sahabat tidak membahas masalah itu; hanya pendapat sebagian mereka yang dinukil. Dalilnya, pendapat ketiga menisbahkan umat kepada penyia-nyiaan dan kelalaian atas dalilnya, dan itu mustahil.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [120001324, 120001326, 120001327],
+        "soal": {
+          "tanya": "Mengapa asy-Syafi'i boleh berpendapat budak itu dikembalikan tanpa ganti, menurut al-Ghazali?",
+          "jawab": "Karena seluruh sahabat tidak membahas masalah itu; hanya pendapat sebagian mereka yang dinukil."
+        }
+      },
+      {
+        "judul": "Syubhat pembolehan pendapat ketiga tidak kokoh, menurut jawaban penulis",
+        "isi": "Penulis menjawab empat syubhat. Pertama, sahabat tidak tegas mengharamkan pendapat ketiga; jawabnya, kesepakatan atas satu pendapat pun begitu, padahal tetap tidak boleh diselisihi. Kedua, illat lain boleh dipakai; jawabnya, sahabat tidak wajib mengetahui semua dalil, tetapi menyelisihi hukum mereka menisbahkan mereka kepada penyia-nyiaan. Ketiga, tabi'in boleh membedakan lams dan mass; jawabnya, hukum tiap masalah sesuai satu golongan, dan umat boleh salah dalam dua masalah berbeda asal kebenaran tidak hilang. Keempat, pendapat Masruq dalam masalah haram hanya dinukil kabar ahad.",
+        "sikap": "refuted",
+        "jenis": "idea",
+        "dasar": [120001328, 120001330, 120001331, 120001333, 120001334],
+        "soal": {
+          "tanya": "Mengapa membedakan lams dan mass tidak merusak ijma', menurut penulis?",
+          "jawab": "Hukum tiap masalah sesuai pendapat satu golongan, dan tidak ada satu hukum yang mencakup dua masalah."
+        }
+      },
+      {
+        "judul": "Satu atau dua penyelisih mencegah ijma', walau mereka wafat, menurut al-Ghazali",
+        "isi": "Bila satu atau dua orang menyelisihi, ijma' tidak terjadi, dan wafatnya tidak menjadikan masalah itu ijma', berbeda dengan sebagian orang. Dalil al-Ghazali, yang haram adalah menyelisihi seluruh umat, sedangkan mazhab orang yang wafat tidak putus, seperti ucapan bahwa seseorang sesuai atau menyelisihi asy-Syafi'i sesudah wafatnya. Ia memastikan dua sisi: yang wafat sebelum membahas masalah tidak dihitung, yang sudah berfatwa dihitung. Yang wafat ketika masih menimbang ia nilai masih mungkin dua-duanya.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [120001336],
+        "soal": {
+          "tanya": "Bagaimana hukum orang yang wafat ketika masih menimbang suatu masalah, menurut al-Ghazali?",
+          "jawab": "Masih mungkin dua-duanya, karena ia belum menyelisihi dan juga belum menyetujui."
+        }
+      },
+      {
+        "judul": "Kesepakatan tabi'in atas satu pendapat sahabat tidak mengharamkan pendapat lain, menurut penulis",
+        "isi": "Menurut penulis, bila tabi'in sepakat atas salah satu dari dua pendapat sahabat, pendapat lainnya tidak tertinggal, berbeda dengan al-Karkhi, sebagian pengikut Abu Hanifah dan asy-Syafi'i, dan banyak Qadariyyah seperti al-Jubba'i dan anaknya. Sahabat yang wafat dengan pendapat itu tetap bagian umat. Bila tabi'in tegas mengharamkannya, bisa dikatakan itu mustahil karena dua ijma' bertentangan, atau mungkin tetapi mereka sebagian umat yang bisa bermaksiat. Klaim bahwa sahabat sepakat dengan syarat tidak ditemukan dalil penentu ia tolak sebagai kesewenang-wenangan.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [120001338, 120001339, 120001340, 120001341],
+        "soal": {
+          "tanya": "Siapa yang menyelisihi pendapat bahwa pendapat sahabat lainnya tidak tertinggal, menurut penulis?",
+          "jawab": "Al-Karkhi, sebagian pengikut Abu Hanifah dan asy-Syafi'i, serta banyak Qadariyyah seperti al-Jubba'i dan anaknya."
+        }
+      },
+      {
+        "judul": "Umat yang berselisih lalu kembali ke satu pendapat mustahil terjadi, menurut pilihan al-Ghazali",
+        "isi": "Bila umat berselisih dua pendapat lalu kembali ke satu, kesulitan muncul bagi yang tidak mensyaratkan berakhirnya masa. Al-Ghazali menyebut lima jalan keluar: menganggapnya mustahil, mensyaratkan berakhirnya masa, mensyaratkan ijma' bersandar pada dalil pasti, memandang kesepakatan terakhir, atau menganggap kesepakatan terakhir bukan hujjah. Empat yang terakhir ia nilai bermasalah, lalu condong pada yang pertama. Bila Ibnu Abbas atau Ali menemukan dalil, mereka tidak haram ruju', tetapi hal itu mustahil terjadi karena membawa kepada yang terlarang menurut dalil sam'i.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [120001343, 120001344, 120001345, 120001347, 120001348, 120001349],
+        "soal": {
+          "tanya": "Jalan keluar mana yang dipilih al-Ghazali untuk umat yang berselisih lalu bersepakat?",
+          "jawab": "Jalan pertama, yaitu hal itu mustahil terjadi karena membawa kepada pertentangan dua ijma'."
+        }
+      },
+      {
+        "judul": "Ijma' sahabat didahulukan atas hadits perorangan yang muncul sesudahnya, menurut penulis",
+        "isi": "Seorang penanya berkata: bila sahabat sepakat lalu salah seorang menyebut hadits yang menyelisihinya, tidak ada jalan keluar kecuali syarat berakhirnya masa. Penulis menjawab dengan dua jalan: hal itu mustahil karena Allah Swt. menjaga umat atau menjaga perawi dari lupa sampai ijma' sempurna; atau bila mereka bertahan, ijma' itulah yang benar, dan perawi keliru atau hadits itu telah dinasakh. Bila mereka kembali kepada hadits, kesepakatan pertama benar pada masanya. Tabi'in yang menerima hadits itu wajib mengikuti ijma', karena kabar perorangan bisa dinasakh atau keliru.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [120001351, 120001352, 120001353, 120001354, 120001355, 120001356],
+        "soal": {
+          "tanya": "Mengapa tabi'in wajib mengikuti ijma' sahabat daripada hadits perorangan yang menyelisihinya, menurut penulis?",
+          "jawab": "Kabar perorangan bisa dinasakh dan keliru, sedangkan ijma' tidak mungkin begitu."
+        }
+      },
+      {
+        "judul": "Kabar perorangan tidak menetapkan ijma', dan pendapat paling sedikit bukan ijma', menurut al-Ghazali",
+        "isi": "Berbeda dengan sebagian fuqaha', ijma' tidak ditetapkan dengan kabar perorangan, karena ijma' dalil pasti sedangkan kabar perorangan tidak pasti; ia membiarkan pendapat yang memakainya khusus untuk amal tanpa memastikan batalnya. Mengambil pendapat paling sedikit juga bukan berpegang pada ijma'. Dalam diyat orang Yahudi ada pendapat sama dengan diyat muslim, separuhnya, dan sepertiganya; asy-Syafi'i mengambil sepertiga bukan karena ijma', sebab yang disepakati hanya wajibnya kadar itu, tetapi karena istishhab bara'ah ashliyyah.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [120001359, 120001361, 120001362],
+        "soal": {
+          "tanya": "Atas dasar apa asy-Syafi'i mengambil sepertiga dalam diyat orang Yahudi, menurut al-Ghazali?",
+          "jawab": "Atas dasar istishhab bara'ah ashliyyah, bukan ijma', karena dalil tambahan tidak sahih baginya."
+        }
+      }
+    ],
+    "kutipan": [
+      {
+        "gagasan": 1,
+        "passage_id": 120001327,
+        "char_start": 0,
+        "char_end": 215,
+        "terjemahan": "Dalilnya, hal itu menisbahkan umat kepada penyia-nyiaan kebenaran, sebab pendapat ketiga pasti punya dalil, dan umat pasti dinisbahkan kepada penyia-nyiaan dan kelalaian atas dalil itu, dan hal itu mustahil."
+      },
+      {
+        "gagasan": 7,
+        "passage_id": 120001359,
+        "char_start": 0,
+        "char_end": 182,
+        "terjemahan": "Rahasianya, ijma' adalah dalil pasti yang dipakai menghukumi Al-Qur'an dan sunah mutawatir, sedangkan kabar perorangan tidak memberi kepastian; maka bagaimana dalil pasti ditetapkan dengannya?"
+      }
+    ],
+    "istilah": []
+  },
+  "asal": {
+    "pembuat": "claude-code",
+    "model": "claude-opus-5-5",
+    "plugin": "surau-redaksi@0.2.3",
+    "skill": "intisari-bab@1",
+    "operator": "agen",
+    "dibuat": "2026-11-28T03:38:54+07:00"
+  },
+  "periksa": {
+    "mandiri": [
+      {
+        "ke": 1,
+        "nilai": "benar",
+        "catatan": "p1324-p1327: hukum ijma', contoh budak bercacat, pengecualian ahli zhahir, alasan asy-Syafi'i, dan dalil penyia-nyiaan sesuai; kutipan tepat."
+      },
+      {
+        "ke": 2,
+        "nilai": "benar",
+        "catatan": "p1328-p1334: empat syubhat dan jawaban (termasuk lams dan mass serta Masruq) sesuai."
+      },
+      {
+        "ke": 3,
+        "nilai": "benar",
+        "catatan": "p1336: satu atau dua penyelisih, contoh asy-Syafi'i, dua sisi pasti dan kasus masih menimbang yang dibiarkan mungkin sesuai."
+      },
+      {
+        "ke": 4,
+        "nilai": "benar",
+        "catatan": "p1338-p1341: nama penyelisih (al-Karkhi, pengikut Abu Hanifah dan asy-Syafi'i, al-Jubba'i dan anaknya), dua kemungkinan, dan penolakan syarat sesuai."
+      },
+      {
+        "ke": 5,
+        "nilai": "kurang",
+        "catatan": "p1343-p1349: lima jalan keluar dan kecondongan pada jalan pertama sesuai; rincian alasan tiap jalan diringkas sangat padat."
+      },
+      {
+        "ke": 6,
+        "nilai": "benar",
+        "catatan": "p1351-p1356: dua jalan keluar soal hadits sesudah ijma' dan kewajiban tabi'in mengikuti ijma' sesuai."
+      },
+      {
+        "ke": 7,
+        "nilai": "benar",
+        "catatan": "p1359-p1362: kabar perorangan tidak menetapkan ijma' (tanpa memastikan batal untuk amal) dan diyat Yahudi sepertiga lewat istishhab sesuai; kutipan tepat."
+      }
+    ],
+    "independen": null,
+    "kode": {
+      "aturan": "konten@1",
+      "lolos": true,
+      "sumber_sha256": "6c5db39bfb3ab79899a507ee16fb70ceb1ece81157abbd3a509371b2fab6f4ff",
+      "draf_sha256": "0f69f2f6f757c4c37cdd70ef9dc043fa5e6a43806b789ddaa4ecacb1acbce3a8",
+      "waktu": "2026-11-27T20:45:02.851Z"
+    }
+  }
+}

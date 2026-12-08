@@ -1,0 +1,150 @@
+{
+  "format": "surau-konten/1",
+  "jenis": "intisari-bab",
+  "lang": "id",
+  "edition_id": 11,
+  "section_id": 1100034,
+  "versi": 1,
+  "menggantikan": null,
+  "status": "draf",
+  "isi": {
+    "inti": "Ash-Shafuri menghimpun riwayat, kisah, dan masalah fikih tentang berbakti kepada orang tua dan silaturahmi, dan berpendapat bahwa ketaatan kepada ibu lebih wajib karena menolak kerusakan didahulukan.",
+    "ringkasan": "Penulis membuka dengan kisah Sa'd bin Abi Waqqash dan ibunya serta masalah izin orang tua untuk berjihad. Ia menukil kisah bakti Abu Yazid al-Bisthami, alasan ibu mendapat tiga perempat bakti, dan kisah sapi Bani Israil. Sesudahnya ia menukil wasiat kepada Nabi Musa as., kisah-kisah akibat durhaka, fatwa an-Nawawi tentang mengutamakan istri, dan jawaban Imam Malik yang ia tafsirkan sendiri. Bab ditutup dengan kisah-kisah balasan bakti, nasihat bagi anak yang durhaka, kisah lelaki yang lumpuh karena doa ayahnya, serta keterangan tentang silaturahmi dan bertambahnya umur.",
+    "gagasan": [
+      {
+        "judul": "Berjihad tanpa izin orang tua muslim diharamkan, menurut uraian penulis",
+        "isi": "Penulis menukil kisah ibu Sa'd bin Abi Waqqash yang tidak mau berteduh, makan, dan minum selama tiga hari agar anaknya kufur; Nabi saw. memerintahkan Sa'd berbuat baik kepadanya tanpa menaatinya dalam kekufuran, dan Asma' diizinkan menyambung ibunya yang kafir. Lalu ia menjelaskan bahwa orang yang memiliki orang tua haram berjihad tanpa izin keduanya bila muslim, karena menaati keduanya fardhu ain sedangkan jihad fardhu kifayah. Kakek dan nenek diperlakukan sama, dan orang tua boleh melarang haji sunah serta perjalanan dagang yang jauh dan berbahaya.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [110000429, 110000430],
+        "soal": {
+          "tanya": "Mengapa izin orang tua muslim didahulukan atas jihad menurut uraian ash-Shafuri?",
+          "jawab": "Karena menaati orang tua fardhu ain, sedangkan jihad fardhu kifayah."
+        }
+      },
+      {
+        "judul": "Ibu berhak atas tiga perempat bakti, menurut sebagian ahli makrifat yang dinukil penulis",
+        "isi": "Penulis menukil kisah Abu Yazid al-Bisthami yang menunggu ibunya bangun sambil memegang kendi sampai air membeku di jarinya dan kulitnya terkelupas, lalu ibunya mendoakan ridha Allah baginya. Dalam kisah lain ia menahan tangannya di bawah ibunya semalaman sambil membaca surah al-Ikhlas sepuluh ribu kali sampai tangannya tidak berguna lagi. Ia menukil al-Khawwash yang bertemu Khidhir berkat baktinya kepada ibu, dan ucapan sebagian ahli makrifat bahwa ibu berhak tiga perempat bakti karena melahirkan dengan susah payah dan kasih sayangnya lebih besar.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [110000430],
+        "soal": {
+          "tanya": "Berapa kali Abu Yazid membaca surah al-Ikhlas semalaman ketika menahan tangannya di bawah ibunya?",
+          "jawab": "Sepuluh ribu kali, sampai fajar terbit."
+        }
+      },
+      {
+        "judul": "Sapi Bani Israil menjadi balasan bakti seorang pemuda, menurut kisah yang dinukil penulis",
+        "isi": "Penulis menukil kisah seorang saleh Bani Israil yang menitipkan anak sapi untuk anaknya kepada Allah. Anak itu membagi malamnya menjadi tiga dan upahnya menjadi tiga, sepertiga untuk ibunya. Ketika menjual sapi itu ia menolak tawaran malaikat sebesar enam dinar tanpa izin ibunya, lalu diberi tahu bahwa Nabi Musa akan membelinya seharga kulitnya penuh emas. Penyembelihan sapi itu disebut sebagai balasan bakti pemuda itu dan penjelas pembunuh. Ia juga menukil alasan Abu Bakr memakai tongkat, Umar cemeti, Utsman cambuk, dan Ali pedang.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [110000430, 110000431, 110000432],
+        "soal": {
+          "tanya": "Mengapa pemuda dalam kisah sapi Bani Israil menolak tawaran enam dinar dari malaikat?",
+          "jawab": "Karena ia tidak mau menjual tanpa izin ibunya."
+        }
+      },
+      {
+        "judul": "Nabi Musa diwasiati tentang ibu berulang kali sebelum ayah, menurut riwayat yang dinukil penulis",
+        "isi": "Penulis menukil bahwa Nabi Musa as. meminta wasiat dan diwasiati tentang ibunya berulang kali, sampai pada kali kesembilan tentang ayahnya. Ia menyebut kisah kubur seorang peminum khamar yang menyuruh ibunya meringkik seperti keledai, lalu setiap sore kuburnya terbuka dan ia keluar berkepala keledai, serta kisah dua nenek dari Ibnu al-Jauzi tentang akibat menaati istri dan menelantarkan ibu. Dari fatwa an-Nawawi ia menukil bahwa mengutamakan istri dalam nafkah tidak berdosa bila kebutuhan ibu tercukupi, dan sebaiknya disembunyikan dari ibu.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [110000432, 110000433, 110000434],
+        "soal": {
+          "tanya": "Pada kali keberapa Nabi Musa diwasiati tentang ayahnya menurut riwayat yang dinukil penulis?",
+          "jawab": "Pada kali kesembilan, sesudah berulang kali diwasiati tentang ibunya."
+        }
+      },
+      {
+        "judul": "Menaati ibu lebih wajib karena menolak kerusakan didahulukan, menurut pemahaman ash-Shafuri",
+        "isi": "Penulis menukil pertanyaan kepada al-Laits bin Sa'd dan Imam Malik tentang ayah yang memanggil anaknya ke negeri Sudan sementara ibunya melarang; keduanya menjawab taatilah ayahmu dan jangan durhakai ibumu. Ash-Shafuri memahami bahwa ketaatan kepada ibu lebih wajib dan lebih utama, sebab perintah menaati ayah adalah meraih kebaikan, sedangkan larangan mendurhakai ibu adalah meninggalkan kerusakan, dan meninggalkan kerusakan lebih utama. Ia menyebut satu pengecualian, yaitu membedah perut ibu yang wafat untuk mengeluarkan janin yang diharapkan hidup, dan menukil ar-Raudhah bahwa dalam hibah ibu lebih utama.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [110000434, 110000435],
+        "soal": {
+          "tanya": "Apa pengecualian yang disebut ash-Shafuri dari kaidah menolak kerusakan lebih utama?",
+          "jawab": "Membedah perut ibu yang wafat untuk mengeluarkan janin yang diharapkan hidup."
+        }
+      },
+      {
+        "judul": "Bakti kepada orang tua dibalas karamah dan rezeki, menurut kisah-kisah yang dinukil penulis",
+        "isi": "Penulis menukil kisah anak sulung yang memilih merawat ayahnya dan merelakan warisan, lalu mendapat permata seharga enam puluh ribu dinar; kisah seorang hamba yang bisa memerintah awan karena segera memenuhi permintaan ibunya; dan kisah tukang daging yang menjadi teman Nabi Musa di surga karena merawat orang tuanya. Dari fatwa an-Nawawi ia menukil bahwa anak yang durhaka kepada orang tua yang sudah wafat hendaknya menyesal, memperbanyak istighfar, doa, dan sedekah untuk mereka, serta melunasi utang mereka. Ia juga menyebut kisah keluarga yang terpisah di laut lalu dipertemukan kembali.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [110000436, 110000437, 110000438, 110000439],
+        "soal": {
+          "tanya": "Apa yang dinukil penulis dari an-Nawawi bagi anak yang durhaka sedangkan orang tuanya sudah wafat?",
+          "jawab": "Menyesal, memperbanyak istighfar, doa, sedekah untuk mereka, dan melunasi utang mereka."
+        }
+      },
+      {
+        "judul": "Silaturahmi menambah umur, menurut kisah Nabi Dawud yang dinukil penulis",
+        "isi": "Penulis menukil kisah Ali ra. tentang lelaki yang separuh badannya lumpuh karena doa ayah yang ia tampar, lalu sembuh dengan doa yang diajarkan Ali, dan kisah pemuda yang mencungkil mata ibunya lalu bertobat sampai ibunya ridha. Ia menukil riwayat tentang keutamaan mencium mata ibu dan memandang orang tua dengan kasih. Tentang silaturahmi, ia menyebut kisah seorang lelaki yang dikabarkan wafat tujuh hari lagi, lalu umurnya ditambah dua puluh tahun karena menyambung kerabat. Ia menukil adh-Dhahhak bahwa sisa umur tiga hari bisa menjadi tiga puluh tahun karena silaturahmi, atau sebaliknya karena memutusnya.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [110000440, 110000444, 110000448, 110000449, 110000450],
+        "soal": {
+          "tanya": "Berapa tahun umur lelaki dalam kisah Nabi Dawud ditambah karena silaturahmi menurut nukilan penulis?",
+          "jawab": "Umurnya ditambah dua puluh tahun."
+        }
+      }
+    ],
+    "kutipan": [],
+    "istilah": []
+  },
+  "asal": {
+    "pembuat": "claude-code",
+    "model": "claude-opus-5-5",
+    "plugin": "surau-redaksi@0.2.3",
+    "skill": "intisari-bab@1",
+    "operator": "agen",
+    "dibuat": "2026-11-28T03:49:39+07:00"
+  },
+  "periksa": {
+    "mandiri": [
+      {
+        "ke": 1,
+        "nilai": "benar",
+        "catatan": "p429-p430: kisah ibu Sa'd tiga hari, izin Asma', dan masalah izin jihad (fardhu ain lawan fardhu kifayah, kakek-nenek, haji sunah, dagang berbahaya) sesuai uraian penulis."
+      },
+      {
+        "ke": 2,
+        "nilai": "benar",
+        "catatan": "p430: kisah Abu Yazid (air membeku, kulit terkelupas, sepuluh ribu al-Ikhlas), al-Khawwash dan Khidhir, serta tiga perempat bakti menurut sebagian ahli makrifat sesuai teks."
+      },
+      {
+        "ke": 3,
+        "nilai": "benar",
+        "catatan": "p430-p432: kisah sapi (pembagian tiga, enam dinar, izin ibu, kulit penuh emas) dan alasan tongkat, cemeti, cambuk, dan pedang para khalifah sesuai teks."
+      },
+      {
+        "ke": 4,
+        "nilai": "benar",
+        "catatan": "p432-p434: wasiat kepada Musa sampai kali kesembilan tentang ayah (judul dirapikan dari angka delapan menjadi berulang kali), kisah kepala keledai, dua nenek, dan fatwa an-Nawawi sesuai teks."
+      },
+      {
+        "ke": 5,
+        "nilai": "benar",
+        "catatan": "p434-p435: jawaban al-Laits dan Malik, pemahaman penulis (qala mu'allifuhu) tentang menolak kerusakan, pengecualian janin, dan ar-Raudhah tentang hibah sesuai teks; sikap author tepat."
+      },
+      {
+        "ke": 6,
+        "nilai": "benar",
+        "catatan": "p436-p439: kisah anak sulung dan permata 60.000 dinar, hamba dan awan, tukang daging, fatwa an-Nawawi bagi anak durhaka, dan keluarga yang dipertemukan sesuai teks."
+      },
+      {
+        "ke": 7,
+        "nilai": "benar",
+        "catatan": "p440-p450: kisah lelaki lumpuh karena doa ayah, pemuda dan mata ibunya, dua puluh tahun tambahan umur, dan tiga hari menjadi tiga puluh tahun menurut adh-Dhahhak sesuai teks."
+      }
+    ],
+    "independen": null,
+    "kode": {
+      "aturan": "konten@1",
+      "lolos": true,
+      "sumber_sha256": "007936c32ce4cef49eaa63d40bcdf1312b25aa10b12331923c2a771fc291b292",
+      "draf_sha256": "373283fd554a28e3f3bec216e83f8a5be842b81b3efdff1cfa49b1481680eb32",
+      "waktu": "2026-11-27T20:51:10.922Z"
+    }
+  }
+}

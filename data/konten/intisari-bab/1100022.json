@@ -1,0 +1,134 @@
+{
+  "format": "surau-konten/1",
+  "jenis": "intisari-bab",
+  "lang": "id",
+  "edition_id": 11,
+  "section_id": 1100022,
+  "versi": 1,
+  "menggantikan": null,
+  "status": "draf",
+  "isi": {
+    "inti": "Ash-Shafuri mencela ghibah dan namimah lewat tafsir para ulama, riwayat ancaman, batasan ghibah beserta enam keadaan yang membolehkannya, dan kisah-kisah orang saleh yang takut menggunjing.",
+    "ringkasan": "Penulis membuka dengan penjelasan Ibnu Abbas dan para mufasir tentang pengumpat dan pengadu domba. Ia menyelipkan faedah tentang pahala menyingkirkan gangguan dari jalan, lalu menukil ucapan dan riwayat yang mencela namimah dan ghibah. Dalam sebuah masalah ia menjelaskan batasan ghibah, kewajiban mengingkarinya, dan keutamaan membela kehormatan saudara, lalu menyebut enam keadaan yang membolehkan ghibah. Bab ditutup dengan kisah Dawud ath-Tha'i, al-Hasan al-Bashri, ucapan Hatim al-Asham, dan kisah Nabi Isa as. dengan Iblis.",
+    "gagasan": [
+      {
+        "judul": "Pengumpat dan pengadu domba ditafsirkan beragam oleh Ibnu Abbas dan para mufasir yang dinukil",
+        "isi": "Penulis menukil penjelasan Ibnu Abbas ra. bahwa yang dimaksud dengan pengumpat dan pencela ialah orang yang berjalan membawa namimah dan memisahkan orang-orang yang saling mencintai. Pendapat lain yang ia sebut: yang satu menggunjing di depan orang dan yang lain di belakangnya, atau yang satu dengan mata dan yang lain dengan lisan. Ia menyebut bahwa sifat itu dinisbahkan kepada al-Walid bin al-Mughirah dan Ubay bin Khalaf, dan menukil dari Ibnu Abbas bahwa istri Abu Lahab biasa berjalan membawa namimah.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [110000331],
+        "soal": {
+          "tanya": "Apa makna pengumpat dan pencela menurut penjelasan Ibnu Abbas yang dinukil penulis?",
+          "jawab": "Orang yang berjalan membawa namimah dan memisahkan orang-orang yang saling mencintai."
+        }
+      },
+      {
+        "judul": "Menyingkirkan gangguan dari jalan berpahala seribu kebaikan, menurut riwayat yang dinukil penulis",
+        "isi": "Dalam sebuah faedah, ash-Shafuri menukil sabda bahwa orang yang menyingkirkan sesuatu yang mengganggu dari jalan kaum muslimin dicatat baginya seribu kebaikan, dan orang yang dicatat memiliki satu kebaikan di sisi Allah dimasukkan ke surga. Ia menukil pula riwayat bahwa orang yang menunjukkan jalan atau tempat kepada orang yang bertanya dicatat baginya sejuta kebaikan, dihapus sejuta kesalahannya, dan diangkat sejuta derajat.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [110000331],
+        "soal": {
+          "tanya": "Berapa kebaikan yang dicatat bagi orang yang menyingkirkan gangguan dari jalan kaum muslimin dalam riwayat yang dinukil penulis?",
+          "jawab": "Seribu kebaikan dicatat baginya."
+        }
+      },
+      {
+        "judul": "Pengadu domba lebih buruk daripada penyihir, menurut Yahya bin Aktsam yang dinukil penulis",
+        "isi": "Penulis menukil ucapan Yahya bin Aktsam bahwa pengadu domba lebih buruk daripada penyihir, karena dalam sehari ia mengerjakan apa yang tidak dikerjakan sihir dalam sebulan, dan mencatat bahwa dalam ar-Raudhah namimah digolongkan dosa besar dan ghibah dosa kecil. Ia menukil sabda bahwa pengadu domba tidak masuk surga, wahyu kepada Nabi Musa as. bahwa yang mati bertaubat dari ghibah paling akhir masuk surga dan yang mati terus-menerus melakukannya paling awal masuk neraka, serta riwayat kaum yang mencakar wajah dengan kuku tembaga pada malam Isra karena menggunjing.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [110000331, 110000332],
+        "soal": {
+          "tanya": "Mengapa pengadu domba disebut lebih buruk daripada penyihir dalam ucapan Yahya bin Aktsam yang dinukil penulis?",
+          "jawab": "Karena dalam sehari ia mengerjakan apa yang tidak dikerjakan sihir dalam sebulan."
+        }
+      },
+      {
+        "judul": "Ghibah adalah menyebut kekurangan saudara yang tidak ia sukai, menurut batasan yang dijelaskan penulis",
+        "isi": "Dalam sebuah masalah, ash-Shafuri menjelaskan bahwa batasan ghibah ialah menyebut saudara dengan sesuatu yang ia benci walaupun hal itu memang ada padanya, bahkan dalam hati, dan bahwa ghibah terhadap dzimmi juga haram. Tidak ada beda antara lafaz dan isyarat: segala yang membuat orang lain paham kekurangan seorang muslim adalah ghibah. Mendengarkannya juga haram; ghibah wajib diingkari bila tidak dikhawatirkan bahaya, bila tidak mampu maka meninggalkan majelis, dan bila tidak bisa pergi maka menyibukkan diri dengan zikir. Ia menukil sabda-sabda tentang keutamaan membela kehormatan saudara.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [110000332],
+        "soal": {
+          "tanya": "Apa yang dilakukan orang yang mendengar ghibah tetapi tidak mampu meninggalkan majelis, menurut penulis?",
+          "jawab": "Ia menyibukkan diri dengan zikir atau hal lain, sehingga pendengaran tanpa sengaja tidak membahayakannya."
+        }
+      },
+      {
+        "judul": "Ghibah dibolehkan dalam enam keadaan, menurut rincian penulis",
+        "isi": "Penulis menyebut bahwa ghibah dibolehkan dalam enam masalah. Di antaranya mengadukan kezaliman kepada orang yang mampu menolong, meminta bantuan untuk mengubah kemungkaran dengan niat menghilangkannya (bila tidak, tetap haram), meminta fatwa tanpa menyebut orang tertentu, memberi tahu keadaan seseorang demi nasihat, misalnya kepada orang yang hendak meminang, orang yang terang-terangan berbuat fasik seperti peninggal shalat, dan menyebut julukan untuk mengenalkan, seperti si pincang. Untuk orang fasik ia menukil riwayat agar kefasikannya disebut supaya manusia berhati-hati.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [110000332, 110000333],
+        "soal": {
+          "tanya": "Dengan syarat apa meminta bantuan untuk mengubah kemungkaran tidak termasuk ghibah yang haram, menurut penulis?",
+          "jawab": "Bila tujuannya menghilangkan kemungkaran; bila tidak, perbuatan itu tetap haram."
+        }
+      },
+      {
+        "judul": "Orang saleh takut menggunjing, menurut kisah-kisah yang dinukil penulis",
+        "isi": "Ash-Shafuri menyebut kisah Dawud ath-Tha'i yang pingsan di suatu tempat karena teringat pernah menggunjing seseorang di situ dan takut dituntut di hadapan Allah. Ia menuturkan kisah al-Hasan al-Bashri yang mengirim sepiring kurma basah kepada orang yang menggunjingnya, sebagai balasan atas kebaikan yang dihadiahkan orang itu kepadanya. Ia juga menukil ucapan Hatim al-Asham yang menyamakan pengumpat, pendusta, dan pendengki dengan hewan-hewan penghuni neraka, serta kisah Nabi Isa as. yang melihat Iblis membawa madu untuk bibir para pengumpat dan abu untuk wajah anak yatim.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [110000333, 110000334],
+        "soal": {
+          "tanya": "Apa yang dikirim al-Hasan al-Bashri kepada orang yang menggunjingnya dalam kisah yang dinukil penulis?",
+          "jawab": "Sepiring kurma basah, sebagai balasan atas kebaikan yang dihadiahkan orang itu kepadanya."
+        }
+      }
+    ],
+    "kutipan": [],
+    "istilah": []
+  },
+  "asal": {
+    "pembuat": "claude-code",
+    "model": "claude-opus-5-5",
+    "plugin": "surau-redaksi@0.2.3",
+    "skill": "intisari-bab@1",
+    "operator": "agen",
+    "dibuat": "2026-11-28T03:55:00+07:00"
+  },
+  "periksa": {
+    "mandiri": [
+      {
+        "ke": 1,
+        "nilai": "benar",
+        "catatan": "p331: tafsir Ibnu Abbas (pembawa namimah yang memisahkan orang yang saling mencintai), pendapat lain, nama al-Walid dan Ubay, serta istri Abu Lahab sesuai teks."
+      },
+      {
+        "ke": 2,
+        "nilai": "benar",
+        "catatan": "p331: faedah seribu kebaikan bagi penyingkir gangguan dan sejuta bagi penunjuk jalan sesuai teks (alfu alf = sejuta)."
+      },
+      {
+        "ke": 3,
+        "nilai": "benar",
+        "catatan": "p331-p332: Yahya bin Aktsam (sehari vs sebulan), ar-Raudhah (namimah dosa besar, ghibah dosa kecil), wahyu kepada Musa, dan kaum berkuku tembaga sesuai teks."
+      },
+      {
+        "ke": 4,
+        "nilai": "benar",
+        "catatan": "p332: batasan ghibah, dzimmi, lafaz dan isyarat, haram mendengar, urutan mengingkari, meninggalkan majelis, lalu zikir, sesuai uraian penulis; kata yang samar di sumber tidak dipakai."
+      },
+      {
+        "ke": 5,
+        "nilai": "benar",
+        "catatan": "p332-p333: enam keadaan ghibah dibolehkan sesuai teks, termasuk syarat niat menghilangkan munkar; urutan yang tak berlabel di sumber disebut sebagai contoh, bukan dinomori."
+      },
+      {
+        "ke": 6,
+        "nilai": "benar",
+        "catatan": "p333-p334: kisah Dawud ath-Tha'i, al-Hasan al-Bashri dan kurma basah, ucapan Hatim al-Asham, dan Isa dengan Iblis sesuai teks."
+      }
+    ],
+    "independen": null,
+    "kode": {
+      "aturan": "konten@1",
+      "lolos": true,
+      "sumber_sha256": "6cab5f1761c610d1fdf532b17140d2bdec6de638443e00ad2697737552847e78",
+      "draf_sha256": "4fc1558a4168092c4a7c58c1c4d148db3d79754254d0b0366a2dcfe597680e29",
+      "waktu": "2026-11-27T20:53:34.526Z"
+    }
+  }
+}

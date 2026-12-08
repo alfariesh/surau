@@ -1,0 +1,142 @@
+{
+  "format": "surau-konten/1",
+  "edition_id": 10,
+  "section_id": 1000022,
+  "lang": "id",
+  "versi": 1,
+  "menggantikan": null,
+  "status": "draf",
+  "asal": {
+    "pembuat": "claude-code",
+    "model": "claude-opus-5-5",
+    "plugin": "surau-redaksi@0.2.3",
+    "skill": "intisari-bab@1",
+    "operator": "agen",
+    "dibuat": "2026-11-28T10:30:00+07:00"
+  },
+  "periksa": {
+    "mandiri": [
+      {
+        "ke": 1,
+        "nilai": "benar",
+        "catatan": "p5-p6: lima belas puasa, Arafah untuk selain jamaah haji, khilaf al-aula bagi jamaah haji, keutamaan hari Arafah dengan dua pengecualian, dan alasan dua tahun/satu tahun sesuai teks; status riwayat tidak disebut."
+      },
+      {
+        "ke": 2,
+        "nilai": "benar",
+        "catatan": "p7-p9: kisah Nuh dan dua belas amalan dinukil (reported); hanya puasa dan nafkah keluarga yang disebut datang dalam hadits, sesuai teks."
+      },
+      {
+        "ke": 3,
+        "nilai": "benar",
+        "catatan": "p10, p12-p14: zikir dari Ibnu Hajar, bacaan tujuh puluh kali dari al-Ajhuri, dan peristiwa para nabi menurut ulama sesuai teks."
+      },
+      {
+        "ke": 4,
+        "nilai": "benar",
+        "catatan": "p15-p19: Tasu'a, enam Syawal (terpisah sah, berturut lebih utama, luput dengan habisnya Syawal, sunah qadha), hari putih 13-15 dan 16 Dzulhijjah, Senin-Kamis sesuai."
+      },
+      {
+        "ke": 5,
+        "nilai": "benar",
+        "catatan": "p20-p25, p29: delapan hari sebelum Arafah, delapan Muharram, empat bulan haram, urutan bulan utama, hari hitam 28 dan dua sesudahnya, pola selang-seling sesuai."
+      },
+      {
+        "ke": 6,
+        "nilai": "benar",
+        "catatan": "p29: nazar mewajibkan, makruh bagi orang sakit dan lainnya bila khawatir sangat berat, haram dua hari raya, tasyrik, hari syak tanpa sebab, paruh kedua Sya'ban dengan pengecualiannya sesuai."
+      }
+    ],
+    "independen": null,
+    "kode": {
+      "aturan": "konten@1",
+      "lolos": true,
+      "sumber_sha256": "636512dbbda017d7741529ac6a3456bac7e08badf49fa8e63c6e350cfa4c9044",
+      "draf_sha256": "0ab77880b6d4d1c2f616079e3911d608f389121b14580347a783da230880f2e5",
+      "waktu": "2026-11-27T20:40:40.214Z"
+    }
+  },
+  "jenis": "intisari-bab",
+  "isi": {
+    "inti": "Menurut Syaikh Nawawi, puasa sunah yang ditekankan ada lima belas, dipimpin puasa Arafah dan Asyura, sedangkan puasa tertentu makruh dan sebagian lagi haram.",
+    "ringkasan": "Syaikh Nawawi menghitung lima belas puasa sunah yang ditekankan. Ia mulai dengan puasa Arafah bagi selain jamaah haji dan puasa Asyura beserta alasan perbedaan pahalanya, lalu menukil kisah makanan biji-bijian Nabi Nuh as., dua belas amalan Asyura, zikir yang dinukil dari Ibnu Hajar dan al-Ajhuri, serta keistimewaan hari itu. Sesudah itu ia menyebut Tasu'a, enam hari Syawal, hari-hari putih, Senin dan Kamis, bulan-bulan haram, urutan bulan paling utama, hari-hari hitam, Sya'ban, dan pola puasa selang-seling. Ia menutup dengan puasa yang makruh dan yang haram.",
+    "gagasan": [
+      {
+        "judul": "Puasa Arafah lebih tinggi pahalanya daripada Asyura, menurut penulis",
+        "isi": "Penulis menyebut puasa sunah yang ditekankan ada lima belas. Yang pertama puasa Arafah, tanggal sembilan Dzulhijjah, bagi selain jamaah haji; bagi jamaah haji puasanya menyelisihi yang lebih utama. Hari Arafah ia sebut hari paling utama, bahkan dari satu hari Ramadan, tetapi tidak dari seluruh hari Ramadan dan tidak dari sepuluh hari terakhirnya. Yang kedua puasa Asyura, tanggal sepuluh Muharram. Riwayat yang ia nukil menyebut Arafah menghapus dosa dua tahun dan Asyura satu tahun; alasannya, Arafah hari Nabi saw. dan Asyura hari nabi lain.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [100002005, 100002006],
+        "soal": {
+          "tanya": "Mengapa puasa Arafah bernilai dua tahun sedangkan Asyura satu tahun menurut penulis?",
+          "jawab": "Karena Arafah hari Nabi saw., sedangkan Asyura hari nabi lain, dan Nabi saw. nabi paling utama."
+        }
+      },
+      {
+        "judul": "Dua belas amalan Asyura dinukil penulis dari sebagian ulama",
+        "isi": "Penulis menukil kisah bahwa Nabi Nuh as. memasak sisa biji-bijian bekal penumpang kapal pada hari Asyura, sehingga makanan biji-bijian menjadi kebiasaan hari itu. Ia juga menukil dari sebagian ulama dua belas amalan Asyura: shalat (yang lebih utama shalat tasbih), puasa, sedekah, melapangkan nafkah keluarga, mandi, mengunjungi orang alim yang saleh, menjenguk orang sakit, mengusap kepala anak yatim, bercelak, memotong kuku, membaca surah al-Ikhlas seribu kali, dan silaturahmi. Disebutkan bahwa hadits hanya datang tentang puasa dan melapangkan nafkah keluarga, sedangkan selebihnya tidak.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [100002007, 100002008, 100002009],
+        "soal": {
+          "tanya": "Dari amalan Asyura yang dinukil penulis, mana yang disebut datang dalam hadits?",
+          "jawab": "Hanya puasa dan melapangkan nafkah keluarga; amalan lainnya tidak datang dalam hadits."
+        }
+      },
+      {
+        "judul": "Ulama menyebut hari Asyura punya keistimewaan yang tidak dimiliki hari lain",
+        "isi": "Penulis menukil zikir yang disebut Ibnu Hajar al-'Asqalani dalam syarah al-Bukhari bagi yang membacanya pada hari Asyura, dan nukilan Sayyidi Ali al-Ajhuri tentang bacaan hasbiyallah tujuh puluh kali yang dicukupkan dari keburukan tahun itu. Ia lalu menyebut, menurut para ulama, berbagai peristiwa para nabi terjadi pada hari itu, seperti tobat Nabi Adam as., berlabuhnya kapal Nabi Nuh as., terbelahnya laut bagi Nabi Musa as., keluarnya Nabi Yunus as. dari perut ikan, dan kelahiran Nabi Ibrahim as.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [100002010, 100002012, 100002013, 100002014],
+        "soal": {
+          "tanya": "Berapa kali bacaan hasbiyallah pada hari Asyura menurut nukilan al-Ajhuri yang dikutip penulis?",
+          "jawab": "Tujuh puluh kali, dan pembacanya dicukupkan dari keburukan tahun itu."
+        }
+      },
+      {
+        "judul": "Enam hari Syawal tetap sunah walau dipuasakan terpisah, menurut penulis",
+        "isi": "Yang ketiga, menurut penulis, puasa Tasu'a (sembilan Muharram). Yang keempat enam hari Syawal: sunahnya tercapai walau dipuasakan terpisah dan tidak bersambung dengan hari raya, tetapi berturut-turut dan bersambung dengan hari raya lebih utama; ia luput bila Syawal habis dan disunahkan mengqadhanya. Yang kelima hari-hari putih, yaitu tanggal tiga belas dan dua hari sesudahnya; di Dzulhijjah tanggal enam belas menggantikan tanggal tiga belas karena tanggal itu termasuk hari tasyrik yang haram dipuasakan. Yang keenam dan ketujuh puasa Senin dan Kamis.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [100002015, 100002016, 100002017, 100002018, 100002019],
+        "soal": {
+          "tanya": "Mengapa pada bulan Dzulhijjah puasa hari putih memakai tanggal enam belas menurut penulis?",
+          "jawab": "Karena tanggal tiga belas Dzulhijjah termasuk hari tasyrik yang haram dipuasakan."
+        }
+      },
+      {
+        "judul": "Urutan bulan paling utama dimulai Ramadan lalu Muharram, menurut penulis",
+        "isi": "Penulis melanjutkan: puasa delapan hari sebelum Arafah, baik bagi jamaah haji maupun lainnya; delapan hari Muharram sebelum tanggal sembilan; bulan-bulan haram yang empat (Muharram, Rajab, Dzulqa'dah, Dzulhijjah); hari-hari hitam, yaitu tanggal dua puluh delapan dan dua hari sesudahnya; bulan Sya'ban; puasa sehari berbuka sehari; puasa sehari berbuka dua hari; dan puasa pada hari tidak menemukan makanan. Bulan paling utama ia urutkan: Ramadan, Muharram, Rajab, Dzulhijjah, Dzulqa'dah, lalu Sya'ban, dan menurut lahir perkataan ulama bulan lain setara.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [100002020, 100002021, 100002022, 100002023, 100002025, 100002029],
+        "soal": {
+          "tanya": "Bagaimana urutan bulan paling utama menurut penulis?",
+          "jawab": "Ramadan, Muharram, Rajab, Dzulhijjah, Dzulqa'dah, lalu Sya'ban."
+        }
+      },
+      {
+        "judul": "Penulis membedakan puasa yang makruh dari puasa yang haram",
+        "isi": "Menurut penulis, puasa sunah yang dinazarkan menjadi wajib. Puasa makruh bagi orang sakit, hamil, menyusui, musafir, dan orang tua bila mereka khawatir kesulitan berat, dan bisa sampai haram; makruh pula puasa sunah bagi yang masih punya qadha fardu, mengkhususkan Jumat, Sabtu, atau Ahad, dan puasa sepanjang tahun bagi yang khawatir bahaya atau luputnya hak. Haram puasa dua hari raya, hari tasyrik (sebelas Dzulhijjah dan dua hari sesudahnya), puasa haid dan nifas, hari syak tanpa sebab, dan paruh kedua Sya'ban kecuali disambung dengan sebelumnya atau karena sebab.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [100002029],
+        "soal": {
+          "tanya": "Kapan puasa pada hari syak tidak haram menurut penulis?",
+          "jawab": "Bila dipuasakan untuk qadha, nazar, kafarat, atau bertepatan dengan kebiasaan puasanya."
+        }
+      }
+    ],
+    "kutipan": [
+      {
+        "gagasan": 4,
+        "passage_id": 100002017,
+        "char_start": 117,
+        "char_end": 264,
+        "terjemahan": "Sunahnya tercapai dengan memuasakannya terpisah-pisah dan tidak bersambung dengan hari raya, tetapi berturut-turut dan bersambung dengan hari raya lebih utama; ia luput dengan habisnya Syawal dan disunahkan mengqadhanya."
+      }
+    ],
+    "istilah": []
+  }
+}

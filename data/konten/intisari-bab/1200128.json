@@ -1,0 +1,110 @@
+{
+  "format": "surau-konten/1",
+  "jenis": "intisari-bab",
+  "lang": "id",
+  "edition_id": 12,
+  "section_id": 1200128,
+  "versi": 1,
+  "menggantikan": null,
+  "status": "draf",
+  "isi": {
+    "inti": "Menurut al-Ghazali, fatwa sebagian sahabat yang didiamkan sahabat lain bukan ijma' dan bukan hujjah, karena diam mengandung banyak kemungkinan, kecuali qarinah menunjukkan kerelaan.",
+    "ringkasan": "Al-Ghazali menukil beberapa pendapat tentang fatwa sebagian sahabat yang didiamkan yang lain: diam seperti ucapan bila fatwa tersebar, disyaratkan berakhirnya masa, hujjah tetapi bukan ijma', atau hanya tanda bolehnya ijtihad. Ia memilih bahwa itu bukan ijma', bukan hujjah, dan bukan tanda bolehnya ijtihad kecuali ada qarinah. Ia menyebut tujuh sebab orang diam tanpa rela, lalu menjawab keberatan lawan dan membantah syarat al-Jubba'i serta klaim ijma' tabi'in.",
+    "gagasan": [
+      {
+        "judul": "Diamnya sahabat atas fatwa sahabat lain bukan ijma' dan bukan hujjah, menurut al-Ghazali",
+        "isi": "Bila sebagian sahabat berfatwa dan yang lain diam, menurut al-Ghazali ijma' tidak terjadi dan ucapan tidak dinisbahkan kepada orang yang diam. Ia menukil pendapat lain: diam seperti ucapan bila fatwa tersebar, disyaratkan berakhirnya masa, hujjah tetapi bukan ijma', atau bukan hujjah tetapi tanda bolehnya ijtihad. Pilihannya, itu bukan ijma', bukan hujjah, dan bukan tanda bolehnya ijtihad, kecuali bila qarinah keadaan menunjukkan bahwa mereka diam dengan menyimpan kerelaan.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [120001290, 120001291],
+        "soal": {
+          "tanya": "Kapan diamnya sahabat bisa menunjukkan bolehnya ijtihad, menurut al-Ghazali?",
+          "jawab": "Bila qarinah keadaan menunjukkan bahwa mereka diam sambil menyimpan kerelaan."
+        }
+      },
+      {
+        "judul": "Diam mengandung tujuh kemungkinan selain rela, menurut al-Ghazali",
+        "isi": "Dalil al-Ghazali, fatwa seseorang hanya diketahui dari ucapan tegas yang tidak mengandung kemungkinan, sedangkan diam bisa tanpa rela karena tujuh sebab: ada penghalang batin; menganggap pendapat itu boleh bagi yang berijtihad walau ia menilainya salah; meyakini setiap mujtahid benar; menunggu kesempatan mengingkari lalu wafat atau sibuk; tahu ingkarnya tidak dihiraukan, seperti Ibnu Abbas yang segan kepada Umar soal 'aul; masih menimbang; atau mengira orang lain sudah mengingkari.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [120001292, 120001293, 120001294, 120001295, 120001296, 120001297],
+        "soal": {
+          "tanya": "Mengapa Ibnu Abbas diam tentang 'aul pada masa Umar, menurut contoh al-Ghazali?",
+          "jawab": "Karena Umar orang yang disegani, sehingga Ibnu Abbas segan kepadanya."
+        }
+      },
+      {
+        "judul": "Bila penyelisihan pasti tampak, persetujuan pun pasti tampak, jawab penulis kepada lawan",
+        "isi": "Keberatan lawan: seandainya ada penyelisihan, tentu ia tampak. Penulis menjawab: seandainya ada persetujuan, tentu ia juga tampak; penghalang yang mencegah tampaknya persetujuan bisa juga mencegah tampaknya penyelisihan. Dengan ini batal syarat al-Jubba'i bahwa diam baru berlaku bila masanya berakhir, karena sebagian penghalang bisa berlangsung sampai akhir masa. Pendapat bahwa diam adalah hujjah walau bukan ijma' ia nilai sewenang-wenang, sebab itu ucapan sebagian umat, sedangkan keterjagaan hanya milik seluruh umat.",
+        "sikap": "refuted",
+        "jenis": "idea",
+        "dasar": [120001299, 120001300, 120001301],
+        "soal": {
+          "tanya": "Mengapa syarat al-Jubba'i tentang berakhirnya masa ditolak penulis?",
+          "jawab": "Sebagian penghalang orang untuk berbicara bisa berlangsung sampai akhir masa itu."
+        }
+      },
+      {
+        "judul": "Tabi'in tidak bersepakat menjadikan fatwa sahabat yang didiamkan sebagai hujjah, menurut al-Ghazali",
+        "isi": "Keberatan lawan: diketahui pasti bahwa tabi'in tidak membolehkan berpaling dari mazhab sebagian sahabat yang tersebar dan didiamkan yang lain, sehingga itu ijma' tentang kehujjahannya. Al-Ghazali tidak menerima klaim ijma' itu; para ulama selalu berselisih dalam masalah ini, dan orang yang teliti tahu bahwa diam mengandung kemungkinan dan ucapan sebagian umat bukan hujjah.",
+        "sikap": "refuted",
+        "jenis": "idea",
+        "dasar": [120001301, 120001302],
+        "soal": {
+          "tanya": "Bagaimana al-Ghazali menanggapi klaim bahwa tabi'in bersepakat atas kehujjahan fatwa yang didiamkan?",
+          "jawab": "Ia tidak menerimanya, karena para ulama selalu berselisih dalam masalah ini."
+        }
+      }
+    ],
+    "kutipan": [
+      {
+        "gagasan": 2,
+        "passage_id": 120001292,
+        "char_start": 0,
+        "char_end": 224,
+        "terjemahan": "Dalilnya, fatwa seseorang hanya diketahui dari ucapannya yang tegas, yang tidak dimasuki kemungkinan dan keraguan, sedangkan diam itu mengandung kemungkinan, sebab orang bisa diam tanpa menyimpan kerelaan karena tujuh sebab."
+      }
+    ],
+    "istilah": []
+  },
+  "asal": {
+    "pembuat": "claude-code",
+    "model": "claude-opus-5-5",
+    "plugin": "surau-redaksi@0.2.3",
+    "skill": "intisari-bab@1",
+    "operator": "agen",
+    "dibuat": "2026-11-28T03:36:27+07:00"
+  },
+  "periksa": {
+    "mandiri": [
+      {
+        "ke": 1,
+        "nilai": "benar",
+        "catatan": "p1290-p1291: pendapat-pendapat yang dinukil dan pilihan penulis beserta pengecualian qarinah sesuai."
+      },
+      {
+        "ke": 2,
+        "nilai": "benar",
+        "catatan": "p1292-p1297: tujuh sebab diam (dua terakhir di p1298-p1299 juga disebut) dan contoh Ibnu Abbas dengan Umar sesuai; kutipan tepat."
+      },
+      {
+        "ke": 3,
+        "nilai": "benar",
+        "catatan": "p1299-p1301: jawaban bandingan tampaknya persetujuan, batalnya syarat al-Jubba'i, dan hujjah bukan ijma' dinilai sewenang-wenang sesuai."
+      },
+      {
+        "ke": 4,
+        "nilai": "benar",
+        "catatan": "p1301-p1302: klaim ijma' tabi'in ditolak karena ulama selalu berselisih sesuai."
+      }
+    ],
+    "independen": null,
+    "kode": {
+      "aturan": "konten@1",
+      "lolos": true,
+      "sumber_sha256": "68aa65a4628e9f29674c4b4ab79796466625c29ff99ef900efd51163376604dc",
+      "draf_sha256": "181fa68652e9fabc73ec56adb76ed55d9e748e8d2deda0aea33f1179115b7a8f",
+      "waktu": "2026-11-27T20:45:02.446Z"
+    }
+  }
+}

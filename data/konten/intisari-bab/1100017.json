@@ -1,0 +1,150 @@
+{
+  "format": "surau-konten/1",
+  "jenis": "intisari-bab",
+  "lang": "id",
+  "edition_id": 11,
+  "section_id": 1100017,
+  "versi": 1,
+  "menggantikan": null,
+  "status": "draf",
+  "isi": {
+    "inti": "Menurut riwayat, kisah, dan uraian fikih yang dihimpun ash-Shafuri, shalat beserta wudhu, azan, jamaah, dan shalat malam membawa keutamaan besar, sedangkan meninggalkan shalat diancam dengan keras.",
+    "ringkasan": "Ash-Shafuri membuka bab dengan riwayat bahwa shalat mencegah perbuatan keji dan daftar panjang manfaat shalat. Ia lalu menguraikan keutamaan dan rukun wudhu, siwak, hikmah waktu-waktu shalat, serta ancaman bagi yang meninggalkannya. Sesudahnya ia menukil keutamaan sujud, azan dan para muazin Nabi saw., masjid, shalat berjamaah, dan takbiratul ihram. Bagian akhir membahas shalat malam, shalat di antara Maghrib dan Isya, shalat dhuha, khusyuk, zikir sesudah shalat, dan peringatan agar tidak mendahului imam atau shalat sebelum waktunya, diselingi banyak masalah fikih dan resep pengobatan.",
+    "gagasan": [
+      {
+        "judul": "Shalat pada akhirnya mencegah pelakunya dari perbuatan keji, menurut riwayat yang dinukil penulis",
+        "isi": "Penulis menukil riwayat Anas tentang lelaki yang shalat lima waktu bersama Nabi saw. tetapi tetap berbuat keji, lalu beliau bersabda bahwa shalatnya akan mencegahnya suatu hari, dan tak lama kemudian ia bertobat. Ia menukil kisah lelaki yang menggoda seorang istri dan disuruh shalat di belakang suaminya empat puluh pagi, lalu bertobat. Ia juga menukil riwayat panjang tentang manfaat shalat: diridai Tuhan, dicintai malaikat, sunah para nabi, cahaya di hati, penolong di kubur, naungan dan cahaya pada hari kiamat, sampai kunci surga. Menurut penulis, pendapat yang benar adalah shalat diwajibkan pada malam Mikraj.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [110000231, 110000232],
+        "soal": {
+          "tanya": "Berapa lama lelaki dalam kisah yang dinukil penulis disuruh shalat di belakang suami perempuan itu?",
+          "jawab": "Empat puluh pagi, lalu ia bertobat dari keinginannya."
+        }
+      },
+      {
+        "judul": "Rukun wudhu ada enam dengan perbedaan mazhab, menurut uraian fikih penulis",
+        "isi": "Penulis menukil riwayat bahwa dosa keluar bersama air wudhu dan menganjurkan dua rakaat sesudah wudhu. Ia menyebut enam rukun wudhu: niat, membasuh wajah, kedua tangan sampai siku, mengusap sebagian kepala, membasuh kaki sampai mata kaki, dan tertib, beserta perbedaan Imam Ahmad, Malik, dan Abu Hanifah tentang kadar usapan kepala, pembatal wudhu, dan basmalah. Ia menukil alasan dikhususkannya empat anggota, keutamaan selalu berwudhu, dan sepuluh manfaat siwak. Menurut penulis sendiri, orang yang tidak bergigi tetap menggosokkan siwak di tempat giginya, dikiaskan dengan menjalankan pisau cukur di kepala orang ihram yang tidak berambut.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [110000232, 110000233, 110000234, 110000236, 110000237],
+        "soal": {
+          "tanya": "Apa yang dilakukan orang yang tidak bergigi saat bersiwak, menurut pendapat penulis sendiri?",
+          "jawab": "Ia menggosokkan siwak dengan lembut di tempat giginya, dikiaskan dengan orang ihram yang tidak berambut."
+        }
+      },
+      {
+        "judul": "Meninggalkan shalat diancam bersama para pemuka kekafiran, menurut riwayat yang dinukil penulis",
+        "isi": "Penulis menukil hikmah waktu shalat: Zuhur saat Jahanam dinyalakan, Asar saat Adam makan dari pohon, Maghrib saat tobat Adam diterima, Isya menyerupai gelapnya kubur, dan Subuh memberi dua kebebasan, dari neraka dan dari kemunafikan. Ia menukil perumpamaan burung cahaya yang lima kali mandi, yang dilihat Nabi Isa as., bagi shalat lima waktu. Menurut riwayat yang ia nukil, yang tidak menjaga shalat bersama Fir'aun, Haman, Qarun, dan Ubay bin Khalaf, sesuai sebab yang melalaikannya: kekuasaan, jabatan, harta, atau dagangan. Ia juga menukil dari ar-Raudhah kewajiban orang tua mengajari anak shalat pada umur tujuh tahun dan memukulnya pada umur sepuluh.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [110000238, 110000239, 110000240, 110000241],
+        "soal": {
+          "tanya": "Orang yang meninggalkan shalat karena dagangan dikumpulkan bersama siapa, menurut riwayat yang dinukil penulis?",
+          "jawab": "Bersama Ubay bin Khalaf, salah satu dari empat pemuka kekafiran."
+        }
+      },
+      {
+        "judul": "Iblis kehilangan ibadahnya karena satu sujud yang ditolak, menurut kisah yang dinukil penulis",
+        "isi": "Penulis menukil bahwa Israfil yang pertama bersujud penghormatan kepada Adam dan dimuliakan dengan Al-Qur'an tertulis di antara kedua matanya, maka terlebih orang yang sujud ibadah kepada Allah. Ia menyebut beberapa hikmah sujud dua kali dan ruku sekali, serta riwayat bahwa setiap sujud mengangkat satu derajat dan menghapus satu kesalahan. Menurut kisah yang ia nukil, Iblis beribadah seratus dua puluh ribu tahun, yaitu empat puluh ribu tahun sebagai penjaga surga, empat puluh ribu tahun mengajar malaikat, dan empat puluh ribu tahun berjihad di bumi, lalu semuanya ditolak karena enggan bersujud sekali kepada Adam.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [110000241, 110000243],
+        "soal": {
+          "tanya": "Berapa tahun ibadah Iblis yang ditolak karena enggan bersujud kepada Adam, menurut kisah yang dinukil penulis?",
+          "jawab": "Seratus dua puluh ribu tahun, dalam tiga masa masing-masing empat puluh ribu tahun."
+        }
+      },
+      {
+        "judul": "Para muazin dimuliakan pada hari kiamat, menurut riwayat yang dinukil penulis",
+        "isi": "Penulis menukil riwayat bahwa muazin yang mengharap pahala keluar dari kubur sambil azan dan termasuk yang pertama diberi pakaian surga sesudah para rasul dan nabi. Ia menyebut empat muazin Nabi saw.: Bilal bin Rabah, Ibnu Ummi Maktum, Sa'd al-Qarazh, dan Abu Mahdzurah. Ia menguraikan masalah azan: orang kafir yang azan dihukumi muslim kecuali golongan Isawiyah, dan perempuan tidak meninggikan suara. Ia juga menukil riwayat tiga rombongan penjaga shalat: yang bercahaya seperti matahari sudah di masjid saat azan, seperti bulan berwudhu sebelum waktu, dan seperti bintang berwudhu sesudah azan.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [110000244, 110000245, 110000246, 110000247],
+        "soal": {
+          "tanya": "Rombongan penjaga shalat mana yang datang bercahaya seperti matahari, menurut riwayat yang dinukil penulis?",
+          "jawab": "Mereka yang sudah berada di masjid ketika mendengar azan."
+        }
+      },
+      {
+        "judul": "Masjid tempat terbaik dan jamaah dilipatgandakan pahalanya, menurut riwayat yang dinukil penulis",
+        "isi": "Penulis menukil riwayat bahwa sebaik-baik tempat adalah masjid dan seburuk-buruknya pasar, serta anjuran berzikir saat masuk pasar. Tentang shalat jamaah yang lebih utama dua puluh tujuh atau dua puluh lima derajat, ia menukil penjelasan al-Barmawi: tujuh belas rakaat fardhu ditambah sepuluh rawatib, atau lima dikalikan lima. Ia menukil al-Ghazali bahwa Asar berjamaah berpahala haji dan Maghrib berpahala umrah, lalu penulis menjelaskan Asar dibalas haji karena pelakunya meninggalkan urusan dunia yang masih berjalan atas pilihannya sendiri. Ia juga menukil kisah Abu Bakar ra. yang kehilangan empat ratus unta, dan sabda bahwa luputnya takbiratul ihram lebih berat.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [110000249, 110000250, 110000251, 110000254, 110000256, 110000257],
+        "soal": {
+          "tanya": "Bagaimana al-Barmawi, dalam nukilan penulis, menjelaskan bilangan dua puluh tujuh derajat shalat jamaah?",
+          "jawab": "Tujuh belas rakaat fardhu sehari semalam ditambah sepuluh rakaat rawatib."
+        }
+      },
+      {
+        "judul": "Shalat malam dan dhuha disebut jalan kebaikan akhirat, menurut ulama yang dinukil penulis",
+        "isi": "Penulis menukil kisah Ibrahim bin Adham yang dinasihati Salamah agar shalat malam, serta ucapan al-Fudhail, al-Hasan, dan Sufyan ats-Tsauri bahwa terhalang shalat malam bisa karena dosa; Sufyan mengaku terhalang lima bulan karena menyebut orang yang menangis sebagai riya. Ia menukil kisah Abu Yazid al-Bisthami kecil yang mengajak ayahnya shalat malam. Syaqiq al-Balkhi menyebut cahaya kubur ia dapati dalam shalat malam, jawaban Munkar dan Nakir dalam membaca Al-Qur'an, dan berkah rezeki dalam shalat dhuha. Ia menukil al-Ghazali bahwa khusyuk adalah tenangnya hati dan anggota badan dari kecenderungan yang tercela.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [110000258, 110000261, 110000264, 110000267, 110000273, 110000275],
+        "soal": {
+          "tanya": "Mengapa Sufyan ats-Tsauri terhalang shalat malam selama lima bulan, menurut nukilan penulis?",
+          "jawab": "Karena satu dosa, yaitu menyebut orang yang menangis sebagai orang yang riya."
+        }
+      }
+    ],
+    "kutipan": [],
+    "istilah": []
+  },
+  "asal": {
+    "pembuat": "claude-code",
+    "model": "claude-opus-5-5",
+    "plugin": "surau-redaksi@0.2.3",
+    "skill": "intisari-bab@1",
+    "operator": "agen",
+    "dibuat": "2026-11-28T04:10:00+07:00"
+  },
+  "periksa": {
+    "mandiri": [
+      {
+        "ke": 1,
+        "nilai": "benar",
+        "catatan": "p231-p232: kisah lelaki yang akhirnya bertobat, empat puluh pagi, daftar manfaat shalat, dan pilihan penulis bahwa shalat diwajibkan pada malam Mikraj (yang benar yang pertama) sesuai teks."
+      },
+      {
+        "ke": 2,
+        "nilai": "benar",
+        "catatan": "p232-p237: enam rukun wudhu dan perbedaan mazhab, alasan empat anggota, sepuluh manfaat siwak, dan pendapat penulis sendiri (qala mu'allifuh) tentang orang tak bergigi sesuai; sikap author untuk uraian fikih penulis."
+      },
+      {
+        "ke": 3,
+        "nilai": "benar",
+        "catatan": "p238-p241: hikmah lima waktu, dua kebebasan Subuh, burung cahaya Nabi Isa, pasangan sebab dan tokoh (kekuasaan-Fir'aun, jabatan-Haman, harta-Qarun, dagangan-Ubay) dicek urutannya; kewajiban mengajar umur tujuh dan memukul umur sepuluh diperbaiki dari anjuran menjadi kewajiban sesuai ar-Raudhah."
+      },
+      {
+        "ke": 4,
+        "nilai": "benar",
+        "catatan": "p241, p243: Israfil, hikmah dua sujud, satu derajat dan satu kesalahan, serta 120.000 tahun ibadah Iblis (3 x 40.000) sesuai teks; disajikan sebagai kisah yang dinukil."
+      },
+      {
+        "ke": 5,
+        "nilai": "benar",
+        "catatan": "p244-p247: urutan pemberian pakaian, empat muazin, hukum azan orang kafir kecuali Isawiyah, suara perempuan, dan tiga rombongan (matahari, bulan, bintang) beserta sebabnya sesuai teks."
+      },
+      {
+        "ke": 6,
+        "nilai": "benar",
+        "catatan": "p249-p257: masjid dan pasar, penjelasan al-Barmawi (17+10 dan 5x5), Asar = haji dan Maghrib = umrah menurut al-Ghazali dengan alasan penulis, serta kisah Abu Bakar 400 unta sesuai teks."
+      },
+      {
+        "ke": 7,
+        "nilai": "benar",
+        "catatan": "p258-p275: kisah Ibrahim bin Adham dan Salamah, ucapan al-Fudhail, al-Hasan, Sufyan (lima bulan, satu dosa), Abu Yazid kecil, Syaqiq al-Balkhi, dan definisi khusyuk al-Ghazali sesuai; resep dan masalah fikih tidur sengaja tidak diangkat."
+      }
+    ],
+    "independen": null,
+    "kode": {
+      "aturan": "konten@1",
+      "lolos": true,
+      "sumber_sha256": "ec2143cba559db73988778cc0ced6f5f3341c73f1d04c27757261b618f22dbb5",
+      "draf_sha256": "a873fd0a6db3b263f079e9a2b64826cb662f8b27da53701a4b4b0f37771c0713",
+      "waktu": "2026-11-27T20:47:30.807Z"
+    }
+  }
+}

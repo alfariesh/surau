@@ -1,0 +1,165 @@
+{
+  "format": "surau-konten/1",
+  "jenis": "intisari-bab",
+  "lang": "id",
+  "edition_id": 12,
+  "section_id": 1200158,
+  "versi": 1,
+  "menggantikan": null,
+  "status": "draf",
+  "isi": {
+    "inti": "Menurut al-Ghazali, lafaz yang maknanya ditentukan oleh kebiasaan pemakaian, bahasa, atau syariat tidak tergolong mujmal, dan penjelasan atas yang mujmal boleh ditunda sampai waktu dibutuhkan.",
+    "ringkasan": "Al-Ghazali membuka dengan pembagian lafaz menjadi nash, mujmal, dan zhahir, lalu menguji sejumlah lafaz yang diklaim mujmal: pengharaman yang disandarkan pada benda, sabda tentang diangkatnya kekeliruan, dan peniadaan seperti tidak ada shalat tanpa bersuci. Ia membantah Qadariyah dan Mu'tazilah, berbeda pendapat dengan al-Qadhi, dan menetapkan kaidah antara makna bahasa, syar'i, hakikat, dan majaz. Sesudah menghimpun tempat-tempat terjadinya ijmal, ia membahas batasan bayan, kebolehan menunda bayan sampai waktu dibutuhkan beserta jawaban atas empat keberatan, penjelasan bertahap, dan bayan dengan khabar ahad.",
+    "gagasan": [
+      {
+        "judul": "Pengharaman yang disandarkan kepada benda tidak mujmal, berbeda dengan klaim sebagian Qadariyah",
+        "isi": "Penulis membagi lafaz menjadi mubayyan atau nash bila maknanya tertentu, mujmal bila berputar di antara dua makna tanpa yang lebih kuat, dan zhahir bila lebih jelas pada salah satunya. Sebagian Qadariyah menganggap pengharaman yang disandarkan kepada benda itu mujmal, karena benda tidak bisa diharamkan dan perbuatannya tidak diketahui. Penulis menilai pendapat itu rusak: kebiasaan pemakaian sama dengan penetapan bahasa, dan orang Arab tidak ragu bahwa mengharamkan makanan berarti memakannya, pakaian berarti memakainya, dan perempuan berarti menggaulinya.",
+        "sikap": "refuted",
+        "jenis": "idea",
+        "dasar": [120001608, 120001610, 120001611],
+        "soal": {
+          "tanya": "Mengapa pengharaman yang disandarkan kepada benda tidak dianggap mujmal oleh penulis?",
+          "jawab": "Kebiasaan pemakaian orang Arab menentukan perbuatan yang dimaksud, dan kebiasaan itu setara dengan penetapan bahasa."
+        }
+      },
+      {
+        "judul": "Sabda tentang diangkatnya kekeliruan dan lupa hanya meniadakan celaan dan hukuman, menurut al-Ghazali",
+        "isi": "Menurut al-Ghazali, sabda tentang diangkatnya kekeliruan dan lupa dari umat tidak meniadakan kekeliruan itu sendiri, tetapi hukumnya yang dikenal lewat kebiasaan pemakaian sebelum syariat, yaitu celaan dan hukuman. Lafaz itu tidak umum mencakup semua hukum seperti ganti rugi dan qadha, dan juga tidak mujmal. Ganti rugi tidak gugur karena ia bisa wajib sebagai ujian, seperti pada anak kecil dan orang gila; yang gugur hanya ganti rugi yang bersifat hukuman. Bila lafaz serupa datang tanpa kebiasaan pemakaian, barulah ia mujmal.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [120001613, 120001614, 120001615, 120001616],
+        "soal": {
+          "tanya": "Mengapa kewajiban ganti rugi tidak ikut gugur oleh sabda tentang diangkatnya kekeliruan, menurut al-Ghazali?",
+          "jawab": "Ganti rugi bisa wajib sebagai ujian, bukan hukuman, seperti pada anak kecil dan orang gila."
+        }
+      },
+      {
+        "judul": "Peniadaan shalat tanpa bersuci tampak meniadakan keabsahan, menurut pilihan al-Ghazali yang menyelisihi al-Qadhi",
+        "isi": "Ucapan peniadaan seperti tidak ada shalat tanpa bersuci atau tidak ada nikah tanpa wali dianggap mujmal oleh Mu'tazilah, karena berputar antara meniadakan bentuk dan hukum; penulis menilainya rusak, sebab shalat, puasa, dan nikah adalah nama syar'i yang dimaksud syariat. Al-Qadhi menganggapnya berputar antara meniadakan keabsahan dan kesempurnaan. Pilihan al-Ghazali, lafaz itu zhahir dalam meniadakan keabsahan dan hanya lewat ta'wil bisa berarti kesempurnaan. Adapun tidak ada amal tanpa niat menurut kebiasaan pemakaian meniadakan faedahnya, sehingga juga tidak mujmal.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [120001619, 120001620, 120001621, 120001622],
+        "soal": {
+          "tanya": "Bagaimana pilihan al-Ghazali tentang makna peniadaan seperti tidak ada puasa tanpa niat malam?",
+          "jawab": "Lafaz itu zhahir meniadakan keabsahan, dan hanya lewat ta'wil bisa diartikan meniadakan kesempurnaan."
+        }
+      },
+      {
+        "judul": "Lafaz diarahkan ke hakikat dan ke makna syar'i dalam perintah, menurut kaidah penulis",
+        "isi": "Bila lafaz bisa berfaedah dua makna atau satu makna, penulis menyebutnya mujmal dan menolak sebagian ahli ushul yang mendahulukan dua makna. Memaknainya sebagai hukum baru juga tidak lebih utama daripada penegasan hukum asal atau nama bahasa, berbeda dengan sebagian kaum. Bila nama berputar antara makna bahasa dan syar'i, al-Qadhi menyebutnya mujmal, sedangkan pilihan penulis: dalam penetapan dan perintah bermakna syar'i, dalam larangan mujmal. Bila berputar antara hakikat dan majaz, lafaz itu untuk hakikat sampai ada dalil, kecuali majaz yang sudah mengalahkan makna asal.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [120001625, 120001627, 120001630, 120001632, 120001635],
+        "soal": {
+          "tanya": "Bila nama seperti puasa datang dalam bentuk perintah, makna apa yang dipilih penulis?",
+          "jawab": "Makna syar'i, sedangkan bila datang dalam larangan, penulis menganggapnya mujmal."
+        }
+      },
+      {
+        "judul": "Ijmal muncul dari kata tunggal, susunan, bentuk kata, rangkaian, dan tempat berhenti, menurut penulis",
+        "isi": "Dalam penutup bagian mujmal, penulis menghimpun tempat terjadinya ijmal. Kata tunggal bisa mengandung makna berbeda seperti kata yang berarti matahari, emas, dan mata; makna berlawanan seperti kata untuk suci dan haid; atau makna yang mirip dan serupa. Ijmal juga muncul dari susunan kalimat, dari bentuk kata yang bisa berarti pelaku atau objek, dari rujukan kata ganti dalam rangkaian kalimat, dan dari tempat berhenti dan memulai bacaan. Kata sambung pun bisa berarti menghimpun bagian atau menghimpun sifat, seperti dalam contoh dokter yang mahir.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [120001637, 120001638, 120001639],
+        "soal": {
+          "tanya": "Dari mana saja ijmal bisa muncul, menurut penulis?",
+          "jawab": "Dari kata tunggal, susunan kalimat, bentuk kata, rangkaian kalimat, serta tempat berhenti dan memulai."
+        }
+      },
+      {
+        "judul": "Bayan adalah dalil yang mengantar kepada ilmu, dan al-Ghazali menilai definisi al-Qadhi paling dekat",
+        "isi": "Menurut al-Ghazali, bayan terkait pemberitahuan, dan di dalamnya ada tiga hal: pemberitahuan, dalil, dan ilmu yang dihasilkan. Ada yang mendefinisikannya mengeluarkan sesuatu dari kesamaran kepada kejelasan, ada yang menyebutnya dalil, yaitu pilihan al-Qadhi, dan ada yang menyamakannya dengan ilmu. Semua boleh disebut bayan, tetapi yang paling dekat dengan bahasa adalah pilihan al-Qadhi. Bayan tidak disyaratkan dipahami semua orang dan tidak harus menjelaskan sesuatu yang samar, sehingga setiap perkataan, perbuatan, dan diamnya Pembuat syariat yang menjadi dalil adalah bayan.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [120001643, 120001645, 120001646, 120001648],
+        "soal": {
+          "tanya": "Mengapa definisi bayan sebagai mengeluarkan sesuatu dari kesamaran ditolak al-Ghazali?",
+          "jawab": "Bayan tidak harus menjelaskan sesuatu yang samar; definisi itu hanya mencakup bayan atas yang mujmal."
+        }
+      },
+      {
+        "judul": "Menunda bayan sampai waktu dibutuhkan itu boleh, menurut al-Ghazali, berbeda dengan Mu'tazilah",
+        "isi": "Menunda bayan melewati waktu dibutuhkan tidak boleh, tetapi menundanya sampai waktu itu boleh menurut ahlul haq, berbeda dengan Mu'tazilah, banyak pengikut Abu Hanifah, dan kaum Zhahiri. Al-Ghazali menilai dua dalil al-Qadhi lemah, lalu bersandar pada terjadinya penundaan dalam Kitab dan Sunnah serta kebolehan menunda nasakh. Ia menjawab empat keberatan, antara lain bahwa yang mujmal tetap berfaedah. Penjelasan bertahap atas yang umum juga boleh, dan mujmal serta umum Al-Qur'an boleh dijelaskan dengan khabar ahad, berbeda dengan ulama Irak.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [120001650, 120001652, 120001659, 120001666, 120001675, 120001677],
+        "soal": {
+          "tanya": "Apa sandaran al-Ghazali untuk kebolehan menunda bayan, setelah menilai dalil al-Qadhi lemah?",
+          "jawab": "Terjadinya penundaan bayan dalam Kitab dan Sunnah, serta kebolehan menunda nasakh."
+        }
+      }
+    ],
+    "kutipan": [
+      {
+        "gagasan": 1,
+        "passage_id": 120001611,
+        "char_start": 203,
+        "char_end": 575,
+        "terjemahan": "Ini rusak, sebab kebiasaan pemakaian sama seperti penetapan bahasa; karena itu kami membagi nama menjadi 'urfi dan wadh'i dan telah menjelaskannya. Siapa yang akrab dengan kebiasaan ahli bahasa dan mengenal 'urf mereka tahu bahwa mereka tidak ragu: orang yang berkata, \"Aku haramkan atasmu makanan dan minuman,\" maksudnya memakan, bukan melihat dan menyentuh."
+      },
+      {
+        "gagasan": 3,
+        "passage_id": 120001619,
+        "char_start": 1620,
+        "char_end": 1797,
+        "terjemahan": "Yang terpilih, lafaz itu zhahir dalam meniadakan keabsahan dan mungkin meniadakan kesempurnaan lewat jalan ta'wil, karena wudhu dan puasa telah menjadi ungkapan bagi yang syar'i."
+      }
+    ],
+    "istilah": []
+  },
+  "asal": {
+    "pembuat": "claude-code",
+    "model": "claude-opus-5-5",
+    "plugin": "surau-redaksi@0.2.3",
+    "skill": "intisari-bab@1",
+    "operator": "agen",
+    "dibuat": "2026-11-28T03:40:22+07:00"
+  },
+  "periksa": {
+    "mandiri": [
+      {
+        "ke": 1,
+        "nilai": "benar",
+        "catatan": "p1608-p1611 dibaca ulang: pembagian nash, mujmal, zhahir, klaim sebagian Qadariyah, dan bantahan penulis lewat kebiasaan pemakaian (makanan, pakaian, perempuan) sesuai teks tanpa isi ayat; kutipan tepat."
+      },
+      {
+        "ke": 2,
+        "nilai": "benar",
+        "catatan": "p1613-p1616: yang diangkat adalah celaan dan hukuman, tidak umum dan tidak mujmal, ganti rugi sebagai ujian, dan mujmal bila tanpa kebiasaan pemakaian sesuai teks."
+      },
+      {
+        "ke": 3,
+        "nilai": "benar",
+        "catatan": "p1619-p1622: Mu'tazilah dibantah, al-Qadhi berpendapat berputar antara keabsahan dan kesempurnaan, pilihan penulis zhahir pada keabsahan, dan amal tanpa niat meniadakan faedah sesuai teks; kutipan tepat."
+      },
+      {
+        "ke": 4,
+        "nilai": "benar",
+        "catatan": "p1625-p1635: empat kaidah (dua makna lawan satu makna, hukum baru, bahasa lawan syar'i dengan pembedaan perintah dan larangan, hakikat lawan majaz kecuali majaz 'urfi) dengan pemilik pendapat masing-masing sesuai teks."
+      },
+      {
+        "ke": 5,
+        "nilai": "benar",
+        "catatan": "p1637-p1639: tempat-tempat ijmal dan contoh kata tunggal, bentuk kata, rangkaian, tempat berhenti, dan kata sambung sesuai teks tanpa isi ayat."
+      },
+      {
+        "ke": 6,
+        "nilai": "benar",
+        "catatan": "p1643-p1648: tiga unsur bayan, tiga definisi, penilaian bahwa definisi al-Qadhi paling dekat dengan bahasa, dan bayan tidak harus untuk yang samar sesuai teks."
+      },
+      {
+        "ke": 7,
+        "nilai": "kurang",
+        "catatan": "p1650-p1677: posisi para pihak, kritik atas dua dalil al-Qadhi, sandaran pada terjadinya penundaan dan nasakh, penjelasan bertahap, dan khabar ahad sesuai teks; empat keberatan hanya diringkas satu contoh."
+      }
+    ],
+    "independen": null,
+    "kode": {
+      "aturan": "konten@1",
+      "lolos": true,
+      "sumber_sha256": "ecfc12e34679275625cb0fa0cf147d911dd4491c03d3e0076e8d01fc12a25625",
+      "draf_sha256": "04c36b89b8b9853cf1fb861281e25c7111a852bf59500eae7d3d4f4144a69bed",
+      "waktu": "2026-11-27T20:40:22.911Z"
+    }
+  }
+}

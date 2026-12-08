@@ -1,0 +1,158 @@
+{
+  "format": "surau-konten/1",
+  "edition_id": 10,
+  "section_id": 1000003,
+  "lang": "id",
+  "versi": 1,
+  "menggantikan": null,
+  "status": "draf",
+  "asal": {
+    "pembuat": "claude-code",
+    "model": "claude-opus-5-5",
+    "plugin": "surau-redaksi@0.2.3",
+    "skill": "intisari-bab@1",
+    "operator": "agen",
+    "dibuat": "2026-11-28T04:00:00+07:00"
+  },
+  "periksa": {
+    "mandiri": [
+      {
+        "ke": 1,
+        "nilai": "benar",
+        "catatan": "p90, p101, p103, p115-p117: ijtihad wajib bila tidak bisa yakin, empat macam air, sembilan syarat musyammas, musta'mal di bawah dua qullah, dua qullah lima ratus rithl Baghdad kira-kira sesuai."
+      },
+      {
+        "ke": 2,
+        "nilai": "benar",
+        "catatan": "p150, p151, p154, p156, p158, p162: enam fardu, definisi dan tempat niat, lafaz sunah, niat pada awal wajah, niat sunah saat telapak tangan, batas wajah dan jenggot tebal sesuai."
+      },
+      {
+        "ke": 3,
+        "nilai": "benar",
+        "catatan": "p233, p237, p249, p260, p277, p283: empat pembatal, pengecualian mani dengan alasannya, tidur mantap, menyentuh dengan telapak tangan, lima syarat lams, tujuh perbedaan lams dan mass sesuai."
+      },
+      {
+        "ke": 4,
+        "nilai": "benar",
+        "catatan": "p308, p311, p313, p317, p319, p372: definisi mandi, sebab-sebab, haid sehari semalam dua puluh empat jam sampai lima belas hari, nifas sekejap sampai enam puluh, umumnya empat puluh (p320), larangan 5, 8, 13 sesuai."
+      },
+      {
+        "ke": 5,
+        "nilai": "benar",
+        "catatan": "p379, p380, p383, p387, p397, p398: lemah indrawi dan syar'i, aturan mengulang, dokter adil, satu tayamum satu fardu, khilaf ar-Ramli dan Ibnu Hajar tentang najis sebelum tayamum dinukil sesuai."
+      },
+      {
+        "ke": 6,
+        "nilai": "benar",
+        "catatan": "p436, p445, p459, p461, p465, p466: tiga macam najis, perciki untuk bayi laki-laki di bawah dua tahun, tujuh basuhan dengan tanah, hukmiyah sekali alir, 'ainiyah dihilangkan kecuali yang sukar, darah kutu dimaafkan bila bukan perbuatannya sesuai."
+      },
+      {
+        "ke": 7,
+        "nilai": "benar",
+        "catatan": "p469, p482, p485, p488, p498, p557: aurat laki-laki dan perempuan merdeka, mengetahui waktu walau ijtihad, tidak sah tanpa ijtihad, waktu zuhur, tujuh waktu zuhur, awal waktu lebih utama kecuali ibrad sesuai."
+      }
+    ],
+    "independen": null,
+    "kode": {
+      "aturan": "konten@1",
+      "lolos": true,
+      "sumber_sha256": "ad7cddbdaa6d888aaea8d2413c21ab46d83f94f5fe129323882a58ac9654d227",
+      "draf_sha256": "8a770885eb881175b78256bec42347cbe14571c08d226f6301849e34c6551cc0",
+      "waktu": "2026-11-27T20:34:28.896Z"
+    }
+  },
+  "jenis": "intisari-bab",
+  "isi": {
+    "inti": "Menurut Syaikh Nawawi, empat syarat pertama shalat adalah bersuci dari hadats, suci badan, pakaian, dan tempat dari najis, menutup aurat, dan mengetahui masuknya waktu, masing-masing dengan rincian yang ia susun.",
+    "ringkasan": "Fasal ini menjelaskan syarat shalat. Penulis mulai dari sarana bersuci: ijtihad saat air tercampur, bejana, empat macam air, tanah, penyamak, dan batu istinja beserta adab buang hajat. Ia lalu merinci syarat, fardu, sunah, dan makruh wudu, empat pembatalnya, mengusap khuf, sebab dan cara mandi, larangan bagi yang berhadats kecil, sedang, dan besar, serta tayamum dan jabirah. Sesudah itu ia membahas macam najis, yang dimaafkan, dan cara menghilangkannya, aurat laki-laki, budak perempuan, dan perempuan merdeka, kemudian waktu lima shalat beserta pembagian waktu fadhilah sampai waktu darurat, dan perhitungan waktu pada hari-hari Dajjal.",
+    "gagasan": [
+      {
+        "judul": "Air terbagi empat macam dan dua qullah kira-kira lima ratus rithl, menurut penulis",
+        "isi": "Penulis menyebut bila air suci tercampur air najis, orang wajib berijtihad bila tidak bisa memastikan yang suci. Ia lalu menyimpulkan air ada empat macam: suci menyucikan dan tidak makruh, yaitu air mutlak yang tidak terjemur; suci menyucikan tetapi makruh, yaitu air musyammas dengan sembilan syarat kemakruhan, seperti di negeri panas, dalam bejana logam selain emas dan perak, dan dipakai untuk badan; suci tetapi tidak menyucikan, yaitu air musta'mal yang kurang dari dua qullah dan air yang berubah parah oleh campuran suci; dan air mutanajjis. Air dua qullah ia sebut kira-kira lima ratus rithl Baghdad, dan tidak menjadi najis kecuali berubah walau sedikit.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [100000090, 100000101, 100000103, 100000115, 100000116, 100000117],
+        "soal": {
+          "tanya": "Berapa ukuran dua qullah dalam rithl Baghdad menurut penulis?",
+          "jawab": "Kira-kira lima ratus rithl Baghdad."
+        }
+      },
+      {
+        "judul": "Fardu wudu ada enam dan niat wajib saat awal membasuh wajah, menurut penulis",
+        "isi": "Menurut penulis, fardu wudu ada enam: niat, membasuh wajah, membasuh kedua tangan beserta siku, mengusap sebagian kepala walau sedikit, membasuh kedua kaki beserta mata kaki, dan tertib. Niat secara syar'i adalah menyengaja sesuatu bersamaan dengan perbuatannya, tempatnya hati, dan melafazkannya sunah agar lisan membantu hati. Niat wajib ada pada awal membasuh bagian wajah, dan ia menganjurkan berniat sunah-sunah wudu saat membasuh kedua telapak tangan supaya pahala sunah didapat tanpa kehilangan berkumur. Batas wajah panjangnya dari tempat tumbuh rambut sampai bawah dagu dan lebarnya di antara kedua telinga; jenggot tebal cukup dibasuh bagian luarnya.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [100000150, 100000151, 100000154, 100000156, 100000158, 100000162],
+        "soal": {
+          "tanya": "Kapan niat wudu wajib dihadirkan menurut penulis?",
+          "jawab": "Pada awal membasuh bagian dari wajah."
+        }
+      },
+      {
+        "judul": "Pembatal wudu hanya empat, dan tidur duduk mantap tidak membatalkan, menurut penulis",
+        "isi": "Penulis menyebut pembatal wudu hanya empat. Pertama, keluarnya sesuatu dari salah satu dua jalan orang hidup, kecuali maninya sendiri, karena mani mewajibkan mandi yang lebih besar. Kedua, hilang akal karena gila, mabuk, pingsan, atau tidur, kecuali tidur dengan pantat mantap di tempat duduknya. Ketiga, menyentuh kemaluan atau lingkar dubur manusia dengan telapak tangan bagian dalam tanpa penghalang. Keempat, bersentuhan kulit laki-laki dan perempuan dengan lima syarat: berlainan jenis, kulit dengan kulit, tanpa penghalang, keduanya sudah sampai batas syahwat, dan bukan mahram. Ia juga merinci tujuh perbedaan antara lams dan mass, misalnya lams membatalkan wudu kedua pihak.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [100000233, 100000237, 100000249, 100000260, 100000277, 100000283],
+        "soal": {
+          "tanya": "Mengapa keluarnya mani tidak membatalkan wudu menurut penulis?",
+          "jawab": "Karena mani mewajibkan mandi, perkara yang lebih besar, sehingga tidak mewajibkan wudu yang lebih ringan."
+        }
+      },
+      {
+        "judul": "Haid paling sedikit sehari semalam dan paling lama lima belas hari, menurut penulis",
+        "isi": "Penulis mendefinisikan mandi sebagai mengalirkan air ke seluruh badan dengan niat. Sebab wajibnya ia sebut janabah, yaitu keluar mani yang dikenali dari pancaran, rasa nikmat, atau baunya, atau masuknya hasyafah ke farji, lalu haid dan nifas, serta melahirkan. Haid paling sedikit sehari semalam, dua puluh empat jam, dan paling lama lima belas hari; nifas paling sedikit sekejap, paling lama enam puluh hari, dan umumnya empat puluh hari. Fardu mandi dua: niat yang disertakan pada awal basuhan dan meratakan air ke seluruh badan. Ia juga merinci larangan: lima karena hadats kecil, delapan karena janabah dan melahirkan, dan tiga belas karena haid dan nifas.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [100000308, 100000311, 100000313, 100000317, 100000319, 100000372],
+        "soal": {
+          "tanya": "Berapa lama nifas paling lama dan umumnya menurut penulis?",
+          "jawab": "Paling lama enam puluh hari dan umumnya empat puluh hari."
+        }
+      },
+      {
+        "judul": "Tayamum karena sebab syar'i tidak diulang, menurut pendapat yang dipegang penulis",
+        "isi": "Menurut penulis, sebab tayamum adalah tidak mampu memakai air, baik secara indrawi seperti tidak ada air, maupun secara syar'i seperti sakit. Bila sebabnya indrawi dan shalat dikerjakan di tempat yang umumnya ada air, shalat wajib diulang; bila di tempat yang jarang ada air, tidak. Bila sebabnya syar'i, tidak diulang sama sekali, dengan syarat ada kabar dokter yang adil. Satu tayamum tidak boleh untuk dua fardu. Ia menukil perbedaan ar-Ramli dan Ibnu Hajar tentang syarat menghilangkan najis sebelum tayamum: menurut ar-Ramli tidak sah tanpanya, sedangkan Ibnu Hajar menilainya sah.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [100000379, 100000380, 100000383, 100000387, 100000397, 100000398],
+        "soal": {
+          "tanya": "Apa syarat tayamum karena sakit tidak perlu diulang menurut penulis?",
+          "jawab": "Ada kabar dokter yang adil bahwa memakai air membahayakannya."
+        }
+      },
+      {
+        "judul": "Najis anjing dibasuh tujuh kali dengan tanah, menurut pembagian najis oleh penulis",
+        "isi": "Penulis membagi najis menjadi tiga. Najis ringan adalah air kencing bayi laki-laki yang belum dua tahun dan belum makan selain susu sebagai makanan, cukup diperciki air setelah zatnya hilang. Najis berat adalah najis anjing dan babi serta keturunannya, dibasuh tujuh kali salah satunya dengan tanah yang menyucikan, lebih utama pada basuhan pertama. Najis sedang adalah selain itu: yang tidak berwujud cukup dialiri air sekali, sedangkan yang berwujud wajib dihilangkan wujud, rasa, warna, dan baunya, kecuali warna atau bau yang sukar hilang. Ia juga menyebut darah kutu dan bisul dimaafkan walau banyak, selama bukan karena perbuatannya sendiri.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [100000436, 100000445, 100000459, 100000461, 100000465, 100000466],
+        "soal": {
+          "tanya": "Kapan air kencing bayi laki-laki cukup diperciki air menurut penulis?",
+          "jawab": "Bila ia belum dua tahun dan belum makan selain susu sebagai makanan."
+        }
+      },
+      {
+        "judul": "Mengetahui masuk waktu menjadi syarat shalat walau dengan ijtihad, menurut penulis",
+        "isi": "Penulis menyebut aurat laki-laki dalam shalat antara pusar dan lutut, dan aurat perempuan merdeka seluruh badan kecuali wajah dan kedua telapak tangan, ditutup dengan sesuatu yang tidak memperlihatkan warna kulit. Ia juga menyebut wajib mengetahui masuk waktu walau dengan dugaan hasil ijtihad; orang yang shalat tanpa ijtihad tidak sah walau bertepatan dengan waktunya. Waktu zuhur dari tergelincir matahari sampai bayangan sama panjang dengan bendanya, dan ia membaginya menjadi tujuh waktu, mulai waktu fadhilah sampai waktu idrak. Ia menilai shalat di awal waktu lebih utama, kecuali beberapa keadaan seperti ibrad zuhur pada musim panas.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [100000469, 100000482, 100000485, 100000488, 100000498, 100000557],
+        "soal": {
+          "tanya": "Mengapa shalat tanpa ijtihad tentang waktu tidak sah walau bertepatan dengan waktunya menurut penulis?",
+          "jawab": "Karena dalam ibadah yang dianggap adalah dugaan mukallaf sekaligus kenyataannya."
+        }
+      }
+    ],
+    "kutipan": [
+      {
+        "gagasan": 7,
+        "passage_id": 100000485,
+        "char_start": 178,
+        "char_end": 304,
+        "terjemahan": "Yang dianggap dalam ibadah adalah apa yang ada dalam dugaan mukallaf sekaligus apa yang ada dalam kenyataan, sedangkan dalam akad hanya apa yang ada dalam kenyataan."
+      }
+    ],
+    "istilah": []
+  }
+}

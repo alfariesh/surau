@@ -1,0 +1,165 @@
+{
+  "format": "surau-konten/1",
+  "edition_id": 10,
+  "section_id": 1000047,
+  "lang": "id",
+  "versi": 1,
+  "menggantikan": null,
+  "status": "draf",
+  "asal": {
+    "pembuat": "claude-code",
+    "model": "claude-opus-5-5",
+    "plugin": "surau-redaksi@0.2.3",
+    "skill": "intisari-bab@1",
+    "operator": "agen",
+    "dibuat": "2026-11-28T03:41:01+07:00"
+  },
+  "periksa": {
+    "mandiri": [
+      {
+        "ke": 1,
+        "nilai": "benar",
+        "catatan": "p2640-p2646: definisi, sunah muakkad di bawah sepertiga, makruh pada kelebihan, mubah bagi ahli waris dengan izin, keutamaan sedekah sehat, dan nukilan al-Hifni sesuai teks."
+      },
+      {
+        "ke": 2,
+        "nilai": "benar",
+        "catatan": "p2647-p2649: syarat pewasiat, pihak halal, penerima yang ada dan layak memiliki, pengecualian pakan hewan, dan kubah di tanah milik sesuai teks."
+      },
+      {
+        "ke": 3,
+        "nilai": "benar",
+        "catatan": "p2650-p2652: janin yang lahir hidup, ahli waris dengan izin, syarat yang diwasiatkan termasuk najis yang dipelihara, serta lafaz sharih, hibah, dan perwakilan sesuai teks."
+      },
+      {
+        "ke": 4,
+        "nilai": "benar",
+        "catatan": "p2652-p2656: kabul sesudah wafat, pihak tak terbatas dan tiga orang, sepertiga menyalahi yang utama, penolakan kelebihan, ahli waris umum, dan diyat sesuai teks."
+      },
+      {
+        "ke": 5,
+        "nilai": "benar",
+        "catatan": "p2657-p2662: yang dihitung dari sepertiga, sakit yang dikhawatirkan menurut Umar al-Bashri, tiga hukum menarik wasiat, dan cara penarikan sesuai teks."
+      },
+      {
+        "ke": 6,
+        "nilai": "benar",
+        "catatan": "p2662-p2665: sedekah bermanfaat bagi mayit, fatwa Ahmad Dahlan, kebiasaan hari yang dinukil dari Yusuf as-Sunbulawaini, dan hukum wahsyah dari Kasyf al-Litham sesuai teks."
+      },
+      {
+        "ke": 7,
+        "nilai": "benar",
+        "catatan": "p2666-p2677: ijmak doa menurut an-Nawawi, sampainya bacaan menurut Husain al-Mahalli, Abu Khudhair, syarat dan adab doa, serta Ibnu 'Atha'illah sesuai teks."
+      }
+    ],
+    "independen": null,
+    "kode": {
+      "aturan": "konten@1",
+      "lolos": true,
+      "sumber_sha256": "5ff678b1154e3cfefa5b6afe8857184bc23f92fdf78aa2b59705de5aab4fc091",
+      "draf_sha256": "47d8af7e841eceb4ec00504924f50a07363e5f9a8d128a60c1e1ea83299f7bf7",
+      "waktu": "2026-11-27T20:44:11.657Z"
+    }
+  },
+  "jenis": "intisari-bab",
+  "isi": {
+    "inti": "Menurut Syaikh Nawawi, wasiat adalah derma yang berlaku sesudah wafat, sunah muakkad di bawah sepertiga untuk selain ahli waris, dan sedekah serta doa orang hidup bermanfaat bagi mayit.",
+    "ringkasan": "Penulis menjelaskan makna wasiat secara bahasa dan syariat, hukumnya bagi bukan ahli waris dan ahli waris, keutamaan bersedekah semasa sehat, lalu empat rukunnya: pewasiat, penerima, yang diwasiatkan, dan sighat. Ia membahas kabul sesudah wafat, batas sepertiga dalam sakit yang dikhawatirkan, ijazah ahli waris, tindakan yang dihitung dari sepertiga, dan cara menarik wasiat. Bagian akhir membahas manfaat sedekah bagi mayit, kebiasaan sedekah pada hari-hari tertentu, makanan malam penguburan, manfaat doa dan bacaan bagi mayit menurut ulama yang ia nukil, serta syarat dan adab doa.",
+    "gagasan": [
+      {
+        "judul": "Orang yang tidak berwasiat termasuk paling kikir, menurut al-Hifni yang dinukil penulis",
+        "isi": "Penulis mendefinisikan wasiat secara syariat sebagai derma dengan hak yang dinisbahkan kepada masa sesudah wafat. Wasiat sunah muakkad pada kadar di bawah sepertiga untuk selain ahli waris, makruh pada kadar lebih, dan kelebihannya bergantung pada izin ahli waris sesudah wafat. Untuk ahli waris, wasiat mubah tetapi selalu bergantung pada izin mereka. Sedekah seseorang semasa sehat lalu semasa hidup lebih utama daripada saat sakit dan sesudah wafat, dan sebaiknya ia tidak lalai dari wasiat sesaat pun. Ia menukil al-'Allamah al-Hifni bahwa orang yang tidak berwasiat termasuk paling kikir, karena kikir dengan sesuatu sesudah wafatnya.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [100002640, 100002642, 100002643, 100002644, 100002646],
+        "soal": {
+          "tanya": "Kapan wasiat dihukumi sunah muakkad menurut penulis?",
+          "jawab": "Pada kadar di bawah sepertiga harta untuk selain ahli waris."
+        }
+      },
+      {
+        "judul": "Wasiat harus untuk pihak yang halal dan penerima yang layak memiliki, menurut penulis",
+        "isi": "Menurut penulis, pewasiat harus mukalaf, merdeka, dan memilih sendiri, walau kafir atau safih, sehingga wasiat anak kecil, orang gila, budak, dan orang yang dipaksa tidak sah. Penerimanya harus pihak yang halal, sehingga wasiat budak muslim atau mushaf untuk orang kafir tidak sah. Penerima tertentu harus ada, diketahui, dan layak memiliki, sehingga wasiat untuk janin yang belum ada, salah satu dari dua orang, orang wafat, atau hewan tidak sah, kecuali untuk pakan hewan. Wasiat untuk membangun kubah di atas makam para nabi, ulama, dan orang saleh sah bila tanahnya milik, bukan pemakaman umum.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [100002647, 100002648, 100002649],
+        "soal": {
+          "tanya": "Kapan wasiat membangun kubah di atas makam orang saleh sah, menurut penulis?",
+          "jawab": "Bila makam itu di tanah milik mereka atau milik yang menguburkan, bukan di pemakaman umum."
+        }
+      },
+      {
+        "judul": "Wasiat untuk ahli waris sah bila ahli waris lain mengizinkan, menurut penulis",
+        "isi": "Penulis menyebut wasiat untuk janin sah bila ia lahir hidup dan sudah ada saat wasiat, dan wasiat untuk seorang ahli waris sah dengan izin ahli waris lain, baik melebihi sepertiga atau tidak. Yang diwasiatkan harus mubah dan bisa berpindah, termasuk buah yang belum ada, sesuatu yang samar yang ditafsirkan ahli waris, dan najis yang boleh dipelihara seperti anjing yang bisa dilatih. Lafaz sharihnya seperti berikan kepadanya sekian atau itu untuknya sesudah wafat pewasiat, dan lafaz mewasiatkan; ucapan menghibahkan saja menjadi hibah langsung, dan ucapan serahkan kepadanya menjadi perwakilan yang berakhir dengan wafat.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [100002650, 100002651, 100002652],
+        "soal": {
+          "tanya": "Apa syarat sahnya wasiat untuk janin menurut penulis?",
+          "jawab": "Janin itu sudah ada saat wasiat dan lahir dalam keadaan hidup yang stabil."
+        }
+      },
+      {
+        "judul": "Kelebihan dari sepertiga saat sakit yang dikhawatirkan batal bila ahli waris menolak, menurut penulis",
+        "isi": "Menurut penulis, wasiat untuk penerima tertentu mengikat dengan kabulnya sesudah pewasiat wafat, walau terlambat, sedangkan untuk pihak tak terbatas seperti para fakir tidak butuh kabul dan boleh diberikan kepada tiga orang tanpa harus disamaratakan. Wasiat sepertiga menyalahi yang lebih utama, dan sebaiknya tidak melebihi sepertiga. Kelebihan dari sepertiga dalam sakit yang dikhawatirkan tidak berlaku bila ahli waris khusus yang cakap menolaknya; bila ahli warisnya kaum muslimin, kelebihan itu batal sejak awal. Harta diukur saat wafat, dan diyat pembunuhan tersalah ikut dihitung.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [100002652, 100002653, 100002654, 100002655, 100002656],
+        "soal": {
+          "tanya": "Apa akibat kelebihan wasiat dari sepertiga bila ahli warisnya kaum muslimin secara umum, menurut penulis?",
+          "jawab": "Kelebihan itu batal sejak awal tanpa perlu penolakan, karena tidak ada yang bisa mengizinkan."
+        }
+      },
+      {
+        "judul": "Menarik wasiat bisa wajib, sunah, atau makruh, menurut penulis",
+        "isi": "Penulis menyebut pembebasan budak yang digantungkan pada wafat, wakaf, dan hibah langsung saat sakit menjelang wafat dihitung dari sepertiga. Bila sakit itu terbukti dikhawatirkan lalu ia wafat karenanya, derma di atas sepertiga tidak berlaku; bila sakit pertama tidak dikhawatirkan tetapi biasanya melahirkan sakit kedua yang mematikan, derma itu tidak berlaku, seperti dikatakan Umar al-Bashri. Menarik wasiat wajib bila penerima akan memakainya untuk yang haram, sunah bila untuk yang makruh, dan makruh bila untuk ketaatan. Penarikan terjadi dengan ucapan membatalkan, menyatakannya untuk ahli waris, atau tindakan seperti menjual dan menggadaikan.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [100002657, 100002658, 100002659, 100002660, 100002662],
+        "soal": {
+          "tanya": "Kapan menarik wasiat menjadi wajib menurut penulis?",
+          "jawab": "Bila penerima wasiat tampak akan memakainya untuk sesuatu yang haram."
+        }
+      },
+      {
+        "judul": "Sedekah untuk mayit tidak terikat hari tertentu, menurut fatwa Sayyid Ahmad Dahlan",
+        "isi": "Penulis menyebut sedekah bermanfaat bagi mayit, termasuk wakaf mushaf, menggali sumur, dan menanam pohon, dengan riwayat Muslim yang ia nukil. Bersedekah untuk mayit dengan cara syar'i itu dituntut dan tidak terikat tujuh hari atau lebih atau kurang; pembatasan dengan hari tertentu hanya kebiasaan, sebagaimana difatwakan Sayyid Ahmad Dahlan. Ia menukil dari gurunya Yusuf as-Sunbulawaini bahwa kebiasaan orang bersedekah pada hari ketiga, ketujuh, kedua puluh, keempat puluh, keseratus, lalu setiap tahun pada hari wafat. Makanan yang dihidangkan pada malam penguburan, yang disebut wahsyah, ia nukil dari Kasyf al-Litham makruh, dan haram bila dari harta anak yatim.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [100002662, 100002663, 100002664, 100002665],
+        "soal": {
+          "tanya": "Kapan makanan pada malam penguburan menjadi haram menurut nukilan penulis dari Kasyf al-Litham?",
+          "jawab": "Bila makanan itu diambil dari harta anak-anak yatim."
+        }
+      },
+      {
+        "judul": "Doa dan bacaan orang hidup sampai kepada mayit, menurut para ulama yang dinukil penulis",
+        "isi": "Penulis menukil an-Nawawi dalam al-Adzkar bahwa ulama sepakat doa bermanfaat bagi orang wafat dan pahalanya sampai. Ia menukil Husain al-Mahalli dalam Kasyf al-Litham bahwa pahala bacaan sampai kepada mayit bila diniatkan untuknya, dibaca di dekatnya, atau disertai doa sesudahnya, dan itu mazhab tiga imam. Ia juga menukil Muhammad Abu Khudhair bahwa mayit mendapat manfaat dari kebaikan yang dilakukan untuknya, asal diniatkan atau didoakan. Syarat doa antara lain makan yang halal, yakin dikabulkan, hati tidak lalai, dan tidak meminta dosa; adabnya memilih waktu utama, dan Ibnu 'Atha'illah menyebut rukun, sayap, waktu, dan sebabnya.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [100002666, 100002668, 100002670, 100002674, 100002675, 100002677],
+        "soal": {
+          "tanya": "Apa syarat sampainya pahala bacaan kepada mayit menurut Husain al-Mahalli yang dinukil penulis?",
+          "jawab": "Bacaan diniatkan untuk mayit, dibaca di dekatnya, atau disertai doa agar pahalanya sampai."
+        }
+      }
+    ],
+    "kutipan": [
+      {
+        "gagasan": 1,
+        "passage_id": 100002644,
+        "char_start": 0,
+        "char_end": 84,
+        "terjemahan": "Ketahuilah bahwa sedekah seseorang saat sehat, lalu saat hidup, lebih utama daripada sedekahnya saat sakit dan sesudah wafat."
+      },
+      {
+        "gagasan": 6,
+        "passage_id": 100002664,
+        "char_start": 0,
+        "char_end": 200,
+        "terjemahan": "Bersedekah untuk mayit dengan cara yang syar'i itu dituntut dan tidak terikat tujuh hari, lebih, atau kurang; membatasinya dengan hari tertentu hanyalah kebiasaan, sebagaimana difatwakan Sayyid Ahmad Dahlan."
+      }
+    ],
+    "istilah": []
+  }
+}

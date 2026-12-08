@@ -1,0 +1,70 @@
+{
+  "format": "surau-konten/1",
+  "edition_id": 10,
+  "section_id": 1000007,
+  "lang": "id",
+  "versi": 1,
+  "menggantikan": null,
+  "status": "draf",
+  "asal": {
+    "pembuat": "claude-code",
+    "model": "claude-opus-5-5",
+    "plugin": "surau-redaksi@0.2.3",
+    "skill": "intisari-bab@1",
+    "operator": "agen",
+    "dibuat": "2026-11-28T11:00:00+07:00"
+  },
+  "periksa": {
+    "mandiri": [
+      {
+        "ke": 1,
+        "nilai": "benar",
+        "catatan": "p690-p693: enam diam, ukuran subhanallah, pengecualian diam imam seukuran al-Fatihah makmum, dan bacaan lebih utama sesuai teks."
+      },
+      {
+        "ke": 2,
+        "nilai": "benar",
+        "catatan": "p694-p695: amin ikut al-Fatihah, syarat mendengar, satu-satunya penyertaan, kasus selesai duluan dan tanpa menunggu (muktamad) sesuai teks."
+      }
+    ],
+    "independen": null,
+    "kode": {
+      "aturan": "konten@1",
+      "lolos": true,
+      "sumber_sha256": "145a9108999869b6da6cad7a2237a44e389808d3416d24233bc8765bfa360212",
+      "draf_sha256": "e7bae69b530fabbd4af4fd961015576397a6b91f2e4ca50243e3f601b0818583",
+      "waktu": "2026-11-27T20:38:45.997Z"
+    }
+  },
+  "jenis": "intisari-bab",
+  "isi": {
+    "inti": "Menurut Syaikh Nawawi, diam yang dituntut dalam shalat ada enam, masing-masing sekadar ucapan subhanallah, kecuali diam imam sesudah amin yang seukuran bacaan al-Fatihah makmum.",
+    "ringkasan": "Faidah ini menghitung enam tempat diam dalam shalat: sesudah takbiratul ihram, sesudah doa iftitah, sesudah ta'awudz, sebelum amin, sesudah amin, dan sesudah surah. Penulis menyebut ukurannya sekadar subhanallah, kecuali diam imam antara amin dan surah, yang lebih baik diisi doa atau bacaan pelan. Ia lalu menjelaskan bahwa amin mengikuti al-Fatihah dalam keras dan pelan, bahwa makmum mengucapkan amin bersama imamnya bila mendengar bacaannya, dan cara beramin bila selesai membaca tidak bersamaan.",
+    "gagasan": [
+      {
+        "judul": "Penulis menghitung enam tempat diam dalam shalat sekadar subhanallah",
+        "isi": "Penulis menghitung enam diam yang dituntut: antara takbiratul ihram dan doa iftitah, antara doa iftitah dan ta'awudz, antara ta'awudz dan al-Fatihah atau penggantinya, antara akhir al-Fatihah dan amin, antara amin dan surah, serta antara surah dan rukuk. Semuanya sekadar ucapan subhanallah, kecuali diam imam antara amin dan surah, yang seukuran bacaan al-Fatihah makmum. Pada saat itu imam lebih utama sibuk dengan doa atau bacaan pelan, dan bacaan lebih utama; menurutnya penamaan diam di situ hanya menurut lahirnya.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [100000690, 100000691, 100000692, 100000693],
+        "soal": {
+          "tanya": "Berapa lama diam imam antara amin dan surah menurut penulis?",
+          "jawab": "Seukuran bacaan al-Fatihah makmum."
+        }
+      },
+      {
+        "judul": "Amin makmum bersama imam satu-satunya penyertaan yang disunahkan, menurut penulis",
+        "isi": "Menurut penulis, amin mengikuti al-Fatihah dalam keras dan pelan. Dalam shalat jahr makmum disunahkan beramin bersama imamnya bila ia mendengar bacaan imam; orang di luar shalat yang mendengar bacaan orang lain tidak disunahkan beramin. Tidak ada bagian shalat yang disunahkan menyertai imam selain ini. Bila tidak bersamaan, ia beramin sesudahnya. Bila makmum selesai lebih dulu, ia beramin untuk dirinya lalu beramin lagi mengikuti imam tanpa menunggu, menurut pendapat muktamad; bila imam lebih dulu, ia beramin bersamanya lalu beramin untuk bacaannya sendiri.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [100000694, 100000695],
+        "soal": {
+          "tanya": "Kapan makmum disunahkan mengucapkan amin bersama imamnya menurut penulis?",
+          "jawab": "Dalam shalat jahr, bila ia mendengar bacaan imamnya."
+        }
+      }
+    ],
+    "kutipan": [],
+    "istilah": []
+  }
+}

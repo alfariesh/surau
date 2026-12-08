@@ -1,0 +1,158 @@
+{
+  "format": "surau-konten/1",
+  "edition_id": 11,
+  "section_id": 1100009,
+  "lang": "id",
+  "versi": 1,
+  "menggantikan": null,
+  "status": "draf",
+  "asal": {
+    "pembuat": "claude-code",
+    "model": "claude-opus-5-5",
+    "plugin": "surau-redaksi@0.2.3",
+    "skill": "intisari-bab@1",
+    "operator": "agen",
+    "dibuat": "2026-11-28T03:30:00+07:00"
+  },
+  "periksa": {
+    "mandiri": [
+      {
+        "ke": 1,
+        "nilai": "benar",
+        "catatan": "p109-p110: cinta di hati yang hidup dengan matinya nafsu, kisah burung, jawaban al-Jilani (cinta anugerah tanpa pilihan hamba), naungan Arasy dan tiang yaqut sesuai teks; dinukil."
+      },
+      {
+        "ke": 2,
+        "nilai": "benar",
+        "catatan": "p110-p112: pembagian empat cinta (mubah, makruh, sunah/nafilah, wajib), cinta Rasul melazimkan cinta Allah, tanda cinta mengikuti perintah dan larangan, syair; kalimat penulis sendiri dan kutipan sesuai."
+      },
+      {
+        "ke": 3,
+        "nilai": "benar",
+        "catatan": "p113-p115: tiga perkara Nabi, sahabat, Jibril, dan riwayat yang menyandarkannya kepada Allah, komentar penulis bahwa mengamalkannya tanda cinta, empat imam, mimpi dari Ihya, ucapan asy-Syibli sesuai teks."
+      },
+      {
+        "ke": 4,
+        "nilai": "benar",
+        "catatan": "p116-p124: Isa dan tiga kaum (yang terakhir muqarrabun), mimpi as-Sari (sepuluh dari sepuluh ribu), kisah orang dianggap gila dari Dzun Nun, al-Khawwash, asy-Syibli, Abu Yazid di kubur, Ma'ruf al-Karkhi sesuai teks."
+      },
+      {
+        "ke": 5,
+        "nilai": "benar",
+        "catatan": "p126-p132: jawaban tiga cinta (istri di nafsu/syahwat, anak di kabid/kasih sayang, Tuhan di kalbu), kisah al-Junaid, hati sebagai rumah, satu lisan dan satu hati, zikir harus dilafalkan menurut al-Adzkar sesuai teks."
+      },
+      {
+        "ke": 6,
+        "nilai": "benar",
+        "catatan": "p135-p137: kisah Asiyah, penjelasan lathifah penulis tentang rumah dan khalwat, perempuan dalam tungku, Abu Yazid, masalah talak dua pendapat menurut al-'Ala'i sesuai teks."
+      },
+      {
+        "ke": 7,
+        "nilai": "benar",
+        "catatan": "p138-p140: hewan yang masuk surga dinukil dari an-Nasafi, komentar penulis tentang anjing Ashabul Kahfi disebut dalam Al-Qur'an karena menyertai mereka, al-Qusyairi, Ibrahim bin Adham, cinta dan benci karena Allah, Tsauban sesuai teks."
+      }
+    ],
+    "independen": null,
+    "kode": {
+      "aturan": "konten@1",
+      "lolos": true,
+      "sumber_sha256": "55aae2a1361f72966a899304449d56915bc4c84017cd12c51dc7271c2e3bcda9",
+      "draf_sha256": "f4f8b0be8b4f8af946dd4e92fbb295701946864fb72d6843bdd803b0788e8384",
+      "waktu": "2026-11-27T20:51:58.583Z"
+    }
+  },
+  "jenis": "intisari-bab",
+  "isi": {
+    "inti": "Menurut ash-Shafuri, cinta kepada Allah dan Rasul-Nya adalah cinta yang wajib dan tandanya mengikuti perintah dan larangan, lalu ia menghimpun riwayat dan kisah tentang orang-orang yang saling mencintai karena Allah dan para pecinta-Nya.",
+    "ringkasan": "Penulis membuka dengan ucapan kaum arif bahwa cinta hanya hidup di hati yang mematikan hawa nafsu, lalu menukil jawaban Syekh Abdul Qadir tentang didahulukannya cinta Allah kepada hamba. Ia menukil keutamaan orang yang saling mencintai karena Allah, membagi cinta menjadi empat macam, dan menyebut rangkaian tiga perkara yang dicintai Nabi saw., para sahabat, dan imam empat. Sesudahnya ia menghimpun kisah para pecinta Allah, uraian tentang hati, kisah Asiyah dan orang yang tidak dibakar api, anjing Ashabul Kahfi, kisah Tsauban ra., serta beberapa masalah fikih dan faedah pengobatan.",
+    "gagasan": [
+      {
+        "judul": "Cinta kepada Allah didahulukan sebagai karunia, menurut Syekh Abdul Qadir yang dinukil penulis",
+        "isi": "Penulis menukil ucapan sebagian kaum arif bahwa cinta hanya ada di hati yang hidup, dan hidupnya dengan matinya hawa nafsu, beserta kisah burung beo yang belajar cara lepas dari sangkar. Tentang mengapa cinta Allah kepada hamba disebut lebih dulu, ia menukil jawaban Syekh Abdul Qadir al-Jilani bahwa cinta adalah anugerah ilahi yang tidak bisa dipilih hamba, sehingga baru ada sesudah datang dari pihak Allah. Ia juga menukil riwayat bahwa orang yang saling mencintai karena keagungan Allah berada di bawah naungan Arasy dan di atas tiang yaqut di surga.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [110000109, 110000110],
+        "soal": {
+          "tanya": "Mengapa cinta Allah kepada hamba didahulukan menurut jawaban Syekh Abdul Qadir al-Jilani yang dinukil penulis?",
+          "jawab": "Karena cinta adalah anugerah ilahi yang tidak dipilih hamba dan baru ada sesudah datang dari Allah."
+        }
+      },
+      {
+        "judul": "Cinta terbagi empat dan yang wajib cinta kepada Allah dan Rasul, menurut penulis",
+        "isi": "Penulis membagi cinta menjadi empat: mubah, yaitu mencintai manusia pada umumnya; makruh, yaitu mencintai dunia; sunah, yaitu mencintai keluarga dan anak; dan wajib, yaitu mencintai Allah dan Rasul-Nya, sedangkan cinta kepada Rasul melazimkan cinta kepada Allah. Ia menyebut tanda cinta adalah mengikuti yang dicintai dalam perintah dan larangan, dan bila tidak, cintanya tidak sempurna. Ia menguatkannya dengan syair bahwa orang yang mengaku mencintai Allah tetapi bermaksiat kepada-Nya sungguh aneh, sebab pecinta taat kepada yang dicintainya.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [110000110, 110000111, 110000112],
+        "soal": {
+          "tanya": "Apa tanda cinta yang sempurna menurut penulis?",
+          "jawab": "Mengikuti yang dicintai dalam perintah dan larangannya; bila tidak, cintanya tidak sempurna."
+        }
+      },
+      {
+        "judul": "Mengamalkan tiga perkara yang dicintai para tokoh adalah tanda cinta, menurut penulis",
+        "isi": "Penulis menukil sabda tentang tiga hal dunia yang dicintai Nabi saw., lalu rangkaian tiga perkara yang disebut dicintai Abu Bakar, Umar, Ali ra., Jibril, dan dalam riwayat itu Allah: lisan yang berzikir, hati yang bersyukur, dan badan yang sabar atas bala. Ia menyebut bahwa mengamalkan semua itu termasuk tanda cinta, lalu menukil tiga perkara yang dicintai Abu Hanifah, Malik, asy-Syafi'i, dan Ahmad. Ia juga menukil kisah mimpi dari Ihya tentang orang yang dimasukkan ke golongan yang dicintainya, dan ucapan asy-Syibli bahwa cinta menghapus dari hati segala selain yang dicintai.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [110000113, 110000114, 110000115],
+        "soal": {
+          "tanya": "Apa tiga perkara yang dalam riwayat yang dinukil penulis disebut dicintai Allah?",
+          "jawab": "Lisan yang berzikir, hati yang bersyukur, dan badan yang sabar atas bala."
+        }
+      },
+      {
+        "judul": "Beribadah karena cinta lebih tinggi daripada karena takut dan harap, menurut kisah yang dinukil",
+        "isi": "Penulis menukil kisah Nabi Isa as. yang menjumpai tiga kaum: yang beribadah karena takut neraka, karena rindu surga, dan karena cinta kepada Allah; hanya yang terakhir disebutnya golongan yang didekatkan. Ia menyebut mimpi as-Sari as-Saqathi bahwa dari setiap sepuluh ribu makhluk hanya sepuluh yang tidak sibuk dengan dunia, surga, maupun bala. Ia juga menukil kisah-kisah orang yang dianggap gila karena cinta kepada Allah dari Dzun Nun, al-Khawwash, dan asy-Syibli, ucapan murid Abu Yazid tentang gurunya di kubur, dan mimpi tentang Ma'ruf al-Karkhi.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [110000116, 110000117, 110000121, 110000122, 110000123, 110000124],
+        "soal": {
+          "tanya": "Kaum mana yang disebut golongan yang didekatkan dalam kisah Nabi Isa as. yang dinukil penulis?",
+          "jawab": "Kaum yang beribadah karena cinta kepada Allah, bukan karena takut neraka atau rindu surga."
+        }
+      },
+      {
+        "judul": "Satu hati menampung tiga cinta di tempat berbeda, menurut jawaban yang dinukil penulis",
+        "isi": "Penulis menyebut jawaban atas pertanyaan bagaimana seseorang mencintai istri, anak, dan Tuhannya padahal hatinya satu: cinta kepada istri ada di nafsu dan disebut syahwat, cinta kepada anak ada di kabid, yaitu hati dalam arti organ, dan disebut kasih sayang, dan cinta kepada Tuhan ada di kalbu. Ia menukil kisah al-Junaid yang pingsan mendengar ucapan seorang perempuan tentang suaminya, dan uraian tentang hati sebagai rumah yang hanya dilihat Allah. Ia juga menyebut hikmah diciptakannya satu lisan dan satu hati, dan bahwa zikir menurut al-Adzkar harus dilafalkan sampai terdengar oleh diri sendiri.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [110000126, 110000127, 110000130, 110000131, 110000132],
+        "soal": {
+          "tanya": "Di mana letak cinta kepada anak menurut jawaban yang dinukil penulis?",
+          "jawab": "Di kabid, yaitu hati dalam arti organ, dan cinta itu disebut kasih sayang."
+        }
+      },
+      {
+        "judul": "Asiyah meminta rumah di sisi Allah karena ingin berdua dengan Kekasihnya, menurut penulis",
+        "isi": "Penulis menukil kisah Asiyah ra. yang disiksa Firaun karena imannya lalu memohon dibangunkan rumah di sisi Allah, dengan beberapa riwayat tentang wafatnya. Ia menjelaskan bahwa Asiyah menyebut rumah, bukan tempat tinggal, karena rumah biasanya dihuni satu orang sehingga ia ingin berdua dengan Kekasihnya. Ia juga menyebut kisah perempuan yang dibakar suaminya karena bersedekah tetapi tidak terbakar, ucapan Abu Yazid tentang orang yang mengenal Allah, dan masalah talak yang digantungkan pada pengakuan istri bahwa ia suka masuk neraka, yang menurut al-'Ala'i ada dua pendapat.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [110000135, 110000136, 110000137],
+        "soal": {
+          "tanya": "Mengapa Asiyah ra. menyebut rumah dan bukan tempat tinggal dalam doanya menurut penjelasan penulis?",
+          "jawab": "Karena rumah biasanya dihuni satu orang, sehingga ia ingin berdua dengan Kekasihnya."
+        }
+      },
+      {
+        "judul": "Bersahabat dengan para kekasih Allah mengangkat derajat, menurut ash-Shafuri",
+        "isi": "Penulis menukil dari an-Nasafi bahwa anjing Ashabul Kahfi akan masuk surga bersama mereka, disertai daftar hewan lain yang disebut serupa. Ia menambahkan bahwa hal itu ditunjukkan oleh anjing tersebut, yang karena menyertai mereka disebut dalam Al-Qur'an sampai hari kiamat. Ia menukil al-Qusyairi bahwa najis dan rendahnya nilai anjing itu tidak merugikan mereka, kisah Ibrahim bin Adham yang ditulis paling depan di antara para pecinta, dan riwayat bahwa amal yang paling utama adalah cinta dan benci karena Allah. Ia juga menyebut kisah Tsauban ra. yang sangat rindu kepada Nabi saw.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [110000138, 110000139, 110000140],
+        "soal": {
+          "tanya": "Apa yang menurut ash-Shafuri menjadi bukti keutamaan menyertai para kekasih Allah?",
+          "jawab": "Anjing Ashabul Kahfi yang karena menyertai mereka disebut dalam Al-Qur'an sampai hari kiamat."
+        }
+      }
+    ],
+    "kutipan": [
+      {
+        "gagasan": 2,
+        "passage_id": 110000110,
+        "char_start": 1347,
+        "char_end": 1526,
+        "terjemahan": "Ketahuilah bahwa cinta itu ada yang mubah, yaitu mencintai manusia pada umumnya; ada yang makruh, yaitu mencintai dunia; ada yang sunah, yaitu mencintai keluarga dan anak; dan ada yang wajib, yaitu mencintai Allah dan Rasul-Nya, dan cinta kepada Rasul melazimkan cinta kepada Allah Swt."
+      }
+    ],
+    "istilah": []
+  }
+}

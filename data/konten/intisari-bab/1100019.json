@@ -1,0 +1,134 @@
+{
+  "format": "surau-konten/1",
+  "jenis": "intisari-bab",
+  "lang": "id",
+  "edition_id": 11,
+  "section_id": 1100019,
+  "versi": 1,
+  "menggantikan": null,
+  "status": "draf",
+  "isi": {
+    "inti": "Ash-Shafuri menghimpun riwayat tentang keutamaan orang fakir, masalah fikih penerima zakat, tafsir ancaman bagi penimbun harta, dan kisah-kisah tentang akibat menahan zakat.",
+    "ringkasan": "Penulis membuka dengan ayat tentang penerima sedekah, lalu menukil riwayat tentang banyaknya orang fakir di surga, pertemuan mukmin kaya dan fakir di pintu surga, dan doa agar hidup sebagai orang miskin. Ia menyebut masalah fikih tentang penerima zakat yang menolak, menukil penjelasan para mufasir tentang ancaman bagi penimbun emas dan perak, lalu menyebut kisah-kisah tentang orang yang menahan zakat, termasuk kisah Tsa'labah. Ia menutup dengan ancaman bagi yang tidak berzakat dan perbandingan zakat dengan jizyah.",
+    "gagasan": [
+      {
+        "judul": "Orang fakir lebih dahulu masuk surga, menurut riwayat yang dinukil penulis",
+        "isi": "Ash-Shafuri menukil sabda bahwa Nabi saw. melihat kebanyakan penghuni surga adalah orang fakir, dan riwayat tentang mukmin kaya dan mukmin fakir yang bertemu di pintu surga: yang fakir masuk lebih dahulu, sedangkan yang kaya ditahan sampai keringatnya mengalir banyak. Ia juga menukil doa Nabi saw. agar dihidupkan, dimatikan, dan dikumpulkan bersama orang miskin, karena mereka masuk surga empat puluh musim sebelum orang kaya. Menurut al-Qurthubi yang ia nukil, yang dimaksud orang miskin di situ ialah ahli tawadhu.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [110000307, 110000308],
+        "soal": {
+          "tanya": "Berapa lama orang miskin mendahului orang kaya masuk surga dalam riwayat doa yang dinukil penulis?",
+          "jawab": "Empat puluh musim (kharif) sebelum orang-orang kaya."
+        }
+      },
+      {
+        "judul": "Penerima zakat yang menolak zakat berdosa, menurut penjelasan penulis",
+        "isi": "Dalam sebuah masalah, ash-Shafuri menyebut bahwa orang yang berhak menerima zakat lalu menolaknya berdosa, berbeda dengan orang yang menolak menerima nazar. Alasannya, nazar diwajibkan oleh orang yang bernazar atas dirinya sendiri, sedangkan zakat diwajibkan oleh syariat, dan menolaknya berarti menelantarkan salah satu rukun Islam. Ia juga menukil fatwa an-Nawawi bahwa zakat tidak diserahkan kepada orang yang baligh dalam keadaan meninggalkan shalat, tetapi diterima walinya; bila ia baligh dalam keadaan shalat lalu meninggalkannya dan tidak dibatasi hartanya, zakat boleh diserahkan kepadanya.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [110000308],
+        "soal": {
+          "tanya": "Mengapa penolakan zakat oleh orang yang berhak menerimanya berdosa, sedangkan penolakan nazar tidak, menurut penulis?",
+          "jawab": "Nazar diwajibkan oleh orang yang bernazar sendiri, sedangkan zakat diwajibkan syariat dan menolaknya menelantarkan rukun Islam."
+        }
+      },
+      {
+        "judul": "Dahi, lambung, dan punggung disebut khusus karena sikap orang kikir, menurut sebagian mufasir",
+        "isi": "Penulis menukil penjelasan sebagian mufasir tentang ayat ancaman bagi penimbun emas dan perak: tiga anggota itu disebut khusus karena ketika peminta datang, wajah pemilik harta berubah, lalu ia memalingkan lambungnya, lalu membelakangi peminta dengan punggungnya. Ia menukil pula pendapat Fakhruddin ar-Razi bahwa lahir ayat itu menunjukkan mereka disiksa dengan seluruh harta, bukan hanya kadar zakatnya. Faedah kedua menerangkan bahwa kata ganti tunggal dipakai karena perak lebih banyak daripada emas, dengan contoh pemakaian serupa di ayat lain.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [110000308],
+        "soal": {
+          "tanya": "Mengapa dahi, lambung, dan punggung disebut khusus menurut sebagian mufasir yang dinukil penulis?",
+          "jawab": "Karena wajah pemilik harta berubah, lalu ia memalingkan lambung, lalu membelakangi peminta dengan punggungnya."
+        }
+      },
+      {
+        "judul": "Kisah kubur orang yang menahan zakat dinukil penulis sebagai peringatan",
+        "isi": "Ash-Shafuri menyebut kisah seorang kaya di masa Ibnu Abbas ra. yang kuburnya berisi ular besar; tujuh liang digali dan ular itu selalu ada, dan keluarganya mengabarkan bahwa ia biasa menahan zakat. Penulis juga menuturkan kisah dari orang yang ia percayai di sekitar Ka'bah: seorang lelaki menitipkan dua ratus dinar lalu wafat, anaknya menerima titipan itu tetapi mengaku jumlahnya lebih, lalu hakim menyuruh kubur lelaki itu digali dan didapati dua ratus bekas sundutan api, sesuai kadar titipan, karena ia menahan zakat. Penulis menyebut kisah ini menguatkan pendapat ar-Razi sebelumnya.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [110000308],
+        "soal": {
+          "tanya": "Berapa bekas sundutan api yang didapati di kubur pemilik titipan dalam kisah yang dituturkan penulis?",
+          "jawab": "Dua ratus bekas sundutan api, sesuai kadar titipan dua ratus dinar."
+        }
+      },
+      {
+        "judul": "Kisah Tsa'labah yang enggan berzakat dinukil penulis beserta penjelasan ar-Razi",
+        "isi": "Penulis menyebut kisah seorang bernama Tsa'labah yang mengeluhkan kefakirannya, lalu hartanya bertambah berkat doa Nabi saw., tetapi ketika diminta zakat ia menyamakannya dengan jizyah dan akhirnya mengirim kambing-kambing yang lemah. Dalam kisah itu Jibril datang mengabarkan bahwa iman telah dicabut dari hatinya, dan penulis mengaitkannya dengan ayat tentang orang yang berjanji kepada Allah. Ia mencatat bahwa ar-Razi menyebut kisah itu tentang orang selain Tsa'labah, dan menukil dua kemungkinan dari ar-Razi mengapa sedekahnya kemudian tidak diterima: agar orang lain tidak enggan membayar, atau karena ia membayar dengan riya.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [110000308, 110000309, 110000310],
+        "soal": {
+          "tanya": "Apa dua kemungkinan alasan sedekah orang itu tidak diterima, menurut ar-Razi yang dinukil penulis?",
+          "jawab": "Agar orang lain tidak enggan menunaikannya, atau karena ia menyerahkannya dengan riya."
+        }
+      },
+      {
+        "judul": "Zakat menjaga mukmin dari neraka seperti jizyah menjaga orang kafir, menurut penulis",
+        "isi": "Dalam nasihatnya, ash-Shafuri menukil ancaman bagi orang yang tidak menunaikan zakat: pada hari kiamat datang ular dari api yang menyundut dahi, lambung, dan punggungnya, dan unta, sapi, serta kambing yang tidak dizakati menanduk dan menginjaknya. Ia menukil pula bahwa harta di darat dan laut binasa karena zakat ditahan, dan bahwa zakat adalah jembatan Islam. Dalam sebuah lathifah ia menyimpulkan bahwa darah dan harta orang kafir terjaga dengan diambilnya jizyah, demikian pula daging dan darah mukmin terjaga dari neraka di akhirat bila ia mengeluarkan zakat dengan hati yang lapang.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [110000310],
+        "soal": {
+          "tanya": "Dengan apa penulis membandingkan zakat dalam lathifah di akhir babnya?",
+          "jawab": "Dengan jizyah yang menjaga darah dan harta orang kafir; zakat menjaga mukmin dari neraka bila dikeluarkan dengan lapang hati."
+        }
+      }
+    ],
+    "kutipan": [],
+    "istilah": []
+  },
+  "asal": {
+    "pembuat": "claude-code",
+    "model": "claude-opus-5-5",
+    "plugin": "surau-redaksi@0.2.3",
+    "skill": "intisari-bab@1",
+    "operator": "agen",
+    "dibuat": "2026-11-28T03:45:00+07:00"
+  },
+  "periksa": {
+    "mandiri": [
+      {
+        "ke": 1,
+        "nilai": "benar",
+        "catatan": "p307-p308: penghuni surga kebanyakan fakir, mukmin kaya ditahan sampai berkeringat, doa hidup miskin, empat puluh musim (kharif), dan tafsir al-Qurthubi (ahli tawadhu) sesuai teks; penilaian sanad di sumber tidak disalin."
+      },
+      {
+        "ke": 2,
+        "nilai": "benar",
+        "catatan": "p308: masalah penolakan zakat (berdosa, beda dengan nazar, menelantarkan rukun) adalah uraian penulis tanpa atribusi; fatwa an-Nawawi soal peninggal shalat dinukil sesuai teks."
+      },
+      {
+        "ke": 3,
+        "nilai": "benar",
+        "catatan": "p308: sebagian mufasir tentang dahi, lambung, punggung; ar-Razi tentang seluruh harta; dhamir tunggal karena perak lebih banyak sesuai teks; isi ayat tidak dikutip."
+      },
+      {
+        "ke": 4,
+        "nilai": "benar",
+        "catatan": "p308: kisah kubur bertujuh liang di masa Ibnu Abbas, dan kisah dari orang yang dipercaya penulis di sekitar Ka'bah (penitip dua ratus dinar wafat, dua ratus sundutan) sesuai teks setelah peran penitip diperbaiki."
+      },
+      {
+        "ke": 5,
+        "nilai": "benar",
+        "catatan": "p308-p310: kisah Tsa'labah, pengaitan dengan ayat tanpa isi ayat, catatan ar-Razi bahwa kisah itu tentang orang lain, dan dua kemungkinan alasan penolakan sedekah sesuai teks; disajikan sebagai kisah yang dinukil."
+      },
+      {
+        "ke": 6,
+        "nilai": "benar",
+        "catatan": "p310: ancaman ular api dan ternak, harta binasa karena menahan zakat, zakat jembatan Islam, dan lathifah penulis tentang zakat dan jizyah sesuai teks; sikap penulis untuk tesis lathifah."
+      }
+    ],
+    "independen": null,
+    "kode": {
+      "aturan": "konten@1",
+      "lolos": true,
+      "sumber_sha256": "7944e98f607a5ca34dc7520a3d88d357dc0008dc2fdf1a0f0117b3e1d331d9fc",
+      "draf_sha256": "4c847c0a07c9d6aae156a8a1c725d5505891ece288249ca5cffa866c235e5360",
+      "waktu": "2026-11-27T20:53:34.523Z"
+    }
+  }
+}

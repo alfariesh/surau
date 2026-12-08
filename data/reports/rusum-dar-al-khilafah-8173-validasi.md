@@ -5,7 +5,7 @@
 
 - Sumber: Shamela `book/173/8173.db`, sha256 `25b73e7f119c9b4fae7316fe87b1e9e76e24dc8d49f953b5e27c46126cdba16c`
 - Patch daftar isi: `–` · peta ID: `data/ids/rusum-dar-al-khilafah-8173.json`
-- Korpus: `kitab-v11` · NORM_VERSION 2
+- Korpus: `kitab-v12` · NORM_VERSION 2
 
 ## Invarian (ingest gagal bila ada yang ✗)
 

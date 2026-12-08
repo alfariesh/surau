@@ -1,0 +1,86 @@
+{
+  "format": "surau-konten/1",
+  "jenis": "intisari-bab",
+  "lang": "id",
+  "edition_id": 12,
+  "section_id": 1200039,
+  "versi": 1,
+  "menggantikan": null,
+  "status": "draf",
+  "isi": {
+    "inti": "Menurut al-Ghazali, pendapat sebagian Mu'tazilah bahwa mubah bukan hukum syariat punya kedalaman, dan jawabannya bergantung pada tiga macam perbuatan yang ia bedakan.",
+    "ringkasan": "Sebagian Mu'tazilah berpendapat mubah bukan dari syariat, karena tidak adanya dosa dalam berbuat dan meninggalkan sudah ada sebelum wahyu. Al-Ghazali menilai pendapat ini dalam, lalu membagi perbuatan menjadi tiga: yang tidak disentuh syariat sama sekali, yang dinyatakan syariat dengan pilihan, dan yang ditunjukkan dalil syariat tidak berdosa. Ia lalu menimbang sisi bantahan pada tiap bagian, dan menunda penuntasannya ke masalah dalil bagi orang yang menafikan.",
+    "gagasan": [
+      {
+        "judul": "Mubah bukan hukum syariat karena sudah ada sebelum wahyu, menurut sebagian Mu'tazilah",
+        "isi": "Sebagian Mu'tazilah berpendapat mubah bukan bagian dari syariat. Alasannya, mubah berarti tidak ada dosa dalam berbuat dan meninggalkan, dan itu sudah tetap sebelum wahyu datang. Maka arti syariat membolehkan sesuatu adalah membiarkannya seperti keadaan sebelum wahyu, dan setiap perbuatan yang tidak tetap keharaman atau kewajibannya tetap pada ketiadaan asal sehingga disebut mubah. Al-Ghazali menilai pendapat ini punya kedalaman lalu menyingkapnya.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [120000433],
+        "soal": {
+          "tanya": "Mengapa sebagian Mu'tazilah menganggap mubah bukan bagian dari syariat?",
+          "jawab": "Karena tidak adanya dosa dalam berbuat dan meninggalkan sudah tetap sebelum wahyu datang."
+        }
+      },
+      {
+        "judul": "Perbuatan terbagi tiga dalam soal mubah, menurut al-Ghazali",
+        "isi": "Al-Ghazali membagi perbuatan menjadi tiga. Pertama, yang tetap pada asal tanpa disentuh syariat, baik dengan lafaz maupun dalil; padanya tidak ada hukum. Kedua, yang dinyatakan syariat dengan pilihan, misalnya jika mau kerjakan dan jika mau tinggalkan; ini khithab, dan hukum tidak lain adalah khithab, sehingga tidak bisa diingkari. Ketiga, yang tidak ada khithab pilihan tetapi dalil syariat menunjukkan tidak ada dosa dalam berbuat dan meninggalkannya; ini perlu ditimbang karena akal pun menunjukkannya.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [120000433, 120000434],
+        "soal": {
+          "tanya": "Apa bagian perbuatan yang menurut al-Ghazali jelas termasuk hukum syariat?",
+          "jawab": "Perbuatan yang dinyatakan syariat dengan pilihan, karena itu khithab dan hukum tidak lain adalah khithab."
+        }
+      },
+      {
+        "judul": "Bagian lain pun masih bisa diperdebatkan, menurut penulis",
+        "isi": "Penulis menunjukkan bahwa dua bagian lain juga masih bisa dipersoalkan. Ucapan pembuat syariat untuk memilih bisa dianggap sekadar menetapkan hukum sebelumnya, bukan memperbarui hukum, sehingga tidak disebut syar'i. Sebaliknya, perbuatan yang tidak disentuh dalil bisa dikatakan sudah ditunjukkan syariat secara umum bahwa yang tidak dituntut dikerjakan atau ditinggalkan adalah pilihan, sehingga kebolehannya dari syariat. Penuntasannya ia tunda ke masalah dalil bagi orang yang menafikan.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [120000434, 120000435, 120000436],
+        "soal": {
+          "tanya": "Ke pembahasan mana penulis menunda penuntasan masalah mubah ini?",
+          "jawab": "Ke masalah menegakkan dalil atas orang yang menafikan hukum."
+        }
+      }
+    ],
+    "kutipan": [],
+    "istilah": []
+  },
+  "asal": {
+    "pembuat": "claude-code",
+    "model": "claude-opus-5-5",
+    "plugin": "surau-redaksi@0.2.3",
+    "skill": "intisari-bab@1",
+    "operator": "agen",
+    "dibuat": "2026-11-28T03:34:04+07:00"
+  },
+  "periksa": {
+    "mandiri": [
+      {
+        "ke": 1,
+        "nilai": "benar",
+        "catatan": "p433: pendapat dinisbahkan kepada sebagian Mu'tazilah dengan alasan tiada dosa sebelum wahyu; penulis menyebutnya punya kedalaman tanpa vonis, sikap reported."
+      },
+      {
+        "ke": 2,
+        "nilai": "benar",
+        "catatan": "p433-p434: tiga bagian perbuatan (tidak disentuh, dinyatakan pilihan, ditunjukkan dalil tanpa pilihan) dan hukum adalah khithab sesuai teks."
+      },
+      {
+        "ke": 3,
+        "nilai": "benar",
+        "catatan": "p434-p436: kemungkinan sanggahan pada dua sisi (penetapan bukan pembaruan; dalil umum pilihan) ditulis sebagai kemungkinan, dan rujukan ke masalah dalil orang yang menafikan tepat."
+      }
+    ],
+    "independen": null,
+    "kode": {
+      "aturan": "konten@1",
+      "lolos": true,
+      "sumber_sha256": "1dc7a6917c696cde3a3d3cf04052a40cd54b451a5de436927f5c644b91fda527",
+      "draf_sha256": "abc6ef8c1bea53ea03a762441565bdb431a448723339e93420510984f0340bd3",
+      "waktu": "2026-11-27T20:34:34.023Z"
+    }
+  }
+}

@@ -1,0 +1,149 @@
+{
+  "format": "surau-konten/1",
+  "jenis": "intisari-bab",
+  "lang": "id",
+  "edition_id": 12,
+  "section_id": 1200143,
+  "versi": 1,
+  "menggantikan": null,
+  "status": "draf",
+  "isi": {
+    "inti": "Menurut al-Ghazali, pendapat sahabat bukan hujjah dan tidak wajib atau boleh ditaklidi oleh orang alim, karena sahabat tidak terjaga dari salah dan saling berselisih.",
+    "ringkasan": "Al-Ghazali menukil empat pendapat yang menjadikan ucapan sahabat hujjah, lalu menolak semuanya dengan tiga dalil pasti, dan menjawab lima syubhat. Dalam masalah taklid kepada sahabat, orang awam boleh menaklidi mereka, sedangkan bagi orang alim ia memilih pendapat baru asy-Syafi'i: tidak menaklidi sahabat, sebagaimana tidak menaklidi alim lain. Ia menolak cabang-cabang pendapat lama asy-Syafi'i, lalu membahas penguatan salah satu dari dua qiyas dengan pendapat sahabat.",
+    "gagasan": [
+      {
+        "judul": "Pendapat sahabat bukan hujjah karena mereka tidak terjaga dari salah, menurut al-Ghazali",
+        "isi": "Ada yang berkata mazhab sahabat hujjah secara mutlak, hujjah bila menyelisihi qiyas, hujjah khusus pada Abu Bakar dan Umar, atau hujjah pada khulafa' rasyidin bila mereka sepakat. Al-Ghazali menilai semuanya batal: orang yang mungkin salah dan lupa, dan tidak terbukti terjaga, ucapannya bukan hujjah. Mereka juga berselisih, dan para sahabat sepakat bolehnya menyelisihi sahabat; Abu Bakar dan Umar tidak mengingkari orang yang menyelisihi mereka dengan ijtihad. Ketiadaan dalil keterjagaan, perselisihan mereka, dan pernyataan bolehnya menyelisihi mereka ia sebut tiga dalil pasti.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [120001449, 120001450],
+        "soal": {
+          "tanya": "Apa tiga dalil pasti al-Ghazali bahwa pendapat sahabat bukan hujjah?",
+          "jawab": "Tidak ada dalil keterjagaan mereka, mereka saling berselisih, dan mereka menyatakan bolehnya menyelisihi mereka."
+        }
+      },
+      {
+        "judul": "Hadits tentang mengikuti sahabat dan khalifah tidak mewajibkan taklid kepada mereka, menurut penulis",
+        "isi": "Lawan berdalil bahwa mengikuti sahabat diperintahkan walau mereka tidak terjaga, seperti mengikuti perawi. Penulis menjawab bahwa sabda tentang sahabat seperti bintang ditujukan kepada orang awam di masa Nabi saw. dan berupa pilihan, bukan kewajiban. Sabda tentang sunah khulafa' rasyidin akan mengharamkan ijtihad sahabat lain, padahal mereka tetap berijtihad; maknanya bisa taat kepada kepemimpinan mereka, mengikuti keadilan dan zuhud mereka, atau tidak membatalkan keputusan mereka. Perintah mengikuti Abu Bakar dan Umar ia pahami termasuk mengikuti kebolehan menyelisihi keduanya, apalagi keduanya berselisih soal pembagian harta.",
+        "sikap": "refuted",
+        "jenis": "idea",
+        "dasar": [120001451, 120001452, 120001453, 120001454, 120001456, 120001457],
+        "soal": {
+          "tanya": "Kepada siapa sabda tentang sahabat seperti bintang ditujukan, menurut penulis?",
+          "jawab": "Kepada orang awam pada masa Nabi saw., sebagai pilihan mengikuti sahabat mana pun yang mereka kehendaki."
+        }
+      },
+      {
+        "judul": "Hadits dugaan di balik pendapat sahabat yang menyalahi qiyas tak bisa dipegang, menurut al-Ghazali",
+        "isi": "Syubhat keempat: Abdurrahman bin Auf menawarkan khilafah kepada Ali dengan syarat mengikuti dua syaikh, Ali menolak, dan Utsman menerima. Al-Ghazali menjawab bahwa mazhab Abdurrahman semata bukan hujjah, dan diimbangi pemahaman Ali. Syubhat kelima: pendapat sahabat yang menyelisihi qiyas pasti dari hadits yang ia dengar. Menurutnya ini pengakuan bahwa hujjahnya hadits, bukan ucapan sahabat, sedangkan hadits itu hanya dugaan; sahabat bisa berpegang pada dalil lemah. Namun bila dua qiyas bertentangan, mujtahid boleh menguatkan salah satunya dengan pendapat sahabat bila itu lebih kuat dalam dugaannya.",
+        "sikap": "refuted",
+        "jenis": "idea",
+        "dasar": [120001458, 120001459, 120001460, 120001461],
+        "soal": {
+          "tanya": "Kapan pendapat sahabat boleh dipakai mujtahid, menurut al-Ghazali?",
+          "jawab": "Untuk menguatkan salah satu dari dua qiyas yang bertentangan, bila itu lebih kuat dalam dugaannya."
+        }
+      },
+      {
+        "judul": "Orang alim tidak menaklidi sahabat, sesuai pendapat baru asy-Syafi'i, menurut al-Ghazali",
+        "isi": "Orang awam boleh menaklidi sahabat. Bagi orang alim, bila taklid alim kepada alim dibolehkan, menaklidi sahabat juga boleh. Bila diharamkan, pendapat asy-Syafi'i berbeda: dalam pendapat lama, sahabat boleh ditaklidi bila pendapatnya tersebar dan tidak diselisihi, di tempat lain walau tidak tersebar; dalam pendapat baru, alim tidak menaklidi sahabat, sebagaimana dinukil al-Muzani. Al-Ghazali menilai pendapat baru itu benar. Pujian Allah dan Rasul-Nya atas sahabat menuntut baik sangka atas ilmu dan agama mereka, tetapi tidak membolehkan apalagi mewajibkan taklid.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [120001463, 120001464, 120001465],
+        "soal": {
+          "tanya": "Pendapat asy-Syafi'i mana yang dinilai benar oleh al-Ghazali tentang taklid kepada sahabat?",
+          "jawab": "Pendapat barunya: orang alim tidak menaklidi sahabat, sebagaimana tidak menaklidi alim lain."
+        }
+      },
+      {
+        "judul": "Cabang-cabang pendapat lama asy-Syafi'i tentang taklid kepada sahabat tidak diterima, menurut penulis",
+        "isi": "Penulis menukil cabang pendapat lama asy-Syafi'i: ia berkata akan berpendapat dengan riwayat dari Ali tentang shalat enam rakaat dengan enam sujud di setiap rakaat bila riwayat itu tetap, karena menganggapnya dari tauqif. Penulis menilainya tidak diridai, sebab tidak ada hadits yang dinukil untuk diteliti lafaznya. Pendapat bahwa ucapan sahabat yang tersebar tanpa diselisihi adalah hujjah ia nilai lemah, karena diam bukan ucapan. Urutan penguatan seperti para imam, Abu Bakar dan Umar, yang paling alim, serta keputusan atau fatwa, menurutnya semuanya sudah ditinggalkan.",
+        "sikap": "refuted",
+        "jenis": "idea",
+        "dasar": [120001466, 120001467, 120001468, 120001469, 120001470],
+        "soal": {
+          "tanya": "Mengapa penulis menolak pendapat lama asy-Syafi'i tentang riwayat shalat Ali?",
+          "jawab": "Karena tidak ada hadits yang dinukil sehingga lafaz dan maksudnya bisa diteliti."
+        }
+      },
+      {
+        "judul": "Pendapat sahabat bisa menguatkan salah satu qiyas sesuai dugaan mujtahid, menurut pilihan al-Ghazali",
+        "isi": "Al-Qadhi berpendapat tidak ada penguatan kecuali dengan kekuatan dalil, dan dalil tidak menguat karena dipilih seorang mujtahid. Al-Ghazali memilih bahwa ini perkara ijtihad: bila dua dugaan bertentangan, jiwa mujtahid bisa condong kepada pihak sahabat, dan itu berbeda-beda antar mujtahid. Pendapat kaum bahwa penguatan hanya bila sahabat menyaksikan peristiwanya ia nilai dekat, walau tetap mungkin sahabat hanya menduga. Penafsiran sahabat atas lafaz hadits, menurut pilihan al-Qadhi, tidak menguatkan kecuali ia menyebut qarinah yang ia saksikan. Penggunaan asy-Syafi'i atas ucapan Utsman ia pahami sebagai penguat qiyas.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [120001470, 120001471, 120001472],
+        "soal": {
+          "tanya": "Bagaimana pandangan al-Qadhi tentang penguatan qiyas dengan pendapat sahabat?",
+          "jawab": "Tidak ada penguatan kecuali dengan kekuatan dalil, dan dalil tidak menguat karena dipilih seorang mujtahid."
+        }
+      }
+    ],
+    "kutipan": [
+      {
+        "gagasan": 1,
+        "passage_id": 120001450,
+        "char_start": 632,
+        "char_end": 786,
+        "terjemahan": "Tidak adanya dalil tentang keterjagaan mereka, terjadinya perselisihan di antara mereka, dan pernyataan mereka tentang bolehnya menyelisihi mereka adalah tiga dalil yang pasti."
+      },
+      {
+        "gagasan": 4,
+        "passage_id": 120001465,
+        "char_start": 725,
+        "char_end": 897,
+        "terjemahan": "Semua ini adalah pujian yang menuntut baik sangka atas ilmu, agama, dan kedudukan mereka di sisi Allah Ta'ala, dan tidak menuntut taklid kepada mereka, tidak sebagai kebolehan dan tidak sebagai kewajiban."
+      }
+    ],
+    "istilah": []
+  },
+  "asal": {
+    "pembuat": "claude-code",
+    "model": "claude-opus-5-5",
+    "plugin": "surau-redaksi@0.2.3",
+    "skill": "intisari-bab@1",
+    "operator": "agen",
+    "dibuat": "2026-11-28T03:42:46+07:00"
+  },
+  "periksa": {
+    "mandiri": [
+      {
+        "ke": 1,
+        "nilai": "benar",
+        "catatan": "p1449-p1450: empat pendapat dan tiga dalil pasti penulis sesuai; kutipan tepat."
+      },
+      {
+        "ke": 2,
+        "nilai": "benar",
+        "catatan": "p1451-p1457: jawaban atas tiga syubhat (orang awam, tiga makna sunah khalifah, pembagian harta) sesuai."
+      },
+      {
+        "ke": 3,
+        "nilai": "benar",
+        "catatan": "p1458-p1461: Abdurrahman bin Auf dan Ali, syubhat kelima dan pengecualian penguatan qiyas sesuai."
+      },
+      {
+        "ke": 4,
+        "nilai": "benar",
+        "catatan": "p1463-p1465: orang awam, dua pendapat lama asy-Syafi'i, pendapat baru lewat al-Muzani dipilih, pujian tak menuntut taklid sesuai; kutipan tepat."
+      },
+      {
+        "ke": 5,
+        "nilai": "benar",
+        "catatan": "p1466-p1470: riwayat shalat Ali, penolakan penulis, tersebar tanpa diselisihi lemah, dan urutan penguatan yang ditinggalkan sesuai."
+      },
+      {
+        "ke": 6,
+        "nilai": "benar",
+        "catatan": "p1470-p1472: pendapat al-Qadhi, pilihan penulis, pendapat kaum yang dinilai dekat, dan ucapan Utsman sesuai."
+      }
+    ],
+    "independen": null,
+    "kode": {
+      "aturan": "konten@1",
+      "lolos": true,
+      "sumber_sha256": "7d323c61128cfbfcfcbc2bdb87c4a46bc818e6d715c536a900c5a1cf5e6a8d75",
+      "draf_sha256": "4e59944d72ee8046b151e86dfa7056c88de705c112bc368f6c813527ed5a7d4d",
+      "waktu": "2026-11-27T20:45:03.240Z"
+    }
+  }
+}

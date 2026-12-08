@@ -1,0 +1,158 @@
+{
+  "format": "surau-konten/1",
+  "jenis": "intisari-bab",
+  "lang": "id",
+  "edition_id": 12,
+  "section_id": 1200021,
+  "versi": 1,
+  "menggantikan": null,
+  "status": "draf",
+  "isi": {
+    "inti": "Menurut al-Ghazali, setiap argumen yang diucapkan dalam semua ilmu kembali kepada susunan qiyas yang telah ia jelaskan, termasuk istiqra' dan argumen yang tampak menyimpang.",
+    "ringkasan": "Bagian pelengkap mantiq ini terdiri dari empat fasal. Al-Ghazali menunjukkan bahwa argumen yang tidak tersusun rapi kembali kepada tiga susunan qiyas, karena premisnya dibuang demi kejelasan, untuk mengelabui, atau karena susunannya bercampur, dan ia menjelaskan kekeliruan menarik kesimpulan umum dari susunan ketiga. Ia menilai istiqra' tidak sempurna hanya layak untuk fikih, menjelaskan wajh ad-dalil dan berbagai pendapat tentang munculnya kesimpulan, menjawab penolak nazar, lalu membedakan burhan 'illah dan burhan dalalah.",
+    "gagasan": [
+      {
+        "judul": "Argumen yang tidak tersusun rapi tetap kembali kepada susunan qiyas, menurut al-Ghazali",
+        "isi": "Al-Ghazali menyatakan bahwa semua argumen dalam berbagai ilmu kembali kepada susunan yang telah ia jelaskan; yang tidak kembali kepadanya bukan dalil. Penyimpangan susunan terjadi karena ilmu penalar kurang, karena satu premis dibuang sebab sudah jelas, karena kekeliruan disembunyikan di dalamnya, atau karena beberapa susunan digabung. Contohnya, orang berkata seseorang wajib dirajam karena berzina dalam keadaan muhshan, tanpa menyebut premis bahwa setiap pezina muhshan wajib dirajam. Orang yang memahami susunan tunggal dapat mengembalikan susunan campuran kepadanya.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [120000270, 120000271, 120000272, 120000273, 120000274, 120000279],
+        "soal": {
+          "tanya": "Apa saja sebab argumen diucapkan tidak menurut susunan qiyas, menurut al-Ghazali?",
+          "jawab": "Ilmu penalar kurang, premis dibuang karena jelas, kekeliruan disembunyikan, atau beberapa susunan digabungkan."
+        }
+      },
+      {
+        "judul": "Menarik kesimpulan umum dari satu contoh adalah kekeliruan, menurut penulis",
+        "isi": "Penulis menjelaskan bahwa orang yang ingin mengelabui membuang premis yang menyimpan kekeliruan. Contohnya ucapan bahwa setiap pemberani zalim karena al-Hajjaj pemberani dan zalim; ini susunan ketiga yang hanya menghasilkan kesimpulan khusus, yaitu sebagian pemberani zalim. Dari sini keliru orang yang memvonis semua kaum sufi atau semua ahli fikih rusak karena melihat sebagian mereka, dan fakih yang berkata gandum itu makanan dan ribawi, maka semua makanan ribawi. Ia lalu merumuskan hubungan keumuman 'illah dengan susunan pertama, kedua, dan ketiga.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [120000275, 120000276, 120000277],
+        "soal": {
+          "tanya": "Mengapa ucapan bahwa semua pemberani zalim karena al-Hajjaj pemberani dan zalim tidak sah, menurut penulis?",
+          "jawab": "Itu susunan ketiga yang hanya menghasilkan kesimpulan khusus, yaitu sebagian pemberani zalim."
+        }
+      },
+      {
+        "judul": "Istiqra' yang tidak sempurna hanya layak untuk fikih, menurut al-Ghazali",
+        "isi": "Istiqra' adalah meneliti hal-hal parsial untuk menetapkan hukumnya atas perkara yang mencakup semuanya, seperti ucapan bahwa witir bukan fardu karena dikerjakan di atas kendaraan, sedangkan semua jenis fardu yang diteliti tidak dikerjakan di atas kendaraan. Menurut al-Ghazali, argumen ini lemah karena lawan menganggap witir wajib dan boleh di atas kendaraan, sehingga premisnya menjadi khusus. Dari jenis kekeliruan ini pula muncul ucapan bahwa Pencipta alam berjisim karena semua pelaku yang diteliti berjisim. Istiqra' sempurna kembali ke susunan pertama dan layak untuk perkara pasti.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [120000281, 120000282],
+        "soal": {
+          "tanya": "Untuk perkara apa istiqra' yang tidak sempurna masih layak dipakai, menurut al-Ghazali?",
+          "jawab": "Hanya untuk perkara fikih, karena bila kebanyakan sesuai satu pola, timbul dugaan kuat sisanya sama."
+        }
+      },
+      {
+        "judul": "Kesimpulan adalah proposisi ketiga yang terkandung secara potensial dalam premis, menurut penulis",
+        "isi": "Wajh ad-dalil, menurut penulis, adalah perantara yang dinisbahkan kepada hukum dan kepada yang dihukumi. Bila akal belum membenarkan bahwa nabidz haram, dicari perantara: nabidz memabukkan, dan yang memabukkan haram, maka akal mesti membenarkan nabidz haram. Kesimpulan itu proposisi ketiga, bukan pengulangan premis, tetapi terkandung secara potensial dalam premis umum. Contohnya orang yang tahu bagal mandul dan tahu hewan ini bagal, tetapi mengira perut kembungnya hamil, karena belum menghadirkan kedua premis dan menyadari kandungan kesimpulannya.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [120000285, 120000287, 120000288, 120000289, 120000290],
+        "soal": {
+          "tanya": "Mengapa orang yang tahu bagal itu mandul masih bisa mengira bagal yang kembung sedang hamil?",
+          "jawab": "Karena ia belum menghadirkan kedua premis dan menyadari bahwa kesimpulan terkandung di dalamnya."
+        }
+      },
+      {
+        "judul": "Cara munculnya kesimpulan diperselisihkan Mu'tazilah, filsuf, dan Ashab, menurut penukilan penulis",
+        "isi": "Penulis menukil beberapa pendapat tentang bagaimana kesadaran akan premis melahirkan kesimpulan. Menurut Mu'tazilah, melalui tawallud. Menurut para filsuf, hati bersiap lalu kesimpulan dilimpahkan oleh akal aktif. Menurut kebanyakan Ashab yang menolak tawallud, premis mengandung kesimpulan secara niscaya. Menurut sebagian Ashab, kesimpulan diciptakan dengan kuasa Allah sesudah premis hadir, menurut kebiasaan yang bisa dilanggar; sebagian menganggapnya di luar kuasa hamba, sebagian lain usaha yang dikuasai. Ia menyatakan pendapat yang benar tidak cocok dibahas di sini.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [120000290, 120000291, 120000292, 120000293],
+        "soal": {
+          "tanya": "Menurut penukilan penulis, bagaimana Mu'tazilah menjelaskan munculnya kesimpulan dari premis?",
+          "jawab": "Kesimpulan lahir dari premis melalui tawallud."
+        }
+      },
+      {
+        "judul": "Argumen penolak nazar keliru karena pembagiannya tidak lengkap, menurut al-Ghazali",
+        "isi": "Para penolak nazar bertanya: yang dicari dengan nazar itu sudah diketahui atau belum; bila sudah, mengapa dicari, dan bila belum, bagaimana tahu bahwa itulah yang dicari, seperti orang mencari budak kabur yang tidak ia kenal. Al-Ghazali menjawab bahwa pembagian itu tidak lengkap. Ada bagian ketiga: yang dicari dikenal dari satu sisi dan tidak diketahui dari sisi lain. Bagian-bagiannya dipahami lewat tashawwur, dan kesimpulannya diketahui secara potensial, bukan aktual, seperti budak kabur yang dikenal sosoknya dan hanya dicari tempatnya.",
+        "sikap": "refuted",
+        "jenis": "idea",
+        "dasar": [120000293],
+        "soal": {
+          "tanya": "Apa bagian ketiga yang menurut al-Ghazali dilewatkan oleh penolak nazar?",
+          "jawab": "Yang dicari dikenal dari satu sisi dan tidak diketahui dari sisi lain."
+        }
+      },
+      {
+        "judul": "Burhan dibagi menjadi burhan 'illah dan burhan dalalah, menurut penulis",
+        "isi": "Penulis menjelaskan bahwa bila sebab dijadikan dalil atas akibat, itu burhan 'illah, seperti menyimpulkan Zaid kenyang karena banyak makan. Bila akibat dijadikan dalil atas sebab, itu burhan dalalah, seperti menyimpulkan Zaid banyak makan karena kenyang, atau perbuatan yang rapi menunjukkan pembuatnya berilmu. Ada pula berdalil dengan satu akibat atas akibat lain dari sebab yang sama, seperti haramnya mushaharah dan mahramiyah dalam fikih, dan semua dalil firasat. Ia mencukupkan pembahasan mantiq di sini dan merujuk Mihakk an-Nazar dan Mi'yar al-'Ilm.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [120000296, 120000297, 120000298, 120000299],
+        "soal": {
+          "tanya": "Apa perbedaan burhan 'illah dan burhan dalalah, menurut penulis?",
+          "jawab": "Burhan 'illah berdalil dengan sebab atas akibat, sedangkan burhan dalalah berdalil dengan akibat atas sebab."
+        }
+      }
+    ],
+    "kutipan": [
+      {
+        "gagasan": 3,
+        "passage_id": 120000282,
+        "char_start": 1823,
+        "char_end": 2083,
+        "terjemahan": "Maka terbukti bahwa istiqra', bila sempurna, kembali kepada susunan pertama dan layak untuk perkara pasti; bila tidak sempurna, ia hanya layak untuk perkara fikih, sebab bila kebanyakan ditemukan pada satu pola, timbul dugaan kuat bahwa yang lain juga demikian."
+      }
+    ],
+    "istilah": []
+  },
+  "asal": {
+    "pembuat": "claude-code",
+    "model": "claude-opus-5-5",
+    "plugin": "surau-redaksi@0.2.3",
+    "skill": "intisari-bab@1",
+    "operator": "agen",
+    "dibuat": "2026-11-28T03:42:01+07:00"
+  },
+  "periksa": {
+    "mandiri": [
+      {
+        "ke": 1,
+        "nilai": "benar",
+        "catatan": "p270-p274, p279: empat sebab penyimpangan susunan, contoh rajam, penghilangan premis untuk mengelabui, pengembalian susunan campuran sesuai teks; isi ayat tidak ditulis."
+      },
+      {
+        "ke": 2,
+        "nilai": "benar",
+        "catatan": "p275-p277: contoh al-Hajjaj, susunan ketiga hanya kesimpulan khusus, kekeliruan atas sufi, ahli fikih, dan gandum ribawi sesuai teks."
+      },
+      {
+        "ke": 3,
+        "nilai": "benar",
+        "catatan": "p281-p282: definisi istiqra', contoh witir dan keberatan lawan, kekeliruan Pencipta berjisim, sempurna untuk perkara pasti dan tidak sempurna untuk fikih; kutipan tepat."
+      },
+      {
+        "ke": 4,
+        "nilai": "benar",
+        "catatan": "p285-p290: perantara, contoh nabidz, kesimpulan proposisi ketiga yang potensial, contoh bagal kembung sesuai teks."
+      },
+      {
+        "ke": 5,
+        "nilai": "benar",
+        "catatan": "p290-p293: pendapat Mu'tazilah (tawallud), filsuf (akal aktif), kebanyakan Ashab (niscaya), sebagian Ashab (kebiasaan), dan pernyataan pendapat benar tidak dibahas di sini dinisbahkan tepat; sikap reported."
+      },
+      {
+        "ke": 6,
+        "nilai": "benar",
+        "catatan": "p293: mughalathah penolak nazar dan jawaban bagian ketiga dengan contoh budak kabur sesuai teks; sikap refuted."
+      },
+      {
+        "ke": 7,
+        "nilai": "benar",
+        "catatan": "p296-p299: burhan 'illah dan dalalah, contoh makan dan kenyang, mushaharah-mahramiyah, firasat, rujukan dua kitab sesuai teks."
+      }
+    ],
+    "independen": null,
+    "kode": {
+      "aturan": "konten@1",
+      "lolos": true,
+      "sumber_sha256": "6e77261e40849e68b1238a5b4812d405ee5a90b7cd5b4c0f2fbafa7bcee04ee8",
+      "draf_sha256": "35d2997da0ef549e5751be9564eed50e3ad090502f283eb54ce29e95a082b783",
+      "waktu": "2026-11-27T20:42:01.935Z"
+    }
+  }
+}

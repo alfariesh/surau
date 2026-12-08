@@ -1,0 +1,165 @@
+{
+  "format": "surau-konten/1",
+  "jenis": "intisari-bab",
+  "lang": "id",
+  "edition_id": 12,
+  "section_id": 1200150,
+  "versi": 1,
+  "menggantikan": null,
+  "status": "draf",
+  "isi": {
+    "inti": "Menurut al-Ghazali, bahasa ditetapkan lewat penetapan, bukan qiyas; syariat memakai nama bahasa dengan kebiasaan pemakaiannya sendiri; dan lafaz yang berfaedah terbagi menjadi nash, zhahir, dan mujmal.",
+    "ringkasan": "Mukadimah ini membuka quthb ketiga yang menurut penulis adalah inti ilmu ushul, lalu membahas tujuh pasal kebahasaan. Al-Ghazali menilai asal-usul bahasa tidak bisa dipastikan dan pembahasannya berlebihan. Nama bahasa tidak ditetapkan lewat qiyas. Nama 'urfi terbentuk dari pengkhususan atau perluasan pemakaian. Tentang nama syar'i, ia mengambil jalan tengah antara al-Qadhi dan Mu'tazilah. Ia lalu membagi lafaz yang berfaedah, menjelaskan cara memahami maksud khithab, dan menutup dengan hakikat, macam, serta tanda majaz.",
+    "gagasan": [
+      {
+        "judul": "Asal-usul bahasa tidak bisa dipastikan, dan menyelaminya berlebihan, menurut al-Ghazali",
+        "isi": "Ada yang berpendapat bahasa lahir dari kesepakatan manusia, ada yang menyebutnya penetapan dari Allah, dan ada yang menggabungkan keduanya. Menurut al-Ghazali, ketiganya mungkin secara akal, tetapi mana yang terjadi tidak bisa diketahui dengan yakin, karena tidak ada bukti akal, berita mutawatir, atau dalil sam'i yang pasti, dan perkara ini tidak terkait amal. Keberatan yang berdalil dengan ayat tentang Nabi Adam as. ia jawab dengan empat kemungkinan, misalnya Adam diilhami lalu menyusunnya sendiri, atau nama itu dibuat makhluk sebelumnya.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [120001552, 120001553, 120001554, 120001555, 120001556, 120001558],
+        "soal": {
+          "tanya": "Mengapa pembahasan tentang asal-usul bahasa dinilai berlebihan oleh al-Ghazali?",
+          "jawab": "Tidak ada bukti pasti tentang mana yang terjadi, dan perkara itu tidak terkait amal maupun keyakinan yang dibutuhkan."
+        }
+      },
+      {
+        "judul": "Nama bahasa tidak bisa ditetapkan lewat qiyas, berbeda dengan sebagian ulama",
+        "isi": "Sebagian ulama berpendapat nama khamr bisa diberikan kepada nabidz karena sama-sama menutup akal, nama pezina kepada pelaku liwath, dan nama pencuri kepada pembongkar kubur, lewat qiyas. Penulis tidak menerimanya: bila orang Arab menetapkan nama itu khusus untuk perasan anggur, memakainya untuk yang lain adalah mengada-ada atas mereka; bila mereka menetapkannya untuk semua yang memabukkan, nama itu tetap berasal dari penetapan mereka. Orang Arab sering mengkhususkan nama pada tempat tertentu, seperti nama kuda hitam yang tidak dipakai untuk kain hitam, sehingga bahasa seluruhnya penetapan.",
+        "sikap": "refuted",
+        "jenis": "idea",
+        "dasar": [120001561, 120001562, 120001563],
+        "soal": {
+          "tanya": "Apa alasan penulis menolak penetapan nama bahasa lewat qiyas?",
+          "jawab": "Nama itu berasal dari penetapan orang Arab; memakainya di luar penetapan itu berarti mengada-ada atas mereka."
+        }
+      },
+      {
+        "judul": "Nama 'urfi terbentuk lewat pengkhususan atau perluasan pemakaian, menurut penulis",
+        "isi": "Penulis membagi nama bahasa menjadi wadh'i dan 'urfi. Nama disebut 'urfi dalam dua arti: nama umum yang kemudian dikhususkan pemakaian ahli bahasa untuk sebagian maknanya, seperti nama hewan melata yang dikhususkan untuk hewan berkaki empat; atau nama yang menjadi masyhur pada makna majaznya sampai makna asalnya terlupakan, seperti kata untuk tanah rendah yang dipakai bagi buang hajat. Istilah yang dibuat para pengrajin untuk alat mereka tidak disebut 'urfi, sebab dengan begitu seluruh bahasa akan menjadi 'urfi.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [120001566, 120001567, 120001568],
+        "soal": {
+          "tanya": "Dalam dua arti apa sebuah nama disebut 'urfi, menurut penulis?",
+          "jawab": "Nama umum yang dikhususkan pemakaian, dan nama yang masyhur pada makna majaznya sampai makna asalnya terlupakan."
+        }
+      },
+      {
+        "judul": "Syariat memakai nama bahasa dengan kebiasaannya sendiri tanpa memindahkannya total, menurut al-Ghazali",
+        "isi": "Mu'tazilah, Khawarij, dan sebagian fuqaha membagi nama menjadi bahasa, agama, dan syar'i. Al-Qadhi membantah mereka: Al-Qur'an berbahasa Arab, dan pemindahan nama harus diberitahukan secara mutawatir; menurutnya shalat tetap berarti doa dan syariat hanya menambah syarat. Pilihan al-Ghazali berbeda: perubahan oleh syariat tidak bisa diingkari, tetapi nama itu juga tidak dipindahkan sepenuhnya. Syariat punya kebiasaan pemakaian seperti orang Arab, yaitu mengkhususkan nama seperti haji dan puasa, atau memperluasnya kepada yang terkait sehingga rukuk dan sujud masuk ke dalam nama shalat.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [120001571, 120001574, 120001575, 120001577, 120001578, 120001580],
+        "soal": {
+          "tanya": "Apa pilihan al-Ghazali tentang nama-nama syar'i seperti shalat dan haji?",
+          "jawab": "Syariat mengubahnya lewat kebiasaan pemakaiannya, tetapi tidak memindahkannya sepenuhnya dari bahasa."
+        }
+      },
+      {
+        "judul": "Lafaz yang berfaedah hanya ada tiga: nash, zhahir, atau mujmal, menurut penulis",
+        "isi": "Penulis menjelaskan bahwa yang menunjukkan makna ada yang dengan zatnya, yaitu dalil akal, dan ada yang dengan penetapan, berupa suara atau isyarat. Ucapan berfaedah tersusun dari dua nama atau nama dan kata kerja. Lafaz yang berfaedah ada yang mandiri sepenuhnya, ada yang butuh qarinah, dan ada yang mandiri dari satu sisi saja. Lafaz tanpa kemungkinan lain disebut nash; yang kemungkinannya setara disebut mujmal; yang satu kemungkinannya lebih kuat disebut zhahir, sedangkan pada kemungkinan yang jauh disebut mu'awwal.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [120001586, 120001587, 120001588, 120001589, 120001590, 120001591],
+        "soal": {
+          "tanya": "Kapan sebuah lafaz disebut mujmal, menurut penjelasan penulis?",
+          "jawab": "Ketika kemungkinan-kemungkinan maknanya saling berlawanan tanpa ada yang lebih kuat."
+        }
+      },
+      {
+        "judul": "Maksud khithab dipahami lewat ilmu bahasa ditambah qarinah, menurut al-Ghazali",
+        "isi": "Al-Ghazali menjelaskan bahwa kalam Allah yang didengar malaikat atau nabi bukan huruf dan suara; maksudnya diketahui karena Allah menciptakan pada pendengar ilmu dharuri tentang pembicara, bahwa itu kalamnya, dan maksudnya. Nabi yang mendengar dari malaikat mungkin mendengar huruf dan suara buatan malaikat, dan umat yang mendengar dari Rasul memahami lewat pengetahuan bahasa yang dipakai. Bila lafaznya nash, cukup ilmu bahasa; bila ada kemungkinan lain, maksudnya hanya diketahui dengan qarinah: lafaz yang jelas, rujukan kepada dalil akal, atau keadaan yang disaksikan para sahabat lalu dinukil kepada tabi'in.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [120001594, 120001595, 120001596, 120001597],
+        "soal": {
+          "tanya": "Apa saja bentuk qarinah yang membantu memahami maksud khithab, menurut al-Ghazali?",
+          "jawab": "Lafaz yang jelas, rujukan kepada dalil akal, dan keadaan yang disaksikan lalu dinukil."
+        }
+      },
+      {
+        "judul": "Majaz ada tiga macam dan dikenali lewat empat tanda, menurut penulis",
+        "isi": "Menurut penulis, hakikat adalah lafaz yang dipakai pada makna asalnya, sedangkan majaz dipakai orang Arab di luar makna asal. Majaz ada tiga: pinjaman karena kemiripan sifat yang masyhur, seperti singa bagi pemberani; tambahan; dan pengurangan yang tidak merusak pemahaman. Tandanya empat: hakikat berlaku umum pada yang serupa, majaz tidak bisa diturunkan kata bentukan, bentuk jamaknya berbeda, dan maknanya kehilangan objek kaitan. Setiap majaz punya hakikat, tetapi nama diri dan nama paling umum seperti yang diketahui tidak dimasuki majaz.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [120001600, 120001601, 120001602, 120001603],
+        "soal": {
+          "tanya": "Nama apa saja yang tidak dimasuki majaz, menurut penulis?",
+          "jawab": "Nama diri seperti Zaid dan nama paling umum seperti yang diketahui dan yang disebut."
+        }
+      }
+    ],
+    "kutipan": [
+      {
+        "gagasan": 1,
+        "passage_id": 120001554,
+        "char_start": 157,
+        "char_end": 431,
+        "terjemahan": "Tidak ada ruang bagi bukti akal dalam hal ini, tidak ada berita mutawatir yang dinukil, dan tidak ada dalil sam'i yang pasti. Maka yang tersisa hanyalah tebakan dugaan dalam perkara yang tidak terkait ibadah amaliah dan tidak dibutuhkan keyakinannya; jadi menyelaminya adalah hal berlebihan yang tidak berdasar."
+      },
+      {
+        "gagasan": 4,
+        "passage_id": 120001578,
+        "char_start": 262,
+        "char_end": 465,
+        "terjemahan": "Pilihan kami, tidak ada jalan untuk mengingkari perubahan oleh syariat atas nama-nama ini, dan tidak ada jalan pula untuk mengklaim bahwa nama-nama itu dipindahkan sepenuhnya dari bahasa sebagaimana disangka sebagian kaum."
+      }
+    ],
+    "istilah": []
+  },
+  "asal": {
+    "pembuat": "claude-code",
+    "model": "claude-opus-5-5",
+    "plugin": "surau-redaksi@0.2.3",
+    "skill": "intisari-bab@1",
+    "operator": "agen",
+    "dibuat": "2026-11-28T03:38:27+07:00"
+  },
+  "periksa": {
+    "mandiri": [
+      {
+        "ke": 1,
+        "nilai": "benar",
+        "catatan": "p1552-p1558 dibaca ulang: tiga pendapat asal bahasa, semua mungkin secara akal, yang terjadi tidak bisa dipastikan, dan empat kemungkinan atas keberatan tentang Nabi Adam sesuai teks tanpa isi ayat; kutipan tepat."
+      },
+      {
+        "ke": 2,
+        "nilai": "benar",
+        "catatan": "p1561-p1563: contoh nabidz, liwath, pembongkar kubur sebagai pendapat sebagian ulama, bantahan penulis dengan dua kemungkinan penetapan dan contoh nama kuda serta botol sesuai teks; sikap refuted tepat."
+      },
+      {
+        "ke": 3,
+        "nilai": "benar",
+        "catatan": "p1566-p1568: dua arti nama 'urfi dan pengecualian istilah pengrajin sesuai teks."
+      },
+      {
+        "ke": 4,
+        "nilai": "benar",
+        "catatan": "p1571-p1580: tiga kelompok, dua jalan bantahan al-Qadhi dan jawabannya tentang doa, lalu pilihan al-Ghazali yang menyelisihi al-Qadhi lewat kebiasaan pemakaian syariat sesuai teks; kutipan tepat."
+      },
+      {
+        "ke": 5,
+        "nilai": "benar",
+        "catatan": "p1586-p1591: dalil dengan zat dan dengan penetapan, susunan ucapan berfaedah, tiga macam kemandirian lafaz, dan pembagian nash, mujmal, zhahir, mu'awwal sesuai teks tanpa isi ayat."
+      },
+      {
+        "ke": 6,
+        "nilai": "benar",
+        "catatan": "p1594-p1597: kalam Allah tanpa huruf dan suara, tiga hal yang diketahui secara dharuri, kemungkinan suara dari malaikat, dan tiga macam qarinah sesuai teks; kata mungkin ditambahkan agar tidak dipastikan."
+      },
+      {
+        "ke": 7,
+        "nilai": "benar",
+        "catatan": "p1600-p1603: makna hakikat dan majaz, tiga macam majaz, empat tanda, dan dua jenis nama tanpa majaz sesuai teks."
+      }
+    ],
+    "independen": null,
+    "kode": {
+      "aturan": "konten@1",
+      "lolos": true,
+      "sumber_sha256": "31ca95bb0b2aad724bfd07aa636d69c627d875afa22ca945eeaced7f5e914dc6",
+      "draf_sha256": "0e206fa9d7e18d58b50e6d88c63d92f431202ce6b6dffc9494c23001082cd5e9",
+      "waktu": "2026-11-27T20:38:27.463Z"
+    }
+  }
+}

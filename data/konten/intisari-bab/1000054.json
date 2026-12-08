@@ -1,0 +1,102 @@
+{
+  "format": "surau-konten/1",
+  "edition_id": 10,
+  "section_id": 1000054,
+  "lang": "id",
+  "versi": 1,
+  "menggantikan": null,
+  "status": "draf",
+  "asal": {
+    "pembuat": "claude-code",
+    "model": "claude-opus-5-5",
+    "plugin": "surau-redaksi@0.2.3",
+    "skill": "intisari-bab@1",
+    "operator": "agen",
+    "dibuat": "2026-11-28T16:00:00+07:00"
+  },
+  "periksa": {
+    "mandiri": [
+      {
+        "ke": 1,
+        "nilai": "benar",
+        "catatan": "p887: wali perempuan yang memerdekakan, ayah lalu kakek, diam gadis cukup, izin mu'tiqah tidak dianggap menurut yang lebih sahih sesuai."
+      },
+      {
+        "ke": 2,
+        "nilai": "benar",
+        "catatan": "p888-p889: izin lisan pemilik dewasa, janda kecil kecuali gila, budak milik anak kecil karena maslahat, bukan sultan sesuai."
+      },
+      {
+        "ke": 3,
+        "nilai": "benar",
+        "catatan": "p890-p891: menikahkan karena milik, batas kafaah, boleh memaksa dengan budak, izin si safih sesuai sesudah perbaikan."
+      },
+      {
+        "ke": 4,
+        "nilai": "benar",
+        "catatan": "p892: syarat izin lisan tuan, mahar mitsil di tanggungan atau terkait dirinya sesuai; sabda tanpa status."
+      }
+    ],
+    "independen": null,
+    "kode": {
+      "aturan": "konten@1",
+      "lolos": true,
+      "sumber_sha256": "e06cd30633c5d3fcbf4987e35d2fb6a01d1c8ce348f64cb23eef45f3717fd348",
+      "draf_sha256": "3515aebdd73618710f93467a51a8a5b4dafdafd549d5e5492d3cdce84154670f",
+      "waktu": "2026-11-27T20:47:49.645Z"
+    }
+  },
+  "jenis": "intisari-bab",
+  "isi": {
+    "inti": "Menurut Syaikh Nawawi, wali perempuan merdeka menikahkan budak perempuan yang ia merdekakan dan budak perempuannya dengan izin pemiliknya, sedangkan budak laki-laki tidak menikah kecuali dengan izin tuannya.",
+    "ringkasan": "Penulis menjelaskan siapa yang menikahkan perempuan bekas budak milik seorang perempuan, yaitu wali perempuan yang memerdekakannya, sesudah ashabah nasab si bekas budak tidak ada. Ia lalu membahas pernikahan budak perempuan milik perempuan dewasa, milik anak kecil, dan milik orang yang berada di bawah perwalian, serta hak tuan menikahkan budak perempuannya sendiri beserta batas kafaah. Bagian ditutup dengan syarat izin tuan bagi budak laki-laki yang hendak menikah dan akibatnya bila ia menikah tanpa izin.",
+    "gagasan": [
+      {
+        "judul": "Bekas budak milik perempuan dinikahkan wali perempuan yang memerdekakannya, menurut penulis",
+        "isi": "Menurut penulis, sesudah ashabah nasab perempuan bekas budak tidak ada, ia dinikahkan oleh wali perempuan yang memerdekakannya, yaitu ayahnya lalu kakeknya menurut urutan para wali. Alasannya, perempuan tidak punya hak perwalian nikah, sehingga perwalian atas bekas budaknya mengikuti perwalian atas dirinya. Pernikahan itu dengan izin si bekas budak, dan diamnya cukup bila ia gadis, sedangkan izin perempuan yang memerdekakan tidak dianggap menurut pendapat yang lebih sahih.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [100002887],
+        "soal": {
+          "tanya": "Izin siapa yang tidak dianggap dalam pernikahan bekas budak milik perempuan menurut pendapat yang lebih sahih?",
+          "jawab": "Izin perempuan yang memerdekakannya tidak dianggap; yang dibutuhkan izin si bekas budak."
+        }
+      },
+      {
+        "judul": "Budak perempuan milik perempuan dewasa dinikahkan walinya dengan izin lisan pemiliknya, menurut penulis",
+        "isi": "Penulis menyebut budak perempuan milik perempuan dewasa dinikahkan oleh wali pemiliknya dengan izin lisan pemilik itu walaupun ia gadis, karena ia tidak malu dalam hal ini. Bila pemiliknya masih kecil dan janda, ayahnya tidak boleh menikahkan budaknya kecuali bila pemilik itu gila, dan ayah tidak boleh memaksa budak milik gadis dewasa tanpa izinnya. Budak perempuan milik anak gadis kecil dan anak laki-laki kecil dinikahkan ayah lalu kakek bila ada maslahat, yaitu mendapat mahar dan nafkah, tetapi tidak budak laki-laki keduanya, dan sultan tidak menikahkannya.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [100002888, 100002889],
+        "soal": {
+          "tanya": "Dengan alasan apa ayah atau kakek menikahkan budak perempuan milik anak kecil menurut penulis?",
+          "jawab": "Karena ada maslahat, yaitu memperoleh mahar dan nafkah bagi pemiliknya."
+        }
+      },
+      {
+        "judul": "Tuan menikahkan budak perempuannya karena kepemilikan, dengan batas kafaah, menurut penulis",
+        "isi": "Menurut penulis, tuan menikahkan budak perempuan yang ia miliki seluruhnya karena kepemilikan, bukan perwalian, bila tidak ada hak lain yang mengikat budak itu, baik ia gadis atau janda, kecil atau besar. Pernikahan tidak sah tanpa kerelaannya bila calon suami tidak sekufu dalam hal seperti kesucian diri, bebas dari cacat, dan rendahnya pekerjaan, tetapi tuan boleh memaksanya menikah dengan budak atau orang yang nasabnya rendah karena budak itu tidak punya nasab. Wali nikah dan harta menikahkan budak perempuan orang kecil, gila, atau safih yang ia walikan, dengan izin si safih, bukan budak laki-lakinya karena terputus penghasilannya.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [100002890, 100002891],
+        "soal": {
+          "tanya": "Dalam kasus apa pernikahan budak perempuan oleh tuannya tidak sah tanpa kerelaannya menurut penulis?",
+          "jawab": "Bila calon suaminya tidak sekufu dalam hal seperti kesucian diri, bebas cacat, dan pekerjaan."
+        }
+      },
+      {
+        "judul": "Budak laki-laki hanya menikah dengan izin lisan tuannya, menurut penulis",
+        "isi": "Penulis menyebut budak laki-laki, baik murni, mudabbar, sebagian merdeka, mukatab, maupun yang kemerdekaannya digantungkan pada sifat, tidak menikah kecuali dengan izin lisan tuannya yang rasyid dan tidak sedang ihram, walaupun tuan itu kafir atau perempuan; ia berdalil dengan sebuah sabda Nabi saw. Bila nikahnya batal karena tanpa izin, mahar mitsil menjadi tanggungan dirinya saja, kecuali bila istrinya misalnya masih kecil, gila, atau dewasa yang tidak memilih, maka mahar itu terkait pada dirinya sebagai budak; demikian pula bila ia menggauli budak perempuan yang tidak diizinkan.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [100002892],
+        "soal": {
+          "tanya": "Kapan mahar mitsil menjadi tanggungan budak saja bila nikahnya batal karena tanpa izin menurut penulis?",
+          "jawab": "Bila istrinya bukan perempuan seperti anak kecil, perempuan gila, atau perempuan dewasa yang tidak memilih."
+        }
+      }
+    ],
+    "kutipan": [],
+    "istilah": []
+  }
+}

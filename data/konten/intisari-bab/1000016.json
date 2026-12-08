@@ -1,0 +1,165 @@
+{
+  "format": "surau-konten/1",
+  "edition_id": 10,
+  "section_id": 1000016,
+  "lang": "id",
+  "versi": 1,
+  "menggantikan": null,
+  "status": "draf",
+  "asal": {
+    "pembuat": "claude-code",
+    "model": "claude-opus-5-5",
+    "plugin": "surau-redaksi@0.2.3",
+    "skill": "intisari-bab@1",
+    "operator": "agen",
+    "dibuat": "2026-11-28T04:00:00+07:00"
+  },
+  "periksa": {
+    "mandiri": [
+      {
+        "ke": 1,
+        "nilai": "benar",
+        "catatan": "p1470-p1472, p1474-p1475: diwajibkan di Makkah malam Isra, bukan zuhur yang diqashar, syarat wajib empat, yang tidak wajib tetapi sah Jumatnya mencukupi zuhur sesuai teks."
+      },
+      {
+        "ke": 2,
+        "nilai": "benar",
+        "catatan": "p1477-p1478, p1480, p1482-p1484: enam golongan dengan contoh masing-masing (murtad wajib tetapi tidak sah) sesuai rangkuman penulis atas matan."
+      },
+      {
+        "ke": 3,
+        "nilai": "benar",
+        "catatan": "p1486-p1488, p1490, p1492: jamaah rakaat pertama, bilangan sepanjang shalat, satu batal semua batal, empat puluh termasuk imam, larangan desa empat puluh shalat di kota menurut muktamad, kawasan bangunan dan penghuni kemah sesuai teks."
+      },
+      {
+        "ke": 4,
+        "nilai": "benar",
+        "catatan": "p1495-p1496, p1498-p1500, p1503: seluruhnya dalam waktu zuhur, beda Ibnu Hajar dan ar-Ramli, berbilang sesuai kebutuhan, zuhur sesudah Jumat wajib/sunah/haram sesuai teks."
+      },
+      {
+        "ke": 5,
+        "nilai": "benar",
+        "catatan": "p1506, p1508-p1509, p1511-p1513: lima dan delapan rukun, akar kata pujian dan shalawat, lafaz Allah, wasiat tanpa lafaz tertentu, doa ukhrawi, tujuh syarat dan tidak wajib paham makna sesuai teks."
+      },
+      {
+        "ke": 6,
+        "nilai": "benar",
+        "catatan": "p1528-p1530, p1541, p1543, p1546: mandi sejak fajar shadiq dan didahulukan atas datang awal dengan dua alasan, jam pertama sampai keenam, putih, al-Kahfi, tiga ratus shalawat, adab berlaku umum tetapi ditekankan sesuai teks."
+      },
+      {
+        "ke": 7,
+        "nilai": "benar",
+        "catatan": "p1542, p1551, p1565-p1567, p1569: bicara makruh dan tiga imam mengharamkan, matan haram melangkahi dan muktamad makruh tanzih menurut ar-Ramli dan Ibnu Hajar, jual beli haram tetapi sah, shalat sejak khatib naik kecuali tahiyat, safar sesudah fajar sesuai teks."
+      }
+    ],
+    "independen": null,
+    "kode": {
+      "aturan": "konten@1",
+      "lolos": true,
+      "sumber_sha256": "a6df345876fd3c3388d133a45d8134011594e2baa9bc7ee46d5d81a90d07df5d",
+      "draf_sha256": "b704ac6fd1c977393fc41f893e01eeb03cc73d4f5da587f636f5db20b6807845",
+      "waktu": "2026-11-27T20:34:21.498Z"
+    }
+  },
+  "jenis": "intisari-bab",
+  "isi": {
+    "inti": "Menurut Syaikh Nawawi, shalat Jumat sama dengan shalat lima waktu dalam rukun dan syaratnya, tetapi ditambah syarat wajib, syarat sah, dan adab yang khusus baginya.",
+    "ringkasan": "Syaikh Nawawi membuka fasal ini dengan keutamaan hari Jumat dan sejarah diwajibkannya shalat Jumat. Ia menyebut siapa yang wajib, empat syarat wajibnya, dan enam golongan manusia dalam hal Jumat. Sesudah itu ia merinci enam syarat sahnya: berjamaah, empat puluh orang, di dalam kawasan bangunan, seluruhnya dalam waktu zuhur, tidak didahului Jumat lain, dan didahului dua khutbah beserta rukun dan syaratnya. Bagian akhir memuat adab Jumat, seperti mandi, datang awal, berpakaian terbaik, membaca al-Kahfi, dan memperbanyak shalawat, serta larangan melangkahi orang, berjual beli sesudah azan, shalat saat khutbah, dan bepergian sesudah fajar.",
+    "gagasan": [
+      {
+        "judul": "Shalat Jumat bukan zuhur yang diqashar, menurut penulis",
+        "isi": "Syaikh Nawawi menyebut shalat Jumat diwajibkan di Makkah pada malam Isra tetapi tidak didirikan di sana karena sedikitnya kaum muslimin atau karena Islam masih tersembunyi. Ia menegaskan Jumat bukan zuhur yang diqashar, melainkan shalat tersendiri dua rakaat, walau waktunya sama dengan zuhur. Jumat wajib ain atas muslim mukallaf, laki-laki, merdeka, menetap di negeri Jumat, dan tidak beruzur. Syarat wajib khususnya empat: merdeka, laki-laki, tidak ada uzur yang membolehkan meninggalkan jamaah, dan mukim. Orang yang tidak wajib Jumat tetapi sah zuhurnya, seperti anak, budak, perempuan, dan musafir, sah Jumatnya dan itu mencukupi dari zuhur.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [100001470, 100001471, 100001472, 100001474, 100001475],
+        "soal": {
+          "tanya": "Apakah shalat Jumat merupakan zuhur yang diqashar menurut Syaikh Nawawi?",
+          "jawab": "Bukan; Jumat adalah shalat tersendiri walau waktunya sama dengan waktu zuhur."
+        }
+      },
+      {
+        "judul": "Manusia terbagi enam golongan dalam hal Jumat, menurut rangkuman penulis",
+        "isi": "Penulis merangkum apa yang disebut pengarang matan bahwa manusia dalam hal Jumat ada enam golongan. Pertama, yang wajib dan Jumat sah dengan kehadirannya, yaitu muslim mukallaf, menetap, merdeka, laki-laki, tanpa uzur. Kedua, yang tidak wajib tetapi Jumat sah dengannya, yaitu yang beruzur selain musafir. Ketiga, yang wajib dan sah shalatnya tetapi tidak dihitung, seperti orang mukim yang tidak menetap. Keempat, yang wajib tetapi tidak dihitung dan tidak sah shalatnya, yaitu orang murtad. Kelima, yang tidak wajib dan tidak dihitung tetapi sah shalatnya, seperti budak, anak mumayiz, perempuan, dan musafir. Keenam, yang tidak wajib, tidak dihitung, dan tidak sah, seperti orang gila dan kafir asli.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [100001477, 100001478, 100001480, 100001482, 100001483, 100001484],
+        "soal": {
+          "tanya": "Golongan mana yang wajib Jumat tetapi tidak sah shalatnya menurut rangkuman penulis?",
+          "jawab": "Orang murtad: Jumat wajib atasnya, tetapi tidak dihitung dan tidak sah darinya."
+        }
+      },
+      {
+        "judul": "Jumat hanya sah dengan empat puluh penduduk tetap, menurut penulis",
+        "isi": "Menurut penulis, syarat sah Jumat ada enam. Jamaah disyaratkan pada rakaat pertama saja, sedangkan bilangan disyaratkan sepanjang shalat, dan bila satu dari empat puluh batal shalatnya sebelum salam, batal pula shalat semuanya. Jumat didirikan oleh empat puluh orang termasuk imam, yaitu laki-laki merdeka mukallaf yang menetap di tempat itu dan tidak pindah musim panas atau dingin kecuali karena keperluan. Desa yang punya empat puluh orang sempurna haram shalat Jumat di kota menurut pendapat yang muktamad, walau kewajiban mereka gugur bila mereka melakukannya di kota. Jumat juga harus didirikan di kawasan bangunan negeri, dan tidak ada Jumat bagi penghuni kemah.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [100001486, 100001487, 100001488, 100001490, 100001492],
+        "soal": {
+          "tanya": "Pada rakaat mana jamaah disyaratkan dalam shalat Jumat menurut penulis?",
+          "jawab": "Pada rakaat pertama saja, sedangkan bilangan empat puluh disyaratkan sepanjang shalat."
+        }
+      },
+      {
+        "judul": "Berbilangnya Jumat dalam satu negeri hanya boleh sesuai kebutuhan, menurut penulis",
+        "isi": "Syaikh Nawawi menyebut seluruh shalat Jumat beserta khutbahnya harus jatuh dalam waktu zuhur secara yakin; bila waktu habis, shalatnya menjadi zuhur. Bila rakaat pertama dipanjangkan sampai tidak cukup untuk rakaat kedua, menurut Ibnu Hajar shalat itu langsung berubah menjadi zuhur, sedangkan ar-Ramli berpegang bahwa ia berubah ketika waktu habis. Jumat tidak boleh didahului atau disertai Jumat lain di tempatnya, kecuali bila tempatnya besar dan sulit berkumpul di satu tempat, maka boleh berbilang sesuai kebutuhan. Zuhur sesudah Jumat bisa wajib, sunah, atau haram dan tidak sah bila di negeri itu hanya ada satu Jumat.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [100001495, 100001496, 100001498, 100001499, 100001500, 100001503],
+        "soal": {
+          "tanya": "Kapan shalat Jumat boleh berbilang dalam satu tempat menurut penulis?",
+          "jawab": "Bila tempatnya besar dan sulit berkumpul di satu tempat, sesuai kadar kebutuhan."
+        }
+      },
+      {
+        "judul": "Rukun khutbah lima secara ringkas dan delapan secara rinci, menurut penulis",
+        "isi": "Penulis menyebut rukun dua khutbah lima secara ringkas dan delapan secara rinci: memuji Allah, shalawat kepada Nabi saw., dan wasiat takwa di kedua khutbah, membaca satu ayat di salah satunya, dan doa untuk kaum mukmin di khutbah kedua. Kata pujian dan shalawat harus dari akar katanya, dan lafaz Allah harus disebut, sedangkan wasiat takwa tidak terikat lafaz. Doa harus berupa doa ukhrawi. Syarat khutbah tujuh: rukunnya diperdengarkan kepada empat puluh orang ahli Jumat, berbahasa Arab, berdiri bagi yang mampu, suci, menutup aurat, duduk di antara dua khutbah, dan bersambung. Pendengar tidak disyaratkan memahami maknanya.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [100001506, 100001508, 100001509, 100001511, 100001512, 100001513],
+        "soal": {
+          "tanya": "Berapa syarat dua khutbah Jumat menurut penulis?",
+          "jawab": "Tujuh, di antaranya diperdengarkan kepada empat puluh orang dan berbahasa Arab."
+        }
+      },
+      {
+        "judul": "Mandi Jumat lebih didahulukan daripada datang awal, menurut penulis",
+        "isi": "Menurut Syaikh Nawawi, mandi disunahkan bagi yang hendak menghadiri Jumat walau Jumat tidak wajib atasnya, waktunya sejak fajar shadiq, dan lebih utama mendekati waktu berangkat. Bila mandi dan datang awal bertentangan, mandi lebih didahulukan karena diperselisihkan kewajibannya dan manfaatnya menjalar kepada orang lain. Datang pada jam pertama lebih utama daripada sesudahnya sampai jam keenam, dihitung dari fajar. Pakaian terbaik yang disunahkan adalah putih, membaca al-Kahfi siang dan malamnya, dan shalawat paling sedikit tiga ratus kali di malam hari dan sebanyak itu di siang hari. Ia mencatat sebagian besar adab ini berlaku untuk setiap perkumpulan, tetapi pada Jumat lebih ditekankan.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [100001528, 100001529, 100001530, 100001541, 100001543, 100001546],
+        "soal": {
+          "tanya": "Mana yang didahulukan bila mandi Jumat dan datang awal bertentangan menurut penulis?",
+          "jawab": "Mandi, karena kewajibannya diperselisihkan dan manfaatnya menjalar kepada orang lain."
+        }
+      },
+      {
+        "judul": "Melangkahi orang saat Jumat makruh tanzih menurut pendapat yang muktamad",
+        "isi": "Syaikh Nawawi menyebut berbicara ketika khutbah makruh bagi pendengar, sedangkan tiga imam mazhab lain mengharamkannya, kecuali bila ada keperluan seperti mengajarkan yang wajib. Lafaz matan menyebut melangkahi bahu orang haram, sesuai nukilan dari nash asy-Syafi'i, tetapi ia menyatakan yang muktamad menurut ar-Ramli dan Ibnu Hajar adalah makruh tanzih. Orang yang wajib Jumat haram menyibukkan diri dengan jual beli sesudah azan di hadapan khatib, walau jual belinya tetap sah. Hadirin haram memulai shalat sejak khatib naik mimbar sampai selesai khutbah, kecuali dua rakaat ringan tahiyatul masjid. Bepergian sesudah fajar Jumat yang membuatnya luput juga haram.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [100001542, 100001551, 100001565, 100001566, 100001567, 100001569],
+        "soal": {
+          "tanya": "Apa hukum jual beli yang dilakukan sesudah azan khutbah Jumat menurut penulis?",
+          "jawab": "Menyibukkan diri dengannya haram bagi yang wajib Jumat, tetapi jual belinya tetap sah."
+        }
+      }
+    ],
+    "kutipan": [
+      {
+        "gagasan": 1,
+        "passage_id": 100001474,
+        "char_start": 0,
+        "char_end": 171,
+        "terjemahan": "Kesimpulan bab ini, shalat Jumat seperti shalat lima waktu lainnya dalam rukun, syarat, dan adab, tetapi ia memiliki tambahan berupa syarat wajib, syarat sah, dan adab lain."
+      },
+      {
+        "gagasan": 6,
+        "passage_id": 100001541,
+        "char_start": 0,
+        "char_end": 122,
+        "terjemahan": "Sebagian besar adab ini tidak khusus untuk Jumat, tetapi disunahkan bagi setiap orang yang hendak menghadiri perkumpulan, hanya saja pada Jumat lebih ditekankan."
+      }
+    ],
+    "istilah": []
+  }
+}

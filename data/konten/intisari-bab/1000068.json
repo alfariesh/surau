@@ -1,0 +1,165 @@
+{
+  "format": "surau-konten/1",
+  "edition_id": 10,
+  "section_id": 1000068,
+  "lang": "id",
+  "versi": 1,
+  "menggantikan": null,
+  "status": "draf",
+  "asal": {
+    "pembuat": "claude-code",
+    "model": "claude-opus-5-5",
+    "plugin": "surau-redaksi@0.2.3",
+    "skill": "intisari-bab@1",
+    "operator": "agen",
+    "dibuat": "2026-11-28T04:10:00+07:00"
+  },
+  "periksa": {
+    "mandiri": [
+      {
+        "ke": 1,
+        "nilai": "benar",
+        "catatan": "p3195-p3200: boleh untuk harta dan wajib selainnya, urutan prioritas, kewajiban perempuan, sunah menyerah kepada Muslim dengan pengecualian, dan tahapan penolakan sesuai teks."
+      },
+      {
+        "ke": 2,
+        "nilai": "benar",
+        "catatan": "p3201-p3205: wajib sesudah baligh, hari ketujuh tanpa hari lahir, cara khitan, dan nukilan az-Ziyadi, al-Ghazali, ar-Ramli, serta al-mu'tamad Tuhfat al-Habib sesuai teks."
+      },
+      {
+        "ke": 3,
+        "nilai": "benar",
+        "catatan": "p3207-p3225: jihad sekali setahun, hujah rinci dan global, ilmu sampai fatwa, menolong yang terdesak, amar makruf, salam jamaah, dan hafalan per jarak 'adwa sesuai teks."
+      },
+      {
+        "ke": 4,
+        "nilai": "benar",
+        "catatan": "p3228-p3240: syarat wajib jihad, larangan safar orang berutang dan tanpa izin orang tua, fardu ain saat musuh masuk, batas dua kali lipat, dan empat pilihan tawanan sesuai teks."
+      },
+      {
+        "ke": 5,
+        "nilai": "benar",
+        "catatan": "p3249-p3263: fardu kifayah tertinggi, lima hukum jabatan, syarat hakim, hakim darurat, tahkim, dan kaidah empat pengecualian sesuai teks dan kutipan."
+      },
+      {
+        "ke": 6,
+        "nilai": "benar",
+        "catatan": "p3267-p3283: tujuh hal kesetaraan, rincian hadiah termasuk syarat wilayah, suap, pembatalan putusan, dan putusan dengan pengetahuan kecuali had hak Allah sesuai teks."
+      },
+      {
+        "ke": 7,
+        "nilai": "benar",
+        "catatan": "p3288-p3305: syarat putusan atas yang tidak hadir, sumpah istizhar, meneruskan ke hakim lain bila diminta, lima hal dalam perkara, dan mengambil hak sendiri tanpa fitnah sesuai teks."
+      }
+    ],
+    "independen": null,
+    "kode": {
+      "aturan": "konten@1",
+      "lolos": true,
+      "sumber_sha256": "aa25c73fbb2463a6b4b7255029a40d915b52fdcde59af7ba26f17c46167b1d81",
+      "draf_sha256": "81c6de3c5d395c0f92ddc7c9232fc7af2e15ec995a6b6af1a25aa3c98530bab3",
+      "waktu": "2026-11-27T20:37:35.475Z"
+    }
+  },
+  "jenis": "intisari-bab",
+  "isi": {
+    "inti": "Menurut Syaikh Nawawi, menolak penyerang dilakukan bertahap dari yang paling ringan, jihad dan kehakiman termasuk fardu kifayah yang ia rinci syaratnya, dan hakim harus adil serta bebas dari hadiah dan suap.",
+    "ringkasan": "Syaikh Nawawi membuka dengan menolak penyerang, urutan cara menolaknya, khitan, dan tindik telinga. Bab jihad menjelaskan jihad sebagai fardu kifayah, daftar fardu kifayah lain seperti hujah agama, ilmu syariat, menolong orang terdesak, amar makruf, menjawab salam, dan hafalan Al-Qur'an, lalu syarat wajib jihad, larangan safar tanpa izin, musuh yang memasuki negeri, larangan lari dari barisan, dan tawanan. Bab qadha menjelaskan hukum menjabat hakim, syarat hakim, tahkim, pemecatan, kesamaan perlakuan terhadap dua pihak, hadiah dan suap, pembatalan putusan, putusan dengan pengetahuan hakim, putusan atas orang yang tidak hadir, dan surat antarhakim. Bab gugatan dibuka dengan definisi penggugat dan hak mengambil hak sendiri.",
+    "gagasan": [
+      {
+        "judul": "Penyerang ditolak dengan cara paling ringan yang mungkin, menurut penulis",
+        "isi": "Menurut penulis, menolak penyerang boleh bila yang diserang harta, dan wajib bila yang diserang jiwa, anggota, atau kehormatan, terutama bila penyerangnya kafir atau hewan. Bila semua diserang sekaligus, jiwa didahulukan, lalu kehormatan, lalu harta yang berharga. Perempuan wajib menolak orang yang hendak menzinainya walau takut dibunuh, sedangkan bila Muslim yang terpelihara darahnya menyerang jiwanya, ia boleh, bahkan disunahkan, menyerah, kecuali bila bisa lari atau ia orang yang keberadaannya membawa maslahat umum. Penyerang ditolak bertahap: lari, menghardik atau meminta tolong, memukul dengan tangan, cambuk, tongkat, memotong anggota, lalu membunuh; yang melompati tahapan padahal bisa dengan yang lebih ringan menanggung akibatnya.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [100003195, 100003196, 100003197, 100003198, 100003199, 100003200],
+        "soal": {
+          "tanya": "Apa akibat bagi orang yang menolak penyerang dengan cara lebih berat padahal cara ringan cukup menurut penulis?",
+          "jawab": "Ia menanggung akibatnya, bahkan bisa diqishash bila syaratnya terpenuhi."
+        }
+      },
+      {
+        "judul": "Khitan wajib sesudah baligh dan disunahkan pada hari ketujuh, menurut penulis",
+        "isi": "Penulis menyebut khitan wajib bagi laki-laki dan perempuan sesudah baligh dan berakal, segera, kecuali bila dikhawatirkan bahaya. Disunahkan menyegerakannya pada hari ketujuh tanpa menghitung hari kelahiran, makruh sebelum itu, lalu hari keempat puluh, lalu tahun ketujuh. Pada laki-laki dipotong seluruh kulit yang menutupi kepala zakar, dan pada perempuan sebagian daging di atas lubang kencing, dengan potongan sedikit lebih utama. Tentang tindik telinga anak perempuan, ia menukil az-Ziyadi yang mengharamkannya seperti pendapat al-Ghazali dalam Ihya' dan fatwa ar-Ramli, lalu menyebut ar-Ramli di tempat lain membolehkannya dan itulah al-mu'tamad menurut Tuhfat al-Habib; melubangi telinga anak laki-laki dan hidung diharamkan.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [100003201, 100003202, 100003204, 100003205],
+        "soal": {
+          "tanya": "Pendapat mana yang disebut al-mu'tamad tentang tindik telinga anak perempuan dalam nukilan penulis?",
+          "jawab": "Pendapat yang membolehkannya, yang dirajihkan ar-Ramli di tempat lain."
+        }
+      },
+      {
+        "judul": "Ilmu syariat sampai derajat fatwa termasuk fardu kifayah, menurut penulis",
+        "isi": "Menurut penulis, jihad adalah fardu kifayah paling sedikit sekali setahun bila orang kafir berada di negeri mereka, dan kewajiban itu gugur dari yang lain bila sudah dilakukan orang yang mencukupi. Fardu kifayah lain antara lain menegakkan hujah ilmiah akidah secara rinci, sedangkan secara global fardu ain; menuntut ilmu syariat melebihi kebutuhan ibadah dan muamalah sampai derajat fatwa; menolong orang terpelihara yang terdesak lapar atau tanpa pakaian bagi yang memiliki lebih dari cukup setahun; amar makruf nahi mungkar pada perkara yang disepakati atau diyakini pelakunya; menjawab salam dari jamaah; dan adanya penghafal Al-Qur'an di setiap jarak 'adwa.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [100003207, 100003208, 100003210, 100003211, 100003217, 100003225],
+        "soal": {
+          "tanya": "Sampai derajat apa menuntut ilmu syariat menjadi fardu kifayah menurut penulis?",
+          "jawab": "Sampai derajat fatwa, sesudah itu sunah sampai derajat ijtihad mutlak."
+        }
+      },
+      {
+        "judul": "Jihad menjadi fardu ain bila musuh memasuki negeri, menurut penulis",
+        "isi": "Penulis menyebut jihad wajib atas laki-laki mukallaf, merdeka, mampu, dan punya senjata, tidak atas perempuan, budak, dan orang buta. Orang berutang yang mampu dan utangnya jatuh tempo haram bersafar tanpa izin pemberi utang, dan anak haram bersafar berbahaya atau jauh tanpa izin orang tuanya, kecuali safar menuntut ilmu fardu. Bila orang kafir memasuki negeri kaum Muslim atau berada kurang dari jarak qashar, jihad menjadi fardu ain atas penduduknya, termasuk yang biasanya tidak wajib. Lari dari barisan haram bila jumlah musuh tidak melebihi dua kali lipat, kecuali untuk siasat atau bergabung dengan pasukan lain. Untuk tawanan laki-laki dewasa, imam memilih yang paling maslahat di antara membunuh, membebaskan, tebusan, dan menjadikan budak.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [100003228, 100003229, 100003230, 100003234, 100003236, 100003240],
+        "soal": {
+          "tanya": "Kapan lari dari barisan perang diharamkan menurut penulis?",
+          "jawab": "Bila jumlah musuh tidak melebihi dua kali lipat jumlah kaum Muslim."
+        }
+      },
+      {
+        "judul": "Menjabat hakim adalah fardu kifayah tertinggi menurut penulis",
+        "isi": "Penulis menyebut menjabat hakim sebagai fardu kifayah tertinggi, menjadi wajib bila hanya ia yang layak, sunah bila ia lebih utama, makruh bila ada yang lebih utama, dan haram bila dengan memecat hakim yang layak. Syarat hakim adalah layak bersaksi, yaitu Muslim, mukallaf, merdeka, laki-laki, adil, mendengar, melihat, dan berbicara, cakap, serta mujtahid. Bila tidak ada, putusan hakim tak layak yang diangkat penguasa, seperti orang fasik, berlaku karena darurat, demikian juga perempuan, budak, dan orang buta, tetapi tidak orang kafir. Dua pihak boleh menunjuk penengah yang layak di luar hukuman hak Allah. Orang yang kehilangan wilayahnya tidak kembali kecuali diangkat lagi, kecuali empat orang.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [100003249, 100003250, 100003254, 100003255, 100003256, 100003263],
+        "soal": {
+          "tanya": "Kapan menjabat hakim menjadi haram menurut penulis?",
+          "jawab": "Bila jabatan itu diperoleh dengan memecat hakim yang layak, walau ia kurang utama."
+        }
+      },
+      {
+        "judul": "Hakim dilarang menerima hadiah dari pihak yang berperkara, menurut penulis",
+        "isi": "Menurut penulis, hakim wajib menyamakan dua pihak dalam tujuh hal, antara lain tempat duduk, mendengar ucapan, pandangan, izin masuk, berdiri, menjawab salam, dan wajah ramah. Hadiah dari orang yang berperkara atau diduga segera berperkara haram diterima secara mutlak; hadiah di wilayahnya dari orang yang tidak biasa memberi sebelum ia menjabat juga haram, sedangkan yang biasa memberi boleh selama tidak menambah. Suap untuk memutus dengan batil atau menahan putusan yang benar haram diterima dan diberikan. Hakim wajib membatalkan putusan yang menyalahi nash, ijmak, atau pendapat yang lemah dalam mazhab, tidak memutus menyalahi pengetahuannya, dan boleh memutus dengan pengetahuannya kecuali dalam had dan ta'zir hak Allah.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [100003267, 100003277, 100003278, 100003280, 100003281, 100003283],
+        "soal": {
+          "tanya": "Dalam perkara apa hakim tidak memutus dengan pengetahuannya sendiri menurut penulis?",
+          "jawab": "Dalam had dan ta'zir hak Allah, seperti zina, pencurian, dan minum khamar."
+        }
+      },
+      {
+        "judul": "Putusan atas orang yang tidak hadir butuh sumpah tambahan penggugat, menurut penulis",
+        "isi": "Penulis menjelaskan bahwa memutus atas orang yang tidak hadir boleh dalam segala hal kecuali hukuman hak Allah, bila penggugat punya hujah dan tidak berkata tergugat mengakui. Sesudah bukti, penggugat wajib bersumpah istizhar bahwa hak itu masih tetap dan wajib diserahkan kepadanya, karena tergugat mungkin sudah membayar. Bila tergugat tidak punya harta di wilayah hakim, hakim wajib meneruskan perkara kepada hakim negeri tergugat bila penggugat memintanya. Dalam bab gugatan, ia menyebut lima hal dalam perkara: gugatan dan bukti di pihak penggugat, serta sumpah, penolakan sumpah, dan jawaban di pihak tergugat. Pemilik hak boleh mengambil haknya sendiri dari orang yang menunda pembayaran bila tidak menimbulkan fitnah.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [100003288, 100003289, 100003294, 100003300, 100003301, 100003305],
+        "soal": {
+          "tanya": "Mengapa penggugat wajib bersumpah dalam putusan atas orang yang tidak hadir menurut penulis?",
+          "jawab": "Sebagai kehati-hatian, karena bila hadir tergugat mungkin mengaku telah membayar atau dibebaskan."
+        }
+      }
+    ],
+    "kutipan": [
+      {
+        "gagasan": 5,
+        "passage_id": 100003263,
+        "char_start": 0,
+        "char_end": 172,
+        "terjemahan": "Kaidahnya, setiap orang yang memegang wilayah bila ia terlepas darinya, wilayahnya tidak kembali kecuali dengan pengangkatan kedua, kecuali empat orang: ayah, kakek, nazhir dengan syarat pewakaf, dan pemegang hak asuh."
+      },
+      {
+        "gagasan": 7,
+        "passage_id": 100003301,
+        "char_start": 0,
+        "char_end": 251,
+        "terjemahan": "Yang terkait dengan perkara ada lima hal: dua di pihak penggugat, yaitu gugatan dan bukti, dan tiga sisanya di pihak tergugat, yaitu sumpah, penolakan sumpah, dan jawaban atas gugatan, yaitu pengakuan atau pengingkaran."
+      }
+    ],
+    "istilah": []
+  }
+}

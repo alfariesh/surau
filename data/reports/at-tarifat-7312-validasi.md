@@ -5,7 +5,7 @@
 
 - Sumber: Shamela `book/312/7312.db`, sha256 `42fc284c431b3d6267e63345f83959248574f42b1b8c265d49397531bdd553b9`
 - Patch daftar isi: `data/patches/at-tarifat-7312.yaml` · peta ID: `data/ids/at-tarifat-7312.json`
-- Korpus: `kitab-v11` · NORM_VERSION 2
+- Korpus: `kitab-v12` · NORM_VERSION 2
 
 ## Invarian (ingest gagal bila ada yang ✗)
 

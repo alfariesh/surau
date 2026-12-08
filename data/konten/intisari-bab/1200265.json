@@ -1,0 +1,165 @@
+{
+  "format": "surau-konten/1",
+  "jenis": "intisari-bab",
+  "lang": "id",
+  "edition_id": 12,
+  "section_id": 1200265,
+  "versi": 1,
+  "menggantikan": null,
+  "status": "draf",
+  "isi": {
+    "inti": "Menurut al-Ghazali, 'illah syar'i hanyalah tanda yang dipasang syariat, sehingga 'illah boleh dikhususkan, satu hukum boleh punya dua 'illah, dan 'illah qashirah tetap sah.",
+    "ringkasan": "Al-Ghazali membuka rukun keempat kias, 'illah, dengan menyebut ragam sifat yang boleh menjadi 'illah karena dalam fikih 'illah bermakna tanda. Ia lalu membahas empat masalah. Pada takhshish al-'illah ia memilah tiga bentuk tertinggalnya hukum dari 'illah dan menjelaskan bahwa perselisihan bersumber dari makna kata 'illah. Ia membolehkan satu hukum dengan dua 'illah, merinci syarat 'aks, dan membela sahnya 'illah qashirah terhadap Abu Hanifah dengan dua faedahnya. Di akhir ia menilai perdebatan apakah hukum di tempat nash disandarkan pada nash atau 'illah tidak punya isi hakiki.",
+    "gagasan": [
+      {
+        "judul": "Dalam fikih 'illah bermakna tanda, sehingga ragam sifat boleh menjadi 'illah, menurut al-Ghazali",
+        "isi": "Al-Ghazali menyatakan 'illah boleh berupa hukum, seperti batalnya jual beli khamar karena haram dimanfaatkan dan najis, dan keliru orang yang menolaknya. 'Illah juga boleh sifat inderawi yang datang atau tetap, perbuatan mukallaf, sifat tunggal atau gabungan, penafian atau penetapan, sesuai atau tidak sesuai, bahkan tidak ada di tempat hukum, seperti haramnya menikahi budak karena anaknya akan menjadi budak. Menurutnya dalam fikih 'illah bermakna tanda, dan semua bentuk itu boleh dipasang syariat sebagai tanda.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [120002766, 120002767],
+        "soal": {
+          "tanya": "Apa makna 'illah dalam perkara fikih menurut al-Ghazali?",
+          "jawab": "'Illah dalam fikih bermakna tanda yang dipasang syariat bagi hukum."
+        }
+      },
+      {
+        "judul": "Pengecualian syariat tidak merusak 'illah tetapi mengkhususkannya, menurut al-Ghazali",
+        "isi": "Ada tiga pendapat tentang tertinggalnya hukum dari 'illah: merusak 'illah, mengkhususkannya, atau merusak yang hasil istinbath dan mengkhususkan yang manshush. Al-Ghazali memilah tiga bentuk. Pertama, naqdh yang jelas datang sebagai pengecualian dari kias, seperti satu sha' kurma pada susu musharrah, beban diyat pada 'aqilah, 'araya, dan haji: ini tidak merusak 'illah, baik pasti maupun dugaan, dan juru debat tidak patut dibebani menghindarinya. Bila bukan pengecualian dan 'illahnya manshush, berarti 'illah yang disebut belum lengkap, atau lafaz ta'lilnya harus ditakwil.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [120002774, 120002775, 120002776, 120002778, 120002779, 120002781],
+        "soal": {
+          "tanya": "Apakah beban diyat pada 'aqilah merusak 'illah tanggungan pelaku jinayah, menurut al-Ghazali?",
+          "jawab": "Tidak, itu pengecualian yang mengkhususkan 'illah pada selain bentuk tersebut."
+        }
+      },
+      {
+        "judul": "Naqdh pada 'illah dugaan yang kuat menjadi lahan ijtihad, menurut al-Ghazali",
+        "isi": "Bila naqdh mengenai 'illah dugaan dan muncul jawaban yang sesuai di tempat naqdh, berarti ada batasan yang terlewat dari 'illah. Bila 'illahnya kuat tetapi tak ada jawaban yang sesuai, apakah mujtahid harus meyakini 'illah itu rusak atau dikhususkan, menurut al-Ghazali termasuk lahan ijtihad, dan tiap mujtahid mengikuti dugaannya yang terkuat. Contohnya alasan wajib niat sejak malam bagi puasa Ramadan, yang terbentur puasa sunah. Bila 'illah hanya didukung kesesuaian dan kesaksian hukum di tempat lain, tertinggalnya hukum di tempat lain memutus dugaan itu.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [120002783, 120002784, 120002785, 120002788, 120002789, 120002790],
+        "soal": {
+          "tanya": "Apa yang harus diyakini mujtahid bila 'illah kuat terkena naqdh tanpa jawaban yang sesuai, menurut al-Ghazali?",
+          "jawab": "Itu lahan ijtihad; setiap mujtahid mengikuti dugaannya yang terkuat, antara rusak atau dikhususkan."
+        }
+      },
+      {
+        "judul": "Hukum yang terhalang 'illah lain atau tak bertemu syaratnya bukan naqdh, menurut al-Ghazali",
+        "isi": "Bentuk kedua, hukum tertolak oleh 'illah lain yang menghalangi, seperti anak dari lelaki yang tertipu mengira budak perempuan merdeka lahir merdeka walau ibunya budak; buktinya ia menanggung nilai anak, jadi status budak dianggap ada lalu tertolak. Bentuk ketiga, hukum tertinggal karena 'illah tidak bertemu tempat, syarat, atau pelakunya, seperti mencuri di bawah nishab. Bentuk ini tidak dihiraukan mujtahid; bagi juru debat, keharusan menghindarinya diserahkan pada aturan ahli jadal, dan perkaranya ringan.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [120002791, 120002792, 120002793, 120002794, 120002795, 120002796],
+        "soal": {
+          "tanya": "Mengapa kasus anak lelaki yang tertipu tidak merusak 'illah perbudakan, menurut al-Ghazali?",
+          "jawab": "Status budak dianggap ada lalu tertolak oleh 'illah lain, terbukti dari kewajiban menanggung nilai anak."
+        }
+      },
+      {
+        "judul": "Perselisihan takhshish al-'illah bersumber dari makna kata 'illah, menurut al-Ghazali",
+        "isi": "Al-Ghazali menilai kekacauan dalam masalah ini muncul karena orang memperdebatkan apakah persamaan bagian semata disebut 'illah sebelum mengetahui batasan 'illah syar'i. Kata 'illah dipinjam dari tiga sumber: 'illah akal yang mewajibkan hukum dengan sendirinya, pendorong perbuatan, dan sebab penyakit. Menurut makna pertama, sifat itu bukan 'illah, dan karena itu al-Ustadz Abu Ishaq mengingkari takhshish al-'illah. Menurut makna kedua dan ketiga, sifat itu boleh disebut 'illah walau ada pengecualian, seperti orang memberi fakir karena kefakirannya walau menolak fakir lain yang musuhnya.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [120002797, 120002798, 120002799, 120002800, 120002801],
+        "soal": {
+          "tanya": "Dari tiga sumber mana kata 'illah dipinjam, menurut al-Ghazali?",
+          "jawab": "Dari 'illah akal, dari pendorong perbuatan, dan dari sebab penyakit."
+        }
+      },
+      {
+        "judul": "Satu hukum boleh punya dua 'illah, dan 'aks wajib bila 'illahnya tunggal, menurut al-Ghazali",
+        "isi": "Menurut al-Ghazali yang benar boleh, karena 'illah syar'i adalah tanda, dan buktinya terjadi: orang yang menyentuh dan buang air sekaligus batal wudunya tanpa disandarkan pada salah satunya. Namun 'illah yang hanya ditetapkan lewat kesesuaian dan as-sabr gugur bila muncul 'illah lain yang setara, karena dugaannya bertumpu pada anggapan tak ada pendorong lain, seperti contoh pemberian kepada fakir yang juga kerabat. Karena itu 'aks hanya wajib bila hukum hanya punya satu 'illah; bila 'illahnya banyak, hukum baru hilang ketika semuanya hilang.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [120002804, 120002806, 120002807, 120002808, 120002811, 120002815],
+        "soal": {
+          "tanya": "Kapan 'aks menjadi syarat 'illah menurut al-Ghazali?",
+          "jawab": "Ketika hukum hanya punya satu 'illah, sebab hukum pasti butuh 'illah."
+        }
+      },
+      {
+        "judul": "'Illah qashirah sah, dan Abu Hanifah yang membatalkannya dibantah al-Ghazali",
+        "isi": "Abu Hanifah membatalkan 'illah yang tidak meluas ke cabang karena tidak berfaedah. Al-Ghazali menjawab bahwa perluasan adalah cabang dari keabsahan, jadi tidak bisa menjadi syaratnya. Lagi pula 'illah qashirah punya dua faedah: mengenalkan pendorong syariat sehingga hati lebih tenang menerima hukum, dan menghalangi perluasan hukum lewat 'illah lain yang setara. Ia juga menilai perdebatan ashab ar-ra'y dan para sahabat mazhabnya, apakah hukum di tempat nash disandarkan pada nash atau 'illah, tidak punya isi hakiki.",
+        "sikap": "refuted",
+        "jenis": "idea",
+        "dasar": [120002817, 120002819, 120002822, 120002824, 120002826, 120002827],
+        "soal": {
+          "tanya": "Apa dua faedah 'illah qashirah menurut al-Ghazali?",
+          "jawab": "Mengenalkan pendorong syariat agar hati tenang menerima hukum, dan menolak 'illah lain yang meluas dan setara."
+        }
+      }
+    ],
+    "kutipan": [
+      {
+        "gagasan": 6,
+        "passage_id": 120002804,
+        "char_start": 0,
+        "char_end": 136,
+        "terjemahan": "Yang benar menurut kami, hal itu boleh, karena 'illah syar'i adalah tanda, dan tidak mustahil dipasang dua tanda atas satu hal."
+      },
+      {
+        "gagasan": 7,
+        "passage_id": 120002817,
+        "char_start": 340,
+        "char_end": 428,
+        "terjemahan": "Perluasan hukum adalah cabang dari keabsahan, maka bagaimana sesuatu yang mengikuti dapat menjadi pengesah bagi yang diikutinya?"
+      }
+    ],
+    "istilah": []
+  },
+  "asal": {
+    "pembuat": "claude-code",
+    "model": "claude-opus-5-5",
+    "plugin": "surau-redaksi@0.2.3",
+    "skill": "intisari-bab@1",
+    "operator": "agen",
+    "dibuat": "2026-11-28T03:55:18+07:00"
+  },
+  "periksa": {
+    "mandiri": [
+      {
+        "ke": 1,
+        "nilai": "benar",
+        "catatan": "p2766-p2767: ragam sifat 'illah, bantahan kepada yang menolak ta'lil dengan hukum, contoh budak, dan makna 'illah sebagai tanda dalam fikih sesuai."
+      },
+      {
+        "ke": 2,
+        "nilai": "benar",
+        "catatan": "p2774-p2782: tiga pendapat takhshish dinukil, pilahan penulis atas pengecualian (musharrah, 'aqilah, 'araya, haji) dan 'illah manshush yang belum lengkap sesuai; juru debat sudah dibetulkan dari penanya."
+      },
+      {
+        "ke": 3,
+        "nilai": "benar",
+        "catatan": "p2783-p2790: lahan ijtihad bagi 'illah kuat tanpa jawaban sesuai, contoh niat malam dan puasa sunah, serta terputusnya dugaan 'illah yang hanya bersandar kesesuaian sesuai teks."
+      },
+      {
+        "ke": 4,
+        "nilai": "benar",
+        "catatan": "p2791-p2796: bentuk kedua (lelaki tertipu, nilai anak) dan ketiga (tempat, syarat, pelaku) serta urusan juru debat diserahkan ahli jadal sesuai."
+      },
+      {
+        "ke": 5,
+        "nilai": "benar",
+        "catatan": "p2797-p2801: tiga sumber kata 'illah, sikap al-Ustadz Abu Ishaq, dan contoh memberi fakir sesuai teks tanpa tambahan."
+      },
+      {
+        "ke": 6,
+        "nilai": "benar",
+        "catatan": "p2804-p2815: kebolehan dua 'illah (pilihan penulis), syarat as-sabr, dan rincian 'aks untuk 'illah tunggal sesuai; kutipan p2804 tepat."
+      },
+      {
+        "ke": 7,
+        "nilai": "benar",
+        "catatan": "p2817-p2827: Abu Hanifah membatalkan 'illah qashirah, dua jawaban dan dua faedah, serta penilaian perdebatan nash atau 'illah tanpa isi hakiki sesuai; sikap refuted tepat."
+      }
+    ],
+    "independen": null,
+    "kode": {
+      "aturan": "konten@1",
+      "lolos": true,
+      "sumber_sha256": "937a3236239a5afd077872c4a45bc9ddefb4d58f65212646c4e9d44ed0c73836",
+      "draf_sha256": "a99377bfcfd54e82c5ebd058ee319f3cd708e41002e05e76dc511f9862b2c851",
+      "waktu": "2026-11-27T20:55:56.821Z"
+    }
+  }
+}

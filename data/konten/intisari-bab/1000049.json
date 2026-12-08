@@ -1,0 +1,126 @@
+{
+  "format": "surau-konten/1",
+  "edition_id": 10,
+  "section_id": 1000049,
+  "lang": "id",
+  "versi": 1,
+  "menggantikan": null,
+  "status": "draf",
+  "asal": {
+    "pembuat": "claude-code",
+    "model": "claude-opus-5-5",
+    "plugin": "surau-redaksi@0.2.3",
+    "skill": "intisari-bab@1",
+    "operator": "agen",
+    "dibuat": "2026-11-28T03:43:46+07:00"
+  },
+  "periksa": {
+    "mandiri": [
+      {
+        "ke": 1,
+        "nilai": "benar",
+        "catatan": "p2774-p2777: jumlah kepala dengan laki-laki dua perempuan, pokok wala', tujuh pokok, tambahan Abu an-Naja, pilihan an-Nawawi, dan pandangan jumhur beserta alasannya sesuai teks."
+      },
+      {
+        "ke": 2,
+        "nilai": "benar",
+        "catatan": "p2778-p2779: empat hubungan bilangan beserta contoh dan cara masing-masing, serta pengecualian gharrawain dengan alasan meringkas hitungan sesuai teks."
+      },
+      {
+        "ke": 3,
+        "nilai": "benar",
+        "catatan": "p2780-p2789: pokok dua, tiga, empat, enam, delapan, dua belas, dua puluh empat, delapan belas, tiga puluh enam, dan ummul aramil tujuh belas dinar sesuai teks."
+      },
+      {
+        "ke": 4,
+        "nilai": "benar",
+        "catatan": "p2790-p2796: koreksi satu golongan termasuk enam dan empat puluh lima, dua golongan, seratus delapan puluh dalam shamma', dan dua ribu lima ratus dua puluh sesuai teks."
+      },
+      {
+        "ke": 5,
+        "nilai": "benar",
+        "catatan": "p2797-p2800: pokok sempurna dan kurang, 'aul enam sampai sepuluh, dua belas sampai tujuh belas ganjil, dua puluh empat ke dua puluh tujuh, dan kisah Ali di mimbar Kufah sesuai teks."
+      }
+    ],
+    "independen": null,
+    "kode": {
+      "aturan": "konten@1",
+      "lolos": true,
+      "sumber_sha256": "eac2ecf38c9f3974936e818d5167e92e3d81d5619f6d07bdbe93928757eea131",
+      "draf_sha256": "f06ff102ae4cfd373ddbd9d6afe20a6efd891b2f54a975e230a6489f683f5470",
+      "waktu": "2026-11-27T20:44:11.661Z"
+    }
+  },
+  "jenis": "intisari-bab",
+  "isi": {
+    "inti": "Menurut Syaikh Nawawi, pokok masalah faraid ditentukan oleh jumlah kepala ashabah atau penyebut bagian pasti, lalu dikoreksi dengan empat hubungan bilangan, dan hanya pokok enam, dua belas, dan dua puluh empat yang bisa di-'aul.",
+    "ringkasan": "Penulis menjelaskan pokok masalah bila semua ahli waris ashabah, yaitu jumlah kepala dengan laki-laki dihitung dua perempuan, lalu pokok pada wala'. Untuk masalah yang ada bagian pasti, pokoknya tujuh menurut ulama terdahulu, ditambah dua oleh Abu an-Naja, dengan perbedaan an-Nawawi dan jumhur. Ia menguraikan empat hubungan bilangan, contoh tiap pokok, masalah ummul aramil, cara koreksi bila pecahan jatuh pada satu sampai empat golongan termasuk masalah shamma', lalu pembagian pokok sempurna dan kurang, dan 'aul enam sampai sepuluh, dua belas sampai tujuh belas, serta dua puluh empat ke dua puluh tujuh dalam masalah minbariyyah.",
+    "gagasan": [
+      {
+        "judul": "Pokok delapan belas dan tiga puluh enam diperselisihkan an-Nawawi dan jumhur, menurut penulis",
+        "isi": "Menurut penulis, bila semua ahli waris ashabah, pokok masalah adalah jumlah kepala mereka, dan laki-laki dihitung dua perempuan; pada wala', pokoknya penyebut bagian kepemilikan para pemerdeka. Untuk masalah yang ada bagian pasti, pokoknya tujuh menurut ulama terdahulu: tiga dan kelipatannya sampai dua puluh empat, serta dua dan kelipatannya sampai delapan. Abu an-Naja menambah dua pokok dalam bab kakek dan saudara, delapan belas dan tiga puluh enam. An-Nawawi memilihnya dan menyebutnya lebih sahih karena lebih ringkas, sedangkan jumhur menganggap keduanya koreksi dari pokok enam dan dua belas, bukan pokok tersendiri.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [100002774, 100002775, 100002776, 100002777],
+        "soal": {
+          "tanya": "Mengapa jumhur tidak menganggap delapan belas dan tiga puluh enam sebagai pokok, menurut penulis?",
+          "jawab": "Karena pokok didasarkan pada bagian pasti dalam Al-Qur'an dan sunah, sedangkan sepertiga sisa tidak disebut di keduanya."
+        }
+      },
+      {
+        "judul": "Hubungan dua bilangan dalam faraid ada empat macam, menurut penulis",
+        "isi": "Penulis menyebut dasar bab koreksi adalah mengenali hubungan antarbilangan, yang ada empat: sama, sepadan dalam faktor, bertumpuk, dan berbeda sama sekali. Pada yang sama, cukup salah satunya, seperti dua separuh dalam masalah anak perempuan dan saudari. Pada yang sepadan, salah satunya dikalikan faktor sepadan yang lain, seperti seperenam dan seperdelapan. Pada yang bertumpuk, cukup yang terbesar, seperti seperenam dan sepertiga. Pada yang berbeda sama sekali, keduanya dikalikan, seperti sepertiga dan seperempat. Dalam salah satu gharrawain, pokok empat dipakai walau tidak bertumpuk, karena meninggalkan hitungan panjang adalah keuntungan.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [100002778, 100002779],
+        "soal": {
+          "tanya": "Apa yang dilakukan pada dua bilangan yang berbeda sama sekali, menurut penulis?",
+          "jawab": "Salah satunya dikalikan dengan yang lain, seperti sepertiga dan seperempat menjadi dua belas."
+        }
+      },
+      {
+        "judul": "Ummul aramil dibagi rata satu dinar tiap perempuan, menurut penulis",
+        "isi": "Menurut penulis, pokok masalah yang berisi dua separuh atau separuh dan sisa adalah dua; yang berisi dua pertiga atau sepertiga adalah tiga; seperempat empat; seperenam enam; seperdelapan delapan; seperempat dengan seperenam atau dua pertiga dua belas; seperdelapan dengan seperenam atau dua pertiga dua puluh empat. Masalah dengan seperenam dan sepertiga sisa pokoknya delapan belas, dan ditambah seperempat menjadi dua kalinya. Ia menyebut masalah ummul aramil: dua nenek, tiga istri, delapan saudari bukan seibu, dan empat saudari seibu, sehingga tujuh belas perempuan dengan tujuh belas dinar masing-masing mendapat satu dinar.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [100002780, 100002781, 100002782, 100002787, 100002788, 100002789],
+        "soal": {
+          "tanya": "Berapa pokok masalah yang berisi seperdelapan dan seperenam menurut penulis?",
+          "jawab": "Dua puluh empat, misalnya istri, ibu, dan anak laki-laki."
+        }
+      },
+      {
+        "judul": "Masalah shamma' adalah yang seluruh hubungannya berbeda sama sekali, menurut penulis",
+        "isi": "Penulis menjelaskan bila bagian satu golongan tidak terbagi rata, faktor sepadannya atau jumlah kepalanya dikalikan dengan pokok atau 'aulnya, seperti ibu dan empat paman menjadi enam, atau suami, dua orang tua, dan enam anak perempuan yang sah dari empat puluh lima. Bila pecahan jatuh pada dua golongan atau lebih, golongan yang sepadan dikembalikan ke faktornya, yang berbeda dibiarkan, lalu dicari bilangan terkecil yang terbagi semuanya. Contohnya dua nenek, tiga saudara seibu, dan lima paman yang sah dari seratus delapan puluh, dan ini disebut shamma' karena perbedaan meliputi semuanya. Contoh empat golongan sah dari dua ribu lima ratus dua puluh.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [100002790, 100002792, 100002793, 100002794, 100002795, 100002796],
+        "soal": {
+          "tanya": "Dari berapa masalah dua nenek, tiga saudara seibu, dan lima paman menjadi sah, menurut penulis?",
+          "jawab": "Dari seratus delapan puluh, hasil tiga puluh dikali enam."
+        }
+      },
+      {
+        "judul": "Hanya pokok sempurna yang bisa di-'aul, menurut penulis",
+        "isi": "Menurut penulis, pokok ada yang sempurna, yaitu yang jumlah faktor bulatnya sama atau melebihinya, dan ada yang kurang. Enam sempurna, dua belas dan dua puluh empat faktornya melebihi, sedangkan empat pokok lain kurang; yang sempurna bisa di-'aul dan yang kurang tidak. Enam di-'aul berturut-turut sampai sepuluh, yang disebut ummul furukh dan syuraihiyyah karena terjadi pada al-Qadhi Syuraih. Dua belas di-'aul sampai tujuh belas dengan bilangan ganjil saja. Dua puluh empat hanya sekali menjadi dua puluh tujuh, disebut bakhilah dan minbariyyah, karena Ali ra. ditanya di mimbar Kufah lalu menjawab bahwa seperdelapan istri menjadi sepersembilan.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [100002797, 100002798, 100002799, 100002800],
+        "soal": {
+          "tanya": "Sampai bilangan berapa pokok enam bisa di-'aul menurut penulis?",
+          "jawab": "Sampai sepuluh secara berturut-turut, yaitu tujuh, delapan, sembilan, dan sepuluh."
+        }
+      }
+    ],
+    "kutipan": [
+      {
+        "gagasan": 5,
+        "passage_id": 100002798,
+        "char_start": 0,
+        "char_end": 82,
+        "terjemahan": "Bagian-bagian setiap yang kurang itu lebih kecil daripadanya; yang sempurna adalah yang bisa di-'aul, dan yang kurang adalah yang tidak di-'aul."
+      }
+    ],
+    "istilah": []
+  }
+}

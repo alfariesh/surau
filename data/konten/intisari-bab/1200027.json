@@ -1,0 +1,165 @@
+{
+  "format": "surau-konten/1",
+  "jenis": "intisari-bab",
+  "lang": "id",
+  "edition_id": 12,
+  "section_id": 1200027,
+  "versi": 1,
+  "menggantikan": null,
+  "status": "draf",
+  "isi": {
+    "inti": "Menurut al-Ghazali, hukum adalah khithab syariat yang terkait dengan perbuatan mukallaf, sehingga akal tidak menetapkan baik dan buruk, tidak mewajibkan syukur kepada pemberi nikmat, dan tidak ada hukum sebelum syariat datang.",
+    "ringkasan": "Al-Ghazali membuka quthb pertama dengan batasan hukum sebagai khithab syariat. Ia lalu membantah Mu'tazilah yang menganggap baik dan buruk sifat zati perbuatan yang dikenali akal: ia menguraikan tiga istilah baik dan buruk yang semuanya relatif, menolak klaim sifat zati dan pengetahuan niscaya, dan menjelaskan tiga sumber kekeliruan sangkaan. Dua masalah berikutnya menolak wajibnya syukur kepada pemberi nikmat menurut akal serta pendapat mubah, terlarang, atau tawaqquf atas perbuatan sebelum syariat.",
+    "gagasan": [
+      {
+        "judul": "Tanpa khithab syariat tidak ada hukum, menurut al-Ghazali",
+        "isi": "Al-Ghazali menetapkan bahwa hukum menurut mazhabnya adalah khithab syariat bila terkait dengan perbuatan mukallaf. Haram adalah yang padanya dikatakan tinggalkan dan jangan kerjakan, wajib adalah yang dikatakan kerjakan dan jangan tinggalkan, dan mubah adalah yang dikatakan bila mau kerjakan dan bila mau tinggalkan. Bila khithab ini tidak ada dari pembuat syariat, tidak ada hukum. Karena itu, menurutnya, akal tidak menetapkan baik dan buruk, tidak mewajibkan syukur kepada pemberi nikmat, dan perbuatan tidak berhukum sebelum syariat datang.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [120000302],
+        "soal": {
+          "tanya": "Apa akibat batasan hukum sebagai khithab syariat bagi peran akal, menurut al-Ghazali?",
+          "jawab": "Akal tidak menetapkan baik dan buruk, tidak mewajibkan syukur, dan tidak ada hukum sebelum syariat."
+        }
+      },
+      {
+        "judul": "Baik dan buruk hanyalah sifat relatif dalam tiga istilah, menurut penulis",
+        "isi": "Mu'tazilah membagi perbuatan menjadi baik dan buruk, sebagian dikenali dengan akal secara niscaya, sebagian dengan nalar, dan sebagian dengan wahyu seperti ibadah, yang menurut mereka berbeda karena sifat zatinya. Penulis menjelaskan tiga istilah baik dan buruk: istilah umum, yaitu sesuai atau bertentangan dengan tujuan pelaku, sehingga pembunuhan raja baik bagi musuhnya dan buruk bagi pengikutnya; yang dipuji syariat; dan yang boleh dikerjakan pelakunya. Ketiganya sifat relatif, bukan sifat zat, sehingga tanpa syariat perbuatan hanya berbeda dalam kesesuaian dengan tujuan.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [120000302, 120000303, 120000305, 120000307, 120000308, 120000309],
+        "soal": {
+          "tanya": "Mengapa pembunuhan seorang raja besar bisa disebut baik sekaligus buruk menurut istilah umum?",
+          "jawab": "Karena baik berarti sesuai tujuan pelaku: ia sesuai bagi musuh raja dan bertentangan bagi para pengikutnya."
+        }
+      },
+      {
+        "judul": "Klaim bahwa keburukan zalim dan dusta adalah sifat zati ditolak al-Ghazali",
+        "isi": "Penulis menukil keberatan bahwa keburukan zalim, dusta, dan kufur nikmat adalah sifat zati yang dikenali akal secara niscaya dan disepakati orang berakal. Ia membantahnya dalam tiga hal. Sifat zati tidak masuk akal, sebab mereka sendiri menganggap membunuh buruk dengan syarat tanpa kejahatan sebelumnya dan tanpa ganti sesudahnya, dan dusta untuk menyelamatkan nabi dari orang zalim justru wajib. Klaim pengetahuan niscaya gugur, sebab yang niscaya tidak diperselisihkan banyak orang berakal, padahal penulis memperselisihkannya. Kesepakatan pun bukan hujah, karena bisa lahir dari wahyu, taklid, atau syubhat, dan sebagian kaum mulhid tidak meyakininya.",
+        "sikap": "refuted",
+        "jenis": "idea",
+        "dasar": [120000309, 120000312, 120000313, 120000314, 120000315],
+        "soal": {
+          "tanya": "Contoh apa yang dipakai penulis untuk menunjukkan bahwa keburukan dusta bukan sifat zati?",
+          "jawab": "Dusta untuk menyembunyikan tempat seorang nabi dari orang zalim yang hendak membunuhnya justru baik, bahkan wajib."
+        }
+      },
+      {
+        "judul": "Rasa baik dan buruk sehari-hari bersumber dari tujuan dan sangkaan, menurut al-Ghazali",
+        "isi": "Mereka berdalil bahwa orang yang bebas memilih jujur atau dusta memilih jujur, raja menolong orang lemah tanpa pamrih, dan orang memuji sabar di bawah pedang. Al-Ghazali tidak mengingkari kemasyhuran hal ini, tetapi sumbernya agama atau tujuan. Ia menyebut tiga sumber kekeliruan sangkaan: menilai buruk mutlak yang hanya menyalahi tujuan sendiri, melupakan keadaan langka seperti dusta yang menyelamatkan nabi, dan menyangka kebalikan, seperti orang yang pernah dipatuk ular takut pada tali belang. Menolong lahir dari rasa iba sesama manusia atau harapan pujian, dan sabar di bawah pedang tidak dipuji semua orang tanpa syariat.",
+        "sikap": "refuted",
+        "jenis": "idea",
+        "dasar": [120000315, 120000316, 120000321, 120000324, 120000325, 120000333],
+        "soal": {
+          "tanya": "Apa contoh kekeliruan sangkaan berupa menyangka kebalikan, menurut al-Ghazali?",
+          "jawab": "Orang yang pernah dipatuk ular takut pada tali belang karena menyangka bentuk itu selalu disertai bahaya."
+        }
+      },
+      {
+        "judul": "Mengqiyaskan Allah dengan tuan yang membiarkan budaknya berbuat keji tidak sah, menurut penulis",
+        "isi": "Penulis tidak mengingkari bahwa manusia saling menganggap buruk kezaliman dan dusta; perselisihannya adalah baik dan buruk bila disandarkan kepada Allah. Orang yang menetapkannya berpegang pada qiyas yang gaib atas yang tampak, padahal tuan yang membiarkan budak-budaknya berbuat keji sementara ia melihat dan mampu mencegah tentu dianggap buruk, sedangkan Allah membiarkan hamba-Nya demikian dan tidak buruk. Alasan mereka bahwa hamba dibiarkan agar menahan diri dan berhak pahala ia sebut omong kosong, karena Allah tahu mereka tidak akan menahan diri.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [120000334],
+        "soal": {
+          "tanya": "Mengapa penulis menolak qiyas yang gaib atas yang tampak dalam soal baik dan buruk?",
+          "jawab": "Tuan yang membiarkan budaknya berbuat keji dianggap buruk, sedangkan Allah membiarkan hamba-Nya dan tidak buruk."
+        }
+      },
+      {
+        "judul": "Syukur kepada pemberi nikmat tidak wajib menurut akal, berbeda dengan Mu'tazilah, menurut al-Ghazali",
+        "isi": "Al-Ghazali menyatakan syukur kepada pemberi nikmat tidak wajib menurut akal, berbeda dengan Mu'tazilah, karena wajib hanyalah yang Allah wajibkan dan ancam bila ditinggalkan. Akal tidak mungkin mewajibkan tanpa faedah, dan faedahnya tidak kembali kepada Allah, tidak kepada hamba di dunia, dan tidak di akhirat karena pahala hanya diketahui lewat janji. Atas syubhat bahwa kewajiban hanya dari syariat membuat para rasul terbungkam, ia menjawab: syariat tegak ketika rasul diutus dengan mukjizat yang memungkinkan pengetahuan; Allah yang menguatkan, nabi yang mengabarkan, akal yang mengenalkan, dan tabiat yang mendorong.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [120000336, 120000337, 120000338, 120000340, 120000344, 120000348],
+        "soal": {
+          "tanya": "Siapa yang sebenarnya mewajibkan, menurut al-Ghazali, dan apa peran akal?",
+          "jawab": "Allah yang mewajibkan dengan menguatkan sisi berbuat, sedangkan akal hanya mengenalkan."
+        }
+      },
+      {
+        "judul": "Perbuatan sebelum syariat bukan mubah, bukan terlarang, dan tidak bisa dibiarkan menggantung, menurut penulis",
+        "isi": "Sekelompok Mu'tazilah berpendapat perbuatan sebelum syariat mubah, sebagian terlarang, dan sebagian tawaqquf. Penulis menilai semuanya batil. Mubah butuh yang membolehkan, yaitu Allah lewat khithab; bila maksudnya tidak berdosa, maknanya benar tetapi lafaznya salah, dan akal hanya mengenalkan, bukan membolehkan. Pendapat terlarang karena memakai milik orang lain tanpa izin lebih jelas batilnya, sebab keburukannya tidak diketahui tanpa larangan syariat. Tawaqquf benar bila berarti belum ada hukum sebelum wahyu, tetapi salah bila berarti tidak tahu apakah terlarang atau mubah.",
+        "sikap": "refuted",
+        "jenis": "idea",
+        "dasar": [120000350, 120000351, 120000353, 120000356, 120000358, 120000359],
+        "soal": {
+          "tanya": "Dalam arti apa pendapat tawaqquf atas perbuatan sebelum syariat dinilai benar oleh penulis?",
+          "jawab": "Bila maksudnya hukum menggantung dan belum ada hukum sebelum wahyu datang."
+        }
+      }
+    ],
+    "kutipan": [
+      {
+        "gagasan": 1,
+        "passage_id": 120000302,
+        "char_start": 402,
+        "char_end": 503,
+        "terjemahan": "Hukum menurut kami adalah khithab syariat bila terkait dengan perbuatan para mukallaf."
+      },
+      {
+        "gagasan": 6,
+        "passage_id": 120000348,
+        "char_start": 658,
+        "char_end": 856,
+        "terjemahan": "Yang benar tanpa kiasan sedikit pun adalah bahwa Allah yang mewajibkan, yaitu yang menguatkan sisi berbuat atas meninggalkan; nabi yang mengabarkan, akal yang mengenalkan, tabiat yang mendorong, dan mukjizat yang memungkinkan pengenalan itu."
+      }
+    ],
+    "istilah": []
+  },
+  "asal": {
+    "pembuat": "claude-code",
+    "model": "claude-opus-5-5",
+    "plugin": "surau-redaksi@0.2.3",
+    "skill": "intisari-bab@1",
+    "operator": "agen",
+    "dibuat": "2026-11-28T03:43:30+07:00"
+  },
+  "periksa": {
+    "mandiri": [
+      {
+        "ke": 1,
+        "nilai": "benar",
+        "catatan": "p302: batasan hukum sebagai khithab, definisi haram, wajib, mubah, dan tiga akibatnya sesuai teks; kutipan tepat."
+      },
+      {
+        "ke": 2,
+        "nilai": "benar",
+        "catatan": "p302-p309: pembagian Mu'tazilah dinisbahkan benar, tiga istilah baik-buruk dan sifat relatifnya, contoh raja setia."
+      },
+      {
+        "ke": 3,
+        "nilai": "benar",
+        "catatan": "p309-p315: keberatan sifat zati dan bantahan tiga hal (syarat membunuh, dusta menyelamatkan nabi, kesepakatan dari wahyu, taklid, syubhat, kaum mulhid) sesuai teks."
+      },
+      {
+        "ke": 4,
+        "nilai": "benar",
+        "catatan": "p315-p333: dalil mereka (jujur, raja, sabar di bawah pedang), tiga sumber kekeliruan sangkaan, contoh ular dan tali belang, rasa iba dan pujian setia; sikap refuted."
+      },
+      {
+        "ke": 5,
+        "nilai": "benar",
+        "catatan": "p334: qiyas gaib atas yang tampak, tuan dan budak, alasan mereka disebut omong kosong (hawas) sesuai teks."
+      },
+      {
+        "ke": 6,
+        "nilai": "benar",
+        "catatan": "p336-p348: tidak wajib menurut akal (beda Mu'tazilah), pembagian faedah, syubhat terbungkamnya rasul dan jawaban peran Allah, nabi, akal, tabiat, mukjizat sesuai teks; kutipan tepat."
+      },
+      {
+        "ke": 7,
+        "nilai": "benar",
+        "catatan": "p350-p359: tiga pendapat Mu'tazilah, bantahan mubah (butuh pembolehan, akal pengenal), terlarang, dan dua arti tawaqquf setia; sikap refuted."
+      }
+    ],
+    "independen": null,
+    "kode": {
+      "aturan": "konten@1",
+      "lolos": true,
+      "sumber_sha256": "cf20ed8709b36c13fa9e4e795d051335c1dd74ffb887baf295d31143617457c6",
+      "draf_sha256": "b28edab266224400cf835b2134bedcee736c545e44d5867fbabeb5e726f009a9",
+      "waktu": "2026-11-27T20:43:47.069Z"
+    }
+  }
+}

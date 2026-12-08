@@ -1,0 +1,158 @@
+{
+  "format": "surau-konten/1",
+  "jenis": "intisari-bab",
+  "lang": "id",
+  "edition_id": 12,
+  "section_id": 1200127,
+  "versi": 1,
+  "menggantikan": null,
+  "status": "draf",
+  "isi": {
+    "inti": "Menurut al-Ghazali, ijma' generasi sesudah sahabat tetap hujjah, berbeda dengan Dawud dan Zhahiriyyah, karena sifat keseluruhan umat ada pada orang yang hidup di setiap masa.",
+    "ringkasan": "Al-Ghazali membantah Dawud dan pengikutnya dari ahli zhahir yang menolak ijma' sesudah sahabat, sebab dalil ijma' tidak membedakan masa. Ia menjawab dua syubhat mereka: dalil hanya mengenai orang yang hidup saat ayat turun, dan sahabat yang wafat tetap bagian umat. Lalu ia membahas ijma' tabi'in yang menyelisihi pendapat seorang sahabat, perbedaan orang yang tidak hadir dengan orang yang wafat, dan kemungkinan penyelisihan yang tidak dinukil. Bagian ini ditutup dengan pembuka rukun kedua: hakikat ijma'.",
+    "gagasan": [
+      {
+        "judul": "Ijma' sesudah sahabat tidak gugur seperti kata Dawud dan Zhahiriyyah, menurut al-Ghazali",
+        "isi": "Dawud dan pengikutnya dari ahli zhahir berpendapat tidak ada hujjah dalam ijma' orang sesudah sahabat. Al-Ghazali menilainya rusak, karena tiga dalil kehujjahan ijma', yaitu Al-Qur'an, sunah, dan akal, tidak membedakan satu masa dengan masa lain. Bila tabi'in bersepakat, itu ijma' seluruh umat, dan yang menyelisihi mereka menempuh selain jalan orang beriman. Bagi yang berdalil dengan kebiasaan, mustahil kebenaran luput dari mereka padahal jumlahnya banyak.",
+        "sikap": "refuted",
+        "jenis": "idea",
+        "dasar": [120001273, 120001274],
+        "soal": {
+          "tanya": "Apa alasan al-Ghazali menolak pendapat Dawud tentang ijma' sesudah sahabat?",
+          "jawab": "Tiga dalil kehujjahan ijma', yaitu Al-Qur'an, sunah, dan akal, tidak membedakan antara satu masa dan masa lain."
+        }
+      },
+      {
+        "judul": "Dalil ijma' hanya mengenai yang hidup saat ayat turun, menurut Zhahiriyyah yang dibantah penulis",
+        "isi": "Syubhat terlemah mereka: ayat tentang jalan orang beriman dan sabda bahwa umat tidak bersepakat atas kesalahan hanya mengenai orang yang ada saat ayat turun, sebab yang belum ada tidak disifati iman. Al-Ghazali menyatakannya batal: konsekuensinya tidak ada ijma' sesudah wafatnya Sa'd bin Mu'adz, Hamzah, dan para syuhada Muhajirin dan Anshar, dan penyelisihan orang yang masuk Islam sesudah ayat turun tidak dianggap. Padahal semua pihak sepakat wafatnya seorang sahabat tidak menutup pintu ijma'.",
+        "sikap": "refuted",
+        "jenis": "idea",
+        "dasar": [120001274, 120001275],
+        "soal": {
+          "tanya": "Apa konsekuensi syubhat pertama yang dipakai al-Ghazali untuk membatalkannya?",
+          "jawab": "Tidak akan ada ijma' sesudah wafatnya sahabat yang hidup saat ayat turun, seperti Sa'd bin Mu'adz dan Hamzah."
+        }
+      },
+      {
+        "judul": "Generasi yang telah wafat tidak diperhitungkan dan yang akan datang tidak ditunggu, menurut al-Ghazali",
+        "isi": "Syubhat kedua: yang wajib diikuti adalah ijma' seluruh umat, sedangkan sahabat yang wafat tetap bagian umat, sehingga tabi'in bukan seluruh umat. Mereka berkata generasi yang belum ada memang tidak dihitung karena ijma' akan tak berguna sampai kiamat, tetapi yang sudah ada tidak bisa dikeluarkan. Al-Ghazali menjawab: sebagaimana generasi sesudahnya pasti tidak dihitung, generasi yang telah lalu juga tidak. Buktinya mereka mengakui sahnya ijma' sahabat sesudah wafatnya Nabi saw. dan sebagian sahabat, karena sifat keseluruhan ada pada orang yang hidup di setiap masa.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [120001276, 120001277, 120001278],
+        "soal": {
+          "tanya": "Bagaimana al-Ghazali menjawab anggapan bahwa sahabat yang wafat tetap dihitung dalam ijma' tabi'in?",
+          "jawab": "Generasi yang lalu tidak dihitung, sebagaimana generasi sesudahnya tidak ditunggu, seperti ijma' sahabat sesudah wafatnya Nabi saw."
+        }
+      },
+      {
+        "judul": "Pendapat sahabat yang lebih dahulu berfatwa tidak menjadi tertinggal oleh ijma' tabi'in, menurut penulis",
+        "isi": "Sebagian kaum berkata pendapat seorang sahabat menjadi tertinggal bila tabi'in bersepakat menyelisihinya. Penulis berpendapat: bila tabi'in sepakat sesuai pendapatnya, ijma' terjadi; bila mereka menyelisihinya, pendapat itu tidak menjadi tertinggal dan generasi sesudah tabi'in tidak haram mengikutinya, karena sesudah ia berfatwa, fatwa tabi'in hanya fatwa sebagian umat. Atas keberatan bahwa ini kontradiktif, ia menjawab bahwa sifat keseluruhan dinisbahkan pada masalah yang mereka bahas; masalah yang baru muncul sesudah sahabat menjadikan tabi'in seluruh umat.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [120001279, 120001280, 120001281],
+        "soal": {
+          "tanya": "Mengapa fatwa tabi'in yang menyelisihi seorang sahabat tidak menjadi ijma', menurut penulis?",
+          "jawab": "Sesudah sahabat itu berfatwa, fatwa tabi'in dalam masalah itu hanya fatwa sebagian umat."
+        }
+      },
+      {
+        "judul": "Orang yang wafat berbeda dengan orang yang tidak hadir dalam ijma', menurut al-Ghazali",
+        "isi": "Keberatan lawan: orang yang tidak hadir menghalangi ijma', maka sahabat yang wafat sebelum tabi'in seharusnya sama. Al-Ghazali menjawab bahwa ini batal dengan sahabat pertama yang wafat, sebab ijma' tetap terjadi tanpa dia. Orang yang tidak hadir masih punya pendapat secara potensi, sehingga mungkin setuju atau menyelisihi bila masalahnya diajukan kepadanya. Orang yang wafat tidak mungkin setuju atau menyelisihi, baik secara potensi maupun nyata; bahkan orang gila, orang sakit yang hilang akalnya, dan anak kecil tidak ditunggu.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [120001282],
+        "soal": {
+          "tanya": "Apa beda orang yang tidak hadir dan orang yang wafat dalam ijma', menurut al-Ghazali?",
+          "jawab": "Orang yang tidak hadir masih mungkin setuju atau menyelisihi, sedangkan orang yang wafat sama sekali tidak."
+        }
+      },
+      {
+        "judul": "Kemungkinan penyelisihan yang tidak dinukil tidak membatalkan ijma', menurut penulis",
+        "isi": "Keberatan lawan: mungkin seorang sahabat menyelisihi tetapi tidak dinukil, sehingga ijma' tabi'in tidak meyakinkan. Penulis menjawab bahwa kemungkinan menyelisihi tidak sama dengan penyelisihan nyata. Bila pintu kemungkinan dibuka, semua hujjah batal: setiap hukum mungkin dinasakh, ijma' sahabat mungkin disertai penyelisihan tersembunyi, dan kabar perorangan mungkin dusta. Sifat keseluruhan tetap ada bagi tabi'in dan hanya hilang bila penyelisihan diketahui, sebagaimana keraguan tentang nasakh tidak membatalkan hujjah nash.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [120001283, 120001284, 120001286, 120001287],
+        "soal": {
+          "tanya": "Kapan sifat keseluruhan umat hilang dari tabi'in, menurut penulis?",
+          "jawab": "Hanya bila penyelisihan benar-benar diketahui; bila tidak diketahui, sifat keseluruhan tetap ada."
+        }
+      },
+      {
+        "judul": "Ijma' adalah kesepakatan fatwa umat dalam satu saat dengan ucapan tegas, menurut al-Ghazali",
+        "isi": "Rukun kedua membahas ijma' itu sendiri. Al-Ghazali mengartikannya sebagai kesepakatan fatwa umat tentang suatu masalah dalam satu saat, baik masanya sudah berakhir atau belum, baik berdasar ijtihad maupun nash, selama fatwanya berupa ucapan tegas. Ia menyebut tiga masalah yang menyempurnakan rukun ini: diam tidak sama dengan ucapan, berakhirnya masa bukan syarat, dan ijma' bisa lahir dari ijtihad.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [120001288],
+        "soal": {
+          "tanya": "Tiga masalah apa yang menyempurnakan pembahasan rukun kedua ijma', menurut al-Ghazali?",
+          "jawab": "Diam tidak sama dengan ucapan, berakhirnya masa bukan syarat, dan ijma' bisa lahir dari ijtihad."
+        }
+      }
+    ],
+    "kutipan": [
+      {
+        "gagasan": 3,
+        "passage_id": 120001278,
+        "char_start": 163,
+        "char_end": 340,
+        "terjemahan": "Hal itu tidak lain karena generasi yang telah lalu tidak diperhitungkan dan generasi yang akan datang tidak ditunggu, dan sifat keseluruhan umat ada pada setiap orang yang hidup di setiap masa."
+      }
+    ],
+    "istilah": []
+  },
+  "asal": {
+    "pembuat": "claude-code",
+    "model": "claude-opus-5-5",
+    "plugin": "surau-redaksi@0.2.3",
+    "skill": "intisari-bab@1",
+    "operator": "agen",
+    "dibuat": "2026-11-28T03:36:27+07:00"
+  },
+  "periksa": {
+    "mandiri": [
+      {
+        "ke": 1,
+        "nilai": "benar",
+        "catatan": "p1273-p1274: Dawud dan pengikutnya dari ahli zhahir, tiga dalil tidak membedakan masa, dan dalil kebiasaan sesuai."
+      },
+      {
+        "ke": 2,
+        "nilai": "benar",
+        "catatan": "p1274-p1275: syubhat terlemah dan konsekuensi Sa'd bin Mu'adz, Hamzah, serta kesepakatan bersama tentang wafatnya sahabat sesuai."
+      },
+      {
+        "ke": 3,
+        "nilai": "benar",
+        "catatan": "p1276-p1278: syubhat kedua dan jawaban generasi lalu tidak dihitung dan yang datang tidak ditunggu sesuai; kutipan tepat."
+      },
+      {
+        "ke": 4,
+        "nilai": "benar",
+        "catatan": "p1279-p1281: pendapat kaum (tertinggal) dibantah; keseluruhan dinisbahkan pada masalah; sesuai."
+      },
+      {
+        "ke": 5,
+        "nilai": "benar",
+        "catatan": "p1282: beda orang tidak hadir dan wafat secara potensi dan nyata, serta orang gila dan anak kecil tidak ditunggu, sesuai."
+      },
+      {
+        "ke": 6,
+        "nilai": "benar",
+        "catatan": "p1283-p1287: kemungkinan tidak sama dengan penyelisihan nyata, pintu kemungkinan membatalkan hujjah, keseluruhan tetap kecuali diketahui; sesuai."
+      },
+      {
+        "ke": 7,
+        "nilai": "benar",
+        "catatan": "p1288: definisi rukun kedua dan tiga masalahnya sesuai teks."
+      }
+    ],
+    "independen": null,
+    "kode": {
+      "aturan": "konten@1",
+      "lolos": true,
+      "sumber_sha256": "8cbf2307a99246e123f584b944af6051631a9c2391bc6a9d650c0fe3e8706880",
+      "draf_sha256": "6bce47033f285a78710771bd5fb6f36ff79ac65839819f210e04f6bc29097240",
+      "waktu": "2026-11-27T20:45:02.312Z"
+    }
+  }
+}

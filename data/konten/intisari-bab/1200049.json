@@ -1,0 +1,165 @@
+{
+  "format": "surau-konten/1",
+  "jenis": "intisari-bab",
+  "lang": "id",
+  "edition_id": 12,
+  "section_id": 1200049,
+  "versi": 1,
+  "menggantikan": null,
+  "status": "draf",
+  "isi": {
+    "inti": "Menurut al-Ghazali, Allah Swt. menampakkan hukum-Nya lewat sebab yang terindra, dan penetapan sebab itu sendiri adalah hukum syariat yang menentukan sah, batal, ada', qadha, azimah, dan rukhsah.",
+    "ringkasan": "Al-Ghazali menjelaskan bahwa sebab dipasang syariat untuk menampakkan khithab Allah, dan memasang sebab itu juga hukum. Ia merinci empat pemakaian kata sebab di kalangan fuqaha', makna sah, batal, dan fasid pada ibadah dan akad, serta pembagian ada', qadha, dan i'adah sambil menolak pendapat al-Qadhi tentang qadha. Ia membedakan qadha hakiki dan kiasan pada haid, musafir, dan orang sakit, lalu menutup dengan makna azimah dan rukhsah serta membantah definisi rukhsah dari sebagian Ashab ar-Ra'yi.",
+    "gagasan": [
+      {
+        "judul": "Penetapan sebab bagi hukum juga termasuk hukum syariat, menurut al-Ghazali",
+        "isi": "Menurut al-Ghazali, karena khithab Allah sulit diketahui pada setiap keadaan, terutama sesudah wahyu terputus, Allah menampakkannya lewat perkara terindra yang dijadikan sebab hukum, seperti tergelincirnya matahari bagi shalat. Ibadah yang berulang paling jelas punya sebab; haji mungkin bersebab Ka'bah, sehingga hanya wajib sekali. Ia menegaskan bahwa pada pezina ada dua hukum Allah: wajibnya hadd dan dijadikannya zina sebab kewajiban itu, sebab zina tidak mewajibkan rajam dengan zatnya, berbeda dengan sebab akal. Karena itu sebab syar'i boleh dicari alasannya.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [120000557, 120000558, 120000560, 120000561],
+        "soal": {
+          "tanya": "Apa dua hukum Allah pada diri pezina, menurut al-Ghazali?",
+          "jawab": "Wajibnya hadd atasnya dan dijadikannya zina sebagai sebab kewajiban itu."
+        }
+      },
+      {
+        "judul": "Kata sebab dipakai fuqaha' dalam empat makna, menurut penjelasan penulis",
+        "isi": "Penulis menjelaskan bahwa asal kata sebab adalah jalan dan tali timba, dan batasannya adalah sesuatu yang di sisinya hal lain terjadi, bukan dengannya. Fuqaha' memakainya dalam empat makna: lawan dari pelaku langsung, seperti penggali sumur bersama yang mendorong korban; sebab dari sebab, seperti memanah bagi kematian; zat alasan tanpa sifatnya, seperti sumpah bagi kafarat dan milik nisab bagi zakat; dan sebab dalam arti alasan yang mewajibkan. Makna terakhir paling jauh dari bahasa, tetapi layak bagi alasan syar'i karena alasan itu hanya tanda yang menampakkan hukum.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [120000562, 120000563, 120000564],
+        "soal": {
+          "tanya": "Mengapa alasan syar'i layak disebut sebab, menurut penulis?",
+          "jawab": "Karena alasan syar'i tidak mewajibkan hukum dengan zatnya, tetapi menjadi tanda yang ditetapkan Allah untuk menampakkan hukum."
+        }
+      },
+      {
+        "judul": "Akad fasid adalah akad batal, bukan tingkatan ketiga seperti kata Abu Hanifah, menurut al-Ghazali",
+        "isi": "Dalam ibadah, ahli kalam menyebut sah apa yang sesuai syariat, wajib qadha atau tidak, sedangkan fuqaha' menyebut sah apa yang mencukupi dan menggugurkan qadha; shalat orang yang mengira dirinya suci sah menurut yang pertama dan fasid menurut yang kedua, dan menurut al-Ghazali istilah tidak perlu dipersoalkan. Dalam akad, sah adalah yang membuahkan hukumnya, batal yang tidak, dan fasid sinonim batal menurut pengikut asy-Syafi'i. Abu Hanifah menetapkan fasid sebagai tingkatan di antara keduanya; al-Ghazali menolaknya karena yang terlarang sifatnya terlarang pula pokoknya.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [120000567, 120000569, 120000570, 120000571],
+        "soal": {
+          "tanya": "Mengapa al-Ghazali menolak tingkatan fasid di antara sah dan batal yang ditetapkan Abu Hanifah?",
+          "jawab": "Karena setiap yang terlarang pada sifatnya juga terlarang pada pokoknya."
+        }
+      },
+      {
+        "judul": "Qadha hanya untuk ibadah yang waktunya ditentukan syariat lalu terlewat, menurut al-Ghazali",
+        "isi": "Ibadah yang dikerjakan pada waktunya disebut ada', sesudah waktunya qadha, dan yang diulang dalam waktunya karena cacat disebut i'adah. Al-Qadhi berpendapat orang yang mengira akan mati sebelum mengerjakan kewajiban berwaktu luas, lalu menunda dan ternyata hidup, berarti mengqadha. Al-Ghazali tidak menerimanya, sebab dugaan itu gugur ketika terbukti keliru, sehingga ia berniat ada'. Begitu pula zakat yang ditunda tetap ada', karena kesegeraannya hanya karena kebutuhan. Kesimpulannya, qadha khusus bagi ibadah yang waktunya ditentukan syariat lalu terlewat sebelum dikerjakan.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [120000574, 120000575, 120000576, 120000577, 120000578],
+        "soal": {
+          "tanya": "Apa yang dikerjakan orang yang menunda kewajiban karena mengira akan mati lalu ternyata hidup, menurut al-Ghazali?",
+          "jawab": "Ia mengerjakan ada', bukan qadha, karena dugaannya gugur ketika terbukti keliru."
+        }
+      },
+      {
+        "judul": "Puasa pengganti bagi perempuan haid disebut qadha secara kiasan, menurut al-Ghazali",
+        "isi": "Al-Ghazali membedakan qadha hakiki dan kiasan. Yang meninggalkan kewajiban dengan sengaja atau lupa mengqadha secara hakiki. Perempuan haid tidak wajib puasa, bahkan haram berpuasa, sehingga puasanya sesudah suci adalah kewajiban baru yang disebut qadha secara kiasan; menurutnya itu lebih baik daripada menyalahi ijmak bahwa ia tidak berdosa bila wafat saat haid. Puasa musafir yang menunda menurutnya juga lebih tepat tidak disebut qadha. Ia menilai lemah pendapat ahli zahir bahwa puasa musafir tidak sah dan pendapat al-Karkhi bahwa puasanya di Ramadan hanya menyegerakan kewajiban.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [120000579, 120000580, 120000582, 120000585, 120000588, 120000589],
+        "soal": {
+          "tanya": "Mengapa puasa pengganti perempuan haid hanya disebut qadha secara kiasan, menurut al-Ghazali?",
+          "jawab": "Karena ia tidak wajib bahkan haram berpuasa saat haid, sehingga puasanya sesudah suci adalah kewajiban baru."
+        }
+      },
+      {
+        "judul": "Puasa orang sakit yang takut mati diperselisihkan, dan al-Ghazali menyerahkannya pada ijtihad",
+        "isi": "Orang sakit yang tidak takut mati karena puasa sama dengan musafir. Adapun yang takut mati atau bahaya besar bermaksiat bila tidak makan. Al-Ghazali menyebut kemungkinan: puasanya tidak sah karena ia bermaksiat dengannya, atau sah seperti shalat di rumah rampasan karena maksiatnya terletak pada merusak jiwa. Bisa pula dijawab bahwa ia diperintah puasa sekaligus dilarang membinasakan diri, walau sulit membedakannya dengan puasa hari Nahar. Ia menyebutnya kemungkinan yang diperebutkan para mujtahid; bila puasanya tidak sah, penggantinya disebut qadha secara kiasan.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [120000591, 120000592],
+        "soal": {
+          "tanya": "Apa akibat bila puasa orang sakit yang takut mati dianggap tidak sah, menurut al-Ghazali?",
+          "jawab": "Penggantiannya disebut qadha hanya secara kiasan, seperti puasa pengganti perempuan haid."
+        }
+      },
+      {
+        "judul": "Rukhsah adalah kelapangan karena uzur padahal sebab pengharaman tetap ada, menurut al-Ghazali",
+        "isi": "Menurut al-Ghazali, azimah adalah yang diwajibkan Allah atas hamba, dan rukhsah adalah kelapangan berbuat karena uzur padahal sebab pengharaman tetap ada, seperti makan bangkai atau mengucap kekufuran karena dipaksa. Gugurnya beban umat terdahulu hanya kiasan, dan tayamum karena tidak ada air tidak tepat disebut rukhsah. Rukhsah yang wajib dikerjakan disebut rukhsah karena gugurnya hukuman, dan azimah karena meninggalkannya dihukum. Ia membantah definisi sebagian Ashab ar-Ra'yi bahwa rukhsah adalah yang dibolehkan padahal haram, karena itu saling bertentangan.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [120000595, 120000596, 120000597, 120000598, 120000599],
+        "soal": {
+          "tanya": "Mengapa definisi rukhsah sebagai sesuatu yang dibolehkan padahal haram ditolak al-Ghazali?",
+          "jawab": "Karena saling bertentangan: sesuatu yang dibolehkan tidak mungkin sekaligus haram."
+        }
+      }
+    ],
+    "kutipan": [
+      {
+        "gagasan": 1,
+        "passage_id": 120000561,
+        "char_start": 173,
+        "char_end": 276,
+        "terjemahan": "Yang dimaksud adalah bahwa menjadikan sebab-sebab sebagai sebab bagi hukum juga merupakan hukum dari syariat."
+      },
+      {
+        "gagasan": 4,
+        "passage_id": 120000578,
+        "char_start": 0,
+        "char_end": 121,
+        "terjemahan": "Jadi, yang benar adalah bahwa nama qadha dikhususkan bagi ibadah yang waktunya ditentukan oleh syariat, lalu waktu itu terlewat sebelum ibadah dikerjakan."
+      }
+    ],
+    "istilah": []
+  },
+  "asal": {
+    "pembuat": "claude-code",
+    "model": "claude-opus-5-5",
+    "plugin": "surau-redaksi@0.2.3",
+    "skill": "intisari-bab@1",
+    "operator": "agen",
+    "dibuat": "2026-11-28T03:37:43+07:00"
+  },
+  "periksa": {
+    "mandiri": [
+      {
+        "ke": 1,
+        "nilai": "benar",
+        "catatan": "p557-p561: sebab sebagai penampak khithab, haji bersebab Ka'bah, dua hukum pada pezina sesuai teks; kutipan tepat."
+      },
+      {
+        "ke": 2,
+        "nilai": "benar",
+        "catatan": "p562-p564: asal kata dan empat makna sebab beserta contohnya sesuai teks."
+      },
+      {
+        "ke": 3,
+        "nilai": "benar",
+        "catatan": "p567-p571: istilah ahli kalam dan fuqaha', akad sah/batal/fasid, penolakan tingkatan Abu Hanifah sesuai teks."
+      },
+      {
+        "ke": 4,
+        "nilai": "benar",
+        "catatan": "p574-p578: pendapat al-Qadhi ditolak (ada' bukan qadha), zakat ditunda tetap ada', kesimpulan khusus qadha; kutipan tepat."
+      },
+      {
+        "ke": 5,
+        "nilai": "benar",
+        "catatan": "p579-p589: qadha hakiki dan kiasan, haid, musafir, penolakan ahli zahir dan al-Karkhi sesuai teks."
+      },
+      {
+        "ke": 6,
+        "nilai": "benar",
+        "catatan": "p591-p592: tiga kemungkinan bagi orang sakit yang takut mati dan statusnya diserahkan kepada mujtahid sesuai teks."
+      },
+      {
+        "ke": 7,
+        "nilai": "benar",
+        "catatan": "p595-p599: definisi azimah dan rukhsah, contoh hakiki dan kiasan, tayamum, bantahan definisi Ashab ar-Ra'yi sesuai teks."
+      }
+    ],
+    "independen": null,
+    "kode": {
+      "aturan": "konten@1",
+      "lolos": true,
+      "sumber_sha256": "d1501f281643733fcaf9bb6c2de3692c1d8e99cb3eccb7b2d957f1316251480d",
+      "draf_sha256": "0c2a64f93d6a44709c7fd3ffcf3f6bbfe965efca45793d4ee51bb301f8383ed0",
+      "waktu": "2026-11-27T20:43:09.002Z"
+    }
+  }
+}

@@ -1,0 +1,149 @@
+{
+  "format": "surau-konten/1",
+  "jenis": "intisari-bab",
+  "lang": "id",
+  "edition_id": 12,
+  "section_id": 1200283,
+  "versi": 1,
+  "menggantikan": null,
+  "status": "draf",
+  "isi": {
+    "inti": "Menurut al-Ghazali, taklid adalah menerima ucapan tanpa hujjah dan bukan jalan menuju ilmu, sedangkan orang awam wajib bertanya kepada ulama yang ia kenal berilmu dan adil.",
+    "ringkasan": "Al-Ghazali membuka dengan batasan taklid dan membantah Hasywiyah serta Ta'limiyah yang menjadikannya jalan mengenal kebenaran dan mengharamkan nazhar. Ia lalu menetapkan bahwa orang awam wajib meminta fatwa, membantah sebagian Qadariyah yang mewajibkan mereka nazhar dan mengikuti imam maksum. Orang awam hanya bertanya kepada yang dikenal berilmu dan adil. Bila mufti banyak, ia boleh bertanya kepada siapa saja; bila fatwa mereka berbeda, al-Qadhi membolehkan memilih, tetapi al-Ghazali memandang ia wajib mengikuti yang lebih utama menurut dugaannya.",
+    "gagasan": [
+      {
+        "judul": "Taklid bukan jalan menuju ilmu, menurut al-Ghazali yang membantah Hasywiyah dan Ta'limiyah",
+        "isi": "Al-Ghazali mendefinisikan taklid sebagai menerima ucapan tanpa hujjah, dan itu bukan jalan menuju ilmu, baik dalam ushul maupun furu'. Hasywiyah dan Ta'limiyah berpendapat taklid adalah jalan mengenal kebenaran dan wajib, sedangkan nazhar haram. Ia membantah: kejujuran orang yang diikuti tidak diketahui secara dharuri, jadi butuh dalil. Menerima ucapan mufti dan saksi bukan taklid, karena kewajibannya ditetapkan ijmak; itu menerima ucapan dengan hujjah. Mengikuti tanpa hujjah dan tanpa pengetahuan, menurutnya, bersandar pada kebodohan.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [120003127, 120003128, 120003129, 120003130],
+        "soal": {
+          "tanya": "Mengapa menerima fatwa mufti dan kesaksian saksi tidak disebut taklid, menurut al-Ghazali?",
+          "jawab": "Kewajiban menerimanya ditetapkan ijmak, sehingga itu menerima ucapan dengan hujjah."
+        }
+      },
+      {
+        "judul": "Alasan para pembela taklid tidak bisa dipertahankan, menurut penulis",
+        "isi": "Penulis bertanya kepada pembela taklid: bila yang mereka ikuti mungkin keliru, mereka ragu pada mazhabnya; bila mustahil keliru, dari mana mereka tahu? Ketenangan jiwa tidak membedakan mereka dari Yahudi dan Nasrani. Alasan bahwa itu mazhab kebanyakan orang dijawab bahwa kebenaran bisa halus dan hanya dicapai sedikit orang, dan kebanyakan tidak menjadi ukuran. Kekhawatiran tersesat karena nazhar dijawab bahwa banyak pula orang bertaklid yang tersesat, seperti orang yang mati kehausan karena takut tersedak. Larangan berdebat, menurutnya, larangan berdebat dengan kebatilan.",
+        "sikap": "refuted",
+        "jenis": "idea",
+        "dasar": [120003131, 120003132, 120003133, 120003135, 120003137, 120003138],
+        "soal": {
+          "tanya": "Bagaimana penulis menjawab alasan bahwa taklid aman dari kesesatan para ahli nazhar?",
+          "jawab": "Banyak pula orang bertaklid yang tersesat, maka meninggalkan nazhar seperti mati kehausan karena takut tersedak."
+        }
+      },
+      {
+        "judul": "Orang awam wajib meminta fatwa dan mengikuti ulama, menurut al-Ghazali",
+        "isi": "Sebagian Qadariyah berkata orang awam wajib nazhar terhadap dalil dan mengikuti imam maksum; al-Ghazali menyebutnya batil dengan dua jalan. Pertama, ijmak sahabat: mereka memberi fatwa kepada orang awam tanpa menyuruh mereka mencapai derajat ijtihad; klaim Imamiyah bahwa Ali diam karena taqiyah ia sebut ucapan orang bodoh. Kedua, membebani semua orang mencapai ijtihad akan memutus pertanian, keturunan, dan pekerjaan, lalu meruntuhkan ilmu itu sendiri. Ini bukan taklid, karena wajibnya mengikuti mufti ditetapkan ijmak, seperti hakim menerima saksi. Ucapan asy-Syafi'i yang mengecualikan Nabi saw. ia pahami sebagai penamaan majaz.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [120003141, 120003142, 120003143, 120003144, 120003145, 120003146],
+        "soal": {
+          "tanya": "Apa akibat bila semua orang awam dibebani mencapai derajat ijtihad, menurut al-Ghazali?",
+          "jawab": "Pertanian, keturunan, dan pekerjaan terputus, dunia rusak, dan ilmu sendiri ikut lenyap."
+        }
+      },
+      {
+        "judul": "Hanya yang dikenal berilmu dan adil boleh ditanya orang awam, menurut al-Ghazali",
+        "isi": "Orang yang dikenal bodoh tidak ditanya, dan ini disepakati. Sebagian kaum berkata boleh bertanya kepada orang yang kebodohannya tidak diketahui tanpa menyelidiki; al-Ghazali menilainya rusak, sebab setiap orang yang wajib menerima ucapan orang lain wajib mengenal keadaannya, seperti umat mengenal rasul lewat mukjizat dan hakim mengenal keadilan saksi. Tentang mufti yang keadilannya belum diketahui, ia menyebut dua kemungkinan: bertanya dulu tentang keadilannya, atau berpegang pada lahiriah bahwa ulama itu adil, apalagi yang masyhur berfatwa, karena kebanyakan ulama adil walau kebanyakan manusia awam.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [120003148, 120003149, 120003150],
+        "soal": {
+          "tanya": "Mengapa orang awam tidak boleh bertanya kepada orang yang tidak diketahui keadaannya, menurut al-Ghazali?",
+          "jawab": "Setiap orang yang wajib menerima ucapan orang lain wajib mengenal keadaannya terlebih dahulu."
+        }
+      },
+      {
+        "judul": "Mufti yang lebih utama wajib diikuti saat fatwa berbeda, menurut al-Ghazali yang menyelisihi al-Qadhi",
+        "isi": "Bila di negeri hanya ada satu mufti, orang awam wajib merujuk kepadanya; bila banyak, ia boleh bertanya kepada siapa saja, sesuai praktik masa sahabat, dan al-Ghazali menolak pendapat kaum yang mewajibkan merujuk yang paling utama. Bila dua mufti berbeda dan setara, ia bertanya lagi, lalu memilih bila mereka tetap berbeda. Bila salah satunya lebih utama, al-Qadhi membolehkan memilih, sedangkan al-Ghazali memandang ia wajib mengikuti yang lebih utama, tidak memilih mazhab menurut selera, karena kekeliruan pada yang lebih alim lebih jauh dan manusia perlu dikendalikan oleh taklif.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [120003152, 120003153, 120003154, 120003155, 120003156, 120003157],
+        "soal": {
+          "tanya": "Apa pendapat al-Ghazali bila salah satu dari dua mufti yang berbeda lebih utama?",
+          "jawab": "Orang awam wajib mengikuti yang lebih utama menurut dugaannya, bukan memilih sesuai selera."
+        }
+      },
+      {
+        "judul": "Keutamaan mufti bisa dikenali orang awam lewat kabar dan tanda, menurut penulis",
+        "isi": "Penulis berdalil bahwa mujtahid pun wajib lebih dulu mendapatkan zhann lalu mengikutinya, sehingga zhann orang awam juga semestinya berpengaruh. Ada keberatan bahwa orang awam menilai dengan sangkaan dan tertipu lahiriah. Penulis menerima bahwa keberatan itu nyata, tetapi menjawab dengan perumpamaan: orang tua yang memberi obat kepada anaknya tanpa dokter dianggap lalai, dan bila ada dua dokter berbeda lalu ia menyelisihi yang lebih utama ia juga lalai. Keutamaan diketahui lewat kabar yang tersebar dan tanda-tanda, sehingga orang awam tidak boleh menyelisihi dugaannya karena selera.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [120003158, 120003159, 120003160],
+        "soal": {
+          "tanya": "Lewat apa orang awam mengetahui mufti yang lebih utama, menurut penulis?",
+          "jawab": "Lewat kabar yang tersebar dan tanda-tanda, tanpa meneliti ilmu itu sendiri."
+        }
+      }
+    ],
+    "kutipan": [
+      {
+        "gagasan": 1,
+        "passage_id": 120003130,
+        "char_start": 751,
+        "char_end": 942,
+        "terjemahan": "Yang kami maksud dengan taklid adalah menerima ucapan tanpa hujjah; maka di mana hujjah tidak tegak dan kejujuran tidak diketahui secara dharuri maupun dengan dalil, mengikutinya berarti bersandar pada kebodohan."
+      },
+      {
+        "gagasan": 5,
+        "passage_id": 120003156,
+        "char_start": 0,
+        "char_end": 346,
+        "terjemahan": "Yang lebih utama menurutku, ia wajib mengikuti yang lebih utama. Siapa yang meyakini asy-Syafi'i lebih alim dan kebenaran lebih sering berada pada mazhabnya, ia tidak boleh mengambil mazhab penyelisihnya karena selera, dan orang awam tidak boleh memungut dari mazhab-mazhab yang paling ia sukai dalam setiap masalah sehingga menjadi longgar."
+      }
+    ],
+    "istilah": []
+  },
+  "asal": {
+    "pembuat": "claude-code",
+    "model": "claude-opus-5-5",
+    "plugin": "surau-redaksi@0.2.3",
+    "skill": "intisari-bab@1",
+    "operator": "agen",
+    "dibuat": "2026-11-28T03:52:18+07:00"
+  },
+  "periksa": {
+    "mandiri": [
+      {
+        "ke": 1,
+        "nilai": "benar",
+        "catatan": "p3127-p3130: batasan taklid, Hasywiyah dan Ta'limiyah, bantahan kejujuran yang butuh dalil, mufti dan saksi diterima dengan hujjah; kutipan tepat."
+      },
+      {
+        "ke": 2,
+        "nilai": "benar",
+        "catatan": "p3131-p3138: pertanyaan kepada pembela taklid, alasan mayoritas, kesesatan orang bertaklid, dan larangan berdebat dengan kebatilan sesuai teks tanpa isi ayat dan tanpa status riwayat."
+      },
+      {
+        "ke": 3,
+        "nilai": "benar",
+        "catatan": "p3141-p3146: bantahan sebagian Qadariyah dengan ijmak sahabat dan akibat beban ijtihad, klaim taqiyah Imamiyah, dan penjelasan ucapan asy-Syafi'i sesuai teks."
+      },
+      {
+        "ke": 4,
+        "nilai": "benar",
+        "catatan": "p3148-p3150: tidak bertanya kepada yang dikenal bodoh, pendapat kaum yang tidak mewajibkan meneliti dinilai rusak, dan dua kemungkinan untuk mufti yang belum dikenal sesuai teks."
+      },
+      {
+        "ke": 5,
+        "nilai": "benar",
+        "catatan": "p3152-p3157: satu mufti wajib dirujuk, banyak mufti boleh siapa saja, pilihan al-Qadhi dan penyelisihan al-Ghazali yang mewajibkan yang lebih utama sesuai kutipan."
+      },
+      {
+        "ke": 6,
+        "nilai": "benar",
+        "catatan": "p3158-p3160: dalil zhann mujtahid, keberatan yang diakui nyata, dan perumpamaan dokter sesuai teks."
+      }
+    ],
+    "independen": null,
+    "kode": {
+      "aturan": "konten@1",
+      "lolos": true,
+      "sumber_sha256": "d09126883fd20a8f8de708ed5972b8f711b3a9fa5a54bebddefd9792a771b96a",
+      "draf_sha256": "23102b0f430c29e823d377a6007d952aea6dfd908471b931f3570321de5c778b",
+      "waktu": "2026-11-27T20:54:19.823Z"
+    }
+  }
+}

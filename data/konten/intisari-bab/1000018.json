@@ -1,0 +1,126 @@
+{
+  "format": "surau-konten/1",
+  "edition_id": 10,
+  "section_id": 1000018,
+  "lang": "id",
+  "versi": 1,
+  "menggantikan": null,
+  "status": "draf",
+  "asal": {
+    "pembuat": "claude-code",
+    "model": "claude-opus-5-5",
+    "plugin": "surau-redaksi@0.2.3",
+    "skill": "intisari-bab@1",
+    "operator": "agen",
+    "dibuat": "2026-11-28T03:30:00+07:00"
+  },
+  "periksa": {
+    "mandiri": [
+      {
+        "ke": 1,
+        "nilai": "benar",
+        "catatan": "p1724-p1725: sutra haram bagi laki-laki dan khuntsa dalam pemakaian menurut kebiasaan, pengecualian Ka'bah dan makam nabi menurut al-mu'tamad, isian sutra, syarat jahitan sesuai teks."
+      },
+      {
+        "ke": 2,
+        "nilai": "benar",
+        "catatan": "p1726-p1728: ukuran timbangan bukan tampilan, athlas halal dengan pendapat yang mempersempit, za'faran disamakan sutra, 'ushfur makruh, benda kecil dari sutra sesuai teks."
+      },
+      {
+        "ke": 3,
+        "nilai": "benar",
+        "catatan": "p1729-p1730: pita tidak melebihi berat kain dan empat jari lebarnya, tambalan empat jari, pinggiran menurut kebiasaan, wali memakaikan tanpa menghamparkan, darurat dan hajat sesuai teks."
+      },
+      {
+        "ke": 4,
+        "nilai": "benar",
+        "catatan": "p1731-p1739: emas dan perak haram sedikit maupun banyak, cincin perak, hidung, ujung jari, gigi tetapi bukan jari utuh, hiasan perak alat perang dan alasannya, sepuhan haram sesuai teks."
+      },
+      {
+        "ke": 5,
+        "nilai": "benar",
+        "catatan": "p1735-p1738: perempuan boleh sutra secara umum, kain berhias emas hanya dipakai menurut al-mu'tamad dengan alasannya, bejana haram bagi semua, tindik hidung haram dan telinga perempuan boleh sesuai teks."
+      }
+    ],
+    "independen": null,
+    "kode": {
+      "aturan": "konten@1",
+      "lolos": true,
+      "sumber_sha256": "6e4d0a0f174ea6328ec3a01a30a514c3d49ba49580895d76c69ec17e8ee959d2",
+      "draf_sha256": "26df5bef4a1639f62eed2ff6134c201a193ccaba0248c8460dc0cab6dcd233a5",
+      "waktu": "2026-11-27T20:37:15.266Z"
+    }
+  },
+  "jenis": "intisari-bab",
+  "isi": {
+    "inti": "Menurut Syaikh Nawawi, sutra serta perhiasan emas dan perak diharamkan bagi laki-laki dan khuntsa dengan sejumlah pengecualian, sedangkan perempuan dibolehkan memakainya kecuali bejana dan beberapa cara pemakaian.",
+    "ringkasan": "Penulis membuka bab dengan larangan memakai sutra bagi laki-laki dan khuntsa beserta contoh pemakaian yang termasuk dan tidak termasuk, lalu kain berwarna za'faran dan 'ushfur, benda kecil dari sutra yang dihalalkan, ukuran pinggiran dan tambalan sutra, serta keadaan darurat dan hajat. Sesudah itu ia membahas larangan perhiasan emas dan perak bagi laki-laki dengan pengecualian cincin perak, gigi dan ujung jari palsu, serta hiasan perak pada alat perang. Bab ditutup dengan kebolehan bagi perempuan, anak kecil, dan orang gila, larangan bejana emas dan perak bagi semua, serta hukum menindik hidung dan telinga dan menghiasi mushaf.",
+    "gagasan": [
+      {
+        "judul": "Sutra haram dipakai laki-laki dan khuntsa dalam setiap pemakaian menurut kebiasaan, menurut penulis",
+        "isi": "Penulis menyebut laki-laki dan khuntsa tidak boleh memakai sutra dalam bentuk apa pun yang menurut kebiasaan terhitung pemakaian, seperti menulis di atasnya bila penulisnya laki-laki, duduk di bawahnya, berselimut dengannya, jubah yang luar atau dalamnya sutra, duduk atau bersandar padanya tanpa penghalang, dan menutup dinding dengannya kecuali kain penutup Ka'bah dan, menurut al-mu'tamad, makam para nabi. Isian jubah yang sutra saja tidak berpengaruh, dan sutra yang tertutup jahitan kain lain menjadi halal, tetapi sekadar diletakkan tanpa dijahit tidak cukup.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [100001724, 100001725],
+        "soal": {
+          "tanya": "Apa syarat agar jubah atau selimut bersutra menjadi halal dipakai laki-laki menurut penulis?",
+          "jawab": "Sutranya ditutup kain lain yang dijahit di atasnya; sekadar diletakkan tanpa jahitan tidak cukup."
+        }
+      },
+      {
+        "judul": "Ukuran sutra dihitung dengan timbangan, bukan tampilan, menurut Syaikh Nawawi",
+        "isi": "Menurut Syaikh Nawawi, pakaian yang sebagian besarnya sutra haram, sedangkan bila sebagian besarnya bukan sutra atau keduanya sama, tidak haram; ukurannya timbangan, bukan yang tampak di mata, sehingga kain athlas yang dikenal halal, walau ada pendapat yang mengharamkannya dan itu ia nilai mempersempit. Kain yang dicelup za'faran disamakan dengan sutra, kain 'ushfur makruh, dan warna lain halal tanpa makruh menurut al-mu'tamad. Ia juga merinci benda kecil yang boleh dari sutra, seperti tali kunci, kantong mushaf, dan benang tasbih, dengan rincian khusus untuk rumbai tasbih.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [100001726, 100001727, 100001728],
+        "soal": {
+          "tanya": "Dengan apa ukuran banyaknya sutra pada kain campuran ditentukan menurut Syaikh Nawawi?",
+          "jawab": "Dengan timbangan, bukan dengan yang tampak dalam penglihatan."
+        }
+      },
+      {
+        "judul": "Pinggiran sutra dibatasi empat jari dan darurat membolehkan sutra, menurut penulis",
+        "isi": "Penulis membolehkan pita sutra pada pakaian dengan syarat tidak melebihi berat kainnya dan lebarnya tidak lebih dari empat jari walau panjangnya lebih, serta tambalan tidak lebih dari empat jari panjang dan lebar. Pinggiran sutra boleh sebatas kebiasaan orang semisalnya, dan lebihnya wajib dipotong. Wali yang berhak mendidik boleh memakaikan sutra kepada anak kecil dan orang gila, tetapi tidak menghamparkannya. Sutra juga boleh dipakai karena darurat, seperti panas dan dingin yang membinasakan atau perang mendadak, dan karena hajat, seperti kudis, kutu, dan menutup aurat bila tidak ada kain lain.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [100001729, 100001730],
+        "soal": {
+          "tanya": "Berapa batas lebar pita sutra pada pakaian laki-laki menurut penulis?",
+          "jawab": "Tidak lebih dari empat jari lebarnya, walaupun panjangnya lebih."
+        }
+      },
+      {
+        "judul": "Perhiasan emas dan perak haram bagi laki-laki kecuali beberapa hal, menurut penulis",
+        "isi": "Penulis mengharamkan perhiasan emas dan perak atas laki-laki dan khuntsa, sedikit maupun banyak. Pengecualiannya: cincin perak sesuai kebiasaan orang semisalnya, hidung, ujung jari, dan gigi dari keduanya, tetapi tidak satu jari utuh, serta hiasan perak pada alat perang yang lazim seperti pedang, tombak, dan perisai tanpa berlebihan, karena tujuannya membuat marah orang kafir. Hiasan itu tidak berlaku untuk sarung pedang, pelana, dan kekang, emas tetap haram mutlak, dan perempuan serta khuntsa tidak boleh memakai hiasan alat perang. Menyepuh, tanpa menempelkan kepingan, haram mutlak karena menyia-nyiakan harta.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [100001731, 100001732, 100001733, 100001734, 100001739],
+        "soal": {
+          "tanya": "Mengapa penulis membolehkan hiasan perak pada alat perang bagi laki-laki?",
+          "jawab": "Karena tujuannya membuat marah orang kafir, dan itu tercapai walau pemiliknya bukan sedang berperang."
+        }
+      },
+      {
+        "judul": "Perempuan boleh memakai emas dan perak kecuali bejana dan selain pakaian, menurut Syaikh Nawawi",
+        "isi": "Menurut Syaikh Nawawi, perempuan boleh memakai sutra sebagai pakaian, alas, dan lainnya, sedangkan kain yang ditenun, disepuh, atau disulam emas dan perak hanya halal dipakai sebagai pakaian menurut al-mu'tamad, karena alasan kehalalannya adalah berhias yang mendorong kecenderungan kepadanya, dan itu tidak ada selain pada pakaian. Semua jenis emas dan perak boleh bagi perempuan kecuali bejana, seperti tempat dupa dan wadah cangkir, yang haram bagi laki-laki dan perempuan. Wali boleh memakaikan perhiasan emas dan perak kepada anak kecil. Menindik hidung haram bagi siapa pun, sedangkan menindik telinga perempuan boleh, tetapi telinga anak laki-laki tidak, menurut al-mu'tamad, dan mushaf boleh dihiasi perak, dan emas khusus bagi perempuan.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [100001735, 100001736, 100001737, 100001738],
+        "soal": {
+          "tanya": "Pemakaian emas dan perak apa yang tetap haram bagi perempuan menurut Syaikh Nawawi?",
+          "jawab": "Bejana, seperti tempat dupa dan wadah cangkir, serta kain berhias emas selain untuk dipakai."
+        }
+      }
+    ],
+    "kutipan": [
+      {
+        "gagasan": 5,
+        "passage_id": 100001735,
+        "char_start": 274,
+        "char_end": 430,
+        "terjemahan": "Karena alasan kehalalannya adalah perempuan berhias, yang mendorong kecenderungan kepadanya dan hubungan suami istri yang membawa kepada banyaknya keturunan yang dikehendaki syariat, dan hal itu tidak ada pada selain pakaian."
+      }
+    ],
+    "istilah": []
+  }
+}

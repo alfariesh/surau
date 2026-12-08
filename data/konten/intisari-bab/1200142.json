@@ -1,0 +1,158 @@
+{
+  "format": "surau-konten/1",
+  "jenis": "intisari-bab",
+  "lang": "id",
+  "edition_id": 12,
+  "section_id": 1200142,
+  "versi": 1,
+  "menggantikan": null,
+  "status": "draf",
+  "isi": {
+    "inti": "Menurut al-Ghazali, syariat nabi-nabi sebelum Islam bukan sumber hukum bagi Nabi saw. sesudah diutus, sebab beliau, para sahabat, dan umat tidak pernah merujuk kepadanya.",
+    "ringkasan": "Al-Ghazali membuka penutup kutub kedua dengan empat sumber yang dikira dalil padahal bukan: syariat umat terdahulu, pendapat sahabat, istihsan, dan istishlah. Ia lebih dahulu membahas apakah Nabi saw. sebelum diutus beribadah dengan syariat nabi tertentu, dan menilainya mungkin tetapi tidak diketahui pasti. Sesudah diutus, ia memilih bahwa beliau tidak diperintah mengikuti syariat sebelumnya, dengan empat jalan dalil. Lalu ia menjawab dalil lawan dari lima ayat dan tiga hadits.",
+    "gagasan": [
+      {
+        "judul": "Ibadah Nabi saw. sebelum diutus mungkin, tetapi tak diketahui pasti, menurut al-Ghazali",
+        "isi": "Al-Ghazali menyebut empat sumber yang dikira dalil padahal bukan: syariat umat terdahulu, pendapat sahabat, istihsan, dan istishlah. Tentang Nabi saw. sebelum diutus, ada yang berkata beliau tidak beribadah dengan syariat apa pun, dan ada yang menisbahkannya kepada Nuh, Ibrahim, Musa, atau Isa as. Pilihan al-Ghazali, semuanya mungkin secara akal, tetapi yang terjadi tidak diketahui pasti, dan menduga-duga perkara yang tidak terkait amal sekarang tidak berarti. Atas alasan bahwa kaum itu tentu membanggakannya, ia membalik: bila beliau bebas dari syariat pun tentu tersiar.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [120001414, 120001415, 120001416],
+        "soal": {
+          "tanya": "Apa pilihan al-Ghazali tentang syariat yang diikuti Nabi saw. sebelum diutus?",
+          "jawab": "Semua kemungkinan boleh secara akal, tetapi yang benar-benar terjadi tidak diketahui secara pasti."
+        }
+      },
+      {
+        "judul": "Dakwah Musa dan Isa tidak membuktikan Nabi saw. pengikut mereka, menurut penulis",
+        "isi": "Penentang berdalil bahwa Musa dan Isa as. menyeru seluruh mukallaf, sehingga Nabi saw. termasuk di dalamnya. Penulis menolaknya: lafaz umum dari keduanya tidak dinukil mutawatir, dan bisa jadi pengganti syariat mereka dikecualikan, atau masa itu masa fatrah ketika syariat terhapus. Mereka juga berdalil bahwa beliau shalat, berhaji, dan menyembelih hewan; jawabnya, tidak ada yang mutawatir, beliau bisa menyembelih karena tidak ada larangan sebelum syariat, dan meninggalkan bangkai karena jijik, seperti meninggalkan dhabb.",
+        "sikap": "refuted",
+        "jenis": "idea",
+        "dasar": [120001417, 120001418, 120001419, 120001420, 120001422, 120001423],
+        "soal": {
+          "tanya": "Mengapa Nabi saw. meninggalkan bangkai sebelum diutus, menurut kemungkinan yang disebut penulis?",
+          "jawab": "Karena jijik secara tabiat, sebagaimana beliau meninggalkan makan dhabb karena jijik."
+        }
+      },
+      {
+        "judul": "Nabi boleh diutus dengan syariat yang sudah ada, menolak sebagian Qadariyyah, menurut al-Ghazali",
+        "isi": "Menurut al-Ghazali, secara akal Allah Swt. boleh memerintah hamba-Nya dengan syariat lama, baru, atau campuran keduanya. Sebagian Qadariyyah menyangka nabi hanya diutus dengan syariat baru, karena tanpa pembaruan pengutusannya tidak berfaedah. Al-Ghazali menjawab bahwa itu sama dengan bolehnya menegakkan dua dalil dan mengutus dua rasul bersama, seperti Musa dan Harun, Dawud dan Sulaiman, bahkan seperti diciptakannya dua mata padahal satu cukup. Pendapat mereka juga bersandar pada tuntutan faedah dalam perbuatan Allah, dan itu sewenang-wenang.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [120001424, 120001425, 120001426, 120001427],
+        "soal": {
+          "tanya": "Contoh apa yang dipakai al-Ghazali untuk bolehnya dua rasul dengan satu syariat?",
+          "jawab": "Pengutusan Musa dan Harun, Dawud dan Sulaiman, bahkan diciptakannya dua mata padahal satu sudah cukup."
+        }
+      },
+      {
+        "judul": "Sesudah diutus, Nabi saw. tidak diperintah mengikuti syariat sebelumnya, menurut pilihan al-Ghazali",
+        "isi": "Semua sepakat syariat Islam tidak menasakh seluruh syariat, seperti wajibnya iman dan haramnya zina. Perselisihannya, apakah dalam setiap peristiwa beliau wajib mengikuti agama mereka kecuali ada wahyu yang menyelisihi. Al-Ghazali memilih tidak. Jalan pertama: ketika Mu'adz diutus ke Yaman, ia menyebut Al-Qur'an, sunah, dan ijtihad tanpa menyebut Taurat dan Injil, lalu Nabi saw. membenarkannya. Menurut penulis, kata kitab di situ dipahami kaum muslim sebagai Al-Qur'an, Mu'adz tidak dikenal mempelajari Taurat, dan Nabi saw. marah ketika Umar membaca selembar Taurat.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [120001427, 120001428, 120001430],
+        "soal": {
+          "tanya": "Apa yang tidak disebut Mu'adz ketika ditanya dengan apa ia akan memutuskan perkara?",
+          "jawab": "Ia tidak menyebut Taurat, Injil, atau syariat umat sebelumnya, hanya Al-Qur'an, sunah, dan ijtihad."
+        }
+      },
+      {
+        "judul": "Nabi saw. dan para sahabat tidak pernah merujuk Taurat dalam hukum, sebagai dalil al-Ghazali",
+        "isi": "Jalan kedua: bila diperintah mengikuti syariat terdahulu, Nabi saw. tentu merujuk dan menelitinya, tidak menunggu wahyu dalam zhihar, tuduhan zina, dan waris; beliau hanya merujuk Taurat dalam rajam dua orang Yahudi untuk menunjukkan bahwa itu tidak menyalahi agama mereka. Jalan ketiga: mempelajarinya akan menjadi fardu kifayah, dan para sahabat akan merujuknya dalam 'aul, waris kakek, dan lainnya, apalagi sudah ada ulama Yahudi yang masuk Islam seperti Abdullah bin Salam, Ka'b al-Ahbar, dan Wahb. Jalan keempat, ijma' bahwa syariat ini menasakh, ia nilai lemah.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [120001431, 120001432, 120001433, 120001434],
+        "soal": {
+          "tanya": "Mengapa al-Ghazali menilai lemah jalan keempat tentang ijma' bahwa syariat ini menasakh?",
+          "jawab": "Karena penisbahan syariat kepada Nabi saw. bisa bermakna kiasan, yaitu diketahui melalui beliau."
+        }
+      },
+      {
+        "judul": "Ayat-ayat yang dipakai lawan hanya menunjuk pokok tauhid, bukan rincian hukum, menurut penulis",
+        "isi": "Lawan berdalil dengan lima ayat tentang para nabi, millah Ibrahim, agama yang diwasiatkan kepada Nuh, dan Taurat. Penulis menjawab bahwa yang dimaksud adalah pokok agama dan tauhid yang sama di semua syariat, bukan hukum yang bisa dinasakh. Syariat para nabi berbeda-beda dan saling menasakh, sehingga mustahil semuanya diikuti. Dalil-dalil itu saling bertentangan bila dipakai sekaligus untuk Ibrahim, Nuh, dan Musa, dan Nabi saw. tidak pernah meneliti rincian millah Ibrahim atau syariat Nuh yang sudah lama terhapus.",
+        "sikap": "refuted",
+        "jenis": "idea",
+        "dasar": [120001435, 120001437, 120001438, 120001439, 120001440, 120001442],
+        "soal": {
+          "tanya": "Apa yang dimaksud petunjuk dan millah dalam dalil lawan, menurut jawaban penulis?",
+          "jawab": "Pokok agama dan tauhid yang disepakati semua syariat, bukan rincian hukum yang bisa dinasakh."
+        }
+      },
+      {
+        "judul": "Tiga hadits yang dipakai lawan tidak menunjukkan Nabi saw. mengikuti Taurat, menurut al-Ghazali",
+        "isi": "Lawan berdalil dengan tiga hadits. Pertama, qishash gigi yang disebut beliau sebagai ketetapan kitab Allah; al-Ghazali menjawab bahwa dasarnya ada pada ayat lain di dalam Al-Qur'an. Kedua, perintah shalat bagi yang tertidur atau lupa sambil membaca ayat yang ditujukan kepada Musa as.; menurutnya beliau mewajibkannya dengan wahyu kepadanya dan hanya mengingatkan bahwa mereka diperintah seperti Musa. Ketiga, rujukan kepada Taurat dalam rajam dua orang Yahudi hanya untuk membantah pengingkaran mereka.",
+        "sikap": "refuted",
+        "jenis": "idea",
+        "dasar": [120001444, 120001446, 120001447],
+        "soal": {
+          "tanya": "Mengapa Nabi saw. merujuk Taurat dalam rajam dua orang Yahudi, menurut al-Ghazali?",
+          "jawab": "Untuk mendustakan pengingkaran mereka terhadap rajam, bukan karena beliau mengikuti Taurat."
+        }
+      }
+    ],
+    "kutipan": [
+      {
+        "gagasan": 1,
+        "passage_id": 120001415,
+        "char_start": 610,
+        "char_end": 827,
+        "terjemahan": "Yang dipilih adalah bahwa semua kemungkinan ini boleh secara akal, tetapi yang terjadi tidak diketahui dengan jalan yang pasti, dan menduga-duga perkara yang kini tidak terkait dengan ibadah amaliah tidak ada artinya."
+      }
+    ],
+    "istilah": []
+  },
+  "asal": {
+    "pembuat": "claude-code",
+    "model": "claude-opus-5-5",
+    "plugin": "surau-redaksi@0.2.3",
+    "skill": "intisari-bab@1",
+    "operator": "agen",
+    "dibuat": "2026-11-28T03:41:30+07:00"
+  },
+  "periksa": {
+    "mandiri": [
+      {
+        "ke": 1,
+        "nilai": "benar",
+        "catatan": "p1414-p1416: empat sumber yang dikira dalil, pendapat tentang syariat sebelum diutus, pilihan penulis dan bantahan baliknya sesuai; kutipan tepat."
+      },
+      {
+        "ke": 2,
+        "nilai": "benar",
+        "catatan": "p1417-p1423: dua syubhat dan dua jawaban masing-masing (tanpa mutawatir, fatrah, jijik seperti dhabb) sesuai."
+      },
+      {
+        "ke": 3,
+        "nilai": "benar",
+        "catatan": "p1424-p1427: kebolehan akal, pendapat sebagian Qadariyyah, contoh dua rasul dan dua mata, tuntutan faedah sewenang-wenang sesuai, tanpa isi ayat."
+      },
+      {
+        "ke": 4,
+        "nilai": "benar",
+        "catatan": "p1427-p1430: titik perselisihan, pilihan penulis, hadits Mu'adz, kitab berarti Al-Qur'an, dan kemarahan atas Umar sesuai."
+      },
+      {
+        "ke": 5,
+        "nilai": "benar",
+        "catatan": "p1431-p1434: jalan kedua sampai keempat, rajam Yahudi, nama ulama Yahudi yang masuk Islam, dan penilaian lemah jalan keempat sesuai."
+      },
+      {
+        "ke": 6,
+        "nilai": "benar",
+        "catatan": "p1435-p1442: jawaban atas ayat-ayat lawan diringkas sebagai pokok tauhid dan saling bertentangan, tanpa menulis isi ayat."
+      },
+      {
+        "ke": 7,
+        "nilai": "benar",
+        "catatan": "p1444-p1447: tiga hadits dan jawaban penulis sesuai; isi ayat qishash tidak ditulis."
+      }
+    ],
+    "independen": null,
+    "kode": {
+      "aturan": "konten@1",
+      "lolos": true,
+      "sumber_sha256": "6a72b2e76c64662e501d45b3460d1c27a621d90739da9bd30f873ce12afa89e4",
+      "draf_sha256": "265ab89db4980856ca039eacb318fccdd038b01863693105088150e2b288898b",
+      "waktu": "2026-11-27T20:45:03.109Z"
+    }
+  }
+}

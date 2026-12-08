@@ -5,7 +5,7 @@
 
 - Sumber: Shamela `book/246/9246.db`, sha256 `ed96842363e9452c062b74ded000a7e40ecd56f13a9b88831bb11fd424c22cfe`
 - Patch daftar isi: `–` · peta ID: `data/ids/al-munqidz-min-adh-dhalal-9246.json`
-- Korpus: `kitab-v11` · NORM_VERSION 2
+- Korpus: `kitab-v12` · NORM_VERSION 2
 
 ## Invarian (ingest gagal bila ada yang ✗)
 

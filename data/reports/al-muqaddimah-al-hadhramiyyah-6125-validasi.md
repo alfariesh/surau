@@ -5,7 +5,7 @@
 
 - Sumber: Shamela `book/125/6125.db`, sha256 `799a724bfaaecf4c1bd3f32b2fd042bf7fa967c2f8d221430e2cc32b439dcaf1`
 - Patch daftar isi: `data/patches/al-muqaddimah-al-hadhramiyyah-6125.yaml` · peta ID: `data/ids/al-muqaddimah-al-hadhramiyyah-6125.json`
-- Korpus: `kitab-v11` · NORM_VERSION 2
+- Korpus: `kitab-v12` · NORM_VERSION 2
 
 ## Invarian (ingest gagal bila ada yang ✗)
 

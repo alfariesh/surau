@@ -1,0 +1,86 @@
+{
+  "format": "surau-konten/1",
+  "jenis": "intisari-bab",
+  "lang": "id",
+  "edition_id": 12,
+  "section_id": 1200086,
+  "versi": 1,
+  "menggantikan": null,
+  "status": "draf",
+  "isi": {
+    "inti": "Menurut al-Ghazali, kabar mutawatir pasti menghasilkan ilmu, berbeda dengan kaum Sumaniyah, dan ilmu itu lahir lewat dua premis yang hadir di jiwa walau tidak disadari.",
+    "ringkasan": "Al-Ghazali mendahului pembahasan tawatur dengan definisi khabar: perkataan yang bisa dibenarkan atau didustakan, yang pada hakikatnya kalam di dalam jiwa. Ia lalu menetapkan bahwa tawatur menghasilkan ilmu, membantah kaum Sumaniyah yang membatasi ilmu pada indra, dan menimbang pendapat al-Ka'bi bahwa ilmu itu hasil penalaran. Menurutnya ilmu tawatur bertumpu pada dua premis yang hadir di jiwa, dan penyebutannya sebagai ilmu daruri bergantung pada istilah.",
+    "gagasan": [
+      {
+        "judul": "Khabar adalah perkataan yang bisa benar atau dusta, menurut definisi pilihan al-Ghazali",
+        "isi": "Al-Ghazali mendefinisikan khabar sebagai perkataan yang bisa dibenarkan atau didustakan. Ia menilai rumusan dengan kata atau lebih tepat daripada rumusan yang menggabungkan keduanya, sebab satu khabar tidak dimasuki keduanya: kalam Allah tidak mungkin dusta, dan kabar tentang hal mustahil tidak mungkin benar. Khabar pada hakikatnya bagian dari kalam yang ada di jiwa, sedangkan ungkapan lisan baru menjadi khabar karena maksud penuturnya, sehingga ucapan orang yang tidur bukan khabar.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [120000873, 120000874, 120000875],
+        "soal": {
+          "tanya": "Mengapa ucapan orang yang sedang tidur tidak disebut khabar menurut al-Ghazali?",
+          "jawab": "Karena ungkapan lisan baru menjadi khabar bila penuturnya bermaksud mengungkapkan apa yang ada di jiwanya."
+        }
+      },
+      {
+        "judul": "Kaum Sumaniyah keliru membatasi ilmu pada indra, menurut penulis",
+        "isi": "Kaum Sumaniyah membatasi ilmu pada indra sehingga mengingkari bahwa tawatur menghasilkan ilmu. Penulis membantah: secara pasti diketahui bahwa seribu lebih banyak daripada satu, padahal itu bukan hasil indra, dan pembatasan mereka sendiri pun tidak diketahui lewat indra. Tidak ada orang berakal yang ragu tentang adanya kota Baghdad walau belum memasukinya, tentang adanya para nabi, asy-Syafi'i, dan Abu Hanifah. Orang yang menyelisihi hal ini hanya menyelisihi dengan lisan, karena akalnya kacau, atau karena membangkang.",
+        "sikap": "refuted",
+        "jenis": "idea",
+        "dasar": [120000875, 120000876, 120000877],
+        "soal": {
+          "tanya": "Bagaimana penulis menunjukkan bahwa pembatasan ilmu pada indra oleh kaum Sumaniyah batal?",
+          "jawab": "Pembatasan itu sendiri mereka ketahui, padahal tidak diperoleh lewat lima indra."
+        }
+      },
+      {
+        "judul": "Ilmu dari tawatur lahir lewat dua premis, menurut al-Ghazali, sehingga sebutan daruri soal istilah",
+        "isi": "Al-Ka'bi berpendapat ilmu dari tawatur adalah hasil penalaran. Al-Ghazali menolaknya bila yang dimaksud ilmu yang bisa diragukan atau hanya diketahui sebagian orang, sebab tidak ada yang merasa ragu tentang adanya Makkah. Namun ia menerima bahwa ilmu itu bertumpu pada dua premis: para pengabar yang banyak dan beragam tidak mungkin bersepakat dusta, dan mereka bersepakat mengabarkan kejadian itu. Dua premis ini hadir di jiwa walau tidak disadari, seperti mengetahui dua adalah separuh empat, sehingga penyebutannya daruri bergantung pada istilah.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [120000877, 120000878, 120000879, 120000880, 120000881, 120000882],
+        "soal": {
+          "tanya": "Apa dua premis yang menjadi tumpuan ilmu dari kabar mutawatir menurut al-Ghazali?",
+          "jawab": "Para pengabar yang banyak tidak mungkin bersepakat dusta, dan mereka bersepakat mengabarkan kejadian itu."
+        }
+      }
+    ],
+    "kutipan": [],
+    "istilah": []
+  },
+  "asal": {
+    "pembuat": "claude-code",
+    "model": "claude-opus-5-5",
+    "plugin": "surau-redaksi@0.2.3",
+    "skill": "intisari-bab@1",
+    "operator": "agen",
+    "dibuat": "2026-11-28T12:10:00+07:00"
+  },
+  "periksa": {
+    "mandiri": [
+      {
+        "ke": 1,
+        "nilai": "benar",
+        "catatan": "p874-p875: definisi khabar, alasan memilih kata atau, kalam jiwa dan ucapan orang tidur sesuai teks."
+      },
+      {
+        "ke": 2,
+        "nilai": "benar",
+        "catatan": "p875-p877: bantahan atas Sumaniyah (seribu dan satu, pembatasan tidak lewat indra, Baghdad, para nabi) sesuai teks; sikap refuted tepat."
+      },
+      {
+        "ke": 3,
+        "nilai": "benar",
+        "catatan": "p877-p882: penolakan bersyarat atas pendapat al-Ka'bi, penerimaan dua premis, contoh separuh empat, dan soal istilah daruri sesuai teks."
+      }
+    ],
+    "independen": null,
+    "kode": {
+      "aturan": "konten@1",
+      "lolos": true,
+      "sumber_sha256": "ce3ee77ae62a2a651c080a1794b04f389630f2006621e3f9be9acda6420b44fc",
+      "draf_sha256": "b6f1e80c5e735803e2fd68fbfc0e08bef0ddf7117798a3a3cf3f1a8675209e8c",
+      "waktu": "2026-11-27T20:38:20.764Z"
+    }
+  }
+}

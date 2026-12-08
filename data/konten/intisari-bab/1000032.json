@@ -1,0 +1,142 @@
+{
+  "format": "surau-konten/1",
+  "edition_id": 10,
+  "section_id": 1000032,
+  "lang": "id",
+  "versi": 1,
+  "menggantikan": null,
+  "status": "draf",
+  "asal": {
+    "pembuat": "claude-code",
+    "model": "claude-opus-5-5",
+    "plugin": "surau-redaksi@0.2.3",
+    "skill": "intisari-bab@1",
+    "operator": "agen",
+    "dibuat": "2026-11-28T10:30:00+07:00"
+  },
+  "periksa": {
+    "mandiri": [
+      {
+        "ke": 1,
+        "nilai": "benar",
+        "catatan": "p360-p366: definisi gadai, tiga penguat, pinjaman sunah muakkad, keadaan wajib, haram, makruh, larangan meminjam dan menyembunyikan keadaan sesuai; status riwayat tidak disebut."
+      },
+      {
+        "ke": 2,
+        "nilai": "benar",
+        "catatan": "p367: empat rukun, pinjaman hukmi, kinayah, memberi makan orang lapar sebagai sedekah bila ia miskin, syarat pemberi, pengecualian budak perempuan sesuai."
+      },
+      {
+        "ke": 3,
+        "nilai": "benar",
+        "catatan": "p368-p371: kepemilikan dengan penerimaan, hak meminta kembali, pengganti mitsli dan bentuk, manfaat tanpa syarat sunah, dengan syarat merusak akad, syarat penguat boleh sesuai."
+      },
+      {
+        "ke": 4,
+        "nilai": "benar",
+        "catatan": "p372-p381: empat rukun gadai, wali demi maslahat, syarat barang gadai, gadai barang pinjaman menurut ijmak dengan syarat pengetahuan pemilik, syarat utang sesuai."
+      },
+      {
+        "ke": 5,
+        "nilai": "benar",
+        "catatan": "p384-p391: syarat yang membatalkan gadai, mengikat dengan penerimaan, nukilan al-Hishni tentang amanah, dibenarkan dalam klaim rusak bukan klaim mengembalikan sesuai."
+      },
+      {
+        "ke": 6,
+        "nilai": "benar",
+        "catatan": "p393-p401: hak penerima gadai saat jatuh tempo, didahulukan atas kreditor lain, hakim memaksa dan menjual, biaya pada pemilik, larangan tindakan penggadai, perselisihan dibenarkan penggadai sesuai."
+      }
+    ],
+    "independen": null,
+    "kode": {
+      "aturan": "konten@1",
+      "lolos": true,
+      "sumber_sha256": "52e8badde1bf9ddcd73d897913930a9e5e9ae2a95eea5e63124650597ed9de17",
+      "draf_sha256": "2574f278987251e23290ec04df09351e711db97ffc334ded848a3e5cd610eab2",
+      "waktu": "2026-11-27T20:40:41.942Z"
+    }
+  },
+  "jenis": "intisari-bab",
+  "isi": {
+    "inti": "Menurut Syaikh Nawawi, memberi pinjaman sunah muakkad tetapi bisa menjadi wajib, haram, atau makruh, dan gadai adalah barang jaminan utang yang baru mengikat sesudah diterima dengan izin.",
+    "ringkasan": "Syaikh Nawawi membuka dengan definisi gadai dan tiga jenis penguat hak, lalu menjelaskan pinjaman: kesunahannya, keadaan yang membuatnya wajib, haram, makruh, atau mubah, rukun dan lafaznya, pinjaman tanpa lafaz, kepemilikan, pengembalian, serta manfaat yang boleh dan yang menjadi riba. Sesudah itu ia menguraikan empat rukun gadai, syarat barang gadai dan utangnya, syarat yang merusak gadai, saat gadai mengikat, sifat amanah tangan penerima gadai, penjualan barang gadai saat jatuh tempo, biaya perawatan, tindakan yang terlarang bagi penggadai, dan perselisihan keduanya.",
+    "gagasan": [
+      {
+        "judul": "Memberi pinjaman sunah muakkad, tetapi bisa wajib atau haram, menurut penulis",
+        "isi": "Penulis mendefinisikan gadai sebagai menjadikan barang berharga jaminan utang, dan menyebut penguat hak ada tiga: persaksian karena takut diingkari, serta gadai dan jaminan karena takut bangkrut. Memberi pinjaman, yaitu memberikan milik dengan kewajiban mengembalikan gantinya, ia sebut sunah muakkad dengan dalil riwayat tentang melepaskan kesusahan saudara. Pinjaman menjadi wajib bila peminjam terdesak, haram bila pemberi tahu atau menduga akan dipakai untuk maksiat, dan makruh bila untuk hal makruh. Meminjam haram bagi yang tidak berharap mampu membayar, kecuali pemberi tahu keadaannya, dan haram pula bagi yang menyembunyikan keadaan kaya atau miskinnya.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [100002360, 100002361, 100002362, 100002364, 100002365, 100002366],
+        "soal": {
+          "tanya": "Kapan memberi pinjaman menjadi wajib menurut penulis?",
+          "jawab": "Bila peminjam dalam keadaan terdesak, selama tidak diketahui akan dipakai untuk maksiat."
+        }
+      },
+      {
+        "judul": "Memberi makan orang lapar bukan pinjaman bila ia miskin, menurut penulis",
+        "isi": "Menurut penulis, rukun pinjaman empat: dua pelaku, barang, dan lafaz, kecuali pinjaman hukmi yang tidak memerlukan lafaz, seperti menafkahi anak temuan. Lafaz ijabnya seperti menyatakan meminjamkan, atau menyuruh mengambil dengan gantinya; menyuruh mengambil saja menjadi kinayah pinjaman bila didahului permintaan meminjam. Memberi makan orang lapar dan pakaian orang telanjang hanya menjadi pinjaman bila penerimanya kaya; bila ia miskin dan pemberi kaya, itu sedekah, dan penerima dibenarkan bila mengaku miskin. Pemberi pinjaman harus layak berderma, dan semua yang sah dipesan secara salam boleh dipinjamkan kecuali budak perempuan yang halal bagi peminjam.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [100002367],
+        "soal": {
+          "tanya": "Mengapa budak perempuan tidak boleh dipinjamkan kepada orang yang halal baginya menurut penulis?",
+          "jawab": "Karena budak itu mungkin tinggal padanya sampai ia dapat bersenang-senang dengannya."
+        }
+      },
+      {
+        "judul": "Manfaat pinjaman tanpa syarat boleh, tetapi disyaratkan dalam akad merusaknya, menurut penulis",
+        "isi": "Penulis menyebut peminjam memiliki barang pinjaman dengan menerimanya atas izin pemberi. Pemberi boleh meminta kembali barangnya selama masih dalam milik peminjam tanpa hak lazim seperti gadai; bila rusak, peminjam mengembalikan yang sepadan, hakiki pada barang mitsli dan bentuk pada barang bernilai, karena Nabi saw. meminjam unta muda lalu mengembalikan unta yang lebih tua. Manfaat untuk pemberi tanpa syarat boleh tanpa makruh, bahkan sunah bagi peminjam. Bila manfaat itu disyaratkan dalam akad, seperti mengembalikan lebih atau yang lebih baik, akad rusak; tetapi syarat gadai, penjamin, pengakuan, dan persaksian boleh karena itu penguat.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [100002368, 100002369, 100002370, 100002371],
+        "soal": {
+          "tanya": "Mengapa syarat gadai dan penjamin boleh dalam akad pinjaman menurut penulis?",
+          "jawab": "Karena keduanya penguat hak, bukan manfaat tambahan bagi pemberi pinjaman."
+        }
+      },
+      {
+        "judul": "Barang pinjaman boleh dijadikan gadai karena gadai hanya penguat, menurut penulis",
+        "isi": "Menurut penulis, rukun gadai empat: lafaz, dua pelaku yang layak berderma, barang gadai, dan utang yang dijamin. Wali hanya boleh menggadaikan atau menerima gadai demi kemaslahatan. Barang gadai harus berupa barang yang dapat diserahkan dan dapat dijual saat jatuh tempo, sehingga umm walad, mukatab, dan barang wakaf tidak sah digadaikan. Penggadai tidak harus memiliki barangnya; barang pinjaman boleh digadaikan menurut ijmak, asal pemiliknya tahu penerima gadai, jenis, kadar, dan sifat utangnya. Utang yang dijamin harus utang yang nyata, sudah ada, mengikat, dan diketahui kedua pihak.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [100002372, 100002373, 100002376, 100002377, 100002379, 100002381],
+        "soal": {
+          "tanya": "Mengapa barang pinjaman sah digadaikan menurut penulis?",
+          "jawab": "Karena gadai adalah penguat, dan penguat bisa terjadi dengan yang bukan miliknya seperti persaksian dan penjaminan."
+        }
+      },
+      {
+        "judul": "Gadai mengikat dengan penerimaan dan tangan penerima gadai amanah, menurut penulis",
+        "isi": "Penulis menyebut syarat yang merugikan penerima gadai, seperti barang tidak dijual saat jatuh tempo, membatalkan syarat dan gadainya, dan syarat manfaat barang untuk penerima gadai tanpa batas waktu juga membatalkan gadai menurut pendapat yang lebih kuat. Gadai tidak mengikat kecuali dengan penyerahan atau penerimaan atas izin penggadai. Ia menukil al-Hishni bahwa barang gadai amanah di tangan penerima gadai: ia tidak menanggungnya kecuali karena melampaui batas, seperti menunggangi hewan gadai, dan utang tidak gugur bila barang rusak. Penerima gadai dibenarkan dengan sumpah bila mengaku barang rusak, tetapi tidak bila mengaku sudah mengembalikannya.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [100002384, 100002385, 100002386, 100002387, 100002389, 100002391],
+        "soal": {
+          "tanya": "Mengapa penerima gadai tidak dibenarkan saat mengaku sudah mengembalikan barang menurut penulis?",
+          "jawab": "Karena ia menerima barang untuk kepentingan dirinya sendiri, seperti penyewa dan peminjam barang."
+        }
+      },
+      {
+        "judul": "Hakim dapat menjual barang gadai bila penggadai menolak, menurut penulis",
+        "isi": "Menurut penulis, bila utang jatuh tempo, penerima gadai boleh meminta barang dijual atau utang dilunasi dari harta lain, dan ia didahulukan atas pemberi utang lain dari harga barang itu. Bila penggadai menolak, hakim memaksanya; bila tetap menolak atau ia tidak ada, hakim menjualnya. Biaya perawatan barang ditanggung pemiliknya. Sesudah gadai mengikat, penggadai tidak boleh menjual, menghibahkan, menggadaikan lagi kepada orang lain, menyetubuhi budak perempuan yang digadaikan, atau menikahkannya tanpa izin penerima gadai. Bila keduanya berselisih tentang adanya gadai, barangnya, atau kadar utangnya, penggadai dibenarkan dengan sumpah karena asalnya tidak ada yang diklaim.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [100002393, 100002395, 100002396, 100002400, 100002401],
+        "soal": {
+          "tanya": "Siapa yang dibenarkan bila penggadai dan penerima gadai berselisih tentang kadar utang menurut penulis?",
+          "jawab": "Penggadai, dengan sumpahnya, karena asalnya tidak ada yang diklaim penerima gadai."
+        }
+      }
+    ],
+    "kutipan": [
+      {
+        "gagasan": 4,
+        "passage_id": 100002377,
+        "char_start": 484,
+        "char_end": 679,
+        "terjemahan": "Hal itu karena gadai adalah penguat, dan penguat bisa terjadi dengan sesuatu yang tidak ia miliki, seperti persaksian dan penjaminan, karena keduanya menghasilkan penguat walau bukan milik orang yang mensyaratkannya; maka bila gadai telah mengikat, pemilik tidak boleh menariknya kembali."
+      }
+    ],
+    "istilah": []
+  }
+}

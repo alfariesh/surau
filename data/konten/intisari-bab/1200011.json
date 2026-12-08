@@ -1,0 +1,158 @@
+{
+  "format": "surau-konten/1",
+  "jenis": "intisari-bab",
+  "lang": "id",
+  "edition_id": 12,
+  "section_id": 1200011,
+  "versi": 1,
+  "menggantikan": null,
+  "status": "draf",
+  "isi": {
+    "inti": "Menurut al-Ghazali, hadd haqiqi harus memuat seluruh sifat dzati suatu hakikat secara tertib, sedangkan kebanyakan definisi di kitab hanyalah rasmi atau lafzhi.",
+    "ringkasan": "Al-Ghazali menyusun enam kaidah definisi. Hadd adalah jawaban atas pertanyaan, dan pertanyaan pokok ada empat. Hadd ada tiga macam: lafzhi, rasmi, dan haqiqi. Pembuat definisi harus membedakan sifat dzati, lazim, dan 'aridh, serta jins dan nau'. Hadd haqiqi menuntut jins dan seluruh fashl secara tertib dan lafal yang jelas. Hadd tidak diperoleh lewat burhan, tetapi diuji dengan iththirad dan in'ikas. Kecacatan definisi masuk dari jins, fashl, atau keduanya. Makna tunggal seperti al-maujud tidak punya hadd haqiqi.",
+    "gagasan": [
+      {
+        "judul": "Hadd adalah jawaban atas pertanyaan dan terbagi lafzhi, rasmi, dan haqiqi, menurut penulis",
+        "isi": "Penulis menjelaskan bahwa hadd disebut sebagai jawaban atas sebagian pertanyaan. Pertanyaan pokok ada empat: hal untuk adanya sesuatu atau sifatnya, ma, lima untuk sebab yang dijawab dengan burhan, dan ayy untuk membedakan. Pertanyaan ma bisa meminta penjelasan kata, pembeda yang menghimpun dan mencegah, atau hakikat zatnya. Ketiganya ia namai hadd lafzhi, hadd rasmi, dan hadd haqiqi. Hadd haqiqi harus memuat semua sifat dzati; menyebut hewan sebagai jisim yang berindra sudah membedakan, tetapi kurang tanpa bergerak dengan kehendak.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [120000057, 120000058, 120000062, 120000063, 120000064, 120000066],
+        "soal": {
+          "tanya": "Apa tiga makna pertanyaan ma yang dibedakan penulis dalam pembahasan hadd?",
+          "jawab": "Meminta penjelasan kata, meminta pembeda yang menghimpun dan mencegah, dan meminta hakikat zat."
+        }
+      },
+      {
+        "judul": "Sifat dzati, lazim, dan 'aridh wajib dibedakan oleh pembuat definisi, menurut al-Ghazali",
+        "isi": "Al-Ghazali membagi sifat menjadi tiga. Dzati adalah yang masuk dalam hakikat sehingga makna tidak bisa dipahami tanpanya, seperti kejisiman bagi pohon. Lazim tidak pernah berpisah dari zat, tetapi pemahaman hakikat tidak bergantung padanya, seperti bayangan saat matahari terbit atau keadaan bumi sebagai makhluk. 'Aridh bisa berpisah, cepat seperti merahnya malu atau lambat seperti kuningnya emas. Menurutnya banyak kekeliruan lahir dari tercampurnya lazim dengan dzati karena keduanya sama-sama tidak berpisah, dan rinciannya ia bahas di Mi'yar al-'Ilm.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [120000067, 120000068, 120000069, 120000070, 120000071, 120000072],
+        "soal": {
+          "tanya": "Apa yang membuat sifat lazim mudah tertukar dengan sifat dzati, menurut al-Ghazali?",
+          "jawab": "Keduanya sama-sama mustahil berpisah dari zat yang disifati."
+        }
+      },
+      {
+        "judul": "Jins menurut ahli mantiq adalah yang dzati, bukan sekadar lebih umum, jawab al-Ghazali",
+        "isi": "Hadd haqiqi hanya memuat sifat dzati, yaitu yang layak menjawab pertanyaan apa itu. Dzati yang umum disebut jins dan yang khusus nau'; jauhar adalah jins tertinggi dan manusia nau' terendah, istilah ahli mantiq yang ia terima karena tidak merugikan. Penyanggah bertanya: bukankah ada lebih umum dari jauhar dan lebih khusus dari manusia? Al-Ghazali menjawab bahwa yang dimaksud adalah yang dzati; keberadaan tidak masuk hakikat, karena segi tujuh bisa dipahami tanpa tahu ia ada, dan tua atau muda tidak mengubah jawaban apa itu, berbeda dengan nuthfah yang menjadi manusia.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [120000073, 120000074, 120000075, 120000076],
+        "soal": {
+          "tanya": "Mengapa keberadaan tidak termasuk hakikat segi tujuh, menurut jawaban al-Ghazali?",
+          "jawab": "Karena hakikat segi tujuh tetap dipahami walau orang tidak tahu bahwa ia ada di alam."
+        }
+      },
+      {
+        "judul": "Hadd haqiqi menuntut jins terdekat, seluruh fashl, dan lafal jelas, menurut penulis",
+        "isi": "Penulis menyebut tugas pembuat hadd haqiqi: menghimpun jins dan fashl, menyebut semua sifat dzati walau seribu dan mendahulukan yang umum, memakai jins terdekat seperti minuman memabukkan untuk khamar, lalu fashl dzati, dan bila sulit beralih kepada lazim yang jelas. Kebanyakan definisi di kitab adalah rasmi karena hakikat sangat sulit. Lafal asing, kiasan jauh, dan kata musytarak dihindari. Namun orang yang memanjangkan atau memakai kata musytarak yang jelas maksudnya tidak patut dicela berlebihan bila hakikatnya terungkap; yang mencela demikian adalah orang yang sibuk dengan ungkapan.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [120000079, 120000080, 120000083, 120000085, 120000086, 120000088],
+        "soal": {
+          "tanya": "Mengapa kebanyakan definisi di kitab tergolong rasmi, menurut penulis?",
+          "jawab": "Karena menangkap hakikat sangat sulit, termasuk mengenali seluruh sifat dzati dan jins terdekat."
+        }
+      },
+      {
+        "judul": "Hadd tidak diperoleh lewat burhan, tetapi diuji dengan iththirad dan in'ikas, menurut al-Ghazali",
+        "isi": "Menurut al-Ghazali, hadd tidak bisa dibuktikan dengan burhan, sebab setiap premis perantara membutuhkan perantara lagi tanpa akhir. Bila berhadapan dengan lawan, kebenaran definisi ditunjukkan dengan iththirad dan in'ikas; bila lawan menolak, ia diminta menyebut definisinya, lalu kedua definisi dibandingkan dan sifat pembedanya diuji. Contohnya definisi ghashb sebagai menetapkan tangan zalim atas harta orang lain: bila lawan menambah syarat menghilangkan tangan pemilik, ditunjukkan bahwa orang yang merampas dari perampas tetap menanggung, padahal ia tidak menghilangkan tangan pemilik yang memang sudah hilang. Orang yang berpikir sendiri cukup dengan hakikat yang jelas baginya.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [120000090, 120000091, 120000092, 120000093, 120000094, 120000095],
+        "soal": {
+          "tanya": "Bagaimana definisi diuji ketika berhadapan dengan lawan debat, menurut al-Ghazali?",
+          "jawab": "Dengan iththirad dan in'ikas, lalu membandingkan definisi lawan dan menguji sifat pembedanya."
+        }
+      },
+      {
+        "judul": "Cacat definisi masuk lewat jins, fashl, atau hal yang menyangkut keduanya, menurut penulis",
+        "isi": "Penulis menyebut tiga pintu cacat. Dari jins: memakai fashl sebagai jins, seperti cinta yang berlebihan disebut kelebihan cinta; memakai bahan sebagai jins, seperti kursi disebut kayu; memakai yang sudah tiada, seperti abu disebut kayu terbakar; memakai bagian, kemampuan, lazim, atau nau' sebagai jins. Dari fashl: memakai lazim dan 'aridh, atau tidak menyebut semua fashl. Yang menyangkut keduanya: mendefinisikan dengan yang lebih samar atau sama samarnya, mendefinisikan lawan dengan lawan, atau dua hal yang saling bergantung seperti ayah dan anak.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [120000097, 120000098, 120000099, 120000100, 120000101],
+        "soal": {
+          "tanya": "Apa cacat dalam definisi ayah sebagai orang yang punya anak, menurut penulis?",
+          "jawab": "Ayah dan anak saling bergantung, sehingga keduanya sama-sama diketahui atau sama-sama tidak diketahui."
+        }
+      },
+      {
+        "judul": "Makna tunggal seperti al-maujud tidak punya hadd haqiqi, menurut al-Ghazali",
+        "isi": "Makna yang sama sekali tidak tersusun, seperti al-maujud, hanya bisa dijelaskan dengan syarh lafal atau rasm. Menyebutnya sesuatu atau yang tetap hanya mengganti kata dengan sinonim, dan menyebutnya yang diketahui hanya menyebut lazimnya. Hadd ibarat batas rumah yang punya beberapa sisi, sedangkan yang tunggal seperti bola yang permukaannya satu. Rangkaian definisi tidak berlanjut tanpa akhir, tetapi berhenti pada pengertian awal yang dikenal akal dan indra, seperti ilmu tashdiq berhenti pada awwaliyyat. Al-Ghazali juga menyebut bahwa orang yang mengingkari hal menurut istilah ahli kalam tidak akan mampu membuat definisi.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [120000103, 120000104, 120000106, 120000108, 120000111, 120000112],
+        "soal": {
+          "tanya": "Mengapa rangkaian definisi tidak berlanjut tanpa akhir, menurut al-Ghazali?",
+          "jawab": "Karena berhenti pada pengertian awal yang dikenal akal dan indra tanpa perlu definisi."
+        }
+      }
+    ],
+    "kutipan": [
+      {
+        "gagasan": 7,
+        "passage_id": 120000112,
+        "char_start": 542,
+        "char_end": 627,
+        "terjemahan": "Maka orang yang meminta definisi hal-hal yang awal hanyalah meminta penjelasan kata, bukan hakikat."
+      }
+    ],
+    "istilah": []
+  },
+  "asal": {
+    "pembuat": "claude-code",
+    "model": "claude-opus-5-5",
+    "plugin": "surau-redaksi@0.2.3",
+    "skill": "intisari-bab@1",
+    "operator": "agen",
+    "dibuat": "2026-11-28T03:35:00+07:00"
+  },
+  "periksa": {
+    "mandiri": [
+      {
+        "ke": 1,
+        "nilai": "benar",
+        "catatan": "p57-p66: empat pertanyaan pokok, tiga makna ma dan tiga nama hadd, contoh hewan, sesuai teks."
+      },
+      {
+        "ke": 2,
+        "nilai": "benar",
+        "catatan": "p67-p72: dzati, lazim, 'aridh dengan contoh, dan sumber kekeliruan, rujukan Mi'yar al-'Ilm sesuai teks."
+      },
+      {
+        "ke": 3,
+        "nilai": "benar",
+        "catatan": "p73-p76: jins dan nau', sanggahan fa in qila dan jawaban qulna tentang keberadaan dan sifat khusus, contoh segi tujuh dan nuthfah tepat."
+      },
+      {
+        "ke": 4,
+        "nilai": "benar",
+        "catatan": "p79-p88: empat tugas hadd haqiqi, kebanyakan definisi rasmi, larangan mencela berlebihan sesuai teks."
+      },
+      {
+        "ke": 5,
+        "nilai": "benar",
+        "catatan": "p90-p95: hadd tidak lewat burhan, uji iththirad dan in'ikas, contoh ghashb; kalimat perampas dari perampas dirapikan agar sesuai teks."
+      },
+      {
+        "ke": 6,
+        "nilai": "benar",
+        "catatan": "p97-p101: tiga pintu cacat beserta contohnya sesuai teks."
+      },
+      {
+        "ke": 7,
+        "nilai": "benar",
+        "catatan": "p103-p112: makna tunggal tanpa hadd haqiqi, perumpamaan rumah dan bola, berhenti pada awwaliyyat, pengingkar hal; kutipan tepat."
+      }
+    ],
+    "independen": null,
+    "kode": {
+      "aturan": "konten@1",
+      "lolos": true,
+      "sumber_sha256": "784863763f9de752d0f705f172715fce7a611db642e120a74ff8c039e3b5fea4",
+      "draf_sha256": "2efb59b3bbcba27de8ec0dfda0d8397823f4d6ad9f345c1d611ab53cfac39d5b",
+      "waktu": "2026-11-27T20:39:05.428Z"
+    }
+  }
+}

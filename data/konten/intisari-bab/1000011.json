@@ -1,0 +1,118 @@
+{
+  "format": "surau-konten/1",
+  "edition_id": 10,
+  "section_id": 1000011,
+  "lang": "id",
+  "versi": 1,
+  "menggantikan": null,
+  "status": "draf",
+  "asal": {
+    "pembuat": "claude-code",
+    "model": "claude-opus-5-5",
+    "plugin": "surau-redaksi@0.2.3",
+    "skill": "intisari-bab@1",
+    "operator": "agen",
+    "dibuat": "2026-11-28T11:00:00+07:00"
+  },
+  "periksa": {
+    "mandiri": [
+      {
+        "ke": 1,
+        "nilai": "benar",
+        "catatan": "p957-p960: pembaca dan pendengar, contoh bacaan yang tidak dihitung, enam syarat, tambahan bagi orang shalat dan makmum sesuai teks."
+      },
+      {
+        "ke": 2,
+        "nilai": "benar",
+        "catatan": "p961-p996: empat belas tempat dengan dua di al-Hajj, tidak ada selainnya, nukilan asy-Syabramallisi tentang al-Insyiqaq sesuai teks; isi ayat tidak dikutip."
+      },
+      {
+        "ke": 3,
+        "nilai": "benar",
+        "catatan": "p998-p1000: muktamad di luar shalat, kesepakatan ar-Ramli dan Ibnu Hajar pada subuh Jumat dan shalat lain, serta perbedaan keduanya sesuai teks."
+      },
+      {
+        "ke": 4,
+        "nilai": "benar",
+        "catatan": "p1001-p1006: niat makmum, imam, dan munfarid, rukun di luar shalat, batas jeda dua rakaat ringan, tidak diqadha, dan zikir pengganti empat kali sesuai teks."
+      },
+      {
+        "ke": 5,
+        "nilai": "benar",
+        "catatan": "p1010-p1023: sebab sujud syukur, pengecualian nikmat terus-menerus, menampakkan kecuali di depan yang tertimpa bala, haram di dalam shalat, sajdah Shad sebagai syukur sesuai teks."
+      }
+    ],
+    "independen": null,
+    "kode": {
+      "aturan": "konten@1",
+      "lolos": true,
+      "sumber_sha256": "8e5cf5d05955b4b6a2440215d6d047345c0ab14f7e42278b2bacaae5547baf74",
+      "draf_sha256": "ba83425b22170c1eff40dcb4c805a75001eece7e0c8fda9d9d08f36ae63c02ff",
+      "waktu": "2026-11-27T20:38:46.678Z"
+    }
+  },
+  "jenis": "intisari-bab",
+  "isi": {
+    "inti": "Menurut Syaikh Nawawi, sujud tilawah disunahkan bagi pembaca dan pendengar dengan enam syarat pada empat belas tempat, sedangkan sujud syukur disunahkan karena nikmat atau terhindar dari musibah dan diharamkan di dalam shalat.",
+    "ringkasan": "Penulis membuka cabang ini dengan sunah sujud tilawah bagi pembaca dan pendengar ayat sajdah, lalu menyimpulkan enam syaratnya dan tambahan syarat bagi orang yang shalat. Ia menyebut empat belas tempat sajdah beserta letaknya di setiap surah, perbedaan pendapat tentang membaca ayat sajdah dengan maksud bersujud, kewajiban makmum mengikuti imam, serta rukun dan syarat sujud tilawah. Sesudah itu ia menjelaskan sebab-sebab sujud syukur, adab menampakkan atau menyembunyikannya, larangannya di dalam shalat, dan sajdah Shad sebagai sujud syukur.",
+    "gagasan": [
+      {
+        "judul": "Sujud tilawah punya enam syarat umum, menurut penulis",
+        "isi": "Penulis menyebut sujud tilawah disunahkan bagi orang yang membaca ayat sajdah dengan bacaan yang disyariatkan dan disengaja, atau yang mendengarnya, dan lebih kuat bagi pendengar bila pembaca bersujud. Bacaan orang tidur, orang lupa, orang mabuk, dan burung tidak termasuk, begitu pula bacaan yang diharamkan seperti bacaan orang junub. Ia menyimpulkan enam syarat: bacaan disyariatkan, disengaja, dari satu orang, bukan dalam shalat jenazah, mencakup seluruh ayat, dan bukan pengganti al-Fatihah. Orang yang shalat ditambah syarat tidak bermaksud bersujud dengan bacaannya, selain pada subuh Jumat, dan makmum hanya bersujud mengikuti imamnya.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [100000957, 100000958, 100000959, 100000960],
+        "soal": {
+          "tanya": "Berapa syarat umum sujud tilawah yang disimpulkan penulis?",
+          "jawab": "Enam syarat, yang berlaku bagi orang yang shalat maupun tidak."
+        }
+      },
+      {
+        "judul": "Ayat sajdah dalam al-Qur'an berjumlah empat belas, menurut penulis",
+        "isi": "Menurut penulis, ayat sajdah ada empat belas: satu di al-A'raf, ar-Ra'd, an-Nahl, al-Isra', Maryam, dua di al-Hajj, lalu satu di al-Furqan, an-Naml, Alif Lam Mim Tanzil as-Sajdah, Fushshilat, an-Najm, al-Insyiqaq, dan Iqra'. Ia menyebut letak sujud pada setiap surah itu, dan menegaskan tidak ada ayat sajdah tilawah selain itu walaupun suatu ayat menyebut sujud. Untuk al-Insyiqaq ia menukil asy-Syabramallisi bahwa yang lebih utama menunda sujud sampai akhir surah untuk keluar dari khilaf, karena bersujud di setiap tempat menurut kedua pendapat justru terlarang.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [100000961, 100000966, 100000969, 100000973, 100000993, 100000996],
+        "soal": {
+          "tanya": "Surah apa yang memuat dua ayat sajdah menurut penulis?",
+          "jawab": "Surah al-Hajj memuat dua ayat sajdah."
+        }
+      },
+      {
+        "judul": "Ar-Ramli dan Ibnu Hajar berbeda soal sajdah pada subuh Jumat, dalam nukilan penulis",
+        "isi": "Penulis menyebut ada kegoncangan pendapat tentang orang yang membaca ayat sajdah di luar shalat dengan maksud bersujud; yang muktamad sujudnya sunah selama ia tidak membacanya di waktu makruh untuk bersujud di dalamnya. Di dalam shalat, membaca Alif Lam Mim Tanzil pada subuh Jumat dengan maksud bersujud sah menurut kesepakatan ar-Ramli dan Ibnu Hajar. Pada shalat lain, membaca ayat sajdah dengan maksud bersujud lalu sujud dengan sengaja dan tahu membatalkan shalat menurut keduanya. Bila pada subuh Jumat ia membaca ayat sajdah lain, Ibnu Hajar membolehkan sujud, sedangkan ar-Ramli melarangnya karena tidak ada riwayat.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [100000998, 100000999, 100001000],
+        "soal": {
+          "tanya": "Apa alasan ar-Ramli melarang sujud karena ayat sajdah selain Alif Lam Mim Tanzil pada subuh Jumat?",
+          "jawab": "Karena tidak ada riwayat yang datang tentang hal itu."
+        }
+      },
+      {
+        "judul": "Jeda melebihi dua rakaat ringan membuat sujud tilawah luput, kata penulis",
+        "isi": "Penulis menyebut makmum wajib sujud mengikuti imamnya tanpa perlu niat, sedangkan imam dan orang yang shalat sendiri wajib berniat dengan hati; melafazkannya atau sujud tanpa niat membatalkan shalat. Di luar shalat, rukunnya takbiratul ihram yang disertai niat, satu sujud, dan salam sesudah duduk. Syaratnya syarat shalat dan jeda antara bacaan dan sujud tidak lama, yaitu tidak melebihi dua rakaat yang paling ringan; bila lebih, ia luput dan tidak diqadha. Bila tidak sempat karena kesibukan, ia mengucapkan subhanallah walhamdulillah wa la ilaha illallah wallahu akbar dan hauqalah empat kali.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [100001001, 100001002, 100001003, 100001004, 100001005, 100001006],
+        "soal": {
+          "tanya": "Apa yang diucapkan orang yang tidak sempat sujud tilawah karena sibuk menurut penulis?",
+          "jawab": "Tasbih, tahmid, tahlil, takbir, dan hauqalah sebanyak empat kali."
+        }
+      },
+      {
+        "judul": "Sujud syukur disunahkan karena nikmat yang datang tiba-tiba, menurut penulis",
+        "isi": "Menurut penulis, sujud syukur disunahkan karena nikmat yang datang tiba-tiba, bagi dirinya, kerabat, teman, orang yang manfaatnya luas seperti ulama, atau kaum muslimin, juga karena terhindar dari musibah, dan karena melihat orang yang tertimpa bala atau pelaku maksiat terang-terangan, bila ia sendiri tidak tertimpa yang serupa. Nikmat yang terus-menerus, seperti Islam dan kesehatan yang berlanjut, serta laba dagang yang biasa, tidak disujudi. Sujud ini ditampakkan kecuali di depan orang yang tertimpa bala agar ia tidak tersakiti. Sujud syukur diharamkan di dalam shalat dan membatalkannya. Sajdah Shad ia sebut sujud syukur yang dilakukan saat membaca ayatnya.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [100001010, 100001012, 100001013, 100001014, 100001020, 100001023],
+        "soal": {
+          "tanya": "Mengapa sujud syukur karena melihat orang yang tertimpa bala tidak ditampakkan kepadanya menurut penulis?",
+          "jawab": "Agar orang yang tertimpa bala itu tidak tersakiti, kecuali bila ia tidak diberi uzur."
+        }
+      }
+    ],
+    "kutipan": [],
+    "istilah": []
+  }
+}

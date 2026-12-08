@@ -1,0 +1,116 @@
+{
+  "format": "surau-konten/1",
+  "jenis": "intisari-bab",
+  "lang": "id",
+  "edition_id": 12,
+  "section_id": 1200249,
+  "versi": 1,
+  "menggantikan": null,
+  "status": "draf",
+  "isi": {
+    "inti": "Al-Ghazali membantah enam syubhat rasional para pengingkar qiyas satu per satu, dan menegaskan bahwa qiyas berdiri di atas dalil serta perilaku para sahabat, bukan di atas kecenderungan jiwa.",
+    "ringkasan": "Al-Ghazali menyebut enam syubhat rasional para pengingkar qiyas: perbedaan pendapat bukan bagian agama, penafian asal yang pasti tidak boleh diangkat oleh qiyas yang zhanni, syariat penuh ketentuan ta'abbudi, Nabi saw. diberi kalimat yang ringkas, hukum pokok tetap dengan nash, dan illat yang disebut nash pun tidak meluas seperti dalam memerdekakan budak. Ia menjawab semuanya. Sesudahnya ia membahas tiga masalah: pendapat an-Nazhzham tentang illat manshushah, pendapat al-Qasyani dan an-Nahrawani yang hanya menerima qiyas dengan illat manshushah, dan pembedaan sebagian Qadariyah antara perintah dan larangan.",
+    "gagasan": [
+      {
+        "judul": "Perbedaan hasil ijtihad tidak membuat qiyas tercela, menurut jawaban al-Ghazali kepada Syiah dan Ta'limiyah",
+        "isi": "Syiah dan Ta'limiyah berkata bahwa agama Allah satu, sedangkan qiyas yang zhanni pasti melahirkan perbedaan; mereka berdalil dengan ayat dan ucapan Umar serta Ali ra. yang mencela perselisihan. Al-Ghazali menjawab bahwa ia membenarkan setiap mujtahid: sesuatu dan lawannya bisa menjadi agama bagi dua orang, seperti shalat bagi orang suci dan tidak bagi perempuan haid. Mujtahid diperintah mengikuti zhannya, dan perbedaan terjadi karena terpaksa, bukan diperintahkan. Celaan dalam ayat ia pahami sebagai larangan berselisih dalam tauhid dan menolong agama, sedangkan riwayat dari sahabat lemah sanadnya atau bisa ditakwil, sebab para sahabat sendiri berijtihad dan berbeda pendapat.",
+        "sikap": "refuted",
+        "jenis": "idea",
+        "dasar": [120002464, 120002465, 120002466, 120002468, 120002469, 120002472],
+        "soal": {
+          "tanya": "Bagaimana al-Ghazali menjelaskan bahwa sesuatu dan lawannya bisa sama-sama menjadi agama?",
+          "jawab": "Bisa bagi dua orang yang berbeda, seperti shalat wajib bagi orang suci dan tidak bagi perempuan haid."
+        }
+      },
+      {
+        "judul": "Penafian asal boleh diangkat dalil zhanni, dan ta'abbudi tidak diqiyaskan, menurut al-Ghazali",
+        "isi": "Syubhat kedua: penafian asal sudah pasti, maka yang tidak disebut nash tetap pada penafian itu dan tidak bisa diangkat qiyas yang zhanni. Al-Ghazali menjawab bahwa lafaz umum, zhahir, kabar ahad, taksiran harga, dan kesaksian semuanya zhanni dan tetap mengangkat penafian asal; lagi pula hukum sesudah zhan itu pasti. Syubhat ketiga: syariat dibangun di atas ketentuan yang tidak bisa dinalar. Ia mengakui adanya ketentuan seperti itu dan membagi hukum menjadi tiga: yang tidak diberi illat, yang jelas diberi illat, dan yang diragukan. Ia hanya mengqiyaskan bila ada dalil bahwa hukum itu berillat, dalil atas illatnya, dan dalil adanya illat pada cabang; dalam ibadah ia hampir tidak mengqiyaskan.",
+        "sikap": "refuted",
+        "jenis": "idea",
+        "dasar": [120002473, 120002474, 120002475],
+        "soal": {
+          "tanya": "Kapan qiyas dipakai menurut jawaban al-Ghazali atas syubhat ketiga pengingkar qiyas?",
+          "jawab": "Bila ada dalil bahwa hukum berillat, dalil atas illatnya, dan dalil adanya illat itu pada cabang."
+        }
+      },
+      {
+        "judul": "Kalimat ringkas Nabi dan tetapnya hukum pokok dengan nash tidak menolak qiyas, menurut al-Ghazali",
+        "isi": "Syubhat keempat: Nabi saw. diberi kalimat yang ringkas, mengapa beliau menyebut enam barang riba dan tidak berkata semua makanan? Al-Ghazali membalik pertanyaan itu: beliau juga bisa menegaskan bahwa selain enam itu tidak ada riba dan qiyas haram, tetapi tidak melakukannya; maka tidak boleh mendikte Allah dan Rasul-Nya. Bisa jadi ada hikmah dalam membebani ulama berijtihad, walau menurut penulis Allah berbuat apa yang Ia kehendaki tanpa kewajiban memilih yang terbaik. Syubhat kelima: hukum pokok tetap dengan nash, bagaimana cabang tetap dengan illat? Ia menjawab bahwa cabang mengikuti pokok dalam hukum, tidak harus dalam jalannya, dan illat pokok berguna untuk perluasan, mengetahui manath, atau hilangnya hukum bersama hilangnya manath.",
+        "sikap": "refuted",
+        "jenis": "idea",
+        "dasar": [120002476, 120002477, 120002478],
+        "soal": {
+          "tanya": "Apa jawaban al-Ghazali atas syubhat bahwa cabang harus mengikuti jalan penetapan hukum pokok?",
+          "jawab": "Cabang mengikuti pokok dalam hukum, tetapi tidak harus sama dalam jalan penetapannya."
+        }
+      },
+      {
+        "judul": "Illat yang disebut syariat berbeda dari illat dalam memerdekakan budak, menurut al-Ghazali",
+        "isi": "Syubhat keenam, yang menurut penulis andalan terbesar mereka: bila tuan berkata merdekakan Ghanim karena ia hitam, budak hitam lain tidak ikut merdeka, maka illat dalam ucapan syariat pun tidak meluas. Al-Ghazali menjelaskan bahwa pengingkar qiyas ada tiga golongan dan hujah ini hanya lurus bagi golongan ketiga. Jawabannya tiga: sebagian ulama menyamakan keduanya bila ada perintah mengqiyaskan, tetapi pendapat yang benar menurut penulis hanya Ghanim yang merdeka; umat sepakat membedakan keduanya, karena hukum milik hamba terikat pada lafaz, sedangkan hukum syariat tetap dengan apa saja yang menunjukkan kerelaan syariat; dan ahli bahasa sepakat bahwa larangan yang disertai alasan meluas kepada semua yang memuat alasan itu.",
+        "sikap": "refuted",
+        "jenis": "idea",
+        "dasar": [120002479, 120002480, 120002481, 120002486, 120002487, 120002490],
+        "soal": {
+          "tanya": "Mengapa illat dalam memerdekakan budak tidak bisa disamakan dengan illat dalam hukum syariat, menurut al-Ghazali?",
+          "jawab": "Hukum milik hamba terikat pada lafaz, sedangkan hukum syariat tetap dengan setiap petunjuk kerelaan syariat."
+        }
+      },
+      {
+        "judul": "Kekhususan tempat hukum bisa diketahui gugur sehingga qiyas tetap berjalan, menurut jawaban al-Ghazali",
+        "isi": "Pengingkar qiyas bertanya: syariat memang menyamakan yang diketahui lewat qarinah dengan yang tegas, tetapi siapa tahu illat haramnya khamar adalah kerasnya khamar secara khusus, karena Allah punya rahasia pada benda-benda. Al-Ghazali menyebut ini ucapan terkuat dalam menolak qiyas. Ia menjawab bahwa kekhususan tempat kadang diketahui pasti tidak berpengaruh, seperti perempuan yang termasuk dalam hukum laki-laki yang bangkrut, dan kadang diketahui secara zhan. Para sahabat bersandar pada zhan, sehingga dipahami bahwa zhan disamakan dengan ilmu; bila yang ada hanya ragu, qiyas sama sekali tidak dipakai.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [120002493, 120002494, 120002495],
+        "soal": {
+          "tanya": "Apa yang membuat al-Ghazali berani menyamakan zhan dengan ilmu dalam qiyas?",
+          "jawab": "Perilaku para sahabat yang bersandar pada zhan dan berbeda pendapat dalam banyak masalah."
+        }
+      },
+      {
+        "judul": "An-Nazhzham keliru menganggap illat manshushah meluas lewat lafaz umum, menurut al-Ghazali",
+        "isi": "An-Nazhzham berpendapat bahwa illat yang disebut nash mewajibkan perluasan hukum lewat lafaz dan keumuman, bukan lewat qiyas, karena tidak ada beda antara mengharamkan setiap yang keras dan mengharamkan khamar karena kerasnya. Al-Ghazali menilainya rusak: ucapan kedua secara lafaz hanya mengharamkan khamar, dan Allah boleh menjadikan kerasnya khamar saja sebagai illat. Jadi an-Nazhzham, yang dikira mengingkari qiyas, justru mengqiyaskan di tempat penulis tidak mengqiyaskan dan hanya menolak namanya. Penulis menambahkan bahwa larangan memukul orang tua dipahami dari larangan berkata ah lewat qarinah dan fahwa al-kalam, bukan lewat qiyas.",
+        "sikap": "refuted",
+        "jenis": "idea",
+        "dasar": [120002496, 120002497, 120002498, 120002499],
+        "soal": {
+          "tanya": "Mengapa al-Ghazali menyebut an-Nazhzham justru melampaui penganut qiyas?",
+          "jawab": "Ia meluaskan hukum dari illat manshushah tanpa perintah mengqiyaskan, di tempat penulis tidak mengqiyaskan."
+        }
+      },
+      {
+        "judul": "Pembatasan qiyas pada illat manshushah dan pembedaan perintah dari larangan ditolak al-Ghazali",
+        "isi": "Al-Qasyani dan an-Nahrawani menerima qiyas karena ijmak sahabat, tetapi membatasinya pada illat yang disebut nash dan hukum yang terikat sebab. Al-Ghazali menguraikan tiga kemungkinan maksud mereka dan menilai yang ketiga benar pada asalnya tetapi keliru dalam pembatasannya, sebab illat juga bisa ditetapkan dengan sabr dan taqsim; para sahabat sendiri mengqiyaskan dengan zhan yang lemah. Sebagian Qadariyah membedakan: illat larangan meluas tanpa perintah qiyas, illat perintah tidak, sehingga tobat dari sebagian dosa tidak sah. Penulis menilai pembedaan itu mustahil pada kedua sisinya.",
+        "sikap": "refuted",
+        "jenis": "idea",
+        "dasar": [120002500, 120002503, 120002506, 120002507, 120002509, 120002512],
+        "soal": {
+          "tanya": "Apa kekeliruan pendapat al-Qasyani dan an-Nahrawani menurut al-Ghazali?",
+          "jawab": "Mereka membatasi penetapan illat pokok pada nash, padahal sabr dan taqsim atau dalil lain juga menetapkannya."
+        }
+      }
+    ],
+    "kutipan": [
+      {
+        "gagasan": 2,
+        "passage_id": 120002475,
+        "char_start": 0,
+        "char_end": 241,
+        "terjemahan": "Kami tidak mengqiyaskan selama belum ada bagi kami dalil bahwa hukum itu berillat, dalil atas illat yang digali itu sendiri, dan dalil adanya illat pada cabang; saat itulah kemusykilan tadi tertolak."
+      }
+    ],
+    "istilah": []
+  },
+  "asal": {
+    "pembuat": "claude-code",
+    "model": "claude-opus-5-5",
+    "plugin": "surau-redaksi@0.2.3",
+    "skill": "intisari-bab@1",
+    "operator": "agen",
+    "dibuat": "2026-11-28T03:50:49+07:00"
+  },
+  "periksa": {
+    "mandiri": [],
+    "independen": null,
+    "kode": null
+  }
+}

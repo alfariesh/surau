@@ -1,0 +1,110 @@
+{
+  "format": "surau-konten/1",
+  "edition_id": 10,
+  "section_id": 1000004,
+  "lang": "id",
+  "versi": 1,
+  "menggantikan": null,
+  "status": "draf",
+  "asal": {
+    "pembuat": "claude-code",
+    "model": "claude-opus-5-5",
+    "plugin": "surau-redaksi@0.2.3",
+    "skill": "intisari-bab@1",
+    "operator": "agen",
+    "dibuat": "2026-11-28T04:10:00+07:00"
+  },
+  "periksa": {
+    "mandiri": [
+      {
+        "ke": 1,
+        "nilai": "benar",
+        "catatan": "p562-p566: lima waktu di luar Tanah Haram Makkah, pengecualian Jumat saat istiwa', setinggi tombak tujuh hasta, asar walau dijamak pada zuhur sesuai."
+      },
+      {
+        "ke": 2,
+        "nilai": "benar",
+        "catatan": "p567-p568: tanpa sebab dan sebab terkemudian tidak sah, sebab bersamaan dan terdahulu tidak haram dengan syarat tidak sengaja menunda, sujud tilawah, niat ganda istikharah batal sesuai."
+      },
+      {
+        "ke": 3,
+        "nilai": "benar",
+        "catatan": "p569-p573, p576: 'ain Ka'bah yakin bila dekat, dugaan bila jauh, saf dekat Ka'bah, urutan ilmu dan ijtihad, empat rakaat empat arah, mihrab Nabi dan kaum muslimin, ceruk mihrab baru tetapi tidak mengapa sesuai."
+      },
+      {
+        "ke": 4,
+        "nilai": "benar",
+        "catatan": "p579, p582, p590, p591, p597, p598: ketakutan sangat, sembilan syarat dengan satu mil dan tujuan yang benar, berpaling sengaja membatalkan, empat hal wajib menghadap kiblat dan empat boleh berjalan sesuai."
+      }
+    ],
+    "independen": null,
+    "kode": {
+      "aturan": "konten@1",
+      "lolos": true,
+      "sumber_sha256": "a817a0747ade45cc01a6fd293a3e73a48e026adb4812640d56d329d59a1eedd0",
+      "draf_sha256": "dda661c477ec5656f2bd32ac4ce7c977c4ca42027fb50ccfc1ec5c184a5cccac",
+      "waktu": "2026-11-27T20:34:29.025Z"
+    }
+  },
+  "jenis": "intisari-bab",
+  "isi": {
+    "inti": "Menurut Syaikh Nawawi, shalat tanpa sebab tidak sah pada lima waktu terlarang di luar Tanah Haram Makkah, dan menghadap kiblat wajib kecuali dalam ketakutan sangat, nafilah dalam perjalanan mubah, dan beberapa keadaan darurat.",
+    "ringkasan": "Far' ini membuka dengan lima waktu yang dimakruhkan secara tahrim untuk shalat dan pembedaan shalat yang bersebab terdahulu, bersamaan, atau terkemudian. Penulis lalu membahas syarat kelima shalat, menghadap kiblat: kewajiban mengenai bangunan Ka'bah, cara menghadap dalam berbagai posisi, urutan ilmu sendiri, kabar orang tepercaya, ijtihad, dan taklid, perubahan ijtihad, kedudukan mihrab, dan tanda-tanda kiblat. Bagian akhirnya merinci keadaan yang menggugurkan kewajiban menghadap kiblat, terutama sembilan syarat nafilah di perjalanan dan perbedaan orang yang berjalan kaki, penunggang, dan nakhoda kapal.",
+    "gagasan": [
+      {
+        "judul": "Shalat makruh tahrim pada lima waktu di luar Tanah Haram Makkah, menurut penulis",
+        "isi": "Penulis menyebut shalat makruh secara tahrim pada lima waktu di luar Tanah Haram Makkah: saat matahari tepat di tengah langit sampai tergelincir, kecuali hari Jumat; sesudah shalat subuh yang dikerjakan secara ada'; saat matahari terbit sampai naik setinggi tombak menurut pandangan mata, yaitu kira-kira tujuh hasta; sesudah shalat asar yang ada', walau dijamak pada waktu zuhur; dan saat matahari menguning sampai terbenam. Shalat pada waktu-waktu itu tidak sah.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [100000562, 100000563, 100000564, 100000565, 100000566],
+        "soal": {
+          "tanya": "Setinggi apa matahari harus naik sesudah terbit agar waktu terlarang berakhir menurut penulis?",
+          "jawab": "Setinggi tombak menurut pandangan mata, kira-kira tujuh hasta."
+        }
+      },
+      {
+        "judul": "Yang terlarang hanya shalat tanpa sebab atau bersebab terkemudian, kata penulis",
+        "isi": "Menurut penulis, yang diharamkan pada waktu-waktu itu adalah shalat yang tidak bersebab, seperti nafilah mutlak dan shalat tasbih, atau yang sebabnya datang sesudah shalat, seperti shalat ihram dan istikharah, karena sebab yang terkemudian itu lemah. Shalat yang sebabnya bersamaan, seperti fardu yang diulang berjamaah, atau sebabnya terdahulu, seperti shalat jenazah, istisqa', qadha, sunah wudu, dan sujud tilawah yang ayatnya tidak dibaca hanya untuk sujud, tidak diharamkan, selama tidak sengaja ditunda ke waktu makruh itu karena kemakruhannya. Bila seseorang berniat istikharah sekaligus shalat lain, shalatnya batal.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [100000567, 100000568],
+        "soal": {
+          "tanya": "Mengapa shalat istikharah tidak sah pada waktu terlarang menurut penulis?",
+          "jawab": "Karena sebabnya datang sesudah shalat, dan sebab terkemudian itu lemah."
+        }
+      },
+      {
+        "judul": "Ijtihad kiblat tidak dibatalkan oleh ijtihad berikutnya, menurut penulis",
+        "isi": "Penulis menyebut yang wajib adalah mengenai bangunan Ka'bah: secara yakin bila dekat dan dengan dugaan bila jauh, sehingga orang di saf panjang dekat Ka'bah yang keluar dari arahnya tidak sah shalatnya. Ia berijtihad bila tidak tahu sendiri dan tidak ada kabar orang tepercaya. Bila yakin keliru, ia mengulang; bila ijtihad keduanya lebih kuat, ia mengikutinya tanpa mengulang shalat sebelumnya, sehingga empat rakaat ke empat arah dengan empat ijtihad tetap sah. Mihrab yang terbukti disetujui Nabi saw. setara ilmu yakin, mihrab kaum muslimin yang tepercaya setara kabar orang tepercaya, dan ceruk mihrab menurutnya baru ada sesudah masa sahabat tetapi tidak mengapa.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [100000569, 100000570, 100000571, 100000572, 100000573, 100000576],
+        "soal": {
+          "tanya": "Apakah orang yang ijtihad keduanya lebih kuat wajib mengulang shalat sebelumnya menurut penulis?",
+          "jawab": "Tidak, karena ijtihad tidak dibatalkan oleh ijtihad lain."
+        }
+      },
+      {
+        "judul": "Nafilah di perjalanan mubah boleh menghadap tujuan dengan sembilan syarat, menurut penulis",
+        "isi": "Penulis menyebut kewajiban menghadap kiblat gugur dalam ketakutan sangat pada perang yang dibolehkan, bagi orang tenggelam, yang terikat, dan beberapa keadaan lain. Nafilah dalam perjalanan mubah boleh menghadap arah tujuan dengan sembilan syarat, antara lain disebut safar walau pendek, mubah, perjalanan terus berlangsung, tidak sengaja menginjak najis, jaraknya satu mil atau lebih, dan untuk tujuan yang benar; berpaling sengaja ke selain kiblat membatalkan. Orang yang berjalan kaki wajib menghadap kiblat dalam empat hal, yaitu takbiratul ihram, rukuk, sujud, dan duduk di antara dua sujud, dan boleh berjalan dalam empat lainnya.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [100000579, 100000582, 100000590, 100000591, 100000597, 100000598],
+        "soal": {
+          "tanya": "Dalam empat hal apa orang yang shalat nafilah sambil berjalan wajib menghadap kiblat menurut penulis?",
+          "jawab": "Takbiratul ihram, rukuk, sujud, dan duduk di antara dua sujud."
+        }
+      }
+    ],
+    "kutipan": [
+      {
+        "gagasan": 3,
+        "passage_id": 100000572,
+        "char_start": 0,
+        "char_end": 96,
+        "terjemahan": "Ijtihad tidak dibatalkan oleh ijtihad lain, sehingga bila ia shalat empat rakaat ke empat arah dengan empat ijtihad, shalatnya sah."
+      }
+    ],
+    "istilah": []
+  }
+}

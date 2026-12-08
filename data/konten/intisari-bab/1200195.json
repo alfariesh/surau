@@ -1,0 +1,117 @@
+{
+  "format": "surau-konten/1",
+  "jenis": "intisari-bab",
+  "lang": "id",
+  "edition_id": 12,
+  "section_id": 1200195,
+  "versi": 1,
+  "menggantikan": null,
+  "status": "draf",
+  "isi": {
+    "inti": "Menurut al-Ghazali, umum dan khusus adalah sifat lafaz, bukan sifat makna atau perbuatan, dan ungkapan mengkhususkan yang umum hanyalah kiasan bagi mengetahui maksud pembicara.",
+    "ringkasan": "Mukadimah bagian umum dan khusus ini dibuka dengan batasan: lafaz umum adalah satu lafaz yang dari satu segi menunjuk dua hal atau lebih. Lafaz terbagi menjadi khusus mutlak, umum mutlak, dan umum secara nisbi. Al-Ghazali lalu menjawab keberatan bahwa pemberian dan wujud juga bersifat umum. Sesudah itu ia menjelaskan bahwa sebutan umum yang dikhususkan tidak tepat menurut ketiga mazhab, sehingga perlu ditakwil, dan orang yang disebut mengkhususkan sebenarnya hanya memberitahukan maksud pembicara.",
+    "gagasan": [
+      {
+        "judul": "Umum dan khusus termasuk sifat lafaz, bukan sifat makna, menurut al-Ghazali",
+        "isi": "Al-Ghazali menetapkan bahwa umum dan khusus adalah sifat lafaz, bukan sifat makna dan perbuatan. Lafaz umum adalah satu lafaz yang dari satu segi menunjuk dua hal atau lebih, seperti kata para lelaki dan kaum musyrik. Kalimat yang memakai dua lafaz dari dua segi tidak termasuk. Lafaz ada yang khusus mutlak seperti nama Zaid, umum mutlak seperti kata yang diketahui, dan umum secara nisbi seperti kata kaum mukmin. Dari segi tertentu bahkan bisa dikatakan tidak ada lafaz yang umum mutlak.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [120001900, 120001901],
+        "soal": {
+          "tanya": "Apa batasan lafaz umum menurut al-Ghazali?",
+          "jawab": "Satu lafaz yang dari satu segi menunjuk dua hal atau lebih."
+        }
+      },
+      {
+        "judul": "Pemberian dan wujud tidak disebut umum, jawab al-Ghazali atas sebuah keberatan",
+        "isi": "Bila dikatakan bahwa pemberian kepada dua orang dan wujud yang meliputi benda serta sifat juga umum, al-Ghazali menjawab bahwa pemberian kepada Zaid berbeda dari pemberian kepada Amr, dan wujud hitam berbeda dari wujud putih. Yang umum adalah lafaz, seperti kata lelaki yang penunjukannya kepada Zaid dan Amr sama. Makna lelaki di dalam pikiran disebut kulli, karena akal mengambil hakikatnya dari satu orang lalu memakainya untuk orang lain; menurutnya tidak mengapa bila itu juga disebut umum.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [120001901, 120001902],
+        "soal": {
+          "tanya": "Mengapa pemberian kepada dua orang tidak disebut umum menurut al-Ghazali?",
+          "jawab": "Pemberian kepada setiap orang adalah perbuatan tersendiri, bukan satu perbuatan yang nisbahnya sama kepada keduanya."
+        }
+      },
+      {
+        "judul": "Sebutan umum yang dikhususkan harus ditakwil menurut semua mazhab, kata al-Ghazali",
+        "isi": "Ditanyakan apakah boleh berkata ini lafaz umum yang dikhususkan. Al-Ghazali menjawab tidak secara harfiah, karena ada tiga mazhab. Penganut khusus menganggap kata kaum musyrik dibuat untuk jumlah jamak paling sedikit. Penganut umum menganggapnya untuk seluruh cakupan, sehingga pemakaiannya untuk sebagian adalah kiasan tanpa mengubah asal pembuatannya. Kaum waqifiyyah menganggapnya lafaz musytarak yang ditentukan oleh qarinah. Maka ungkapan itu ditakwil di setiap mazhab, sebab lafaz tidak berubah dari asal pembuatannya karena kehendak pembicara.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [120001903],
+        "soal": {
+          "tanya": "Berapa mazhab yang disebut al-Ghazali dalam masalah lafaz umum dan khusus?",
+          "jawab": "Tiga mazhab: penganut khusus, penganut umum, dan kaum waqifiyyah."
+        }
+      },
+      {
+        "judul": "Orang yang disebut mengkhususkan hanyalah pemberi tahu maksud pembicara, menurut al-Ghazali",
+        "isi": "Ungkapan bahwa seseorang mengkhususkan keumuman ayat atau hadis, menurut al-Ghazali, tidak bermakna harfiah, karena mengkhususkan yang umum itu mustahil. Maksudnya, orang itu mengetahui bahwa lafaz yang umum menurut asal pembuatannya, atau yang layak untuk umum dan khusus, dimaksudkan untuk yang khusus. Demikian pula orang yang meyakini, menduga, memberitakan, atau menegakkan dalil atasnya disebut pengkhusus secara longgar, padahal ia hanya memberi tahu kehendak pembicara dengan berdalil pada qarinah.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [120001904],
+        "soal": {
+          "tanya": "Apa sebenarnya peran orang yang disebut mengkhususkan keumuman lafaz, menurut penjelasan al-Ghazali?",
+          "jawab": "Ia hanya memberi tahu dan berdalil tentang kehendak pembicara, bukan mengkhususkan dengan dirinya sendiri."
+        }
+      }
+    ],
+    "kutipan": [
+      {
+        "gagasan": 1,
+        "passage_id": 120001900,
+        "char_start": 23,
+        "char_end": 237,
+        "terjemahan": "Umum dan khusus termasuk sifat lafaz, bukan sifat makna dan perbuatan; dan lafaz umum adalah ungkapan bagi satu lafaz yang dari satu segi menunjuk dua hal atau lebih."
+      },
+      {
+        "gagasan": 4,
+        "passage_id": 120001904,
+        "char_start": 611,
+        "char_end": 749,
+        "terjemahan": "Sebenarnya ia hanya pemberi tahu dan pemberita tentang kehendak pembicara, yang berdalil atasnya dengan qarinah, bukan orang yang mengkhususkan dengan dirinya sendiri."
+      }
+    ],
+    "istilah": []
+  },
+  "asal": {
+    "pembuat": "claude-code",
+    "model": "claude-opus-5-5",
+    "plugin": "surau-redaksi@0.2.3",
+    "skill": "intisari-bab@1",
+    "operator": "agen",
+    "dibuat": "2026-11-28T11:30:00+07:00"
+  },
+  "periksa": {
+    "mandiri": [
+      {
+        "ke": 1,
+        "nilai": "benar",
+        "catatan": "p1900-p1901: sifat lafaz bukan makna, batasan satu lafaz dari satu segi, tiga jenis lafaz, dan kemungkinan tidak ada umum mutlak sesuai teks."
+      },
+      {
+        "ke": 2,
+        "nilai": "benar",
+        "catatan": "p1901-p1902: keberatan (fa in qila) tentang pemberian dan wujud dijawab al-Ghazali; makna kulli di pikiran dan tidak mengapa disebut umum sesuai teks."
+      },
+      {
+        "ke": 3,
+        "nilai": "benar",
+        "catatan": "p1903: jawaban tidak, tiga mazhab dengan pandangan masing-masing, dan kesimpulan lafaz ditakwil di setiap mazhab setia."
+      },
+      {
+        "ke": 4,
+        "nilai": "benar",
+        "catatan": "p1904: mengkhususkan yang umum mustahil, ungkapannya longgar, pengkhusus hanyalah pemberi tahu kehendak pembicara; kutipan tepat."
+      }
+    ],
+    "independen": null,
+    "kode": {
+      "aturan": "konten@1",
+      "lolos": true,
+      "sumber_sha256": "d60a04ac44fbb04731062cf36ae169de342037e7c369e7ee0164334bc033a186",
+      "draf_sha256": "e24861269b8472c877d6d6da604705dd0aab2b7444cfba9eaef36e74a23716ca",
+      "waktu": "2026-11-27T20:41:42.690Z"
+    }
+  }
+}

@@ -1,0 +1,165 @@
+{
+  "format": "surau-konten/1",
+  "edition_id": 10,
+  "section_id": 1000045,
+  "lang": "id",
+  "versi": 1,
+  "menggantikan": null,
+  "status": "draf",
+  "asal": {
+    "pembuat": "claude-code",
+    "model": "claude-opus-5-5",
+    "plugin": "surau-redaksi@0.2.3",
+    "skill": "intisari-bab@1",
+    "operator": "agen",
+    "dibuat": "2026-11-28T03:38:19+07:00"
+  },
+  "periksa": {
+    "mandiri": [
+      {
+        "ke": 1,
+        "nilai": "benar",
+        "catatan": "p2557-p2559: definisi, anjing terlatih menurut Kifayat al-Akhyar, ibadah yang dianjurkan, Umar sebagai pewakaf pertama dan lebih dari delapan puluh sahabat, serta syarat pewakaf sesuai teks."
+      },
+      {
+        "ke": 2,
+        "nilai": "benar",
+        "catatan": "p2560-p2561: hanya barang yang dimiliki, bisa dipindah, berfaedah, dan tetap, contoh yang sah dan tidak, serta alasan makanan, wewangian, dan uang sesuai teks."
+      },
+      {
+        "ke": 3,
+        "nilai": "benar",
+        "catatan": "p2562-p2564: lafaz sharih dan kinayah, menjadikan masjid, bangunan di tanah mati, syarat kekal dengan pengecualian dan pandangan seribu tahun sesuai teks."
+      },
+      {
+        "ke": 4,
+        "nilai": "benar",
+        "catatan": "p2565-p2569: syarat segera, penggantungan pada kematian sendiri, beda insya' ta'liq dan ta'liq insya', nukilan as-Sayyid Umar al-Bashri, dan yang menyerupai pembebasan sesuai teks."
+      },
+      {
+        "ke": 5,
+        "nilai": "benar",
+        "catatan": "p2570-p2579: syarat penerima, daftar yang tidak sah, sahabat atau wali menurut Umar al-Bashri, dan perbedaan al-mu'tamad ar-Ramli dan Ibnu Hajar soal kabul sesuai teks."
+      },
+      {
+        "ke": 6,
+        "nilai": "benar",
+        "catatan": "p2584-p2591: wakaf terputus ujung ke kerabat rahim yang fakir, syarat pewakaf kecuali darurat, milik kepada Allah berbeda dengan Malik dan Ahmad, serta hasil bagi penerima sesuai teks."
+      },
+      {
+        "ke": 7,
+        "nilai": "benar",
+        "catatan": "p2596-p2606: larangan menjual walau rusak, tikar usang, larangan menukar berbeda dengan Hanafiyah, tiga syarat as-Subki, dan nazir dengan syarat adil dan cakap sesuai teks."
+      }
+    ],
+    "independen": null,
+    "kode": {
+      "aturan": "konten@1",
+      "lolos": true,
+      "sumber_sha256": "28f8fd16d68ff8745e0a2513c4c4a65b18c83a9e73ddf095d6e71a511b0393c7",
+      "draf_sha256": "751c015c49ca987daf2f7839b62707d7ad133a1571df5298b6b2b147483a4f85",
+      "waktu": "2026-11-27T20:44:11.655Z"
+    }
+  },
+  "jenis": "intisari-bab",
+  "isi": {
+    "inti": "Menurut Syaikh Nawawi, wakaf menahan barang yang manfaatnya diharapkan sementara barangnya tetap, dengan kepemilikan berpindah kepada Allah Swt., sehingga barang wakaf tidak dijual atau ditukar walau rusak.",
+    "ringkasan": "Penulis mendefinisikan wakaf sebagai ibadah yang dianjurkan, menyebut Umar ra. sebagai pewakaf pertama, lalu menguraikan empat rukunnya: pewakaf, barang wakaf, sighat yang harus kekal dan tidak digantungkan, serta penerima wakaf beserta perbedaan ar-Ramli dan Ibnu Hajar tentang kabul. Ia lalu membahas wakaf yang terputus ujungnya, syarat pewakaf yang diikuti, berpindahnya milik kepada Allah, hasil wakaf bagi penerimanya, larangan menjual atau menukar barang wakaf yang rusak, pendapat as-Subki tentang perubahan kecil, dan nazir beserta tugas dan upahnya.",
+    "gagasan": [
+      {
+        "judul": "Wakaf adalah ibadah yang dianjurkan dan dimulai oleh Umar, menurut penulis",
+        "isi": "Penulis mendefinisikan wakaf sebagai menahan sesuatu yang manfaatnya diharapkan sementara barangnya tetap, dengan mencegah tindakan atas barang itu, untuk penyaluran yang mubah. Tentang anjing terlatih, ia menukil dari Kifayat al-Akhyar bahwa yang kuat tidak sah diwakafkan. Wakaf adalah ibadah yang dianjurkan; pewakaf pertama Umar bin al-Khaththab ra. atas isyarat Nabi saw., lalu para sahabat menyusul sampai lebih dari delapan puluh. Pewakaf harus sah berderma, sehingga orang kafir sah berwakaf walau untuk masjid, sedangkan anak kecil, orang gila, safih, dan orang pailit tidak sah.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [100002557, 100002558, 100002559],
+        "soal": {
+          "tanya": "Siapa orang pertama yang berwakaf dalam Islam menurut penulis?",
+          "jawab": "Umar bin al-Khaththab ra., atas isyarat Nabi saw., lalu disusul lebih dari delapan puluh sahabat."
+        }
+      },
+      {
+        "judul": "Makanan dan uang tidak sah diwakafkan karena tidak bertahan, menurut penulis",
+        "isi": "Menurut penulis, wakaf hanya berlaku atas barang, bukan manfaat, walau manfaat itu dimiliki selamanya lewat wasiat, dan bukan sesuatu dalam tanggungan, karena hakikat wakaf melepas milik atas barang. Barang itu harus dimiliki, bisa dipindahkan, berfaedah, dan tetap ada, sebab wakaf disyariatkan sebagai sedekah jariyah. Karena itu orang merdeka tidak bisa mewakafkan dirinya, umm walad tidak sah diwakafkan, sedangkan bangunan dan tanaman di tanah sewaan sah. Makanan, wewangian yang sudah dipetik, dan uang tidak sah diwakafkan, karena manfaatnya hanya dengan dimakan, cepat rusak, atau dibelanjakan; wewangian yang masih tertanam sah.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [100002560, 100002561],
+        "soal": {
+          "tanya": "Mengapa uang tidak sah diwakafkan menurut penulis?",
+          "jawab": "Karena uang hanya bisa dimanfaatkan dengan membelanjakannya, sehingga barangnya tidak tetap."
+        }
+      },
+      {
+        "judul": "Ucapan menjadikan tempat sebagai masjid langsung menjadikannya masjid, menurut penulis",
+        "isi": "Penulis menyebut wakaf sah dengan lafaz, isyarat orang bisu, atau tulisan dengan niat, dan lafaz sharihnya seperti mewakafkan atau menyabilkan sesuatu atas pihak tertentu; menyebut untuk Allah saja tanpa penerima tidak cukup. Ucapan menjadikan tempat ini masjid menjadikannya masjid walau tanpa niat, sedangkan mengizinkan shalat di sana kinayah yang butuh niat. Bangunan berbentuk masjid tidak menjadi masjid kecuali dibangun di tanah mati dengan niat. Wakaf harus kekal, sehingga wakaf setahun batal, kecuali yang menyerupai pembebasan seperti menjadikan masjid setahun; menurutnya sebaiknya wakaf seribu tahun dianggap sah karena maksudnya kekal.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [100002562, 100002563, 100002564],
+        "soal": {
+          "tanya": "Apa akibat wakaf yang dibatasi setahun menurut penulis?",
+          "jawab": "Wakaf itu batal, kecuali yang menyerupai pembebasan seperti menjadikan tempat masjid setahun, yang sah selamanya."
+        }
+      },
+      {
+        "judul": "Wakaf yang digantungkan pada kematian pewakaf sah sebagai wasiat, menurut as-Sayyid Umar al-Bashri",
+        "isi": "Menurut penulis, wakaf harus segera berlaku, sehingga tidak sah digantungkan seperti bila Zaid datang, karena wakaf memindahkan milik saat itu juga seperti jual beli dan hibah. Wakaf sah digantungkan pada kematian pewakaf, seperti bila ia mati maka rumahnya wakaf, berbeda dengan ucapan bila ia mati ia akan mewakafkannya, karena yang kedua janji belaka. Ia menukil kesimpulan as-Sayyid Umar al-Bashri: penggantungan pada kematian diri sendiri sah karena menjadi wasiat, sedangkan pada kematian orang lain tidak sah. Penggantungan yang menyerupai pembebasan, seperti menjadikan masjid bila Ramadhan tiba, sah.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [100002565, 100002566, 100002568, 100002569],
+        "soal": {
+          "tanya": "Mengapa wakaf yang digantungkan pada kematian pewakaf sendiri sah, menurut as-Sayyid Umar al-Bashri?",
+          "jawab": "Karena penggantungan itu menjadi wasiat, yang memang menerima penggantungan."
+        }
+      },
+      {
+        "judul": "Kabul penerima wakaf tertentu diperselisihkan ar-Ramli dan Ibnu Hajar, menurut penulis",
+        "isi": "Penulis mensyaratkan penerima wakaf tertentu tidak untuk maksiat dan bisa menerima milik saat itu, sehingga wakaf atas janin, diri sendiri, seluruh manusia, hewan yang bukan wakaf, budak itu sendiri, murtad, dan kafir harbi tidak sah. Wakaf atas orang wafat tidak sah kecuali sahabat atau wali bila kebiasaan berlaku untuk kepentingan makam atau peziarahnya, seperti dikatakan Umar al-Bashri. Wakaf atas pihak kebaikan seperti fakir dan masjid sah. Al-mu'tamad menurut ar-Ramli, penerima tertentu pada tingkat pertama wajib menerima segera; al-mu'tamad menurut Ibnu Hajar, kabul tidak disyaratkan, cukup tidak menolak.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [100002570, 100002572, 100002574, 100002576, 100002579],
+        "soal": {
+          "tanya": "Apa pendapat Ibnu Hajar tentang kabul penerima wakaf tertentu, menurut penulis?",
+          "jawab": "Kabul tidak disyaratkan, cukup penerima tidak menolak, karena wakaf lebih mirip ibadah daripada akad."
+        }
+      },
+      {
+        "judul": "Milik barang wakaf berpindah kepada Allah, berbeda dengan Imam Malik dan Ahmad",
+        "isi": "Menurut penulis, bila penerima wakaf yang terputus ujungnya habis, wakaf tetap berlaku dan disalurkan kepada kerabat terdekat pewakaf menurut hubungan rahim, bukan waris, yang fakir, tanpa melebihkan laki-laki; bila tidak ada, untuk kepentingan kaum muslimin atau fakir miskin. Syarat pewakaf yang tidak menyalahi syariat diikuti, seperti tidak menyewakannya, kecuali dalam keadaan darurat. Milik barang wakaf berpindah kepada Allah Swt., tidak kepada pewakaf, berbeda dengan Imam Malik, dan tidak kepada penerima, berbeda dengan Imam Ahmad. Penerima memiliki hasilnya, seperti upah sewa, buah, dan anak hewan.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [100002584, 100002587, 100002588, 100002589, 100002591],
+        "soal": {
+          "tanya": "Kepada siapa wakaf yang terputus ujungnya disalurkan menurut penulis?",
+          "jawab": "Kepada kerabat terdekat pewakaf menurut hubungan rahim yang fakir, lalu kepentingan muslimin atau fakir miskin."
+        }
+      },
+      {
+        "judul": "Barang wakaf tidak dijual walau rusak, berbeda dengan kalangan Hanafiyah, menurut penulis",
+        "isi": "Penulis menyebut barang wakaf tidak dijual walau rusak, seperti pohon yang kering atau masjid yang roboh, karena masih bisa dimanfaatkan; bila manfaatnya hanya dengan menghabiskannya, ia menjadi milik penerima tetapi tidak dijual dan tidak dihibahkan. Tikar masjid wakaf yang usang boleh dijual agar tidak terbuang lalu dibelikan gantinya. Menukar barang wakaf tidak boleh dalam mazhabnya walau rusak, berbeda dengan Hanafiyah. Ia menukil as-Subki bahwa perubahan boleh dengan tiga syarat: kecil, tidak menghilangkan bagian barang, dan ada maslahat. Nazir mengikuti syarat pewakaf, atau kadi bila tidak ada, dengan syarat adil dan cakap.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [100002596, 100002598, 100002599, 100002602, 100002605, 100002606],
+        "soal": {
+          "tanya": "Apa tiga syarat perubahan barang wakaf yang dinukil penulis dari as-Subki?",
+          "jawab": "Perubahannya kecil, tidak menghilangkan bagian barang, dan membawa maslahat bagi wakaf."
+        }
+      }
+    ],
+    "kutipan": [
+      {
+        "gagasan": 1,
+        "passage_id": 100002557,
+        "char_start": 0,
+        "char_end": 110,
+        "terjemahan": "Wakaf adalah menahan sesuatu yang manfaatnya diharapkan sementara barangnya tetap, dengan mencegah tindakan atas barangnya, untuk penyaluran yang mubah."
+      },
+      {
+        "gagasan": 7,
+        "passage_id": 100002599,
+        "char_start": 173,
+        "char_end": 235,
+        "terjemahan": "Menukar barang wakaf tidak boleh menurut kami walaupun ia rusak, berbeda dengan Hanafiyah."
+      }
+    ],
+    "istilah": []
+  }
+}

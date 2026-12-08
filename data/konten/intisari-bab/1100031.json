@@ -1,0 +1,150 @@
+{
+  "format": "surau-konten/1",
+  "jenis": "intisari-bab",
+  "lang": "id",
+  "edition_id": 11,
+  "section_id": 1100031,
+  "versi": 1,
+  "menggantikan": null,
+  "status": "draf",
+  "isi": {
+    "inti": "Ash-Shafuri menghimpun nukilan tentang kemampuan berhaji, pahala haji, asal-usul dan keutamaan Ka'bah, Hajar Aswad, Zamzam, dan kuda, kebanyakan berupa riwayat dan kisah yang ia nukil dari kitab lain.",
+    "ringkasan": "Penulis membuka dengan kewajiban haji bagi yang mampu dan pembagian kemampuan menurut al-Qusyairi, disertai masalah fikih dari an-Nawawi. Ia menukil riwayat pahala haji, kisah Ka'bah yang mengadu kepada Tuhannya, dan kisah Nabi Sulaiman as. di Makkah. Lalu ia menyusun belasan faedah: asal Baitullah, nama Bakkah, kesempurnaan haji, kisah para saleh di Arafah dan Zamzam, syafaat Ka'bah, seruan Ibrahim as., enam kali pembangunan Ka'bah, Hajar Aswad, perselisihan makna haji akbar, serta keutamaan kuda, ditutup kisah dari Wahb tentang Adam as.",
+    "gagasan": [
+      {
+        "judul": "Kemampuan berhaji ada dua macam, menurut al-Qusyairi yang dinukil penulis",
+        "isi": "Penulis menukil al-Qusyairi bahwa kemampuan berhaji bermacam-macam: mampu dengan harta dan dirinya, yaitu orang sehat, dan mampu lewat orang lain, yaitu orang lumpuh atau tidak sanggup sendiri. Ia menukil masalah dari an-Nawawi: orang yang tidak sanggup berkata siapa yang menghajikannya mendapat seribu, lalu dua orang mendengar dan berihram berurutan; haji yang pertama sah untuknya dan haji yang kedua untuk dirinya sendiri tanpa upah. Bila keduanya berihram bersamaan atau ragu, haji keduanya untuk diri masing-masing tanpa upah.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [110000402],
+        "soal": {
+          "tanya": "Untuk siapa haji orang kedua yang berihram sesudah orang pertama dalam masalah yang dinukil penulis dari an-Nawawi?",
+          "jawab": "Haji orang kedua menjadi haji untuk dirinya sendiri, dan ia tidak mendapat upah."
+        }
+      },
+      {
+        "judul": "Ka'bah menangis karena tidak dikelilingi, dalam kisah Nabi Sulaiman yang dinukil penulis",
+        "isi": "Penulis menukil riwayat bahwa orang yang keluar berhaji keluar dari dosanya seperti hari ia dilahirkan dan doanya dikabulkan, serta bahwa Ka'bah pernah mengadu karena sedikit pengunjungnya. Ia menyebut kisah Nabi Sulaiman as. yang lewat bersama bala tentaranya ketika berhala masih disembah; Ka'bah menangis karena mereka tidak thawaf, lalu Allah menjanjikan seorang nabi akhir zaman dan kewajiban yang membuat hamba-Nya rindu kepadanya. Sulaiman diperintah singgah di Makkah dan menyembelih lima ribu unta, lima ribu sapi, dan dua puluh ribu kambing.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [110000402, 110000404],
+        "soal": {
+          "tanya": "Berapa kambing yang disembelih Nabi Sulaiman di sekitar Ka'bah menurut kisah yang dinukil penulis?",
+          "jawab": "Dua puluh ribu kambing, di samping lima ribu unta dan lima ribu sapi."
+        }
+      },
+      {
+        "judul": "Haji menyerupai seluruh ibadah lain, menurut Majma' al-Ahbab yang dinukil penulis",
+        "isi": "Penulis menukil dari Ja'far ash-Shadiq bahwa para malaikat membangun Baitullah sebagai tempat berlindung bagi orang yang dimurkai, dan dari Mujahid bahwa tempatnya diciptakan dua ribu tahun sebelum bumi. Bakkah adalah nama masjidnya dan Makkah nama seluruh negerinya. Dari Majma' al-Ahbab ia menukil bahwa di antara kesempurnaan haji, ia hanya wajib sekali seumur hidup dan menyerupai ibadah lain: ihramnya seperti ihram shalat, melempar jumrah seperti jihad, wukuf seperti iktikaf, dan nafkahnya seperti zakat, sehingga orang yang berhaji seakan menunaikan semuanya.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [110000404],
+        "soal": {
+          "tanya": "Ibadah apa yang diserupakan dengan melempar jumrah menurut Majma' al-Ahbab yang dinukil penulis?",
+          "jawab": "Melempar jumrah diserupakan dengan jihad."
+        }
+      },
+      {
+        "judul": "Dosa jamaah haji ditinggalkan di Arafah, menurut kisah yang dinukil penulis dari an-Nasafi",
+        "isi": "Penulis menukil kisah seorang saleh yang kembali ke Arafah untuk mengambil hartanya yang tertinggal, lalu menemukan kera dan babi yang berkata bahwa mereka adalah dosa jamaah haji yang ditinggalkan saat mereka pulang dalam keadaan suci. Ia menukil zikir seratus kali pada sore Arafah dan keutamaan shalat di bawah talang serta di belakang Maqam. Ia juga menyebut kisah al-Junaid tentang orang yang airnya naik dari sumur Zamzam, dan kisah orang yang diberi minum madu, susu, lalu air oleh Sufyan ats-Tsauri.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [110000404, 110000405, 110000406],
+        "soal": {
+          "tanya": "Apa pengakuan kera dan babi yang ditemui orang saleh di Arafah menurut kisah yang dinukil penulis?",
+          "jawab": "Mereka adalah dosa jamaah haji yang ditinggalkan saat para haji pulang dalam keadaan suci."
+        }
+      },
+      {
+        "judul": "Ka'bah dibangun enam kali, menurut an-Nawawi yang dinukil penulis",
+        "isi": "Penulis menukil riwayat Wahb bahwa Ka'bah akan memohon syafaat bagi tetangga dan para peziarahnya. Ia menukil seruan Ibrahim as. setelah membangun Ka'bah, yang dijawab manusia dari sulbi ayah dan rahim ibu; yang menjawab sekali berhaji sekali. Ia menyebut doa Ibrahim, Ismail, Ishaq, Sarah, dan Hajar untuk berbagai golongan umat Nabi saw. yang berhaji. Lalu ia menukil an-Nawawi bahwa Ka'bah dibangun enam kali: oleh malaikat, Adam, Ibrahim, Quraisy, Abdullah bin az-Zubair, lalu al-Hajjaj bin Yusuf, yaitu bangunan yang ada.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [110000406, 110000407, 110000408],
+        "soal": {
+          "tanya": "Siapa yang membangun Ka'bah yang terakhir menurut daftar an-Nawawi yang dinukil penulis?",
+          "jawab": "Al-Hajjaj bin Yusuf, yaitu bangunan yang ada pada masa itu."
+        }
+      },
+      {
+        "judul": "Hajar Aswad turun dari surga lalu dihitamkan dosa, menurut riwayat yang dinukil penulis",
+        "isi": "Penulis menukil perselisihan ulama tentang ibadah badan yang paling utama: shalat menurut penulis at-Tanbih, atau thawaf. Ia menukil kisah bahwa malaikat penjaga Adam diubah menjadi permata karena meninggalkan Adam saat ditugasi menjaganya, yaitu Hajar Aswad, serta riwayat bahwa batu itu turun dari surga lebih putih dari susu lalu dihitamkan dosa manusia dan akan bersaksi bagi yang mengusapnya. Tentang haji akbar, Ibnu Abbas menyebut hari nahar, Mujahid dan ats-Tsauri hari-hari Mina, Ibnu al-Musayyab dan Thawus hari Arafah, dan an-Nawawi membenarkan pendapat pertama.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [110000408, 110000409],
+        "soal": {
+          "tanya": "Pendapat siapa yang dibenarkan an-Nawawi tentang makna haji akbar menurut nukilan penulis?",
+          "jawab": "Pendapat Ibnu Abbas bahwa yang dimaksud adalah hari nahar."
+        }
+      },
+      {
+        "judul": "Adam memilih kuda dari seluruh ciptaan, menurut riwayat yang dinukil penulis",
+        "isi": "Penulis menukil bahwa kuda liar tunduk kepada Ismail as. dan bahwa Adam as. memilih kuda ketika ditawari memilih ciptaan, lalu disebut memilih kemuliaan dirinya dan anak cucunya. Dari as-Subki ia menukil bahwa kuda diciptakan sebelum Adam, dan bahwa dagingnya haram menurut tiga imam, dibolehkan Abu Hanifah, tetapi kedua muridnya menyelisihinya. Ia menukil keutamaan memberi makan kuda di jalan Allah dan tafsir kekuatan sebagai memanah. Bab ditutup kisah dari Wahb tentang Adam yang kesepian di bumi, lalu dijanjikan sebuah rumah yang dimuliakan.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [110000409, 110000410, 110000411],
+        "soal": {
+          "tanya": "Bagaimana hukum daging kuda menurut nukilan penulis dari as-Subki?",
+          "jawab": "Haram menurut tiga imam, dibolehkan Abu Hanifah, tetapi kedua muridnya menyelisihinya."
+        }
+      }
+    ],
+    "kutipan": [],
+    "istilah": []
+  },
+  "asal": {
+    "pembuat": "claude-code",
+    "model": "claude-opus-5-5",
+    "plugin": "surau-redaksi@0.2.3",
+    "skill": "intisari-bab@1",
+    "operator": "agen",
+    "dibuat": "2026-11-28T03:46:20+07:00"
+  },
+  "periksa": {
+    "mandiri": [
+      {
+        "ke": 1,
+        "nilai": "benar",
+        "catatan": "p402: dua macam kemampuan menurut al-Qusyairi dan masalah an-Nawawi tentang dua orang yang berihram berurutan atau bersamaan sesuai teks; penilaian sanad di teks tidak disalin."
+      },
+      {
+        "ke": 2,
+        "nilai": "benar",
+        "catatan": "p402-p404: pahala keluar berhaji, aduan Ka'bah, kisah Sulaiman dengan angka 5.000 unta, 5.000 sapi, 20.000 kambing sesuai teks."
+      },
+      {
+        "ke": 3,
+        "nilai": "benar",
+        "catatan": "p404: asal Baitullah dari Ja'far ash-Shadiq, dua ribu tahun dari Mujahid, Bakkah dan Makkah, dan kesempurnaan haji dari Majma' al-Ahbab sesuai teks."
+      },
+      {
+        "ke": 4,
+        "nilai": "benar",
+        "catatan": "p404-p406: kisah dosa jamaah haji berupa kera dan babi, zikir Arafah, shalat di bawah talang, kisah al-Junaid dan Sufyan ats-Tsauri sesuai teks."
+      },
+      {
+        "ke": 5,
+        "nilai": "benar",
+        "catatan": "p406-p408: syafaat Ka'bah dari Wahb, seruan Ibrahim dan talbiyah, doa lima orang, dan enam kali pembangunan menurut an-Nawawi sesuai teks."
+      },
+      {
+        "ke": 6,
+        "nilai": "benar",
+        "catatan": "p408-p409: shalat atau thawaf, malaikat penjaga Adam (dibetulkan menjadi meninggalkan Adam, bukan lalai), Hajar Aswad, dan empat pendapat haji akbar dengan pembenaran an-Nawawi sesuai teks."
+      },
+      {
+        "ke": 7,
+        "nilai": "benar",
+        "catatan": "p409-p411: kuda tunduk kepada Ismail, Adam memilih kuda, as-Subki tentang hukum dagingnya, memberi makan kuda, dan kisah Wahb tentang Adam sesuai teks."
+      }
+    ],
+    "independen": null,
+    "kode": {
+      "aturan": "konten@1",
+      "lolos": true,
+      "sumber_sha256": "de61e6a2ef481f26972fa18f9482638898094e39f4e528b3bdd75ca072446de3",
+      "draf_sha256": "9ed2bb76ec9568eef80d283bcd915136c3cc35eb9c6cd624fb1873c4b28fb5ca",
+      "waktu": "2026-11-27T20:51:10.919Z"
+    }
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "format": "surau-konten/1",
+  "jenis": "intisari-bab",
+  "lang": "id",
+  "edition_id": 12,
+  "section_id": 1200233,
+  "versi": 1,
+  "menggantikan": null,
+  "status": "draf",
+  "isi": {
+    "inti": "Menurut al-Ghazali, isyarat lafaz adalah makna yang ikut terkandung dalam lafaz tanpa dimaksud pembicara, dan para ulama banyak membangun hukum di atasnya.",
+    "ringkasan": "Macam kedua makna di luar bunyi lafaz adalah isyarat. Al-Ghazali menyamakannya dengan gerak dan isyarat tangan pembicara yang memberi pengertian di luar kata-katanya. Ia memberi beberapa contoh: penetapan batas paling lama haid dan paling singkat suci lima belas hari, dalil asy-Syafi'i tentang najisnya air sedikit, penetapan masa hamil paling singkat enam bulan dari gabungan dua ayat, dan sahnya puasa orang yang pagi hari masih junub.",
+    "gagasan": [
+      {
+        "judul": "Lafaz bisa membawa makna yang tidak dimaksud pembicara, menurut al-Ghazali",
+        "isi": "Al-Ghazali menjelaskan bahwa isyarat lafaz adalah makna yang tercakup oleh lafaz tanpa disengaja. Sebagaimana pembicara kadang memberi pengertian lewat isyarat dan gerakannya di sela ucapan yang tidak ditunjuk lafaz itu sendiri, lafaz pun kadang diikuti makna yang tidak dimaksudkan, lalu makna itu dijadikan dasar.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [120002200, 120002201],
+        "soal": {
+          "tanya": "Dengan apa al-Ghazali menyamakan isyarat lafaz?",
+          "jawab": "Dengan isyarat dan gerakan pembicara di sela ucapan yang memberi pengertian di luar kata-katanya."
+        }
+      },
+      {
+        "judul": "Batas haid dan dalil asy-Syafi'i tentang air sedikit diambil dari isyarat, menurut penulis",
+        "isi": "Penulis mencontohkan para ulama yang menetapkan paling lama haid dan paling singkat suci lima belas hari dari sabda tentang kurangnya agama perempuan yang tidak shalat dan puasa separuh masanya. Sabda itu disampaikan untuk menjelaskan kurangnya agama, tetapi mengisyaratkan bahwa haid tidak melebihi separuh bulan; seandainya bisa lebih, tentu disebut saat menekankan kekurangan itu. Contoh lain, asy-Syafi'i berdalil dengan larangan mencelupkan tangan sehabis bangun tidur: bila sekadar dugaan najis mendatangkan anjuran, tentu najis yang yakin menajiskan air sedikit walau tidak mengubahnya.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [120002202, 120002203],
+        "soal": {
+          "tanya": "Mengapa sabda tentang kurangnya agama perempuan mengisyaratkan batas lima belas hari, menurut penulis?",
+          "jawab": "Seandainya haid bisa melebihi separuh bulan, tentu disebut saat menekankan kekurangan agama itu."
+        }
+      },
+      {
+        "judul": "Masa hamil enam bulan dan puasa orang junub juga lahir dari isyarat, menurut al-Ghazali",
+        "isi": "Al-Ghazali menyebut penetapan masa hamil paling singkat enam bulan yang diambil dari gabungan dua ayat tentang masa mengandung dan menyapih. Ia juga menyebut pendapat bahwa orang yang bersetubuh di malam Ramadan lalu pagi hari masih junub tidak batal puasanya: ayat yang membolehkan makan, minum, dan bersetubuh sampai fajar berarti membolehkannya di seluruh malam, dan siapa yang melakukannya di akhir malam pasti menunda mandi sampai siang. Bila tidak demikian, bersetubuh di akhir malam seukuran waktu mandi harus diharamkan. Contoh seperti ini, katanya, banyak.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [120002204],
+        "soal": {
+          "tanya": "Mengapa orang yang pagi hari masih junub tidak batal puasanya, menurut isyarat ayat yang disebut al-Ghazali?",
+          "jawab": "Karena kebolehan bersetubuh di seluruh malam mengharuskan mandi bisa tertunda sampai siang."
+        }
+      }
+    ],
+    "kutipan": [
+      {
+        "gagasan": 1,
+        "passage_id": 120002201,
+        "char_start": 33,
+        "char_end": 268,
+        "terjemahan": "Sebagaimana pembicara kadang memberi pengertian dengan isyarat dan gerakannya di sela ucapannya tentang sesuatu yang tidak ditunjuk lafaz itu sendiri, sehingga disebut isyarat, demikian pula lafaz kadang diikuti makna yang tidak dimaksudkan dengannya, lalu makna itu dijadikan dasar."
+      }
+    ],
+    "istilah": []
+  },
+  "asal": {
+    "pembuat": "claude-code",
+    "model": "claude-opus-5-5",
+    "plugin": "surau-redaksi@0.2.3",
+    "skill": "intisari-bab@1",
+    "operator": "agen",
+    "dibuat": "2026-11-28T03:49:39+07:00"
+  },
+  "periksa": {
+    "mandiri": [],
+    "independen": null,
+    "kode": null
+  }
+}

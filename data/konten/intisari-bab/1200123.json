@@ -1,0 +1,78 @@
+{
+  "format": "surau-konten/1",
+  "jenis": "intisari-bab",
+  "lang": "id",
+  "edition_id": 12,
+  "section_id": 1200123,
+  "versi": 1,
+  "menggantikan": null,
+  "status": "draf",
+  "isi": {
+    "inti": "Menurut al-Ghazali, ijmak tidak khusus bagi sahabat, dan tabiin yang sudah mujtahid sebelum ijmak sempurna ikut diperhitungkan, karena keutamaan sahabat hanya menyertai Nabi saw.",
+    "ringkasan": "Sebagian kaum hanya memperhitungkan ijmak sahabat, dan sebagian lagi tidak memperhitungkan penyelisihan tabiin pada masa sahabat. Al-Ghazali membatalkan keduanya: tabiin yang sudah mujtahid sebelum ijmak sempurna adalah bagian dari umat, dan sahabat membiarkan tabiin berfatwa. Keutamaan sahabat hanya pada menyertai Nabi saw., dan bila keutamaan mengkhususkan ijmak, pendapat Anshar pun gugur. Riwayat tentang Aisyah ra. ia jawab sebagai pendapat pribadi atau perkara lain.",
+    "gagasan": [
+      {
+        "judul": "Ijmak hanya sah dari sahabat, menurut sebagian kaum, dan al-Ghazali membatalkannya",
+        "isi": "Sebagian kaum berpendapat hanya ijmak sahabat yang diperhitungkan, dan kaum lain menerima ijmak tabiin sesudah sahabat tetapi tidak memperhitungkan penyelisihan tabiin pada masa sahabat. Al-Ghazali menilai yang kedua rusak bila tabiin itu telah mencapai derajat ijtihad sebelum ijmak sempurna, sebab ia bagian dari umat dan hujah ada pada ijmak seluruhnya; bila ia baru menjadi mujtahid sesudah ijmak, ia tidak boleh menyelisihinya. Dalilnya, sahabat membiarkan tabiin seperti Alqamah, al-Aswad, al-Hasan al-Bashri, dan Sa'id bin al-Musayyib berfatwa pada masa mereka.",
+        "sikap": "refuted",
+        "jenis": "idea",
+        "dasar": [120001243, 120001244],
+        "soal": {
+          "tanya": "Kapan penyelisihan seorang tabiin pada masa sahabat diperhitungkan, menurut al-Ghazali?",
+          "jawab": "Bila ia telah mencapai derajat ijtihad sebelum ijmak para sahabat sempurna."
+        }
+      },
+      {
+        "judul": "Keutamaan sahabat atas tabiin hanya keutamaan menyertai Nabi saw., tegas al-Ghazali",
+        "isi": "Al-Ghazali menegaskan bahwa sahabat tidak mengungguli tabiin kecuali dengan keutamaan menyertai Nabi saw.; seandainya keutamaan mengkhususkan ijmak, pendapat Anshar gugur oleh Muhajirin, dan seterusnya sampai Abu Bakar dan Umar ra. Riwayat bahwa Aisyah ra. mengingkari Abu Salamah karena mengimbangi sahabat ia jawab: dalilnya pasti, sedangkan riwayat itu hanya ahad, dan bila benar pun itu pendapat Aisyah ra., atau ia mengingkari penyelisihan atas yang telah disepakati atau masalah yang menurutnya bukan ijtihadi.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [120001244, 120001245],
+        "soal": {
+          "tanya": "Bagaimana al-Ghazali menjawab riwayat bahwa Aisyah ra. mengingkari Abu Salamah?",
+          "jawab": "Riwayat itu ahad; bila benar pun itu pendapatnya sendiri atau mengenai perkara yang sudah disepakati."
+        }
+      }
+    ],
+    "kutipan": [
+      {
+        "gagasan": 2,
+        "passage_id": 120001244,
+        "char_start": 571,
+        "char_end": 643,
+        "terjemahan": "Pendek kata, sahabat tidak mengungguli tabiin kecuali dengan keutamaan menyertai Nabi."
+      }
+    ],
+    "istilah": []
+  },
+  "asal": {
+    "pembuat": "claude-code",
+    "model": "claude-opus-5-5",
+    "plugin": "surau-redaksi@0.2.3",
+    "skill": "intisari-bab@1",
+    "operator": "agen",
+    "dibuat": "2026-11-28T04:35:00+07:00"
+  },
+  "periksa": {
+    "mandiri": [
+      {
+        "ke": 1,
+        "nilai": "benar",
+        "catatan": "p1243-p1244: dua pendapat kaum, bantahan penulis dengan syarat derajat ijtihad sebelum ijmak sempurna, dan contoh tabiin yang berfatwa sesuai teks; sikap refuted tepat, isi ayat tidak disebut."
+      },
+      {
+        "ke": 2,
+        "nilai": "benar",
+        "catatan": "p1244-p1245: keutamaan hanya menyertai, rantai Anshar sampai Abu Bakar dan Umar, dan jawaban atas riwayat Aisyah ra. sesuai teks; tanpa status riwayat."
+      }
+    ],
+    "independen": null,
+    "kode": {
+      "aturan": "konten@1",
+      "lolos": true,
+      "sumber_sha256": "10c95ae17bd30384d7adb057334d019cf00c602a553d58202c8c97db311e0c8c",
+      "draf_sha256": "c1902eedc70ae8db2946079af954d2b7edf80efd36d291083d29b07620607d00",
+      "waktu": "2026-11-27T20:43:22.431Z"
+    }
+  }
+}

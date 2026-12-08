@@ -1,0 +1,158 @@
+{
+  "format": "surau-konten/1",
+  "edition_id": 10,
+  "section_id": 1000020,
+  "lang": "id",
+  "versi": 1,
+  "menggantikan": null,
+  "status": "draf",
+  "asal": {
+    "pembuat": "claude-code",
+    "model": "claude-opus-5-5",
+    "plugin": "surau-redaksi@0.2.3",
+    "skill": "intisari-bab@1",
+    "operator": "agen",
+    "dibuat": "2026-11-28T03:30:00+07:00"
+  },
+  "periksa": {
+    "mandiri": [
+      {
+        "ke": 1,
+        "nilai": "benar",
+        "catatan": "p1842-p1846, p1862: wajib segera, syarat mampu, haram menunda dan menanggung, penundaan karena kerabat atau yang lebih butuh kecuali ada orang terancam sesuai teks."
+      },
+      {
+        "ke": 2,
+        "nilai": "benar",
+        "catatan": "p1848-p1857: nukilan Ibnu Hajar soal niat sebagai rukun, lafaz yang cukup dan tidak, waktu niat, serikat dan wakil kafir atau anak mumayiz untuk penerima tertentu sesuai teks."
+      },
+      {
+        "ke": 3,
+        "nilai": "benar",
+        "catatan": "p1858-p1861: wali tidak mendahulukan dari harta anak, contoh seratus dan lima dirham, kecuali dagangan, dua tahun hanya sah tahun pertama, syarat akhir haul sesuai teks."
+      },
+      {
+        "ke": 4,
+        "nilai": "benar",
+        "catatan": "p1863-p1869: batas fakir dan miskin dengan contoh sepuluh dan lima, usaha haram, keluarga terhormat menurut al-mu'tamad, penuntut ilmu syar'i dan kitabnya sesuai teks."
+      },
+      {
+        "ke": 5,
+        "nilai": "benar",
+        "catatan": "p1870-p1880: rincian amil, muallaf, riqab, tiga gharim, pejuang, ibnu sabil, serta siapa dipercaya tanpa sumpah dan siapa harus berbukti sesuai teks."
+      },
+      {
+        "ke": 6,
+        "nilai": "benar",
+        "catatan": "p1882-p1886: kewajiban imam, ta'mim sebagai pegangan mazhab menurut tafsir Imam Syafi'i, pendapat Malik dan Abu Hanifah, tiga masalah Ibnu 'Ujail dinukil dengan sikap reported sesuai teks."
+      },
+      {
+        "ke": 7,
+        "nilai": "benar",
+        "catatan": "p1889-p1903: syarat penerima, maula menurut yang lebih sahih, pengecualian upah pengangkut, sedekah sunah setiap hari, lebih utama rahasia, Ramadan, kerabat, dan batas kebutuhan nafkah sesuai teks."
+      }
+    ],
+    "independen": null,
+    "kode": {
+      "aturan": "konten@1",
+      "lolos": true,
+      "sumber_sha256": "2831995f06f0be50c376a25bdd162bc3f77c826eafb9cf2f94d7db6fcef19bb4",
+      "draf_sha256": "42bfb3c9559eccbc44cc66c81577079b59181889d6a79b1ff5bebfac2084ffb8",
+      "waktu": "2026-11-27T20:37:15.271Z"
+    }
+  },
+  "jenis": "intisari-bab",
+  "isi": {
+    "inti": "Menurut Syaikh Nawawi, zakat wajib segera ditunaikan begitu mampu, dengan niat dan diserahkan hanya kepada delapan golongan yang berhak, sedangkan sedekah sunah dianjurkan setiap hari sesuai kemampuan.",
+    "ringkasan": "Penulis membuka fasal dengan kewajiban menunaikan zakat segera dan hal-hal yang membuat pemilik harta dianggap mampu, lalu dua syarat penunaian: niat dan penyerahan kepada yang berhak. Ia membahas waktu niat, perwakilan, mendahulukan zakat sebelum haul, serta larangan menunda beserta tanggungannya. Sesudah itu ia menerangkan delapan golongan penerima satu per satu, kewajiban meratakan pembagian menurut mazhab dan pendapat yang berbeda, larangan memindahkan zakat, dan orang yang tidak sah menerimanya. Fasal ditutup dengan anjuran sedekah sunah dan waktu serta penerima yang lebih utama.",
+    "gagasan": [
+      {
+        "judul": "Zakat wajib segera ditunaikan begitu pemilik mampu, menurut penulis",
+        "isi": "Penulis menyebut zakat wajib ditunaikan segera karena kebutuhan para penerima mendesak. Kemampuan itu terwujud bila hartanya hadir, para penerimanya hadir walau mereka tidak meminta, piutang sudah jatuh tempo dan bisa ditagih, buah sudah kering, dan pemilik tidak sedang sibuk urusan penting. Menunda sesudah mampu haram, dan bila harta rusak sesudah itu pemilik menanggungnya. Penundaan boleh untuk mencari penerima yang lebih utama, seperti kerabat, tetangga, atau yang lebih membutuhkan, kecuali bila ada orang yang terancam bahaya karena lapar atau tidak berpakaian.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [100001842, 100001843, 100001844, 100001845, 100001846, 100001862],
+        "soal": {
+          "tanya": "Kapan menunda zakat untuk mencari penerima yang lebih utama tetap haram menurut penulis?",
+          "jawab": "Bila ada orang yang terancam bahaya karena lapar atau tidak berpakaian, yang membolehkan tayamum."
+        }
+      },
+      {
+        "judul": "Niat zakat cukup dilakukan saat memisahkan harta atau menyerahkannya kepada wakil, menurut penulis",
+        "isi": "Penulis menyebut syarat pertama penunaian zakat adalah niat, dan ia menukil Ibnu Hajar bahwa niat itu rukun yang tidak wajib diucapkan dan tidak cukup dengan ucapan saja. Niat cukup dengan lafaz seperti \"ini zakat\" atau \"sedekah yang difardukan\", tetapi tidak cukup \"sedekah hartaku\" karena mencakup sedekah sunah. Niat tidak harus bersamaan dengan penyerahan, tetapi cukup saat memisahkan harta, saat memberikannya kepada wakil atau imam, atau sesudahnya sebelum dibagikan. Salah satu dari dua orang yang berserikat boleh mengeluarkan zakat harta bersama tanpa izin yang lain, dan orang kafir atau anak mumayiz boleh diwakilkan menyerahkannya kepada penerima tertentu.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [100001848, 100001849, 100001850, 100001851, 100001852, 100001857],
+        "soal": {
+          "tanya": "Mengapa niat dengan lafaz sedekah hartaku tidak mencukupi untuk zakat menurut penulis?",
+          "jawab": "Karena lafaz itu juga mencakup sedekah sunah, sehingga tidak menunjuk zakat."
+        }
+      },
+      {
+        "judul": "Zakat boleh didahulukan sebelum haul tetapi tidak untuk dua tahun, menurut Syaikh Nawawi",
+        "isi": "Menurut Syaikh Nawawi, pemilik nisab boleh mendahulukan zakat sebelum genap haul, tetapi wali tidak boleh mendahulukannya dari harta anak yang diurusnya. Zakat tidak sah didahulukan sebelum memiliki nisab pada zakat barang, seperti orang yang memiliki seratus dirham lalu mendahulukan lima dirham, sedangkan pada zakat perdagangan boleh karena nisabnya dihitung di akhir haul. Mendahulukan untuk dua tahun atau lebih tidak sah kecuali untuk tahun pertama. Zakat yang didahulukan baru sah bila sampai akhir haul pemilik tetap wajib zakat, penerima tetap berhak, dan hartanya tetap ada.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [100001858, 100001859, 100001860, 100001861],
+        "soal": {
+          "tanya": "Apa akibat mendahulukan zakat untuk lebih dari satu tahun menurut Syaikh Nawawi?",
+          "jawab": "Hanya sah untuk tahun pertama, tidak untuk tahun-tahun sesudahnya."
+        }
+      },
+      {
+        "judul": "Fakir lebih buruk keadaannya daripada miskin, menurut penulis",
+        "isi": "Penulis menyebut zakat hanya diberikan kepada delapan golongan. Fakir adalah orang yang tidak punya harta dan usaha halal yang layak yang mencukupi kebutuhannya, seperti orang yang butuh sepuluh sehari tetapi hanya punya kurang dari lima, sedangkan miskin punya harta atau usaha yang menutup sebagian kebutuhannya, dari lima sampai di bawah cukup. Usaha haram tidak menghilangkan status fakir, dan menurut al-mu'tamad keluarga terhormat yang tidak biasa bekerja dengan tangan boleh menerima zakat. Orang yang mampu bekerja tetapi sibuk menuntut ilmu syar'i, yaitu fikih, tafsir, hadits, dan alatnya, juga boleh menerima, dan rumah, pakaian, serta kitab yang ia butuhkan tidak menghalangi status fakirnya.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [100001863, 100001864, 100001865, 100001866, 100001867, 100001869],
+        "soal": {
+          "tanya": "Apakah penuntut ilmu syar'i yang mampu bekerja boleh menerima zakat menurut penulis?",
+          "jawab": "Boleh, bila ilmu itu dapat ia raih dan bekerja menghalanginya."
+        }
+      },
+      {
+        "judul": "Golongan amil sampai ibnu sabil masing-masing punya syarat menerima, menurut Syaikh Nawawi",
+        "isi": "Syaikh Nawawi merinci golongan lainnya: amil seperti pemungut, penulis, dan pembagi zakat, tetapi bukan kadi dan wali; muallaf empat macam; riqab, yaitu budak mukatab yang akadnya sah dan bukan milik muzakki; gharim tiga macam, yaitu yang berutang untuk dirinya, untuk mendamaikan perselisihan walau ia kaya, dan karena menjamin; pejuang sukarela walau kaya; serta ibnu sabil yang butuh dan safarnya bukan maksiat. Pengaku fakir, miskin, pejuang, atau ibnu sabil dipercaya tanpa sumpah, sedangkan pengaku gharim, mukatab, amil, atau punya tanggungan keluarga harus membawa bukti dua saksi adil atau berita yang tersebar.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [100001870, 100001871, 100001874, 100001875, 100001879, 100001880],
+        "soal": {
+          "tanya": "Siapa saja penerima zakat yang pengakuannya dipercaya tanpa sumpah menurut Syaikh Nawawi?",
+          "jawab": "Yang mengaku lemah iman, fakir, miskin, pejuang, atau ibnu sabil."
+        }
+      },
+      {
+        "judul": "Kalangan Syafi'iyah mewajibkan pemerataan golongan, sedangkan Malik dan Abu Hanifah tidak",
+        "isi": "Penulis menyebut bila imam membagi zakat, ia wajib meratakan kedelapan golongan yang ada, meratakan anggota tiap golongan bila hartanya cukup, dan menyamakan bagian golongan kecuali amil. Ia menegaskan bahwa kewajiban meratakan golongan adalah pendapat yang dipegang dalam mazhab, karena menurut Imam Syafi'i ayat itu menuntut semua golongan dicakup, sedangkan menurut Imam Malik dan Abu Hanifah zakat boleh diberikan kepada satu golongan saja; ia mengakui kesulitannya, terutama pada zakat fitrah. Ia menukil Ibnu 'Ujail al-Yamani bahwa tiga masalah difatwakan berbeda dengan mazhab: memindahkan zakat, memberi zakat satu orang kepada satu orang, dan memberikannya kepada satu golongan.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [100001882, 100001883, 100001884, 100001885, 100001886],
+        "soal": {
+          "tanya": "Tiga masalah zakat apa yang menurut Ibnu 'Ujail difatwakan berbeda dengan mazhab?",
+          "jawab": "Memindahkan zakat, zakat satu orang untuk satu orang, dan memberikannya kepada satu golongan."
+        }
+      },
+      {
+        "judul": "Zakat tidak sah bagi orang kafir, budak, Bani Hasyim, dan orang kaya, menurut penulis",
+        "isi": "Penulis mensyaratkan penerima zakat tidak berstatus budak kecuali mukatab, tidak kafir, dan bukan dari Bani Hasyim dan Bani Muthalib beserta maula mereka menurut pendapat yang lebih sahih. Zakat kepada orang kaya karena harta atau usaha, atau yang tercukupi nafkah kerabat atau suami, tidak sah, tetapi pengangkut, penakar, dan penjaga zakat boleh dari kalangan itu karena yang mereka terima adalah upah. Sesudah itu ia menyebut sedekah sunah dianjurkan setiap hari dengan apa yang mudah, dan lebih utama diberikan secara rahasia, di Ramadan, dan kepada kerabat serta tetangga, tetapi tidak dengan harta yang dibutuhkan untuk nafkah tanggungannya bila ia tidak sabar atas kesempitan.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [100001889, 100001890, 100001896, 100001898, 100001900, 100001903],
+        "soal": {
+          "tanya": "Mengapa pengangkut dan penakar zakat boleh dari Bani Hasyim menurut penulis?",
+          "jawab": "Karena yang mereka terima sebenarnya upah, bukan zakat."
+        }
+      }
+    ],
+    "kutipan": [
+      {
+        "gagasan": 1,
+        "passage_id": 100001845,
+        "char_start": 0,
+        "char_end": 251,
+        "terjemahan": "Perbedaan antara ini dan utang kepada sesama manusia, yang tidak wajib dibayar kecuali bila ditagih, adalah bahwa utang menjadi tanggungan orang yang berutang atas pilihan dan kerelaannya, sehingga kewajiban membayarnya bergantung pada tagihan, berbeda dengan zakat yang wajib karena ketetapan syariat, sehingga kewajiban menyerahkannya tidak bergantung pada permintaan."
+      }
+    ],
+    "istilah": []
+  }
+}

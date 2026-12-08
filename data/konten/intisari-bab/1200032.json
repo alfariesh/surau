@@ -1,0 +1,110 @@
+{
+  "format": "surau-konten/1",
+  "jenis": "intisari-bab",
+  "lang": "id",
+  "edition_id": 12,
+  "section_id": 1200032,
+  "versi": 1,
+  "menggantikan": null,
+  "status": "draf",
+  "isi": {
+    "inti": "Menurut al-Ghazali, wajib bisa luas waktunya, seperti shalat zuhur yang sah dikerjakan di awal atau akhir waktu, dan keluasan itu tidak menghapus sifat wajibnya.",
+    "ringkasan": "Al-Ghazali menolak pendapat kaum yang menganggap keluasan waktu bertentangan dengan wajib, dengan dalil akal dan ijmak tentang shalat zuhur. Ia menjawab keberatan bahwa wajib hanya di akhir waktu: ada tiga macam perbuatan, dan yang ketiga paling tepat disebut wajib muwassa'. Ia menolak anggapan bahwa shalat di awal waktu sunah atau fardu yang disegerakan, juga pendapat bahwa ia jatuh sebagai nafl atau tertangguh. Terakhir ia menjelaskan mengapa azam wajib walau tidak disebut dalam lafaz perintah.",
+    "gagasan": [
+      {
+        "judul": "Keluasan waktu tidak bertentangan dengan wajib, menurut al-Ghazali",
+        "isi": "Suatu kaum berkata bahwa keluasan waktu bertentangan dengan wajib. Al-Ghazali menilainya batil secara akal dan syariat. Secara akal, tuan yang berkata kepada budaknya agar menjahit baju di siang hari, di awal, tengah, atau akhirnya, berbicara masuk akal; tidak mungkin dikatakan ia tidak mewajibkan apa pun, atau mewajibkan dengan waktu sempit, maka tersisa bahwa ia mewajibkan dengan waktu luas. Secara syariat, ada ijmak bahwa shalat wajib saat zawal dan kapan pun dikerjakan dalam waktunya, ia menunaikan fardu.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [120000384, 120000385, 120000386],
+        "soal": {
+          "tanya": "Apa dalil syariat yang dipakai al-Ghazali untuk membuktikan adanya wajib yang luas waktunya?",
+          "jawab": "Ijmak bahwa shalat wajib saat zawal dan kapan pun dikerjakan dalam waktunya, ia menunaikan fardu."
+        }
+      },
+      {
+        "judul": "Perbuatan terbagi tiga, dan yang ketiga paling tepat disebut wajib muwassa', menurut penulis",
+        "isi": "Menjawab keberatan bahwa wajib hanyalah yang dihukum bila ditinggalkan sehingga shalat baru wajib di akhir waktu, penulis membagi perbuatan menjadi tiga: yang tidak dihukum bila ditinggalkan sama sekali, yaitu sunah; yang dihukum bila ditinggalkan sama sekali, yaitu wajib; dan yang dihukum bila ditinggalkan sepanjang waktunya tetapi tidak dihukum bila ditinggalkan pada sebagian waktunya. Bagian ketiga butuh nama sendiri, dan yang paling tepat wajib muwassa'. Syariat menamainya wajib, terbukti ijmak tentang niat fardu dan pahala fardu di awal waktu; perselisihannya kembali ke lafaz.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [120000386, 120000387],
+        "soal": {
+          "tanya": "Apa ciri bagian ketiga perbuatan yang disebut wajib muwassa', menurut penulis?",
+          "jawab": "Dihukum bila ditinggalkan sepanjang waktunya, tetapi tidak dihukum bila ditinggalkan pada sebagian waktunya."
+        }
+      },
+      {
+        "judul": "Anggapan shalat di awal waktu sunah atau fardu yang disegerakan ditolak al-Ghazali",
+        "isi": "Al-Ghazali menolak keberatan bahwa shalat di awal waktu adalah sunah karena boleh ditunda, dan niat fardunya seperti menyegerakan zakat. Menurutnya, sunah adalah yang boleh ditinggalkan secara mutlak, sedangkan ini hanya boleh ditinggalkan dengan syarat dikerjakan sesudahnya atau berazam, seperti tiap pilihan kafarat yang boleh ditinggalkan dengan pengganti. Anggapan penyegeraan menyalahi ijmak, karena zakat yang disegerakan wajib diniatkan begitu, sedangkan salaf tidak membedakan niat shalat di awal dan akhir waktu. Pendapat bahwa ia jatuh sebagai nafl atau tertangguh pun ia tolak.",
+        "sikap": "refuted",
+        "jenis": "idea",
+        "dasar": [120000389, 120000390, 120000391, 120000392],
+        "soal": {
+          "tanya": "Mengapa shalat di awal waktu tidak tergolong sunah, menurut al-Ghazali?",
+          "jawab": "Sunah boleh ditinggalkan secara mutlak, sedangkan shalat itu hanya boleh ditunda dengan syarat dikerjakan kemudian atau berazam."
+        }
+      },
+      {
+        "judul": "Azam menjadi wajib karena hanya itu jalan lepas dari yang haram, menurut penulis",
+        "isi": "Penulis menukil keberatan bahwa syariat tidak memberi pilihan antara shalat dan azam, lafaz perintah tidak menyebut azam, dan orang yang lalai tanpa azam lalu mati di tengah waktu tidak berdosa. Ia menerima bahwa orang lalai tidak berdosa karena orang lalai tidak dibebani. Namun orang yang tidak lalai tidak lepas dari azam kecuali dengan lawannya, yaitu azam meninggalkan sama sekali, dan itu haram; sesuatu yang menjadi satu-satunya jalan lepas dari haram adalah wajib. Dalil akal ini lebih kuat daripada petunjuk lafaz, sehingga wajib muwassa' serupa wajib mukhayyar.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [120000392, 120000393],
+        "soal": {
+          "tanya": "Mengapa orang yang lalai dari perintah lalu mati di tengah waktu tidak berdosa, menurut penulis?",
+          "jawab": "Karena orang yang lalai tidak dibebani kewajiban."
+        }
+      }
+    ],
+    "kutipan": [
+      {
+        "gagasan": 3,
+        "passage_id": 120000389,
+        "char_start": 401,
+        "char_end": 605,
+        "terjemahan": "Sunah adalah yang boleh ditinggalkan secara mutlak, sedangkan ini tidak boleh ditinggalkan kecuali dengan syarat, yaitu dikerjakan sesudahnya atau berazam untuk mengerjakannya; dan apa yang boleh ditinggalkan dengan pengganti dan syarat bukanlah sunah."
+      }
+    ],
+    "istilah": []
+  },
+  "asal": {
+    "pembuat": "claude-code",
+    "model": "claude-opus-5-5",
+    "plugin": "surau-redaksi@0.2.3",
+    "skill": "intisari-bab@1",
+    "operator": "agen",
+    "dibuat": "2026-11-28T03:38:49+07:00"
+  },
+  "periksa": {
+    "mandiri": [
+      {
+        "ke": 1,
+        "nilai": "benar",
+        "catatan": "p384-p386: pendapat qawm dibantah dengan dalil akal (menjahit siang hari, tiga kemungkinan) dan ijmak shalat saat zawal sesuai teks; sikap refuted dengan bantahan disebut."
+      },
+      {
+        "ke": 2,
+        "nilai": "benar",
+        "catatan": "p386-p387: keberatan fa in qila, tiga macam perbuatan, nama wajib muwassa', ijmak niat dan pahala fardu, perselisihan lafaz setia."
+      },
+      {
+        "ke": 3,
+        "nilai": "benar",
+        "catatan": "p389-p392: jawaban qulna atas sunah dan penyegeraan, analogi budak dan kafarat, penolakan nafl dan waqf sesuai teks; kutipan tepat."
+      },
+      {
+        "ke": 4,
+        "nilai": "benar",
+        "catatan": "p392-p393: tiga keberatan tentang azam dan jawaban (orang lalai tidak dibebani, azam lawan haram, dalil akal lebih kuat, serupa mukhayyar) setia."
+      }
+    ],
+    "independen": null,
+    "kode": {
+      "aturan": "konten@1",
+      "lolos": true,
+      "sumber_sha256": "7df44c1e8170d754adc705df4a9dd6d9cb11c3da2389ecfaa7a485e328758b92",
+      "draf_sha256": "fc0334f6fdf75c08793543ebc6d7305ccc25a9f6b9831cd4233dc4edacd6c129",
+      "waktu": "2026-11-27T20:39:23.269Z"
+    }
+  }
+}

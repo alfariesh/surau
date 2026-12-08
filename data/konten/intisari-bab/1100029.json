@@ -1,0 +1,134 @@
+{
+  "format": "surau-konten/1",
+  "jenis": "intisari-bab",
+  "lang": "id",
+  "edition_id": 11,
+  "section_id": 1100029,
+  "versi": 1,
+  "menggantikan": null,
+  "status": "draf",
+  "isi": {
+    "inti": "Ash-Shafuri menukil riwayat dan kisah tentang keutamaan awal Muharram, hari Asyura, puasa hari-hari putih dan hari-hari hitam, serta keutamaan puasa sunah secara umum.",
+    "ringkasan": "Penulis membuka dengan doa awal tahun dan riwayat puasa Muharram, lalu menukil pahala puasa Asyura dan makna namanya. Ia menyebut daftar peristiwa para nabi yang dikaitkan dengan hari Asyura, termasuk kisah bahtera Nuh as. dan cincin Sulaiman as., beserta catatan bahwa kisah cincin ditolak al-Qadhi 'Iyadh. Sesudahnya ia menukil amalan pada hari itu, faedah pengobatan mata, dan kisah seorang lelaki di Mesir. Bab ditutup dengan puasa para nabi, asal nama hari-hari putih, hari-hari hitam, dan kisah-kisah tentang keutamaan puasa.",
+    "gagasan": [
+      {
+        "judul": "Puasa Asyura dijanjikan pahala besar, menurut riwayat yang dinukil penulis",
+        "isi": "Penulis menukil doa awal Muharram yang membuat setan putus asa dan dua malaikat menjaga pembacanya sepanjang tahun, serta riwayat puasa Jumat pertama Muharram dan puasa Kamis, Jumat, dan Sabtu di bulan itu. Ia menukil janji pahala puasa Asyura, seperti seribu haji, seribu umrah, dan pahala seribu syahid, serta membaca surah al-Ikhlas seribu kali pada hari itu. Nama Asyura ia jelaskan dengan ungkapan bahwa siapa yang menjaga kehormatannya hidup dalam cahaya, lalu satu huruf dibuang supaya ringan.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [110000388, 110000389],
+        "soal": {
+          "tanya": "Bagaimana nama Asyura dijelaskan dalam keterangan yang dinukil penulis?",
+          "jawab": "Siapa yang menjaga kehormatan hari itu hidup dalam cahaya, lalu satu huruf dibuang supaya ringan."
+        }
+      },
+      {
+        "judul": "Banyak peristiwa para nabi dikaitkan dengan hari Asyura, menurut nukilan penulis",
+        "isi": "Penulis menukil bahwa pada hari Asyura Allah memuliakan banyak nabi: Adam dipilih, Idris diangkat, bahtera Nuh berlabuh di Judi, Ibrahim dijadikan kekasih, Dawud diampuni, kerajaan Sulaiman dikembalikan, Ayyub disembuhkan, dan Yunus keluar dari perut ikan. Tentang bahtera, ia menukil ar-Razi bahwa membahas panjang dan ukurannya adalah kelebihan tanpa faedah, lalu menukil Muqatil yang menyebut panjangnya seribu hasta. Kisah cincin Sulaiman as. yang diambil setan ia nukil dari al-Qurthubi dan lainnya, lalu ia catat bahwa al-Qadhi 'Iyadh menolak kebenarannya.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [110000389, 110000390],
+        "soal": {
+          "tanya": "Siapa yang menolak kebenaran kisah cincin Sulaiman menurut catatan penulis dalam bab Asyura?",
+          "jawab": "Al-Qadhi 'Iyadh menolak kebenaran kisah itu."
+        }
+      },
+      {
+        "judul": "Melapangkan nafkah keluarga pada hari Asyura dibalas kelapangan setahun, menurut riwayat yang dinukil penulis",
+        "isi": "Penulis menukil tulisan di Taurat tentang keutamaan puasa, mengusap kepala yatim, bersedekah, dan menahan marah pada hari Asyura, serta riwayat bahwa yang melapangkan nafkah keluarganya pada hari itu dilapangkan rezekinya sepanjang tahun. Ia menukil pula keutamaan shalat empat rakaat, mandi, dan bercelak pada hari itu, lalu faedah pengobatan tentang penguat dan pelemah penglihatan. Ia juga menyebut kisah seorang lelaki miskin di Mesir yang memberikan satu-satunya bajunya kepada seorang perempuan, lalu bermimpi bertemu bidadari bernama Asyura dan wafat sesudah berdoa.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [110000391, 110000392],
+        "soal": {
+          "tanya": "Apa balasan bagi orang yang melapangkan nafkah keluarganya pada hari Asyura menurut riwayat yang dinukil penulis?",
+          "jawab": "Allah melapangkan rezekinya sepanjang tahun itu."
+        }
+      },
+      {
+        "judul": "Hari-hari putih dinamai dari badan Adam yang memutih, menurut nukilan penulis",
+        "isi": "Penulis menukil jawaban Ibnu Abbas tentang puasa para nabi: Dawud puasa sehari dan berbuka sehari, Sulaiman tiga hari di awal, tengah, dan akhir bulan, Isa puasa sepanjang masa, ibunya puasa dua hari dan berbuka sehari, sedangkan Nabi saw. puasa tanggal tiga belas, empat belas, dan lima belas. Asal nama hari-hari putih ia nukil dari riwayat bahwa badan Adam menghitam setelah turun ke bumi lalu memutih sepertiga demi sepertiga dalam tiga hari puasa. Pendapat lain menyebut malam-malamnya terang oleh bulan purnama.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [110000393],
+        "soal": {
+          "tanya": "Berapa bagian badan Adam yang memutih setiap hari puasa menurut riwayat yang dinukil penulis?",
+          "jawab": "Sepertiga badannya setiap hari, sampai seluruhnya putih pada hari ketiga."
+        }
+      },
+      {
+        "judul": "Puasa hari-hari hitam di akhir bulan juga dianjurkan, menurut al-Mawardi yang dinukil penulis",
+        "isi": "Penulis menukil riwayat dari Tuhfat al-Habib dan al-Ghunyah tentang pahala ribuan tahun bagi puasa hari-hari putih. Ia menukil al-Mawardi yang menganjurkan puasa hari-hari hitam, yaitu tanggal dua puluh delapan, dua puluh sembilan, dan tiga puluh. Ibnu al-'Imad menambahkan bahwa orang yang berpuasa tiga hari selain hari-hari putih tetap mendapat sunahnya, berdasarkan wasiat Nabi saw. kepada Abu Hurairah untuk berpuasa tiga hari setiap bulan, dan ar-Raudhah menyebut sunahnya puasa hari terakhir setiap bulan.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [110000393, 110000394],
+        "soal": {
+          "tanya": "Tanggal berapa saja hari-hari hitam yang puasanya dianjurkan menurut al-Mawardi dalam nukilan penulis?",
+          "jawab": "Tanggal dua puluh delapan, dua puluh sembilan, dan tiga puluh."
+        }
+      },
+      {
+        "judul": "Puasa seorang perampok menjadi jalan tobatnya, dalam kisah asy-Syibli yang dinukil penulis",
+        "isi": "Penulis menukil kisah asy-Syibli yang kafilahnya dirampok; ia melihat pemimpin perampok berpuasa dan menanyakannya, lalu orang itu menjawab bahwa ia menyisakan tempat untuk berdamai. Lama kemudian asy-Syibli melihatnya thawaf, dan orang itu berkata puasa telah mendamaikan dirinya dengan Tuhannya. Ia menukil pula seruan gaib kepada Abu Musa al-Asy'ari bahwa orang yang menahan haus pada hari panas akan diberi minum pada hari kiamat, riwayat pahala puasa sunah, dan kisah Bilal ra. yang berpuasa ketika Nabi saw. makan.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [110000394, 110000395],
+        "soal": {
+          "tanya": "Apa jawaban pemimpin perampok ketika ditanya asy-Syibli mengapa ia berpuasa sambil merampok?",
+          "jawab": "Ia menyisakan tempat untuk berdamai kelak."
+        }
+      }
+    ],
+    "kutipan": [],
+    "istilah": []
+  },
+  "asal": {
+    "pembuat": "claude-code",
+    "model": "claude-opus-5-5",
+    "plugin": "surau-redaksi@0.2.3",
+    "skill": "intisari-bab@1",
+    "operator": "agen",
+    "dibuat": "2026-11-28T03:44:11+07:00"
+  },
+  "periksa": {
+    "mandiri": [
+      {
+        "ke": 1,
+        "nilai": "benar",
+        "catatan": "p388-p389: doa awal Muharram, puasa Jumat pertama dan Kamis-Jumat-Sabtu, pahala Asyura, dan penjelasan nama Asyura sesuai teks."
+      },
+      {
+        "ke": 2,
+        "nilai": "benar",
+        "catatan": "p389-p390: daftar nabi pada hari Asyura, ar-Razi tentang ukuran bahtera sebagai kelebihan tanpa faedah, Muqatil seribu hasta, dan penolakan al-Qadhi 'Iyadh atas kisah cincin Sulaiman sesuai teks."
+      },
+      {
+        "ke": 3,
+        "nilai": "benar",
+        "catatan": "p391-p392: tulisan Taurat, melapangkan nafkah keluarga dibalas setahun, mandi dan bercelak, faedah mata, dan kisah lelaki Mesir yang memberikan bajunya sesuai teks."
+      },
+      {
+        "ke": 4,
+        "nilai": "benar",
+        "catatan": "p393: puasa Dawud, Sulaiman, Isa, Maryam, dan Nabi saw. tanggal 13-15, serta nama hari putih dari badan Adam yang memutih sepertiga per hari sesuai teks."
+      },
+      {
+        "ke": 5,
+        "nilai": "benar",
+        "catatan": "p393-p394: al-Mawardi tanggal 28, 29, 30; Ibnu al-'Imad tentang tiga hari lain; ar-Raudhah hari terakhir bulan sesuai teks."
+      },
+      {
+        "ke": 6,
+        "nilai": "benar",
+        "catatan": "p394-p395: jawaban perampok yang menyisakan tempat berdamai (jawaban dirapikan agar tidak menambah kata Tuhan), lalu bertemu di thawaf; seruan kepada Abu Musa dan kisah Bilal sesuai teks."
+      }
+    ],
+    "independen": null,
+    "kode": {
+      "aturan": "konten@1",
+      "lolos": true,
+      "sumber_sha256": "3f57d36fdae61933009bae0c4722646c4201deb42b742ea5011dbd9490d9311e",
+      "draf_sha256": "4a977105e386d159c812f8ca9c2d3533535ed1b803f6c8c78e6115f1b4f169df",
+      "waktu": "2026-11-27T20:51:10.917Z"
+    }
+  }
+}

@@ -1,0 +1,158 @@
+{
+  "format": "surau-konten/1",
+  "edition_id": 10,
+  "section_id": 1000065,
+  "lang": "id",
+  "versi": 1,
+  "menggantikan": null,
+  "status": "draf",
+  "asal": {
+    "pembuat": "claude-code",
+    "model": "claude-opus-5-5",
+    "plugin": "surau-redaksi@0.2.3",
+    "skill": "intisari-bab@1",
+    "operator": "agen",
+    "dibuat": "2026-11-28T16:00:00+07:00"
+  },
+  "periksa": {
+    "mandiri": [
+      {
+        "ke": 1,
+        "nilai": "benar",
+        "catatan": "p1072-p1078: syarat fasakh, yang tidak menimbulkan fasakh, khilaf bila kabar terputus, tiga hari dan pagi keempat sesuai."
+      },
+      {
+        "ke": 2,
+        "nilai": "benar",
+        "catatan": "p1084-p1086: fatwa ikat kepala, ucapan awam batil, perhiasan, perlengkapan, dan pemberian malam pengantin sesuai; sikap reported."
+      },
+      {
+        "ke": 3,
+        "nilai": "benar",
+        "catatan": "p1088-p1092: dosa terbesar sesudah kufur, tidak pasti masuk neraka, tiga macam pembunuhan sesuai."
+      },
+      {
+        "ke": 4,
+        "nilai": "benar",
+        "catatan": "p1095-p1099: syarat korban dan pembunuh, muslim dan kafir dengan khilaf Abu Hanifah, ayah dan anak, kelompok sesuai."
+      },
+      {
+        "ke": 5,
+        "nilai": "benar",
+        "catatan": "p1100-p1105: diat pengganti, memaafkan sunah, seratus unta, 30-30-40, lima pemberat, empat pengurang, aqilah tiga tahun sesuai."
+      },
+      {
+        "ke": 6,
+        "nilai": "benar",
+        "catatan": "p1109-p1115: definisi riddah, contoh, pengecualian perkara khusus, istitabah sesuai."
+      },
+      {
+        "ke": 7,
+        "nilai": "benar",
+        "catatan": "p1119-p1143: seratus cambukan, pengasingan setahun, sangkaan halal, dua belas syarat, pembuktian, pencabutan pengakuan sesuai."
+      }
+    ],
+    "independen": null,
+    "kode": {
+      "aturan": "konten@1",
+      "lolos": true,
+      "sumber_sha256": "8ba6646e228afee515fe422da7c98e6267be2c26d988d86d1799daf9cf4d12e4",
+      "draf_sha256": "44ce4613561b08c7dc4f228f35f040cf5dbad534830f3bf5c2347fd8fe6115d8",
+      "waktu": "2026-11-27T20:47:49.659Z"
+    }
+  },
+  "jenis": "intisari-bab",
+  "isi": {
+    "inti": "Menurut Syaikh Nawawi, istri boleh memfasakh nikah suami yang tidak mampu memberi nafkah pokok lewat kadi, lalu ia beralih ke jinayah, kisas, diat, riddah, dan had zina dengan syarat-syarat yang ia rinci.",
+    "ringkasan": "Penulis membuka dengan hak istri memfasakh nikah karena suami tidak mampu memberi nafkah, pakaian, tempat tinggal, atau mahar, beserta prosedurnya di depan kadi, lalu fatwa tentang pemberian suami yang tidak menjadi milik istri tanpa lafaz. Ia kemudian memulai bab jinayah: besarnya dosa membunuh, tiga macam pembunuhan, syarat kisas, pembunuhan bersama, dan diat beserta sebab memberat dan meringankannya. Sesudah itu bab riddah: definisi, contoh perbuatan yang membuat murtad, dan istitabah. Bagian ditutup dengan bab hudud: had zina bagi yang belum dan sudah menikah, syaratnya, cara pembuktian, dan gugurnya had karena pencabutan pengakuan.",
+    "gagasan": [
+      {
+        "judul": "Istri boleh memfasakh nikah suami yang tidak mampu memberi nafkah pokok, menurut penulis",
+        "isi": "Menurut penulis, istri mukalaf boleh memfasakh nikah suami yang tidak mampu, dari harta maupun usaha halal, memberi nafkah paling sedikit yaitu satu mud, pakaian pokok, tempat tinggal, atau mahar tunai sebelum persetubuhan, tetapi tidak karena nafkah yang lalu, pelayan, lauk, atau mahar sesudah persetubuhan. Bila suami mampu tetapi menolak, tidak ada fasakh; bila kabarnya terputus, ia menyebut khilaf: Ibnu Hajar dan ar-Ramli tidak membolehkan, sedangkan as-Sinbathi dan lainnya membolehkan. Fasakh harus didahului pembuktian di depan kadi atau muhakkam, lalu suami diberi tenggang tiga hari, dan kadi memfasakh pada pagi hari keempat atau istri dengan izinnya.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [100003072, 100003073, 100003074, 100003076, 100003077, 100003078],
+        "soal": {
+          "tanya": "Berapa lama suami yang tidak mampu diberi tenggang sebelum fasakh menurut penulis?",
+          "jawab": "Tiga hari beserta malamnya, lalu fasakh dilakukan pada pagi hari keempat."
+        }
+      },
+      {
+        "judul": "Pemberian suami tanpa lafaz tetap milik suami, menurut fatwa yang dinukil penulis",
+        "isi": "Penulis menukil jawaban seorang ulama tentang suami yang menyerahkan ikat kepala berhias emas, perak, dan mutiara kepada istrinya tanpa menyebut titipan atau hibah: barang itu amanah di tangan istri, dan suami boleh mengambilnya kapan pun karena tidak ada lafaz yang memindahkan kepemilikannya. Anggapan orang awam bahwa segala yang dinikmati perempuan menjadi miliknya disebut ucapan batil tanpa dasar. Perhiasan yang dibelikan suami untuk istri tidak menjadi miliknya karena dipakaikan, perlengkapan yang diberikan ayah kepada anaknya tidak menjadi milik anak itu tanpa ijab dan kabul, dan pemberian malam pengantin tidak dimiliki kecuali dengan lafaz atau niat hadiah.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [100003084, 100003085, 100003086],
+        "soal": {
+          "tanya": "Apakah ikat kepala berhias yang diserahkan suami tanpa keterangan menjadi milik istri menurut fatwa itu?",
+          "jawab": "Tidak, barang itu amanah dan tetap milik suami karena tidak ada lafaz yang memindahkan kepemilikannya."
+        }
+      },
+      {
+        "judul": "Pembunuhan zalim adalah dosa terbesar sesudah kufur, menurut penulis",
+        "isi": "Penulis membuka bab jinayah dengan menyebut pembunuhan secara zalim sebagai dosa besar terbesar sesudah kufur, yang menimbulkan hukuman di dunia dan akhirat, tetapi pembunuh tidak pasti masuk neraka dan tidak kekal di dalamnya; urusannya kembali kepada Allah Swt., dan tobatnya diterima. Ia membagi jinayah atas badan menjadi tiga: sengaja, yaitu menyengaja perbuatan dan orangnya dengan sesuatu yang biasanya membunuh; mirip sengaja, yaitu menyengaja keduanya dengan sesuatu yang biasanya tidak membunuh; dan keliru, yaitu tidak menyengaja salah satunya, seperti terpeleset lalu menimpa orang. Kisas hanya pada pembunuhan sengaja yang zalim.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [100003088, 100003089, 100003090, 100003091, 100003092],
+        "soal": {
+          "tanya": "Apa perbedaan pembunuhan sengaja dan mirip sengaja menurut penulis?",
+          "jawab": "Sengaja memakai sesuatu yang biasanya membunuh, sedangkan mirip sengaja memakai sesuatu yang biasanya tidak membunuh."
+        }
+      },
+      {
+        "judul": "Muslim tidak dikisas karena membunuh kafir, menurut penulis yang menyelisihi Abu Hanifah",
+        "isi": "Menurut penulis, kisas mensyaratkan korban terlindungi darahnya dengan iman atau jaminan keamanan, dan pembunuh mukalaf serta setara dengan korban pada saat jinayah dalam Islam, kemerdekaan, dan kedudukan sebagai asal. Karena itu muslim tidak dibunuh karena membunuh kafir walaupun dzimmi, berbeda dengan Abu Hanifah, orang merdeka tidak dibunuh karena membunuh budak, dan ayah tidak dibunuh karena membunuh anaknya, sedangkan anak dibunuh karena membunuh ayahnya. Sekelompok orang dibunuh karena membunuh satu orang, dan ia menukil riwayat dari Umar ra., Ali ra., dan lainnya tentang hal itu, dengan rincian kapan mereka dikisas atau membayar diat.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [100003095, 100003096, 100003097, 100003098, 100003099],
+        "soal": {
+          "tanya": "Mengapa ayah tidak dikisas karena membunuh anaknya menurut penulis?",
+          "jawab": "Karena syarat kisas mencakup kesetaraan, dan asal tidak dibunuh karena membunuh keturunannya."
+        }
+      },
+      {
+        "judul": "Diat jiwa muslim merdeka seratus unta, diperberat karena lima sebab, menurut penulis",
+        "isi": "Penulis menyebut diat sebagai pengganti saat kisas gugur, dan memaafkan adalah sunah muakkad, lebih utama tanpa harta. Diat laki-laki muslim merdeka yang terlindungi adalah seratus unta; pada pembunuhan sengaja dan mirip sengaja dibagi tiga: tiga puluh hiqqah, tiga puluh jadza'ah, dan empat puluh unta bunting, sedangkan pada pembunuhan keliru dibagi lima, kecuali bila terjadi di Tanah Haram, pada bulan-bulan haram, atau atas mahram kerabat. Sebab pemberat diat lima, dan sebab pengurangnya empat: perempuan, budak, janin, dan kafir. Diat sengaja ditanggung pembunuh secara tunai, sedangkan selainnya ditanggung aqilah selama tiga tahun.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [100003100, 100003101, 100003102, 100003103, 100003104, 100003105],
+        "soal": {
+          "tanya": "Berapa unta diat laki-laki muslim merdeka yang terlindungi menurut penulis?",
+          "jawab": "Seratus unta, dibagi tiga pada pembunuhan sengaja dan mirip sengaja."
+        }
+      },
+      {
+        "judul": "Riddah adalah memutus Islam dengan niat, ucapan, atau perbuatan kufur, menurut penulis",
+        "isi": "Menurut penulis, riddah adalah jenis kufur paling buruk, dan secara syarak berarti orang mukalaf yang tidak dipaksa memutus keislamannya dengan tekad kufur, ucapan, atau perbuatan yang disertai keyakinan, pembangkangan, atau olok-olok; anak kecil, orang gila, yang dipaksa, dan yang keseleo lidah tidak termasuk. Contohnya menafikan Pencipta, menafikan atau merendahkan nabi yang disepakati, mengingkari perkara yang disepakati dan diketahui umum dalam agama seperti shalat wajib, bukan perkara yang hanya diketahui kalangan khusus, dan bersujud kepada makhluk kecuali terpaksa. Orang murtad wajib segera diminta bertobat, dan bila ia mengucapkan dua kalimat syahadat, ia dibiarkan.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [100003109, 100003110, 100003111, 100003112, 100003113, 100003114],
+        "soal": {
+          "tanya": "Mengingkari perkara apa yang tidak membuat seseorang murtad menurut penulis?",
+          "jawab": "Perkara yang hanya diketahui kalangan khusus, seperti bagian seperenam cucu perempuan bersama anak perempuan."
+        }
+      },
+      {
+        "judul": "Had zina gugur karena syubhat dan pencabutan pengakuan, menurut penulis",
+        "isi": "Penulis menyebut had zina bagi orang merdeka mukalaf yang belum menikah sah adalah seratus cambukan berturut-turut dan diasingkan setahun sejauh jarak qashar atau lebih, dengan enam syarat pengasingan, sedangkan bagi yang muhshan adalah rajam; keduanya dijalankan imam atau wakilnya. Had tidak berlaku bila ada sangkaan halal, misalnya orang yang baru masuk Islam atau jauh dari ulama, atau ada pendapat ulama yang membolehkan, dan ia merinci dua belas syarat wajibnya had. Zina terbukti dengan pengakuan yang rinci walau sekali, berbeda dengan Abu Hanifah, atau dengan saksi yang merinci, dan had karena pengakuan gugur bila pengakuan itu dicabut, tetapi tidak yang terbukti dengan saksi.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [100003119, 100003120, 100003121, 100003124, 100003140, 100003143],
+        "soal": {
+          "tanya": "Apa yang menggugurkan had zina yang terbukti dengan pengakuan menurut penulis?",
+          "jawab": "Pencabutan pengakuan itu, baik sebelum maupun sesudah had mulai dijalankan."
+        }
+      }
+    ],
+    "kutipan": [
+      {
+        "gagasan": 3,
+        "passage_id": 100003088,
+        "char_start": 0,
+        "char_end": 214,
+        "terjemahan": "Membunuh secara zalim adalah dosa besar yang paling besar sesudah kekufuran, dan menetapkan hak hukuman di dunia dan akhirat; namun pembunuh tidak pasti masuk neraka dan tidak kekal di dalamnya, dan urusannya kembali kepada Allah: bila Ia menghendaki, Ia menyiksanya, dan bila Ia menghendaki, Ia mengampuninya."
+      }
+    ],
+    "istilah": []
+  }
+}

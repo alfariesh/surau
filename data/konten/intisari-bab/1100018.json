@@ -1,0 +1,150 @@
+{
+  "format": "surau-konten/1",
+  "jenis": "intisari-bab",
+  "lang": "id",
+  "edition_id": 11,
+  "section_id": 1100018,
+  "versi": 1,
+  "menggantikan": null,
+  "status": "draf",
+  "isi": {
+    "inti": "Ash-Shafuri menyusun puluhan faedah tentang hari Jumat dan malamnya: riwayat keutamaannya, amalan dan bacaan, keistimewaan hari-hari sepekan, adab mandi, wewangian, dan pakaian, serta masalah fikih shalat Jumat.",
+    "ringkasan": "Penulis membuka dengan asal nama Jumat dan riwayat tentang ampunan dan pembebasan dari neraka pada hari dan malamnya. Ia menukil amalan shalat, doa, dan bacaan surah al-Kahfi pada hari Jumat, lalu riwayat tentang malaikat, hari-hari para nabi, jamuan penghuni surga, dan peristiwa pada setiap hari dalam sepekan. Disusul faedah tentang mandi Jumat, memotong kuku, wewangian, pakaian putih, sorban, dan syair Imam Malik, kemudian waktu terkabulnya doa, shalawat, dan masalah fikih: larangan bepergian, keutamaan datang awal, ancaman meninggalkan Jumat, serta jumlah jamaah.",
+    "gagasan": [
+      {
+        "judul": "Malam Jumat diunggulkan sebagian ulama atas lailatul qadar, menurut nukilan penulis dari al-Ghunyah",
+        "isi": "Ash-Shafuri menukil dari ar-Raudh al-Unuf bahwa Ka'ab bin Lu'ayy orang pertama yang mengumpulkan Quraisy pada hari yang dahulu disebut 'Arubah, berkhutbah, dan mengabarkan akan diutusnya Nabi saw. dari keturunannya. Ia menukil riwayat bahwa pada setiap jam hari dan malam Jumat ada enam ratus ribu orang yang dibebaskan dari neraka. Dari al-Ghunyah ia menukil bahwa sekelompok ulama mengunggulkan malam Jumat atas lailatul qadar karena berulang sehingga pahalanya lebih banyak, dan menukil pesan kepada Umar ra. bahwa shalat Jumat merobohkan dosa serta para malaikat mencatat orang yang datang.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [110000281, 110000282, 110000283],
+        "soal": {
+          "tanya": "Mengapa sekelompok ulama mengunggulkan malam Jumat atas lailatul qadar, menurut nukilan penulis dari al-Ghunyah?",
+          "jawab": "Karena malam Jumat berulang setiap pekan sehingga pahalanya lebih banyak."
+        }
+      },
+      {
+        "judul": "Membaca al-Kahfi pada hari Jumat memberi cahaya, menurut riwayat yang dinukil penulis",
+        "isi": "Penulis menukil sejumlah riwayat tentang shalat, doa, dan zikir pada hari dan malam Jumat beserta pahala yang dijanjikan di dalamnya. Ia menukil sabda bahwa pembaca surah al-Kahfi pada hari Jumat diberi cahaya dan terjaga delapan hari dari setiap fitnah, lalu menguraikan sifat-sifat Dajjal yang ia nukil dari berbagai keterangan dan anjuran membaca awal al-Kahfi bagi yang diuji dengannya. Ia juga menukil dari sebagian gurunya bahwa orang yang membaca Ali Imran pada hari Jumat, matahari terbenam membawa dosa-dosanya.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [110000284, 110000285, 110000286, 110000287],
+        "soal": {
+          "tanya": "Berapa hari pembaca surah al-Kahfi terjaga dari fitnah menurut riwayat yang dinukil penulis?",
+          "jawab": "Delapan hari ia terjaga dari setiap fitnah."
+        }
+      },
+      {
+        "judul": "Penghuni surga dijamu setiap hari dan Jumat berisi ridha Allah, menurut riwayat yang dinukil",
+        "isi": "Penulis menukil riwayat tentang malaikat besar di bawah Arasy yang memohonkan ampun bagi orang yang shalat Jumat, dan kisah Nabi Musa as. yang diberi tahu bahwa dua rakaat umat Nabi Muhammad saw. pada hari Jumat lebih baik daripada ibadah kaumnya. Ia menukil bahwa penghuni surga diundang ke jamuan para nabi pada hari-hari sepekan, lalu pada hari Jumat ke jamuan Tuhan semesta alam berupa ridha-Nya. Ia lalu menyebut peristiwa tiap hari: Ahad hari permulaan penciptaan menurut ahli bahasa, sedangkan ar-Rafi'i menyebut Sabtu; Senin hari kelahiran dan wafat Nabi saw. sehingga dianjurkan puasa dan bepergian saat hilal bertambah.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [110000288, 110000289, 110000290],
+        "soal": {
+          "tanya": "Jamuan apa yang diterima penghuni surga pada hari Jumat menurut riwayat yang dinukil penulis?",
+          "jawab": "Jamuan Tuhan semesta alam berupa ridha-Nya."
+        }
+      },
+      {
+        "judul": "Bekam dianjurkan hari Selasa dan bepergian hari Kamis, menurut nukilan penulis tentang hari-hari",
+        "isi": "Ash-Shafuri menyebut bahwa pada hari Selasa terjadi pembunuhan Habil, Yahya bin Zakariya, dan Nabi Jirjis, sehingga dianjurkan berbekam, dan menukil sabda tentang manfaat bekam serta anjuran membaca ayat kursi saat berbekam dari an-Nawawi. Hari Rabu disebut hari dibinasakannya Fir'aun, Qarun, kaum Hud, dan kaum Shalih, sehingga dianjurkan minum obat. Hari Kamis dianjurkan bepergian di awal hari, dan hari Jumat hari pernikahan Adam dan Hawa, Yusuf dan Zulaikha, Nabi saw. dan Aisyah ra., serta Ali dan Fathimah ra. Ia juga menukil bahwa hari Sabtu dijadikan Yahudi hari libur, dan kisah mereka yang dikutuk karena mengakali larangan berburu.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [110000290, 110000291, 110000292],
+        "soal": {
+          "tanya": "Amalan apa yang dianjurkan pada hari Rabu menurut nukilan penulis tentang hari-hari sepekan?",
+          "jawab": "Minum obat dianjurkan pada hari Rabu."
+        }
+      },
+      {
+        "judul": "Mandi Jumat sunah bagi yang menghadirinya, berbeda dengan mandi hari raya, menurut penjelasan penulis",
+        "isi": "Penulis menukil riwayat tentang kota di udara yang penghuninya memohonkan ampun bagi orang yang mandi Jumat, kisah Nabi Isa as. dengan seekor kijang yang bersumpah akan kembali kepada pemburu karena takut tergolong orang yang mendapati air pada hari Jumat tetapi tidak mandi, dan ucapan asy-Syafi'i bahwa ia tidak pernah meninggalkan mandi Jumat. Ia menjelaskan bahwa mandi Jumat sunah bagi yang menghadirinya karena tujuannya menghilangkan bau yang mengganggu jamaah, sedangkan mandi hari raya dianjurkan bagi setiap orang karena untuk berhias. Waktu mandi Jumat dimulai dari fajar, sedangkan mandi hari raya dari pertengahan malam.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [110000293, 110000303],
+        "soal": {
+          "tanya": "Mengapa mandi Jumat hanya disunahkan bagi yang menghadiri Jumat, menurut penjelasan penulis?",
+          "jawab": "Karena mandi Jumat untuk shalat, yakni menghilangkan bau agar jamaah tidak terganggu."
+        }
+      },
+      {
+        "judul": "Wewangian dan pakaian putih dianjurkan pada hari Jumat, menurut para ulama yang dinukil penulis",
+        "isi": "Penulis menukil dari ar-Raudhah bahwa pada hari Jumat dianjurkan memakai wewangian terbaik, terutama yang samar warnanya dan jelas baunya seperti misik, dan bahwa berhias tidak khusus hari Jumat tetapi di setiap perkumpulan kaum muslimin selain istisqa. Ia menukil anjuran memakai pakaian putih, pendapat dalam Ihya bahwa pakaian hitam bukan sunah, Syarh al-Muhadzdzab yang membolehkan semua warna, anjuran memakai sorban, serta syair yang dinisbahkan kepada Imam Malik bahwa pakaian lusuh tidak menambah kedudukan di sisi Allah dan pakaian baru tidak merugikan orang yang taat.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [110000294, 110000295, 110000296, 110000297, 110000298, 110000299],
+        "soal": {
+          "tanya": "Wewangian seperti apa yang dianjurkan pada hari Jumat menurut ar-Raudhah yang dinukil penulis?",
+          "jawab": "Wewangian yang samar warnanya dan jelas baunya, seperti misik."
+        }
+      },
+      {
+        "judul": "Waktu terkabulnya doa dan syarat shalat Jumat diperselisihkan ulama yang dinukil penulis",
+        "isi": "Penulis menukil pendapat bahwa saat terkabulnya doa ada menjelang terbenam matahari, sedangkan ar-Raudhah menyebut waktunya antara duduknya khatib di mimbar sampai selesai shalat. Ia menyebut haramnya bepergian sesudah fajar bagi orang yang wajib Jumat kecuali bila ia bisa shalat Jumat di jalan atau tertinggal rombongan, dan riwayat bahwa yang datang pada jam pertama seperti berkurban unta, lalu sapi, kambing, ayam, dan telur. Ia menukil ancaman bagi yang meninggalkan Jumat tanpa uzur, dan perbedaan al-Baghawi yang mensyaratkan empat puluh orang dengan Abu Hanifah yang tidak mensyaratkannya.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [110000301, 110000302, 110000303, 110000304, 110000305],
+        "soal": {
+          "tanya": "Di mana letak saat terkabulnya doa hari Jumat menurut ar-Raudhah yang dinukil penulis?",
+          "jawab": "Antara duduknya khatib di atas mimbar sampai shalat selesai."
+        }
+      }
+    ],
+    "kutipan": [],
+    "istilah": []
+  },
+  "asal": {
+    "pembuat": "claude-code",
+    "model": "claude-opus-5-5",
+    "plugin": "surau-redaksi@0.2.3",
+    "skill": "intisari-bab@1",
+    "operator": "agen",
+    "dibuat": "2026-11-28T05:10:00+07:00"
+  },
+  "periksa": {
+    "mandiri": [
+      {
+        "ke": 1,
+        "nilai": "benar",
+        "catatan": "p281-p283: Ka'ab bin Lu'ayy dan hari 'Arubah, enam ratus ribu dibebaskan tiap jam, pengunggulan malam Jumat atas lailatul qadar dari al-Ghunyah, dan pesan kepada Umar sesuai teks; sikap nukilan; status riwayat tidak disebut."
+      },
+      {
+        "ke": 2,
+        "nilai": "benar",
+        "catatan": "p284-p287: amalan shalat dan doa Jumat, al-Kahfi (cahaya, terjaga delapan hari dari fitnah), uraian Dajjal, dan ucapan sebagian guru penulis tentang Ali Imran sesuai teks; angka delapan hari dicek."
+      },
+      {
+        "ke": 3,
+        "nilai": "benar",
+        "catatan": "p288-p290: malaikat bertanduk, kisah Musa (dua rakaat lebih baik), jamuan para nabi lalu jamuan ridha pada Jumat, Ahad menurut ahli bahasa vs Sabtu menurut ar-Rafi'i, dan Senin sesuai teks."
+      },
+      {
+        "ke": 4,
+        "nilai": "benar",
+        "catatan": "p290-p292: Selasa (Habil, Yahya, Jirjis; bekam), Rabu (Fir'aun, Qarun, kaum Hud dan Shalih; minum obat), Kamis (bepergian pagi), pernikahan pada Jumat, dan Sabtu bagi Yahudi sesuai teks."
+      },
+      {
+        "ke": 5,
+        "nilai": "benar",
+        "catatan": "p293, p303: kota di udara, kisah Isa dan kijang, ucapan asy-Syafi'i, serta penjelasan penulis bahwa mandi Jumat untuk shalat (menghilangkan bau) dan mandi id untuk berhias, waktu fajar vs pertengahan malam, sesuai teks; sikap penulis."
+      },
+      {
+        "ke": 6,
+        "nilai": "benar",
+        "catatan": "p294-p299: wewangian samar warna jelas bau dari ar-Raudhah, berhias di setiap perkumpulan selain istisqa, pakaian putih, Ihya soal hitam, Syarh al-Muhadzdzab soal semua warna, sorban, dan syair Imam Malik sesuai teks."
+      },
+      {
+        "ke": 7,
+        "nilai": "benar",
+        "catatan": "p301-p305: saat ijabah (menjelang maghrib vs antara duduk khatib dan selesai shalat menurut ar-Raudhah), larangan bepergian sesudah fajar dengan pengecualiannya, urutan unta-sapi-kambing-ayam-telur, ancaman, dan empat puluh orang vs Abu Hanifah sesuai teks; derajat riwayat di sumber tidak disalin."
+      }
+    ],
+    "independen": null,
+    "kode": {
+      "aturan": "konten@1",
+      "lolos": true,
+      "sumber_sha256": "866f71168eb803aa53ab8075cbf2fcb54c54271c79908829a9512eae46d06231",
+      "draf_sha256": "9e9e7a4ee0b8461f189f4954e29bccd1ea9a274590d611045773d7e6f2dc072f",
+      "waktu": "2026-11-27T20:53:34.521Z"
+    }
+  }
+}

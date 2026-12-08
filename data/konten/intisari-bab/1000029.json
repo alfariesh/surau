@@ -1,0 +1,102 @@
+{
+  "format": "surau-konten/1",
+  "edition_id": 10,
+  "section_id": 1000029,
+  "lang": "id",
+  "versi": 1,
+  "menggantikan": null,
+  "status": "draf",
+  "asal": {
+    "pembuat": "claude-code",
+    "model": "claude-opus-5-5",
+    "plugin": "surau-redaksi@0.2.3",
+    "skill": "intisari-bab@1",
+    "operator": "agen",
+    "dibuat": "2026-11-28T10:30:00+07:00"
+  },
+  "periksa": {
+    "mandiri": [
+      {
+        "ke": 1,
+        "nilai": "benar",
+        "catatan": "p335-p336: tanggungan penjual sebelum diterima, batal karena bencana atau perbuatan penjual, tambahan terpisah amanah, perusakan pembeli sebagai penerimaan dengan pengecualiannya sesuai."
+      },
+      {
+        "ke": 2,
+        "nilai": "benar",
+        "catatan": "p337: tindakan yang batal sebelum diterima, pengecualian jual kembali dengan harga sama sebagai iqalah, makanan takaran, dan tindakan yang tetap sah sesuai."
+      },
+      {
+        "ke": 3,
+        "nilai": "benar",
+        "catatan": "p338-p340: penerimaan barang tidak bergerak dan bergerak, kapal dan hewan, barang ringan, barang gaib, izin penjual hanya bila ia berhak menahan sesuai."
+      },
+      {
+        "ke": 4,
+        "nilai": "benar",
+        "catatan": "p340-p343: syarat menukar harga sesudah akad lazim menurut kesamaan jenis dan illat, utang pinjaman, tempo dengan tunai, larangan menjual barang salam, penentuan harga sesuai."
+      }
+    ],
+    "independen": null,
+    "kode": {
+      "aturan": "konten@1",
+      "lolos": true,
+      "sumber_sha256": "0852838fd14e4d36312d165d1bc145f1fb5a570ebeb0a246f54dbaad0acc1595",
+      "draf_sha256": "a00f7e5e6b78150f4de8717d49c3d7bbeffa7f11809bfed0f6983ff5cdac999b",
+      "waktu": "2026-11-27T20:40:41.418Z"
+    }
+  },
+  "jenis": "intisari-bab",
+  "isi": {
+    "inti": "Menurut Syaikh Nawawi, barang yang dijual menjadi tanggungan penjual sebelum diterima, tidak boleh diperjualbelikan lagi sebelum diterima, dan cara menerimanya berbeda antara barang bergerak dan tidak bergerak.",
+    "ringkasan": "Syaikh Nawawi menjelaskan bahwa barang jualan dan harga sebelum diterima menjadi tanggungan pihak yang menyerahkannya, kapan perusakan oleh pembeli terhitung penerimaan, dan tindakan apa saja yang batal sebelum penerimaan serta yang tetap sah. Ia lalu merinci cara menerima barang tidak bergerak dengan pengosongan dan barang bergerak dengan pemindahan, termasuk kapal, hewan, barang gaib, dan bagian milik bersama. Bab ditutup dengan hukum menukar harga dan utang yang ada di tanggungan beserta syaratnya, serta penentuan mana harga dan mana barang jualan.",
+    "gagasan": [
+      {
+        "judul": "Barang jualan sebelum diterima menjadi tanggungan penjual, menurut penulis",
+        "isi": "Menurut penulis, barang jualan sebelum diterima menjadi tanggungan penjual: jual beli batal bila barang rusak karena bencana atau dirusak penjual, dan pembeli punya hak khiyar bila barang menjadi cacat. Tambahan yang terpisah dari barang menjadi amanah di tangan penjual, dan harga sama hukumnya dengan barang. Perusakan oleh pembeli yang layak menerima terhitung penerimaan bila ia tahu itu barang jualannya dan tidak karena sebab yang membolehkan, seperti membela diri atau menjalankan had. Yang dimaksud pembeli adalah pemiliknya, bukan wakil atau walinya.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [100002335, 100002336],
+        "soal": {
+          "tanya": "Apa akibat barang jualan rusak karena bencana sebelum diterima menurut penulis?",
+          "jawab": "Jual belinya batal, dan harga gugur atau dikembalikan kepada pembeli."
+        }
+      },
+      {
+        "judul": "Penulis membatalkan penjualan ulang sebelum barang diterima, kecuali kepada penjual dengan harga sama",
+        "isi": "Penulis menyebut tindakan atas barang jualan sebelum diterima tidak sah, seperti menjual, menggadaikan, menyedekahkan, menyewakan, meminjamkan, atau menjadikannya imbalan, karena kepemilikannya masih lemah, walau penjual mengizinkan. Pengecualiannya, bila pembeli menjualnya kepada penjual dengan harga yang sama, sah dan terhitung pembatalan akad dengan lafaz jual. Tambahan yang muncul sesudah akad boleh dijual. Makanan yang dibeli dengan takaran lalu diterima tanpa ditakar belum boleh dipergunakan sampai ditakar. Memerdekakan, menjadikan umm walad, tadbir, dan menikahkan tetap sah sebelum diterima, kecuali memerdekakan dengan imbalan harta dan untuk kafarat orang lain.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [100002337],
+        "soal": {
+          "tanya": "Tindakan apa yang tetap sah atas barang sebelum diterima menurut penulis?",
+          "jawab": "Memerdekakan, menjadikan umm walad, tadbir, dan menikahkan."
+        }
+      },
+      {
+        "judul": "Barang tidak bergerak diterima dengan pengosongan, barang bergerak dengan pemindahan, menurut penulis",
+        "isi": "Menurut penulis, penerimaan barang tidak bergerak seperti tanah, bangunan, pohon, dan kapal besar di darat terjadi dengan pengosongan oleh penjual, disertai lafaz, penyerahan kunci, dan pengosongan dari barang milik penjual atau orang lain, kecuali tanaman di tanah yang dijual. Barang bergerak diterima dengan dipindahkan; kapal bermuatan harus dikosongkan dari barang selain milik pembeli, sedangkan punggung hewan tidak perlu, karena kapal dianggap wadah seperti rumah. Barang ringan cukup diambil dengan tangan. Barang yang gaib cukup dengan berlalunya waktu yang memungkinkan, dan izin penjual tidak diperlukan kecuali ia berhak menahan barang.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [100002338, 100002339, 100002340],
+        "soal": {
+          "tanya": "Mengapa kapal harus dikosongkan saat diterima, sedangkan hewan tidak, menurut penulis?",
+          "jawab": "Karena kapal dianggap wadah bagi isinya seperti rumah, berbeda dengan hewan."
+        }
+      },
+      {
+        "judul": "Menukar harga di tanggungan dibolehkan dengan syarat riba, menurut penulis",
+        "isi": "Penulis membolehkan menukar harga yang ada di tanggungan sesudah akad menjadi lazim, walau barang jualan belum diterima. Bila penggantinya sejenis dalam riba, seperti emas dengan emas, disyaratkan tunai, sama, dan diterima di majelis; bila hanya sama illatnya, seperti dirham dengan dinar, disyaratkan diterima di majelis; bila tidak sama illatnya, cukup ditentukan di majelis. Menukar juga boleh dari utang pinjaman dan ganti barang yang dirusak. Menukar yang bertempo dengan yang tunai tidak sah, sebaliknya sah. Barang pesanan salam tidak boleh dijual sebelum diterima. Harga adalah uang bila dibalas selain uang; bila keduanya sama jenis, harga adalah yang disertai huruf ba'.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [100002340, 100002341, 100002342, 100002343],
+        "soal": {
+          "tanya": "Apa syarat menukar dirham di tanggungan dengan dirham menurut penulis?",
+          "jawab": "Harus tunai, sama jumlahnya, dan penggantinya diterima di majelis."
+        }
+      }
+    ],
+    "kutipan": [],
+    "istilah": []
+  }
+}

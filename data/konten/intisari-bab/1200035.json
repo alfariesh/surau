@@ -1,0 +1,110 @@
+{
+  "format": "surau-konten/1",
+  "jenis": "intisari-bab",
+  "lang": "id",
+  "edition_id": 12,
+  "section_id": 1200035,
+  "versi": 1,
+  "menggantikan": null,
+  "status": "draf",
+  "isi": {
+    "inti": "Menurut al-Ghazali, halal dan haram bukan sifat zat seorang perempuan melainkan terkait perbuatan, sehingga istri yang tercampur dengan perempuan asing sama-sama haram didekati karena sebab berbeda.",
+    "ringkasan": "Sebagian orang berkata bila istri tercampur dengan perempuan asing, wajib menjauhi keduanya, padahal istri tetap halal. Al-Ghazali menilainya bertentangan: hukum terkait perbuatan, jadi keduanya haram dengan sebab berbeda. Ia menjelaskan bahwa kekeliruan itu timbul karena hukum disamakan dengan sifat inderawi, lalu memberi contoh saudari sepersusuan yang samar di antara perempuan satu negeri. Ia membedakan kasus ucapan talak kepada salah satu dari dua istri, dan menjawab keberatan tentang ilmu Allah atas talak yang belum ditentukan.",
+    "gagasan": [
+      {
+        "judul": "Pendapat bahwa istri yang tercampur tetap halal tetapi wajib dijauhi ditolak al-Ghazali",
+        "isi": "Sebagian orang berkata: bila istri tercampur dengan perempuan asing, wajib menjauhi keduanya, tetapi yang haram hanya perempuan asing, sedangkan istri halal namun wajib dijauhi. Al-Ghazali menilai ucapan ini bertentangan. Menurutnya, halal dan haram bukan sifat zat keduanya, tetapi terkait dengan perbuatan. Bila menggauli keduanya diharamkan, keduanya haram: yang satu karena ia perempuan asing, yang lain karena tercampur dengan perempuan asing. Perbedaannya pada sebab, bukan pada hukum.",
+        "sikap": "refuted",
+        "jenis": "idea",
+        "dasar": [120000410, 120000411],
+        "soal": {
+          "tanya": "Di mana letak perbedaan antara istri dan perempuan asing yang tercampur, menurut al-Ghazali?",
+          "jawab": "Keduanya sama-sama haram; perbedaannya hanya pada sebab keharaman, bukan pada hukumnya."
+        }
+      },
+      {
+        "judul": "Hukum bukan sifat benda seperti warna atau kemampuan, menurut penulis",
+        "isi": "Menurut penulis, kekeliruan itu muncul karena sifat halal dan haram disamakan dengan sifat lemah, mampu, hitam, putih, dan sifat inderawi lain, padahal hukum sama sekali bukan sifat benda. Contohnya, bila seorang saudari sepersusuan samar di antara perempuan satu negeri lalu ia menikahi salah satunya, perempuan itu halal baginya walau mungkin dialah saudari sepersusuan dalam ilmu Allah. Ia tidak dikatakan haram di sisi Allah dan halal menurut dugaannya; bila ia menduga halal, ia halal di sisi Allah.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [120000412, 120000413],
+        "soal": {
+          "tanya": "Mengapa perempuan yang dinikahi di antara penduduk negeri itu tetap halal walau mungkin saudari sepersusuan?",
+          "jawab": "Karena istri berarti perempuan yang halal digauli dengan nikah, dan ia telah halal digauli baginya."
+        }
+      },
+      {
+        "judul": "Talak kepada salah satu dari dua istri mengikuti dugaan mujtahid, menurut al-Ghazali",
+        "isi": "Bila seseorang berkata kepada dua istrinya bahwa salah satu dari mereka tertalak, al-Ghazali menyebut dua kemungkinan: keduanya tetap halal dan talak tidak jatuh karena tempatnya tidak ditentukan, seperti menjual salah satu dari dua budak; atau keduanya haram lalu ia wajib menentukan, dan inilah pendapat kebanyakan fuqaha. Yang diikuti adalah dugaan mujtahid. Namun menganggap salah satunya haram dan yang lain istri, seperti dugaan mereka dalam kasus percampuran, tidak mungkin di sini, karena talak itu memang belum tertentu pada dirinya.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [120000413],
+        "soal": {
+          "tanya": "Apa pendapat kebanyakan fuqaha tentang ucapan talak kepada salah satu dari dua istri?",
+          "jawab": "Keduanya menjadi haram, lalu suami wajib menentukan siapa yang tertalak."
+        }
+      },
+      {
+        "judul": "Keberatan bahwa talak sudah tertentu dalam ilmu Allah ditolak penulis",
+        "isi": "Penulis menukil keberatan: karena suami wajib menentukan, Allah mengetahui siapa yang akan ia tentukan, sehingga perempuan itulah yang tertalak dalam ilmu Allah, dan kesamarannya hanya bagi manusia. Ia menjawab bahwa Allah mengetahui segala sesuatu sebagaimana adanya: talak yang belum ditentukan tempatnya diketahui sebagai dapat ditentukan, dan Allah tahu suami akan menentukan, misalnya, Zainab, sehingga talak tertentu dengan penentuannya, bukan sebelumnya. Hal yang sama berlaku pada wajib mukhayyar dalam kafarat.",
+        "sikap": "refuted",
+        "jenis": "idea",
+        "dasar": [120000414, 120000415, 120000416],
+        "soal": {
+          "tanya": "Kapan talak kepada salah satu istri menjadi tertentu pada seorang istri, menurut penulis?",
+          "jawab": "Ketika suami menentukannya, bukan sebelum penentuan itu."
+        }
+      }
+    ],
+    "kutipan": [
+      {
+        "gagasan": 2,
+        "passage_id": 120000412,
+        "char_start": 185,
+        "char_end": 276,
+        "terjemahan": "Itu adalah sangkaan keliru yang sudah kami ingatkan, sebab hukum-hukum sama sekali bukan sifat bagi benda-benda."
+      }
+    ],
+    "istilah": []
+  },
+  "asal": {
+    "pembuat": "claude-code",
+    "model": "claude-opus-5-5",
+    "plugin": "surau-redaksi@0.2.3",
+    "skill": "intisari-bab@1",
+    "operator": "agen",
+    "dibuat": "2026-11-28T03:37:02+07:00"
+  },
+  "periksa": {
+    "mandiri": [
+      {
+        "ke": 1,
+        "nilai": "benar",
+        "catatan": "p410-p411: ucapan qa'ilun dinilai bertentangan, halal-haram terkait perbuatan, keduanya haram dengan sebab berbeda; sikap refuted tepat."
+      },
+      {
+        "ke": 2,
+        "nilai": "benar",
+        "catatan": "p412-p413: hukum bukan sifat benda, contoh saudari sepersusuan, halal di sisi Allah bila diduga halal sesuai teks; kutipan tepat."
+      },
+      {
+        "ke": 3,
+        "nilai": "benar",
+        "catatan": "p413: dua kemungkinan talak salah satu istri, pendapat kebanyakan fuqaha, mengikuti dugaan mujtahid, beda dengan kasus percampuran sesuai teks."
+      },
+      {
+        "ke": 4,
+        "nilai": "benar",
+        "catatan": "p414-p416: keberatan ilmu Allah dan jawaban (diketahui sebagaimana adanya, tertentu dengan penentuan) serta analogi wajib mukhayyar kafarat setia."
+      }
+    ],
+    "independen": null,
+    "kode": {
+      "aturan": "konten@1",
+      "lolos": true,
+      "sumber_sha256": "031a07f2f74fecc798d98218897f484449415f93065f19ef96758e1017f8fb08",
+      "draf_sha256": "fbe9c8a379035223b2c2ccbdfd9d68c84209c151efd3a04028ed4b2751c793e6",
+      "waktu": "2026-11-27T20:39:22.875Z"
+    }
+  }
+}

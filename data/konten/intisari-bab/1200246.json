@@ -1,0 +1,72 @@
+{
+  "format": "surau-konten/1",
+  "jenis": "intisari-bab",
+  "lang": "id",
+  "edition_id": 12,
+  "section_id": 1200246,
+  "versi": 1,
+  "menggantikan": null,
+  "status": "draf",
+  "isi": {
+    "inti": "Al-Ghazali menilai klaim bahwa beribadah dengan qiyas wajib menurut akal tidak berdasar, sebab nash umum bisa mencukupi dan illat syar'i tidak mewajibkan hukum dengan sendirinya.",
+    "ringkasan": "Al-Ghazali menyebut kaum yang mewajibkan qiyas menurut akal sebagai pengklaim yang dituntut dalil, lalu membahas dua syubhat mereka. Pertama, kasus tak terbatas sehingga nash tidak mungkin meliputinya; ia menjawab bahwa yang tak terbatas hanya premis juz'i, yang diijtihadkan lewat tahqiq al-manath, bukan qiyas, sedangkan premis kulli bisa dinashkan. Kedua, akal mengenali illat syar'i seperti illat akli; ia menjawab bahwa hukum bisa saja diumumkan dan illat syar'i tidak mewajibkan hukum karena zatnya.",
+    "gagasan": [
+      {
+        "judul": "Kasus yang tak terbatas tidak mengharuskan qiyas, menurut bantahan al-Ghazali",
+        "isi": "Kaum yang mewajibkan qiyas menurut akal berdalil bahwa para nabi diperintah menghukumi setiap kasus, padahal kasus tak terbatas, sehingga mereka terpaksa berijtihad. Al-Ghazali menilainya rusak: hukum atas individu yang tak terbatas tersusun dari premis kulli, seperti setiap yang memabukkan haram, dan premis juz'i, seperti minuman ini memabukkan. Yang tak terbatas hanya premis juz'i, dan ijtihad padanya adalah tahqiq al-manath, bukan qiyas. Premis kulli bisa dinashkan dengan lafaz umum sehingga qiyas tidak dibutuhkan.",
+        "sikap": "refuted",
+        "jenis": "idea",
+        "dasar": [120002374, 120002375, 120002376],
+        "soal": {
+          "tanya": "Ijtihad apa yang menurut al-Ghazali memang tak terelakkan pada premis juz'i?",
+          "jawab": "Ijtihad dalam tahqiq al-manath, yaitu memastikan wujud tempat bergantungnya hukum, dan itu bukan qiyas."
+        }
+      },
+      {
+        "judul": "Ijtihad tahqiq al-manath diperlukan karena keyakinan tidak selalu bisa dicapai, menurut al-Ghazali",
+        "isi": "Al-Ghazali menambahkan bahwa orang bisa saja menolak keharusan meliputi seluruh kasus, dan premis juz'i pun bisa dikembalikan kepada keyakinan: yang diyakini dihukumi, yang tidak dibiarkan pada hukum asal. Namun cara ini tidak berlaku pada semua juz'i, karena kejujuran saksi dan keadilan hakim serta penguasa tidak bisa diyakini, sedangkan hukum tidak boleh dibekukan. Kadar nafkah kerabat dan ganti rugi barang rusak juga tidak bisa dipastikan. Karena itu ijtihad dalam tahqiq al-manath merupakan keharusan, sedangkan dalam takhrij al-manath dan tanqih al-manath tidak.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [120002376],
+        "soal": {
+          "tanya": "Mengapa ijtihad dalam tahqiq al-manath disebut al-Ghazali sebagai keharusan?",
+          "jawab": "Kejujuran saksi, keadilan hakim, dan kadar nafkah atau ganti rugi tidak bisa diyakini, sedangkan hukum tidak boleh dibekukan."
+        }
+      },
+      {
+        "judul": "Illat syar'i tidak bisa disamakan dengan illat akli, menurut bantahan al-Ghazali",
+        "isi": "Syubhat kedua mereka: akal yang menunjukkan illat akli juga menunjukkan illat syar'i, karena kesesuaian hukum adalah kemaslahatan yang menuntut datangnya syariat. Al-Ghazali menilainya rusak karena qiyas hanya terbayang bila nash khusus pada sebagian cakupan hukum, sedangkan setiap hukum yang khusus bisa saja diumumkan sehingga qiyas tidak lagi punya ruang. Menyamakan illat syar'i dengan illat akli juga keliru, karena ada illat yang tidak sesuai, dan yang sesuai pun tidak mewajibkan hukum karena zatnya; bisa saja yang memabukkan tidak diharamkan.",
+        "sikap": "refuted",
+        "jenis": "idea",
+        "dasar": [120002377],
+        "soal": {
+          "tanya": "Apa perbedaan illat syar'i dari illat akli, menurut al-Ghazali?",
+          "jawab": "Illat syar'i tidak mewajibkan hukum karena zatnya, sehingga hukum bisa saja tidak mengikutinya."
+        }
+      }
+    ],
+    "kutipan": [
+      {
+        "gagasan": 1,
+        "passage_id": 120002375,
+        "char_start": 662,
+        "char_end": 863,
+        "terjemahan": "Premis juz'i itulah yang cakupannya tidak terbatas, sehingga ijtihad padanya tak terelakkan, yaitu ijtihad dalam tahqiq manath hukum, dan itu bukan qiyas."
+      }
+    ],
+    "istilah": []
+  },
+  "asal": {
+    "pembuat": "claude-code",
+    "model": "claude-opus-5-5",
+    "plugin": "surau-redaksi@0.2.3",
+    "skill": "intisari-bab@1",
+    "operator": "agen",
+    "dibuat": "2026-11-28T03:49:30+07:00"
+  },
+  "periksa": {
+    "mandiri": [],
+    "independen": null,
+    "kode": null
+  }
+}

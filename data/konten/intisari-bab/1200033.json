@@ -1,0 +1,110 @@
+{
+  "format": "surau-konten/1",
+  "jenis": "intisari-bab",
+  "lang": "id",
+  "edition_id": 12,
+  "section_id": 1200033,
+  "versi": 1,
+  "menggantikan": null,
+  "status": "draf",
+  "isi": {
+    "inti": "Menurut al-Ghazali, orang yang mati mendadak di tengah waktu shalat sesudah berazam melaksanakannya tidak berdosa, karena ia hanya melakukan penundaan yang dibolehkan.",
+    "ringkasan": "Al-Ghazali menyatakan orang yang mati mendadak di tengah waktu shalat sesudah berazam tidak berdosa, dan menolak pendapat sebagian orang bahwa ia berdosa karena menyalahi ijmak salaf. Ia lalu menjawab keberatan bahwa penundaan dibolehkan dengan syarat akhirnya selamat, sebab akhir hidup tersembunyi. Makna wajib tetap terwujud karena penundaan hanya boleh disertai azam dan hanya sampai waktu yang menurut dugaan kuat masih dijalani. Ia menukil pandangan Abu Hanifah dan asy-Syafi'i tentang penundaan haji.",
+    "gagasan": [
+      {
+        "judul": "Mati mendadak sesudah berazam shalat tidak membuat berdosa, menurut al-Ghazali",
+        "isi": "Sebagian orang yang ingin menegaskan makna wajib berkata bahwa orang yang mati mendadak di tengah waktu shalat berdosa. Al-Ghazali menolaknya karena menyalahi ijmak salaf: mereka tidak menganggap berdosa orang yang mati mendadak sesudah lewat kadar empat rakaat dari waktu zawal atau dua rakaat dari awal subuh, terlebih bila ia sedang berwudu atau berangkat ke masjid. Menurutnya mustahil orang berdosa karena melakukan penundaan yang dibolehkan baginya.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [120000395, 120000396],
+        "soal": {
+          "tanya": "Atas dasar apa al-Ghazali menolak pendapat bahwa orang yang mati mendadak itu berdosa?",
+          "jawab": "Pendapat itu menyalahi ijmak salaf, dan mustahil berdosa orang yang melakukan penundaan yang dibolehkan."
+        }
+      },
+      {
+        "judul": "Syarat akhir yang selamat untuk bolehnya menunda ditolak penulis",
+        "isi": "Penulis menukil keberatan bahwa penundaan dibolehkan dengan syarat akhirnya selamat. Ia menjawab bahwa itu mustahil karena akhir hidup tersembunyi dari orang itu. Bila seseorang yang punya utang puasa sehari bertanya apakah ia boleh menundanya ke esok hari, harus ada jawaban tegas: bila dijawab tidak berdosa, mengapa ia berdosa karena kematian yang bukan pilihannya; bila dijawab berdosa, itu menyalahi ijmak tentang wajib muwassa'; dan mengaitkannya dengan ilmu Allah tidak berguna bagi orang yang tidak tahu.",
+        "sikap": "refuted",
+        "jenis": "idea",
+        "dasar": [120000397, 120000398],
+        "soal": {
+          "tanya": "Mengapa syarat selamatnya akhir hidup ditolak penulis sebagai syarat bolehnya menunda?",
+          "jawab": "Akhir hidup tersembunyi, padahal penanya butuh jawaban pasti apakah penundaan itu halal atau haram."
+        }
+      },
+      {
+        "judul": "Wajib muwassa' boleh ditunda hanya dengan azam dan dugaan kuat masih hidup, menurut al-Ghazali",
+        "isi": "Menjawab pertanyaan apa arti wajib bila boleh terus ditunda, al-Ghazali menjelaskan bahwa penundaan hanya boleh dengan azam, dan azam menunda hanya sampai waktu yang menurut dugaan kuat masih dijalani, seperti menunda shalat dari jam ke jam atau haji dari tahun ke tahun. Orang sakit yang hampir mati atau orang tua lemah yang berazam menunda jauh melampaui dugaan hidupnya berdosa walau ternyata hidup. Ia menukil Abu Hanifah yang tidak membolehkan menunda haji, dan asy-Syafi'i yang menilai pemuda sehat diduga kuat hidup sampai tahun berikutnya.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [120000399],
+        "soal": {
+          "tanya": "Kapan penundaan wajib muwassa' menjadi berdosa walaupun pelakunya ternyata tetap hidup, menurut al-Ghazali?",
+          "jawab": "Bila ia berazam menunda sampai waktu yang menurut dugaan kuatnya tidak akan ia jalani."
+        }
+      },
+      {
+        "judul": "Orang yang keliru dalam dugaannya menanggung ganti rugi tanpa berdosa, menurut penulis",
+        "isi": "Penulis menyamakan orang yang menunda melampaui dugaan hidupnya dengan pemberi ta'zir yang memukul dengan pukulan mematikan atau orang yang memotong benjolan padahal dugaan kuatnya membinasakan: ia berdosa walau selamat. Sebaliknya, pemberi ta'zir yang bertindak dengan dugaan kuat selamat lalu orang itu binasa, menanggung ganti rugi bukan karena berdosa, melainkan karena keliru dalam dugaannya; orang yang keliru menanggung ganti rugi tetapi tidak berdosa.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [120000399, 120000400],
+        "soal": {
+          "tanya": "Mengapa pemberi ta'zir yang menduga kuat selamat tetap menanggung ganti rugi bila orangnya binasa?",
+          "jawab": "Karena ia keliru dalam dugaannya, dan orang yang keliru menanggung ganti rugi walau tidak berdosa."
+        }
+      }
+    ],
+    "kutipan": [
+      {
+        "gagasan": 1,
+        "passage_id": 120000396,
+        "char_start": 457,
+        "char_end": 576,
+        "terjemahan": "Bahkan mustahil ia berdosa, padahal penundaan telah dibolehkan baginya; maka orang yang melakukan apa yang boleh baginya, bagaimana mungkin dianggap berdosa?"
+      }
+    ],
+    "istilah": []
+  },
+  "asal": {
+    "pembuat": "claude-code",
+    "model": "claude-opus-5-5",
+    "plugin": "surau-redaksi@0.2.3",
+    "skill": "intisari-bab@1",
+    "operator": "agen",
+    "dibuat": "2026-11-28T03:35:35+07:00"
+  },
+  "periksa": {
+    "mandiri": [
+      {
+        "ke": 1,
+        "nilai": "benar",
+        "catatan": "p395-p396: pendapat sebagian orang dibantah dengan ijmak salaf, kadar empat rakaat zawal dan dua rakaat subuh tepat; kutipan tepat."
+      },
+      {
+        "ke": 2,
+        "nilai": "benar",
+        "catatan": "p397-p398: keberatan syarat selamat (fa in qila) dan jawaban tiga kemungkinan jawaban bagi penanya puasa setia; sikap refuted."
+      },
+      {
+        "ke": 3,
+        "nilai": "benar",
+        "catatan": "p399: azam, dugaan kuat hidup, contoh orang sakit dan tua, nukilan Abu Hanifah (haji tidak boleh ditunda; puasa dan zakat sebulan dua bulan boleh) dan asy-Syafi'i (pemuda sehat) dinisbahkan benar."
+      },
+      {
+        "ke": 4,
+        "nilai": "benar",
+        "catatan": "p399-p400: analogi pemberi ta'zir dan pemotong benjolan, serta menanggung ganti rugi karena keliru bukan karena dosa, sesuai teks."
+      }
+    ],
+    "independen": null,
+    "kode": {
+      "aturan": "konten@1",
+      "lolos": true,
+      "sumber_sha256": "f1bde6193d75ec9735f0a1ea770f99a60e8b3ed11a38e3bdfe80196bc65ffa37",
+      "draf_sha256": "e6e316aac5205fa05bfb827005a49a1eb7fd1219091851f269fae21c97d01e8d",
+      "waktu": "2026-11-27T20:35:53.316Z"
+    }
+  }
+}

@@ -1,0 +1,94 @@
+{
+  "format": "surau-konten/1",
+  "edition_id": 10,
+  "section_id": 1000030,
+  "lang": "id",
+  "versi": 1,
+  "menggantikan": null,
+  "status": "draf",
+  "asal": {
+    "pembuat": "claude-code",
+    "model": "claude-opus-5-5",
+    "plugin": "surau-redaksi@0.2.3",
+    "skill": "intisari-bab@1",
+    "operator": "agen",
+    "dibuat": "2026-11-28T10:30:00+07:00"
+  },
+  "periksa": {
+    "mandiri": [
+      {
+        "ke": 1,
+        "nilai": "benar",
+        "catatan": "p345-p347: bangunan dan pohon basah ikut, air sumur tidak kecuali disebut, berlaku pada akad pemindah milik, isi kebun dan rumah, pakaian budak tidak ikut berbeda dengan ar-Rafi'i dan al-Mawardi sesuai."
+      },
+      {
+        "ke": 2,
+        "nilai": "benar",
+        "catatan": "p348-p350: akar, dahan, daun basah dengan perbedaan ar-Ramli dan Ibnu Hajar, tempat tanam tidak ikut tetapi manfaatnya, buah tampak milik penjual sampai panen sesuai."
+      },
+      {
+        "ke": 3,
+        "nilai": "benar",
+        "catatan": "p351: ladam dan cincin hidung bukan emas atau perak, kelengkapan lain tidak ikut, tiga bentuk penjualan janin yang tidak sah, hamil dijual mutlak sesuai."
+      }
+    ],
+    "independen": null,
+    "kode": {
+      "aturan": "konten@1",
+      "lolos": true,
+      "sumber_sha256": "9b6b0e0866d561328ec46688a8a58d86887022eb1556265c3f675adcdbeb6ec4",
+      "draf_sha256": "9df612be438acaa3bf76103f3a316b600a92c77dffa460334bc1d28fdc22a94e",
+      "waktu": "2026-11-27T20:40:41.588Z"
+    }
+  },
+  "jenis": "intisari-bab",
+  "isi": {
+    "inti": "Menurut Syaikh Nawawi, penjualan tanah, kebun, rumah, pohon, dan hewan secara mutlak menyertakan bagian yang melekat tetap, tetapi tidak menyertakan barang lepas, buah yang tampak, dan janin secara terpisah.",
+    "ringkasan": "Syaikh Nawawi merinci apa yang ikut terjual bersama tanah, yaitu bangunan dan pohon basah, dan bahwa hukum ini berlaku pada semua akad pemindah milik. Ia lalu menyebut isi penjualan kebun dan rumah, serta pakaian dan perhiasan budak yang tidak ikut terjual. Sesudah itu ia membahas penjualan pohon: akar, dahan, dan daun ikut, sedangkan tempat tanam dan buah yang sudah tampak tidak ikut. Bab ditutup dengan penjualan hewan: ladam dan cincin hidung ikut, kelengkapan lain tidak, dan janin tidak boleh dijual tersendiri.",
+    "gagasan": [
+      {
+        "judul": "Penjualan tanah dan rumah mencakup bangunan dan pohon basah, menurut penulis",
+        "isi": "Menurut penulis, penjualan tanah mencakup bangunan di dalamnya, termasuk sumur, tetapi tidak air yang ada saat akad kecuali disebut, dan mencakup pohon basah yang tertanam, bukan yang tercabut atau kering. Hukum ini berlaku pada semua akad pemindah milik seperti hibah, wakaf, dan mahar, tetapi tidak pada gadai, pinjaman, dan sewa. Penjualan kebun mencakup tanah, pohon, bangunan, dan pagar; penjualan rumah mencakup tanah sampai lapisan bumi ketujuh, pohon, bangunan, pintu terpasang, bejana yang tertanam, serta rak dan tangga yang dipaku. Pakaian budak tidak ikut terjual walau penutup auratnya, berbeda dengan ar-Rafi'i dan al-Mawardi.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [100002345, 100002346, 100002347],
+        "soal": {
+          "tanya": "Apakah air sumur ikut terjual bersama tanah menurut penulis?",
+          "jawab": "Tidak, kecuali disebutkan secara tegas dalam akad."
+        }
+      },
+      {
+        "judul": "Penjualan pohon tidak mencakup tempat tanam dan buah yang tampak, menurut penulis",
+        "isi": "Penulis menyebut penjualan pohon basah mencakup akar, dahan basah, dan daun basah; ia menukil ar-Ramli yang memasukkan semua daun, dan Ibnu Hajar yang mengecualikan daun pacar, nila, dan sejenisnya yang tidak punya buah lain. Tempat tanam pohon tidak ikut terjual, tetapi pembeli berhak memanfaatkannya tanpa bayaran selama pohon hidup. Buah yang sudah tampak milik penjual kecuali disyaratkan lain, dan penjual berhak membiarkannya sampai awal masa panen, sedangkan pembeli berhak membiarkan pohon selama masih hidup.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [100002348, 100002349, 100002350],
+        "soal": {
+          "tanya": "Sampai kapan penjual berhak membiarkan buah yang tampak pada pohon yang dijual menurut penulis?",
+          "jawab": "Sampai awal masa panen, lalu ia mengambilnya sekaligus."
+        }
+      },
+      {
+        "judul": "Janin hewan tidak boleh dijual terpisah dari induknya, menurut penulis",
+        "isi": "Menurut penulis, penjualan hewan secara mutlak mencakup ladam yang dipaku dan cincin di hidungnya bila bukan dari emas atau perak, tetapi tidak tali kekang, kendali, dan pelananya. Janin tidak sah dijual sendiri, induk yang hamil tidak sah dijual tanpa janinnya, dan menjual hewan beserta janinnya secara tegas juga batal, karena yang tidak sah dijual sendiri tidak sah dijual sebagai tujuan bersama yang lain. Bila hewan hamil dijual mutlak, janin ikut terjual bila pemilik keduanya sama; bila berbeda, jual belinya batal.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [100002351],
+        "soal": {
+          "tanya": "Mengapa menjual hewan beserta janinnya secara tegas batal menurut penulis?",
+          "jawab": "Karena janin tidak sah dijual sendiri, sehingga tidak sah dijual sebagai tujuan bersama yang lain."
+        }
+      }
+    ],
+    "kutipan": [
+      {
+        "gagasan": 2,
+        "passage_id": 100002350,
+        "char_start": 234,
+        "char_end": 332,
+        "terjemahan": "Pembeli pohon tidak boleh menjualnya dan tidak boleh menanam pengganti pohon itu bila dicabut, tetapi ia berhak memanfaatkannya tanpa bayaran."
+      }
+    ],
+    "istilah": []
+  }
+}

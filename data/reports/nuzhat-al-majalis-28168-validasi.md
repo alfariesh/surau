@@ -5,7 +5,7 @@
 
 - Sumber: Shamela `book/168/28168.db`, sha256 `1a412b9a8ce33981b25ab08810bd99dfaa74c02a807fc9ef58e1d02391fcf64b`
 - Patch daftar isi: `data/patches/nuzhat-al-majalis-28168.yaml` · peta ID: `data/ids/nuzhat-al-majalis-28168.json`
-- Korpus: `kitab-v11` · NORM_VERSION 2
+- Korpus: `kitab-v12` · NORM_VERSION 2
 
 ## Invarian (ingest gagal bila ada yang ✗)
 
@@ -26,10 +26,10 @@
 | Rujukan ayat sah (offset di dalam teks tanpa spasi tepi, tidak tumpang tindih, ayat ada) | ✓ | 741 rujukan; 0 tidak sah |
 | Kutipan exact ada di teks ayat rujukannya (ayat utuh = sama persis) | ✓ | 730 rujukan exact; 0 tidak sesuai |
 | Kutipan {…} tervalidasi cocok persis ≥95% | ✓ | 0/0 (100,0%); mirip 0, tidak cocok 0 |
-| Terjemahan AI: setiap kutipan ayat diisi terjemahan Kemenag (tidak diterjemahkan model) | ✓ | 0 terjemahan berisi ayat; 0 bermasalah |
-| Terjemahan AI: cakupan paragraf badan ≥ 0% | ✓ | 0/1116 (0,00%); usang 0, tidak sah 0, ditolak tinjauan 0, terblokir (rujukan ayat tak bisa ditandai) 0 |
-| Ringkasan AI: cakupan bagian × 2 bahasa ≥ 0% | ✓ | 0/196 (0,00%); usang 0, tidak sah 0 |
-| Judul daftar isi Indonesia (terjemahan AI): cakupan node + subjudul ≥ 0% | ✓ | 0/98 (0,00%): node 0, subjudul 0; belum ada n1100001, n1100002, n1100003, n1100004, n1100005, n1100006, n1100007, n1100008 … |
+| Terjemahan AI: setiap kutipan ayat diisi terjemahan Kemenag (tidak diterjemahkan model) | ✓ | 343 terjemahan berisi ayat; 0 bermasalah |
+| Terjemahan AI: cakupan paragraf badan ≥ 0% | ✓ | 1110/1116 (99,46%); usang 0, tidak sah 0, ditolak tinjauan 0, terblokir (rujukan ayat tak bisa ditandai) 0 |
+| Ringkasan AI: cakupan bagian × 2 bahasa ≥ 0% | ✓ | 196/196 (100,00%); usang 0, tidak sah 0 |
+| Judul daftar isi Indonesia (terjemahan AI): cakupan node + subjudul ≥ 0% | ✓ | 98/98 (100,00%): node 98, subjudul 0 |
 | Revisi terjemahan manusia (X08): status tinjauan = asal tinjauannya | ✓ | 0 revisi berlaku |
 | Intisari: kutipan cocok sidik dan tanpa ayat, gagasan berjangkar, indeks hanya gagasan tampil (X15b) | ✓ | 0/92 node, 0 gagasan, 0 kutipan (0 memakai terjemahan paragraf, 0 ditahan), 0 istilah glosarium, 0 abstrak menggantikan ringkasan |
 | ID paragraf rilis stabil (ADR-059) | ✓ | 1117 ID lama ada dengan teks sama |

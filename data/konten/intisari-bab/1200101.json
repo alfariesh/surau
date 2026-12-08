@@ -1,0 +1,165 @@
+{
+  "format": "surau-konten/1",
+  "jenis": "intisari-bab",
+  "lang": "id",
+  "edition_id": 12,
+  "section_id": 1200101,
+  "versi": 1,
+  "menggantikan": null,
+  "status": "draf",
+  "isi": {
+    "inti": "Menurut al-Ghazali, riwayat diterima dari satu perawi yang mukalaf, muslim, adil, dan cermat, dan keadilan harus diketahui, bukan cukup karena tidak tampak fasik.",
+    "ringkasan": "Al-Ghazali menjelaskan bahwa diterimanya kabar berarti wajib diamalkan. Ia menolak syarat bilangan perawi, lalu menguraikan syarat mukalaf, cermat, Islam, dan keadilan. Pendapat sebagian ahli Irak bahwa muslim yang tidak dikenal dianggap adil ia bantah dengan beberapa alasan. Tentang fasik yang menakwil, ia menimbang pandangan asy-Syafi'i dan al-Qadhi lalu menguatkan asy-Syafi'i. Bab ditutup dengan pembedaan syarat riwayat dan kesaksian serta hal-hal yang tidak disyaratkan pada perawi.",
+    "gagasan": [
+      {
+        "judul": "Riwayat diterima dari satu perawi tanpa syarat bilangan, menurut al-Ghazali",
+        "isi": "Al-Ghazali menjelaskan bahwa menerima kabar berarti wajib mengamalkannya, bukan membenarkannya: kabar orang adil wajib diterima walau mungkin dusta atau keliru, dan kabar orang fasik tidak diterima walau mungkin benar. Yang diterima adalah riwayat perawi mukalaf, adil, muslim, dan cermat, sendirian atau bersama yang lain. Ia menolak al-Jubba'i dan sekelompok orang yang mensyaratkan dua perawi, juga kaum yang mensyaratkan empat seperti saksi zina, sebab syarat itu tanpa nash, sahabat banyak menerima kabar seorang diri, dan kias kepada kesaksian batal.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [120001041, 120001042, 120001044],
+        "soal": {
+          "tanya": "Mengapa al-Ghazali menolak syarat dua perawi yang dipegang al-Jubba'i?",
+          "jawab": "Syarat itu tidak punya nash, sahabat menerima kabar seorang diri, dan kias kepada kesaksian batal."
+        }
+      },
+      {
+        "judul": "Riwayat anak kecil ditolak, tetapi yang mendengar saat mumayiz diterima sesudah balig, menurut penulis",
+        "isi": "Menurut penulis, syarat pertama yang hakiki adalah mukalaf. Riwayat anak kecil ditolak karena ia tidak takut kepada Allah sehingga tidak ada pencegah dari dusta; orang fasik saja lebih dapat dipercaya darinya. Namun anak mumayiz yang mendengar sebelum balig lalu meriwayatkan sesudah balig diterima, dengan bukti ijmak sahabat menerima riwayat Ibnu Abbas, Ibnu az-Zubair, dan an-Nu'man bin Basyir. Kesaksian anak-anak dalam perkara pelukaan di antara mereka, yang diterima sebagian ulama, ia pahami sebagai pengambilan qarinah, bukan jalan kesaksian.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [120001045, 120001046, 120001047, 120001048],
+        "soal": {
+          "tanya": "Kapan riwayat seseorang yang mendengar hadits saat kecil tetap diterima, menurut penulis?",
+          "jawab": "Bila ia mumayiz ketika mendengar dan sudah balig ketika meriwayatkan."
+        }
+      },
+      {
+        "judul": "Perawi harus cermat dan muslim, dan kafir yang menakwil pun ditolak, menurut al-Ghazali",
+        "isi": "Al-Ghazali mensyaratkan perawi cermat: orang yang belum mumayiz ketika mendengar atau pelupa yang tidak mampu menjaga hafalannya tidak dipercaya walau tidak fasik. Perawi juga harus muslim, dan tidak ada khilaf bahwa riwayat orang kafir ditolak. Sandarannya ijmak yang mencabut kelayakan kedudukan ini dari orang kafir, walau ia adil dalam agamanya sendiri. Keberatan tentang kafir yang menakwil, yaitu pelaku bidah yang membuatnya kafir tetapi mengagungkan agama, ia jawab bahwa setiap kafir sebenarnya menakwil, dan kedudukan ini hanya diperoleh dengan Islam berdasarkan ijmak, bukan kias.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [120001049, 120001050, 120001052, 120001053],
+        "soal": {
+          "tanya": "Apa sandaran penolakan riwayat orang kafir yang menakwil, menurut al-Ghazali?",
+          "jawab": "Ijmak yang menetapkan bahwa kedudukan perawi hanya diperoleh dengan Islam."
+        }
+      },
+      {
+        "judul": "Keadilan adalah watak kokoh yang menjaga takwa dan muruah, menurut al-Ghazali",
+        "isi": "Syarat kelima, menurut al-Ghazali, adalah keadilan, yaitu lurusnya perilaku dan agama, yang intinya watak kokoh dalam jiwa yang mendorong menjaga takwa dan muruah sehingga orang percaya pada kejujurannya. Tidak disyaratkan bersih dari semua dosa, tetapi menjauhi dosa besar juga belum cukup: sebagian dosa kecil seperti mencuri sebiji bawang atau sengaja mengurangi timbangan sebutir menolak kesaksian, begitu pula hal mubah yang merusak muruah seperti makan di jalan. Di luar yang disepakati, ukurannya ijtihad hakim, yang berbeda menurut kebiasaan negeri dan keadaan orang.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [120001054, 120001055, 120001056],
+        "soal": {
+          "tanya": "Siapa yang menentukan perbuatan yang menggugurkan keadilan di luar perkara yang disepakati, menurut al-Ghazali?",
+          "jawab": "Ijtihad hakim, yang bisa berbeda menurut kebiasaan negeri dan keadaan orang."
+        }
+      },
+      {
+        "judul": "Muslim yang tidak dikenal keadaannya dianggap adil, menurut sebagian ahli Irak, dan penulis menolaknya",
+        "isi": "Sebagian ahli Irak berpendapat keadilan cukup berupa menampakkan Islam tanpa kefasikan yang tampak, sehingga setiap muslim yang tidak dikenal dianggap adil. Penulis berpendapat keadilan hanya diketahui lewat pengenalan batin dan penelitian perilaku. Ia membatalkan pendapat itu dengan beberapa alasan, antara lain bahwa ijmak sahabat hanya menerima orang adil, sehingga yang tidak dikenal keadaannya seperti yang diragukan masa kecil atau kekafirannya; sahabat menolak kabar orang yang tidak dikenal, seperti Umar ra. terhadap Fathimah binti Qais; dan banyaknya mukmin fasik membuat iman saja tidak cukup menjadi tanda takut kepada Allah.",
+        "sikap": "refuted",
+        "jenis": "idea",
+        "dasar": [120001058, 120001060, 120001064, 120001067, 120001074, 120001076],
+        "soal": {
+          "tanya": "Bagaimana keadilan seseorang diketahui, menurut penulis yang menolak pendapat sebagian ahli Irak?",
+          "jawab": "Dengan pengenalan batin dan penelitian terhadap perilaku lahir dan batinnya."
+        }
+      },
+      {
+        "judul": "Fasik yang menakwil diterima riwayatnya karena tidak tertuduh dusta, menurut al-Ghazali mengikuti asy-Syafi'i",
+        "isi": "Fasik yang menakwil ialah orang yang tidak tahu kefasikan dirinya. Asy-Syafi'i menerima kesaksian ahli hawa nafsu kecuali Khaththabiyah dari Rafidhah, sedangkan al-Qadhi memilih menolak riwayat pelaku bidah karena kefasikannya berlipat. Menurut al-Ghazali, sumber khilafnya apakah kefasikan mencabut kelayakan atau hanya menimbulkan tuduhan; pandangan asy-Syafi'i bahwa kekafiran adalah kekurangan sedangkan kefasikan ditolak karena tuduhan ia nilai paling kuat dugaan kebenarannya. Penguatnya, Ali ra. dan para imam menerima kabar Khawarij yang menjauhi dusta, walau ia tidak menyebutnya ijmak.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [120001079, 120001080, 120001081, 120001083, 120001084],
+        "soal": {
+          "tanya": "Mengapa al-Ghazali tidak menganggap penerimaan riwayat Khawarij sebagai ijmak?",
+          "jawab": "Penerimaan itu tidak diketahui dari seluruh sahabat, dan tidak terbukti semuanya meyakini kefasikan Khawarij."
+        }
+      },
+      {
+        "judul": "Merdeka, laki-laki, dan bilangan hanya syarat kesaksian, bukan syarat riwayat, menurut penulis",
+        "isi": "Penulis menyimpulkan bahwa mukalaf, Islam, keadilan, dan kecermatan adalah empat syarat bersama riwayat dan kesaksian. Adapun merdeka, laki-laki, penglihatan, kekerabatan, bilangan, dan permusuhan, enam hal ini hanya berpengaruh pada kesaksian, karena hukum riwayat umum dan tidak khusus untuk seseorang; orang buta yang mengenali suara diterima riwayatnya. Perawi tidak disyaratkan fakih, rajin bergaul dengan ulama, atau dikenal nasabnya, tetapi riwayat orang yang suka bercanda atau sembrono dalam hadits ditolak, begitu pula riwayat dari orang yang tidak dikenal dirinya.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [120001086, 120001087, 120001088],
+        "soal": {
+          "tanya": "Berapa hal yang berpengaruh pada kesaksian tetapi tidak pada riwayat, menurut penulis?",
+          "jawab": "Enam: merdeka, laki-laki, penglihatan, kekerabatan, bilangan, dan permusuhan."
+        }
+      }
+    ],
+    "kutipan": [
+      {
+        "gagasan": 1,
+        "passage_id": 120001041,
+        "char_start": 122,
+        "char_end": 354,
+        "terjemahan": "Kami tidak memaksudkan penerimaan sebagai pembenaran dan penolakan sebagai pendustaan; kita wajib menerima ucapan orang adil walau mungkin ia dusta atau keliru, dan tidak boleh menerima ucapan orang fasik walau mungkin ia benar."
+      },
+      {
+        "gagasan": 7,
+        "passage_id": 120001087,
+        "char_start": 0,
+        "char_end": 103,
+        "terjemahan": "Tidak disyaratkan perawi itu seorang alim yang fakih, baik riwayatnya menyelisihi kias maupun sesuai dengannya."
+      }
+    ],
+    "istilah": []
+  },
+  "asal": {
+    "pembuat": "claude-code",
+    "model": "claude-opus-5-5",
+    "plugin": "surau-redaksi@0.2.3",
+    "skill": "intisari-bab@1",
+    "operator": "agen",
+    "dibuat": "2026-11-28T03:45:00+07:00"
+  },
+  "periksa": {
+    "mandiri": [
+      {
+        "ke": 1,
+        "nilai": "benar",
+        "catatan": "p1041-p1044: makna diterima (wajib amal, bukan pembenaran), lima perkara, dan bantahan atas al-Jubba'i (dua) serta kaum yang meminta empat sesuai teks."
+      },
+      {
+        "ke": 2,
+        "nilai": "benar",
+        "catatan": "p1045-p1048: anak kecil ditolak karena tak takut Allah, fasik lebih dipercaya, mumayiz yang balig saat meriwayatkan diterima, dan kesaksian anak-anak dalam pelukaan sebagai qarinah sesuai teks."
+      },
+      {
+        "ke": 3,
+        "nilai": "benar",
+        "catatan": "p1049-p1053: syarat cermat, Islam, ijmak sebagai sandaran, dan jawaban soal kafir yang menakwil sesuai teks; ayat tidak diparafrasekan."
+      },
+      {
+        "ke": 4,
+        "nilai": "benar",
+        "catatan": "p1054-p1056: definisi keadilan, contoh dosa kecil dan mubah perusak muruah, serta ukuran ijtihad hakim sesuai teks; tanpa isi ayat."
+      },
+      {
+        "ke": 5,
+        "nilai": "benar",
+        "catatan": "p1058-p1076: pendapat sebagian ahli Irak, pendapat penulis tentang pengenalan batin, dan beberapa alasan bantahannya (ijmak, penolakan Umar, banyaknya mukmin fasik) setia; sikap refuted tepat."
+      },
+      {
+        "ke": 6,
+        "nilai": "benar",
+        "catatan": "p1079-p1084: definisi fasik menakwil, asy-Syafi'i dan pengecualian Khaththabiyah, pilihan al-Qadhi, dan tarjih penulis ke pandangan asy-Syafi'i serta penolakan klaim ijmak sesuai teks."
+      },
+      {
+        "ke": 7,
+        "nilai": "benar",
+        "catatan": "p1086-p1088: empat syarat bersama, enam yang khusus kesaksian, dan yang tidak disyaratkan atau yang menolak riwayat sesuai teks; kutipan p1087 tepat."
+      }
+    ],
+    "independen": null,
+    "kode": {
+      "aturan": "konten@1",
+      "lolos": true,
+      "sumber_sha256": "a61524b5937dffc5928dedc62fc32169905e86a0ea05f5cbdf914a33e180d6eb",
+      "draf_sha256": "5a2196125ce27b2c93bab76001fd574e3952a7e4ae9e88663ce991822e72a1bc",
+      "waktu": "2026-11-27T20:36:41.858Z"
+    }
+  }
+}

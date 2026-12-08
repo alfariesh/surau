@@ -1,0 +1,158 @@
+{
+  "format": "surau-konten/1",
+  "edition_id": 10,
+  "section_id": 1000063,
+  "lang": "id",
+  "versi": 1,
+  "menggantikan": null,
+  "status": "draf",
+  "asal": {
+    "pembuat": "claude-code",
+    "model": "claude-opus-5-5",
+    "plugin": "surau-redaksi@0.2.3",
+    "skill": "intisari-bab@1",
+    "operator": "agen",
+    "dibuat": "2026-11-28T16:00:00+07:00"
+  },
+  "periksa": {
+    "mandiri": [
+      {
+        "ke": 1,
+        "nilai": "benar",
+        "catatan": "p1015-p1017: definisi, sebab wajib, yakin bersih tetap idah, syubhat dan larangan bersenang-senang sesuai."
+      },
+      {
+        "ke": 2,
+        "nilai": "benar",
+        "catatan": "p1017-p1020: tiga quru', hamil zina, haid ketiga dan keempat, nifas, tiga bulan, enam puluh dua tahun sesuai."
+      },
+      {
+        "ke": 3,
+        "nilai": "benar",
+        "catatan": "p1021-p1022: haid terputus karena sebab dan tanpa sebab, qaul jadid dan qadim, sembilan bulan, empat tahun sesuai; sikap reported karena memuat khilaf qaul."
+      },
+      {
+        "ke": 4,
+        "nilai": "benar",
+        "catatan": "p1023-p1026: empat bulan sepuluh hari, raj'i pindah, bain menyempurnakan, ihdad wajib dan dianjurkan, isinya sesuai."
+      },
+      {
+        "ke": 5,
+        "nilai": "benar",
+        "catatan": "p1027-p1030: dua bulan lima hari, satu setengah bulan, dua quru', dimerdekakan dalam idah raj'i, melahirkan, segumpal darah menurut Ibnu Hajar sesuai."
+      },
+      {
+        "ke": 6,
+        "nilai": "benar",
+        "catatan": "p1033-p1035: dipercaya atas rahim, suami untuk bulan, tidak diterima sesudah menikah, akibat bergaul sesuai."
+      },
+      {
+        "ke": 7,
+        "nilai": "benar",
+        "catatan": "p1036-p1051: definisi istibra', sebab, kadar, dibenarkan tanpa sumpah, beda tawanan dan lainnya sesuai."
+      }
+    ],
+    "independen": null,
+    "kode": {
+      "aturan": "konten@1",
+      "lolos": true,
+      "sumber_sha256": "6a7737291973fb0ce20bcbff41299ba65835c2d285dd49bc2d829a9e6bb08d57",
+      "draf_sha256": "15ef7d3867b8ff43075421cc3b6fb59518acd2df78462af263ff6027863e5720",
+      "waktu": "2026-11-27T20:48:09.820Z"
+    }
+  },
+  "jenis": "intisari-bab",
+  "isi": {
+    "inti": "Menurut Syaikh Nawawi, idah wajib karena perpisahan hidup sesudah persetubuhan dan karena kematian suami, dengan hitungan quru', bulan, atau melahirkan, ditambah ihdad bagi yang ditinggal mati dan istibra' bagi budak.",
+    "ringkasan": "Penulis mendefinisikan idah dan tujuannya, lalu menyebut kewajibannya karena perpisahan hidup sesudah persetubuhan dan karena persetubuhan syubhat. Ia merinci idah tiga quru' bagi perempuan merdeka yang haid, tiga bulan bagi yang tidak haid atau sudah menopause, perempuan yang haidnya terputus, dan idah wafat empat bulan sepuluh hari beserta ihdad. Sesudah itu ia membahas idah budak yang separuhnya, idah karena melahirkan, pembenaran ucapan perempuan tentang selesainya idah, dan pengaruh tetap bergaulnya suami dengan istri yang ditalak raj'i. Bagian ditutup dengan istibra' budak perempuan, sebab, kadar, dan larangannya.",
+    "gagasan": [
+      {
+        "judul": "Idah wajib sesudah persetubuhan walaupun rahim yakin bersih, menurut penulis",
+        "isi": "Penulis mendefinisikan idah menurut syarak sebagai masa perempuan menunggu untuk memastikan rahimnya bersih dari kehamilan, atau sebagai ibadah bagi anak kecil dan perempuan menopause, atau untuk berduka dalam perpisahan karena kematian. Idah wajib karena perpisahan dengan suami yang hidup, berupa talak, fasakh, atau infisakh, sesudah persetubuhan walaupun di dubur, dan memasukkan mani yang terhormat sama dengan persetubuhan; sebelum persetubuhan tidak ada idah. Idah tetap wajib walaupun rahim yakin bersih, seperti pada anak kecil, sebagai ibadah. Idah juga wajib karena persetubuhan syubhat, dan selama itu suami tidak boleh bersenang-senang dengan istrinya.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [100003015, 100003016, 100003017],
+        "soal": {
+          "tanya": "Mengapa idah tetap wajib walaupun rahim perempuan itu yakin bersih menurut penulis?",
+          "jawab": "Karena dalam keadaan itu idah diwajibkan sebagai ibadah."
+        }
+      },
+      {
+        "judul": "Quru' adalah masa suci yang diapit dua darah, menurut penulis",
+        "isi": "Menurut penulis, idah perempuan merdeka yang haid adalah tiga quru', walaupun hamil dari zina karena kehamilan zina tidak dihormati. Quru' adalah masa suci yang diapit dua darah: bila ditalak saat suci dan masih tersisa sesaat, idahnya selesai saat masuk haid ketiga; bila ditalak saat haid, selesai saat masuk haid keempat, dan nifas tidak dihitung. Perempuan yang belum pernah haid atau sudah menopause beridah tiga bulan hijriah, dan menopause diukur dengan usia enam puluh dua tahun menurut kebiasaan umum. Bila ia haid di tengah bulan-bulan itu, ia wajib pindah ke quru'.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [100003017, 100003018, 100003020],
+        "soal": {
+          "tanya": "Bilakah idah perempuan yang ditalak saat haid selesai menurut penulis?",
+          "jawab": "Saat ia mulai masuk haid yang keempat."
+        }
+      },
+      {
+        "judul": "Perempuan yang haidnya terputus tanpa sebab menunggu sampai haid atau menopause, menurut qaul jadid",
+        "isi": "Penulis menyebut perempuan yang haidnya terputus karena sebab yang dikenal dokter, seperti menyusui, nifas, atau sakit, bersabar sampai haid lalu beridah dengan quru', atau sampai menopause lalu beridah dengan bulan, walaupun lama, dan masa rujuk serta nafkahnya ikut memanjang; jalan keluar bagi suami adalah menalaknya dengan sisa talak. Bila terputus tanpa sebab yang dikenal, ada khilaf: menurut qaul jadid yang mu'tamad ia tidak menikah sampai haid atau menopause; menurut qaul qadim ia menunggu sembilan bulan lalu beridah tiga bulan, sesuai pendapat Imam Malik tentang setahun penuh, dan menurut qaul qadim lain empat tahun.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [100003021, 100003022],
+        "soal": {
+          "tanya": "Berapa lama perempuan itu menunggu menurut salah satu qaul qadim sebelum beridah tiga bulan?",
+          "jawab": "Sembilan bulan, yaitu masa kehamilan pada umumnya."
+        }
+      },
+      {
+        "judul": "Idah wafat empat bulan sepuluh hari disertai wajib ihdad, menurut penulis",
+        "isi": "Menurut penulis, idah wafat empat bulan sepuluh hari beserta malamnya, walaupun bagi istri yang ditalak raj'i dan yang belum digauli; perempuan yang hamil dari suaminya beridah sampai melahirkan. Istri yang ditalak raj'i lalu suaminya wafat pindah ke idah wafat, sedangkan yang ditalak bain menyempurnakan idah talaknya. Ihdad wajib atas perempuan yang beridah wafat, muslimah maupun dzimmi, merdeka maupun budak, dan dianjurkan bagi yang ditalak bain. Ihdad berarti meninggalkan pakaian berwarna untuk berhias, perhiasan, wewangian, minyak rambut, celak kecuali karena keperluan, dan inai, tetapi ia boleh membersihkan diri. Yang meninggalkan ihdad wajib dengan sengaja berdosa, dan idahnya tetap selesai.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [100003023, 100003025, 100003026],
+        "soal": {
+          "tanya": "Bagaimana idah perempuan yang ditinggal mati suaminya saat ia dalam idah talak bain menurut penulis?",
+          "jawab": "Ia tidak pindah ke idah wafat, tetapi menyempurnakan idah talaknya."
+        }
+      },
+      {
+        "judul": "Idah budak separuh idah perempuan merdeka kecuali quru' yang digenapkan, menurut penulis",
+        "isi": "Penulis menyebut perempuan yang berstatus budak beridah separuh idah perempuan merdeka: idah wafatnya dua bulan lima hari, dan idah talak dengan bulan satu setengah bulan, kecuali bila suami menggaulinya dengan sangkaan ia istri merdeka sampai wafat. Bila beridah dengan quru', ia beridah dua quru', karena quru' kedua digenapkan sebab tidak bisa dibagi dua. Bila ia dimerdekakan dalam idah talak raj'i, ia menjadi seperti perempuan merdeka. Idah perempuan merdeka maupun budak juga selesai dengan melahirkan seluruh kandungan yang bisa dinisbahkan kepada pemilik idah, termasuk segumpal daging, sedangkan segumpal darah tanpa rupa samar tidak, menurut Ibnu Hajar.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [100003027, 100003028, 100003029, 100003030],
+        "soal": {
+          "tanya": "Mengapa idah budak dengan quru' menjadi dua quru' penuh menurut penulis?",
+          "jawab": "Karena quru' kedua tidak bisa dibagi dua, sehingga digenapkan."
+        }
+      },
+      {
+        "judul": "Ucapan perempuan tentang selesainya idah dibenarkan karena ia dipercaya atas rahimnya, menurut penulis",
+        "isi": "Menurut penulis, perempuan dibenarkan dengan sumpahnya tentang selesainya idah selain dengan bulan bila memungkinkan, walaupun menyalahi kebiasaan haidnya, karena para perempuan dipercaya atas rahim mereka dalam hal haid dan hamil. Untuk idah dengan bulan, suami yang dibenarkan dengan sumpahnya. Pengakuan perempuan bahwa idahnya belum selesai tidak diterima sesudah ia menikah dengan laki-laki lain. Bila suami tetap bergaul dengan istri yang ditalak raj'i seperti sebelum talak, idahnya tidak selesai terkait jatuhnya talak, tetapi selesai terkait rujuk dan saling mewarisi; adapun idah hamil tetap selesai dengan melahirkan.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [100003033, 100003034, 100003035],
+        "soal": {
+          "tanya": "Mengapa ucapan perempuan tentang selesainya idah dengan haid dibenarkan menurut penulis?",
+          "jawab": "Karena para perempuan dipercaya atas rahim mereka dalam hal haid dan kehamilan."
+        }
+      },
+      {
+        "judul": "Istibra' budak cukup satu haid, satu bulan, atau melahirkan, menurut penulis",
+        "isi": "Penulis mendefinisikan istibra' sebagai masa menunggu karena adanya atau hilangnya kepemilikan, atau karena halalnya persetubuhan kembali, untuk memastikan rahim bersih atau sebagai ibadah. Istibra' wajib karena memiliki budak perempuan walaupun rahimnya yakin bersih, dan karena hilangnya hubungan tuan dengan budak yang ia gauli atau ummu walad dengan dimerdekakan atau wafatnya tuan; tuan tidak sah menikahkan budak yang ia gauli sebelum istibra'. Kadarnya satu haid penuh bagi yang haid, satu bulan bagi yang tidak haid, dan melahirkan bagi yang hamil, dan budak dibenarkan tanpa sumpah bila berkata sudah haid. Sebelum istibra', budak tawanan hanya haram digauli, sedangkan budak lain haram dinikmati dengan cara apa pun.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [100003036, 100003040, 100003043, 100003044, 100003049, 100003051],
+        "soal": {
+          "tanya": "Apa kadar istibra' bagi budak perempuan yang tidak haid menurut penulis?",
+          "jawab": "Satu bulan, selama ia tidak haid di dalamnya."
+        }
+      }
+    ],
+    "kutipan": [
+      {
+        "gagasan": 6,
+        "passage_id": 100003033,
+        "char_start": 176,
+        "char_end": 267,
+        "terjemahan": "Karena para perempuan dipercaya atas rahim mereka dalam hal haid dan kehamilan, dan orang yang dipercaya atas sesuatu dibenarkan tentangnya dengan sumpahnya."
+      }
+    ],
+    "istilah": []
+  }
+}

@@ -1,0 +1,126 @@
+{
+  "format": "surau-konten/1",
+  "edition_id": 10,
+  "section_id": 1000061,
+  "lang": "id",
+  "versi": 1,
+  "menggantikan": null,
+  "status": "draf",
+  "asal": {
+    "pembuat": "claude-code",
+    "model": "claude-opus-5-5",
+    "plugin": "surau-redaksi@0.2.3",
+    "skill": "intisari-bab@1",
+    "operator": "agen",
+    "dibuat": "2026-11-28T16:00:00+07:00"
+  },
+  "periksa": {
+    "mandiri": [
+      {
+        "ke": 1,
+        "nilai": "benar",
+        "catatan": "p986-p987: tiga dan dua talak, sisa talak, kembali penuh sesudah tahlil sesuai."
+      },
+      {
+        "ke": 2,
+        "nilai": "benar",
+        "catatan": "p987-p991: tiga syarat pertama, nukilan an-Nabrawi, persetubuhan yang tidak menghalalkan sesuai."
+      },
+      {
+        "ke": 3,
+        "nilai": "benar",
+        "catatan": "p992-p996: syarat keempat sampai kedelapan sesuai teks."
+      },
+      {
+        "ke": 4,
+        "nilai": "benar",
+        "catatan": "p997: ucapan diterima tentang tahlil, makruh menikahi bila menduga dusta, pengingkaran persetubuhan, penarikan kabar, khilaf sesuai sesudah perbaikan."
+      },
+      {
+        "ke": 5,
+        "nilai": "benar",
+        "catatan": "p998: saudari istri dan alasan kemampuan menalak sesuai."
+      }
+    ],
+    "independen": null,
+    "kode": {
+      "aturan": "konten@1",
+      "lolos": true,
+      "sumber_sha256": "cd960d33578688cbea7ba8398ae99aa1d7db6b5c14336ec30185467da2014328",
+      "draf_sha256": "05e45d867abf518f28a7aefce6af7d29ccfa10e17df882f4465e5ca9667ac792",
+      "waktu": "2026-11-27T20:47:49.654Z"
+    }
+  },
+  "jenis": "intisari-bab",
+  "isi": {
+    "inti": "Menurut Syaikh Nawawi, orang merdeka memiliki tiga talak dan budak dua, dan perempuan yang ditalak habis baru halal bagi suami pertama sesudah delapan syarat yang ia rinci.",
+    "ringkasan": "Penulis menjelaskan jumlah talak bagi orang merdeka dan orang yang padanya ada perbudakan, serta sisa talak bila suami rujuk atau memperbarui nikah. Ia lalu merinci syarat halalnya kembali perempuan yang ditalak habis: selesai idah, menikah sah dengan laki-laki lain, masuknya hasyafah, berpisah, selesai idah kedua, ereksi, suami yang bisa merasakan nikmat, dan robeknya selaput bagi gadis. Sesudah itu ia membahas penerimaan ucapan perempuan tentang tahlil, akibat pencabutan pengakuannya, dan perbedaan kasus suami yang mengaku istrinya wafat dengan kasus perempuan yang mengaku saudarinya wafat.",
+    "gagasan": [
+      {
+        "judul": "Orang merdeka memiliki tiga talak dan yang berstatus budak dua, menurut penulis",
+        "isi": "Menurut penulis, orang merdeka memiliki tiga talak, dan orang yang padanya ada perbudakan walaupun sedikit memiliki dua talak. Bila suami menalak tanpa menghabiskan jumlahnya lalu rujuk atau memperbarui nikah, istri kembali dengan sisa talaknya walaupun sesudah menikah dengan suami lain, baik sudah digauli maupun belum; bila ia sudah menghabiskannya dan istri sudah dihalalkan, ia kembali dengan jumlah penuh. Orang merdeka haram atas perempuan yang ia talak tiga, dan budak atas yang ia talak dua, sampai terpenuhi syarat-syaratnya.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [100002986, 100002987],
+        "soal": {
+          "tanya": "Dengan berapa talak istri kembali bila suami belum menghabiskan talaknya lalu memperbarui nikah menurut penulis?",
+          "jawab": "Dengan sisa talak yang masih ia miliki, walaupun istri sempat menikah dengan suami lain."
+        }
+      },
+      {
+        "judul": "Tahlil butuh nikah sah dengan laki-laki lain dan masuknya hasyafah, menurut penulis",
+        "isi": "Penulis menyebut syarat pertama tahlil adalah selesainya idah perempuan yang sudah digauli dari suami yang menalaknya. Kedua, ia menikah secara sah dengan laki-laki lain walaupun budak mukalaf atau orang gila; ia menukil Abdullah an-Nabrawi bahwa anak merdeka yang mampu bersetubuh dan ada maslahat dalam menikahkannya sama dengan keduanya, bukan budak. Persetubuhan dalam nikah fasid, karena kepemilikan budak, atau karena syubhat tidak menghalalkan. Ketiga, laki-laki itu memasukkan hasyafahnya ke kemaluan depan perempuan itu walaupun tidak keluar mani, walaupun ada kain pembungkus, dan cukup walaupun perempuan itu sedang tidur.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [100002987, 100002988, 100002989, 100002990, 100002991],
+        "soal": {
+          "tanya": "Persetubuhan apa saja yang tidak menghalalkan perempuan bagi suami pertama menurut penulis?",
+          "jawab": "Persetubuhan dalam nikah fasid, karena kepemilikan budak, dan karena syubhat."
+        }
+      },
+      {
+        "judul": "Lima syarat tahlil berikutnya dirinci penulis, dari perpisahan sampai robeknya selaput",
+        "isi": "Syarat keempat menurut penulis adalah perempuan itu berpisah dari suami kedua dengan talak, fasakh, atau kematian, dan kelima selesai idahnya dari suami kedua. Keenam, persetubuhan disertai ereksi yang nyata walaupun lemah, asal kuat untuk masuk walaupun dibantu jari; yang tidak ereksi karena lumpuh atau impoten tidak menghalalkan, termasuk orang sehat yang memasukkan dengan jarinya tanpa ereksi walaupun ereksi di dalam. Ketujuh, suami kedua termasuk yang bisa merasakan nikmat bersetubuh, yaitu minimal murahiq, dan selainnya tidak cukup walaupun ereksi. Kedelapan, robeknya selaput dara bila perempuan itu gadis.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [100002992, 100002993, 100002994, 100002995, 100002996],
+        "soal": {
+          "tanya": "Apa syarat kedelapan tahlil yang disebut penulis?",
+          "jawab": "Robeknya selaput dara, yaitu pada tahlil perempuan yang masih gadis."
+        }
+      },
+      {
+        "judul": "Ucapan perempuan tentang tahlil diterima, tetapi tidak untuk kewajiban mahar, menurut penulis",
+        "isi": "Menurut penulis, ucapan perempuan yang ditalak tiga diterima tentang tahlil, bukan tentang kewajiban mahar: ia dibenarkan bahwa ia sudah dinikahi, hasyafah sudah masuk, dan idah sudah selesai bila waktunya memungkinkan, dengan sumpah bila suami kedua mendustakannya. Suami pertama boleh menikahinya walaupun menduga ia berdusta, tetapi makruh. Bila perempuan itu mengingkari persetubuhan, ia tidak halal bagi suami pertama walaupun suami kedua mengakuinya. Bila ia mengabarkan tahlil lalu menarik kabarnya, penarikan itu diterima sebelum akad suami pertama, tidak sesudahnya. Bila ia semula mengingkari nikah lalu mengakuinya, sedangkan suami kedua, wali, dan saksi mendustakannya, ia menyebut ulama berbeda pendapat.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [100002997],
+        "soal": {
+          "tanya": "Kapan penarikan kabar tahlil oleh perempuan itu diterima menurut penulis?",
+          "jawab": "Sebelum suami pertama menikahinya, tidak sesudah akad."
+        }
+      },
+      {
+        "judul": "Suami yang mengaku istrinya wafat boleh menikahi saudarinya, menurut penulis",
+        "isi": "Penulis menyebut bila suami pulang dari kepergiannya dan mengaku istrinya wafat, ia halal menikahi saudari istrinya dan semisalnya. Berbeda bila salah satu dari dua saudari pulang dan mengaku saudarinya wafat: ia tidak halal bagi suami saudari yang ia akui wafat itu. Penulis menjelaskan bedanya: suami mampu menghalalkan saudari istrinya dengan dirinya sendiri, misalnya dengan menalak istrinya, sedangkan perempuan itu tidak mampu.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [100002998],
+        "soal": {
+          "tanya": "Mengapa pengakuan suami tentang wafat istrinya diterima untuk menikahi saudari istrinya menurut penulis?",
+          "jawab": "Karena suami mampu menghalalkan saudari istrinya sendiri, misalnya dengan talak."
+        }
+      }
+    ],
+    "kutipan": [
+      {
+        "gagasan": 5,
+        "passage_id": 100002998,
+        "char_start": 185,
+        "char_end": 271,
+        "terjemahan": "Bedanya, suami mampu menghalalkan saudari istrinya dan semisalnya dengan dirinya sendiri, misalnya dengan talak, berbeda dengan perempuan itu."
+      }
+    ],
+    "istilah": []
+  }
+}

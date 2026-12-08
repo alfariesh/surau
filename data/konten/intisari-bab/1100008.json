@@ -1,0 +1,102 @@
+{
+  "format": "surau-konten/1",
+  "edition_id": 11,
+  "section_id": 1100008,
+  "lang": "id",
+  "versi": 1,
+  "menggantikan": null,
+  "status": "draf",
+  "asal": {
+    "pembuat": "claude-code",
+    "model": "claude-opus-5-5",
+    "plugin": "surau-redaksi@0.2.3",
+    "skill": "intisari-bab@1",
+    "operator": "agen",
+    "dibuat": "2026-11-28T03:30:00+07:00"
+  },
+  "periksa": {
+    "mandiri": [
+      {
+        "ke": 1,
+        "nilai": "benar",
+        "catatan": "p106: kisah Adam tiga kali pagi dan petang, penjelasan arti dua ungkapan, basmalah tiga kali menolak tujuh puluh bala yang teringan kesedihan; bilangan sesuai."
+      },
+      {
+        "ke": 2,
+        "nilai": "benar",
+        "catatan": "p106: doa perlindungan tiga kali, doa Abu Bakar, tasbih seribu, hasbiyallah tujuh kali, persaksian seperempat/separuh/tiga perempat/seluruh untuk satu sampai empat kali sesuai teks."
+      },
+      {
+        "ke": 3,
+        "nilai": "benar",
+        "catatan": "p106: ucapan rela (diridai, wajib surga, tiga kali menurut Ahmad), anjuran menghimpun dua riwayat, tahlil sepuluh kali dengan sepuluh kebaikan/keburukan/derajat sesuai teks."
+      },
+      {
+        "ke": 4,
+        "nilai": "benar",
+        "catatan": "p107: ampunan dosa setahun per ucapan, empat putri Nabi dan Fathimah termuda serta paling utama, dijaga pagi sampai petang dan sebaliknya, rujukan ke bab shalawat sesuai teks."
+      }
+    ],
+    "independen": null,
+    "kode": {
+      "aturan": "konten@1",
+      "lolos": true,
+      "sumber_sha256": "850a1d8151061fb2342fa01cd2166738f280f9d3d2fad5c6d27b0cfb51ccc856",
+      "draf_sha256": "0fe6994ee5939b67d9b07bb7936f381a952d6f9c91cf875a436fd09ff3a4275e",
+      "waktu": "2026-11-27T20:51:58.580Z"
+    }
+  },
+  "jenis": "intisari-bab",
+  "isi": {
+    "inti": "Ash-Shafuri menghimpun zikir pagi dan petang yang ia sandarkan kepada Imam an-Nawawi, masing-masing dengan bilangan ucapan dan pahala yang disebut dalam riwayat yang dinukilnya.",
+    "ringkasan": "Penulis membuka dengan kisah Nabi Adam as. yang diajari bacaan pujian tiga kali pagi dan petang. Ia lalu menukil deretan riwayat zikir pagi dan petang: basmalah dan doa perlindungan tiga kali, doa yang diajarkan kepada Abu Bakar ra., tasbih seribu kali, bacaan hasbiyallah tujuh kali, persaksian yang membebaskan dari api secara bertahap, ucapan rela kepada Allah, dan tahlil sepuluh kali. Ia menutup dengan bacaan yang diajarkan Nabi saw. kepada salah seorang putrinya dan rujukan ke bab shalawat.",
+    "gagasan": [
+      {
+        "judul": "Nabi Adam diajari bacaan pujian pagi dan petang, menurut kisah yang dinukil penulis",
+        "isi": "Penulis menyebut kisah Nabi Adam as. yang mengadu sibuk bekerja dan meminta diajari bacaan yang menghimpun pujian dan tasbih. Allah mewahyukan agar ia membacanya tiga kali di waktu pagi dan tiga kali di waktu petang, yaitu pujian yang sepadan dengan nikmat-Nya dan mencukupi tambahan nikmat-Nya. Penulis menjelaskan arti kedua ungkapan itu: menjumpai nikmat dan menunaikan hak tambahan nikmat. Ia lalu menukil riwayat bahwa basmalah dan pujian tiga kali di pagi hari menolak tujuh puluh macam bala, yang paling ringan kesedihan.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [110000106],
+        "soal": {
+          "tanya": "Berapa kali Nabi Adam as. diajari membaca pujian itu dalam kisah yang dinukil penulis?",
+          "jawab": "Tiga kali di waktu pagi dan tiga kali di waktu petang."
+        }
+      },
+      {
+        "judul": "Persaksian pagi dan petang membebaskan dari api secara bertahap, menurut riwayat yang dinukil",
+        "isi": "Penulis menukil riwayat zikir pagi dan petang beserta bilangannya: doa perlindungan dengan nama Allah tiga kali, doa yang diajarkan kepada Abu Bakar ra., tasbih seribu kali, dan bacaan hasbiyallah tujuh kali yang mencukupi urusan dunia dan akhirat. Persaksian kepada Allah, para pemikul Arasy, malaikat, dan seluruh makhluk disebut membebaskan seperempat diri dari api bila sekali, separuh bila dua kali, tiga perempat bila tiga kali, dan seluruhnya bila empat kali.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [110000106],
+        "soal": {
+          "tanya": "Berapa kali persaksian pagi dan petang dibaca agar seluruh diri dibebaskan dari api menurut riwayat yang dinukil penulis?",
+          "jawab": "Empat kali; sekali membebaskan seperempat, dua kali separuh, dan tiga kali tiga perempat."
+        }
+      },
+      {
+        "judul": "Ucapan rela kepada Allah sebaiknya menghimpun dua riwayat, menurut anjuran yang dinukil penulis",
+        "isi": "Penulis menukil riwayat bahwa orang yang pagi dan petang mengucapkan rela kepada Allah sebagai Tuhan, Islam sebagai agama, dan Nabi Muhammad saw. sebagai nabi berhak diridai Allah; dalam riwayat lain ia wajib masuk surga, dan dalam riwayat Imam Ahmad dibaca tiga kali. Dianjurkan menyebut nabi dan rasul sekaligus untuk menghimpun dua riwayat, tetapi bila mencukupkan pada salah satunya ia tetap mengamalkan hadits. Ia juga menukil tahlil sepuluh kali sehari yang ditulis sepuluh kebaikan, dihapus sepuluh keburukan, dan diangkat sepuluh derajat.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [110000106],
+        "soal": {
+          "tanya": "Mengapa dianjurkan menyebut nabi dan rasul sekaligus dalam ucapan rela itu menurut nukilan penulis?",
+          "jawab": "Untuk menghimpun dua riwayat, walaupun menyebut salah satunya tetap terhitung mengamalkan hadits."
+        }
+      },
+      {
+        "judul": "Nabi mengajari putrinya bacaan penjaga pagi dan petang, menurut riwayat yang dinukil penulis",
+        "isi": "Penulis menukil riwayat bahwa persaksian tauhid dengan hati yang yakin membuat seseorang diampuni dosa setahun untuk setiap kali ucapan. Ia menyebut Nabi saw. mengajari salah seorang dari empat putrinya, yaitu Zainab, Ummu Kultsum, Ruqayyah, dan Fathimah yang termuda dan paling utama, bacaan tasbih dan pengakuan kehendak Allah; yang membacanya di pagi hari dijaga sampai petang dan yang membacanya di petang hari dijaga sampai pagi. Ia menutup dengan rujukan ke keutamaan dua surah perlindungan dan bab shalawat.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [110000107],
+        "soal": {
+          "tanya": "Siapa di antara empat putri Nabi saw. yang disebut termuda dan paling utama dalam riwayat yang dinukil penulis?",
+          "jawab": "Fathimah, yang disebut termuda dan paling utama di antara mereka."
+        }
+      }
+    ],
+    "kutipan": [],
+    "istilah": []
+  }
+}

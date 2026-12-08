@@ -1,0 +1,150 @@
+{
+  "format": "surau-konten/1",
+  "jenis": "intisari-bab",
+  "lang": "id",
+  "edition_id": 11,
+  "section_id": 1100024,
+  "versi": 1,
+  "menggantikan": null,
+  "status": "draf",
+  "isi": {
+    "inti": "Ash-Shafuri menghimpun doa, riwayat pahala, dan pendapat ulama tentang bulan Rajab dan puasanya, kebanyakan dari al-Ghunyah dan kitab-kitab nasihat, disertai koreksinya atas sebuah nukilan tentang bulan haram terbaik.",
+    "ringkasan": "Penulis membuka dengan doa malam pertama Rajab dari al-Ghunyah Syaikh Abdul Qadir al-Kailani, lalu menyusun faedah-faedah: riwayat pahala puasa Rajab menurut jumlah hari, kisah Tsauban di pekuburan, pendapat asy-Syafi'i dan Izzuddin bin Abdussalam tentang puasa Rajab, dan amalan bagi yang tidak mampu berpuasa. Ia menukil riwayat tentang pertengahan Rajab, malaikat di balik gunung Qaf, istighfar, hari kedua puluh tujuh, malam ar-Ragha'ib, dan kisah Nabi Isa as. dengan seorang ahli ibadah di dalam gunung. Ia menutup dengan lathifah tentang huruf dan nama-nama Rajab.",
+    "gagasan": [
+      {
+        "judul": "Malam pertama Rajab termasuk malam terkabulnya doa, menurut kitab-kitab yang dinukil penulis",
+        "isi": "Ash-Shafuri menukil dari al-Ghunyah karya Syaikh Abdul Qadir al-Kailani sebuah doa untuk malam pertama Rajab yang memohon karunia Allah bagi hamba yang fakir kepada-Nya. Ia mencatat bahwa ar-Raudhah menghitung malam pertama Rajab di antara malam-malam yang doanya dikabulkan, dan menyebut dari as-Subki kisah seorang tokoh yang berdoa pada malam itu. Ia juga menukil dari Kitab al-Barakah riwayat tentang puasa Kamis pertama bulan Rajab, dan zikir tasbih seratus kali pada setiap sepuluh hari bulan itu.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [110000343],
+        "soal": {
+          "tanya": "Kitab apa yang menurut penulis menghitung malam pertama Rajab sebagai malam terkabulnya doa?",
+          "jawab": "Kitab ar-Raudhah menghitungnya di antara malam-malam yang doanya dikabulkan."
+        }
+      },
+      {
+        "judul": "Pahala puasa Rajab bertambah menurut jumlah harinya, dalam riwayat yang dinukil penulis dari al-Ghunyah",
+        "isi": "Penulis menukil riwayat panjang dari al-Ghunyah yang menyebut pahala puasa Rajab hari demi hari: satu hari mendapat ridha Allah yang terbesar, tiga hari dijadikan parit sejauh perjalanan setahun antara dirinya dan neraka, tujuh hari ditutup tujuh pintu neraka, delapan hari dibuka delapan pintu surga, sampai dua puluh hari ketika diserukan bahwa dosanya yang lalu telah diampuni. Pada hari kesembilan belas, yang menyebut istana di samping istana Ibrahim dan Adam, penulis berkomentar bahwa barangkali itu menafsirkan ungkapan berdesakan dengan Ibrahim pada hari sebelumnya.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [110000343, 110000344],
+        "soal": {
+          "tanya": "Apa pahala puasa tujuh hari bulan Rajab dalam riwayat yang dinukil penulis dari al-Ghunyah?",
+          "jawab": "Tujuh pintu neraka ditutup baginya."
+        }
+      },
+      {
+        "judul": "Puasa Rajab dibela Izzuddin dan Muharram bulan haram terbaik, menurut koreksi penulis",
+        "isi": "Penulis menukil asy-Syafi'i dalam pendapat lamanya yang tidak suka seseorang menjadikan puasa sebulan penuh selain Ramadhan agar orang awam tidak mengiranya wajib, tetapi bila dilakukan maka baik, dan ucapan Izzuddin bin Abdussalam bahwa orang yang melarang puasa Rajab itu jahil. Ia menyebut bahwa yang dinukil ialah anjuran berpuasa di bulan-bulan haram, yaitu Rajab, Dzulqa'dah, Dzulhijjah, dan Muharram, dan Muharram yang paling utama. Ia mengoreksi nukilan Ziyadat ar-Raudhah dari al-Bahr bahwa Rajab yang paling utama: menurutnya yang tertulis di al-Bahr ialah Muharram.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [110000346],
+        "soal": {
+          "tanya": "Bulan haram mana yang paling utama menurut koreksi penulis atas nukilan dari al-Bahr?",
+          "jawab": "Muharram, bukan Rajab seperti yang dinukil dalam Ziyadat ar-Raudhah."
+        }
+      },
+      {
+        "judul": "Puasa dan qiyam Rajab menghalangi azab kubur, menurut kisah Tsauban yang dinukil penulis",
+        "isi": "Ash-Shafuri menukil kisah Tsauban ra.: Nabi saw. melewati pekuburan lalu menangis karena penghuninya diazab, dan bersabda bahwa seandainya mereka berpuasa sehari dan shalat semalam di bulan Rajab mereka tidak diazab. Ia menukil riwayat bahwa pada hari kiamat orang-orang yang berpuasa Rajab dipanggil lalu mengikuti cahaya menuju tempat yang disediakan, dan bahwa orang yang tidak mampu berpuasa Rajab dianjurkan bersedekah sepotong roti setiap hari, atau bila tidak mendapatkannya membaca tasbih tertentu.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [110000345, 110000346],
+        "soal": {
+          "tanya": "Apa yang dianjurkan bagi orang yang tidak mampu berpuasa Rajab dalam riwayat yang dinukil penulis?",
+          "jawab": "Bersedekah sepotong roti setiap hari, atau bila tidak ada, membaca tasbih tertentu."
+        }
+      },
+      {
+        "judul": "Pertengahan Rajab hari yang paling dicintai, menurut riwayat dan kitab nasihat yang dinukil penulis",
+        "isi": "Penulis menukil riwayat bahwa Nabi Adam as. bertanya tentang hari yang paling dicintai Allah, dan jawabannya pertengahan Rajab, sehingga siapa yang mendekatkan diri dengan puasa, shalat, dan sedekah pada hari itu akan diberi apa yang ia minta. Dari 'Uyun al-Majalis ia menukil bahwa pada malam pertengahan Rajab Nabi Musa as. diajak bicara dan Nabi Idris as. diangkat ke langit. Ia menukil pula Muqatil tentang bumi putih di balik gunung Qaf yang penuh malaikat yang memohonkan ampun bagi umat Nabi saw. setiap malam Rajab, dan Wahb bin Munabbih tentang istighfar tujuh puluh kali pagi dan petang.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [110000347, 110000348],
+        "soal": {
+          "tanya": "Apa yang terjadi pada malam pertengahan Rajab menurut 'Uyun al-Majalis yang dinukil penulis?",
+          "jawab": "Nabi Musa as. diajak bicara oleh Allah dan Nabi Idris as. diangkat ke langit."
+        }
+      },
+      {
+        "judul": "Hari kedua puluh tujuh dan malam ar-Ragha'ib diistimewakan, menurut riwayat yang dinukil penulis",
+        "isi": "Ash-Shafuri menukil riwayat bahwa puasa hari kedua puluh tujuh Rajab dicatat pahalanya enam puluh bulan, dan tata cara shalat dua rakaat pada malamnya disertai doa tertentu. Ia menukil riwayat tentang malam Jumat pertama bulan Rajab yang dinamai malaikat malam ar-Ragha'ib, ketika para malaikat berkumpul di Ka'bah dan memohon ampunan bagi orang-orang yang berpuasa Rajab. Ia juga menyebut kisah Nabi Isa as. dan seorang lelaki dari kaum Nabi Musa as. yang beribadah enam ratus tahun di dalam gunung, lalu disebutkan bahwa umat Nabi Muhammad saw. yang berpuasa sehari di bulan Rajab lebih mulia daripadanya.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [110000349, 110000350],
+        "soal": {
+          "tanya": "Berapa lama lelaki di dalam gunung itu beribadah dalam kisah Nabi Isa as. yang dinukil penulis?",
+          "jawab": "Ia beribadah selama enam ratus tahun."
+        }
+      },
+      {
+        "judul": "Nama-nama Rajab mengandung makna rahmat dan pengagungan, menurut lathifah yang disebut penulis",
+        "isi": "Dalam beberapa lathifah, penulis menyebut bahwa tiga huruf Rajab menunjuk rahmat, kemurahan, dan kebaikan Allah. Rajab dinamai al-Ashabb karena rahmat dicurahkan di dalamnya, al-Asham karena perang dihentikan sehingga tidak terdengar dentingan senjata, atau karena bulan itu hanya mendengar ketaatan hamba, dinamai Rajab dari kata yang bermakna mengagungkan, dan dinamai Rajam karena setan dilempari di dalamnya. Ia menutup dengan ungkapan bahwa Rajab untuk memohon ampun atas dosa, Sya'ban untuk menutup aib, dan Ramadhan untuk menerangi hati.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [110000350, 110000351],
+        "soal": {
+          "tanya": "Mengapa Rajab dinamai al-Ashabb menurut lathifah yang disebut penulis?",
+          "jawab": "Karena rahmat dicurahkan dengan deras di dalamnya."
+        }
+      }
+    ],
+    "kutipan": [],
+    "istilah": []
+  },
+  "asal": {
+    "pembuat": "claude-code",
+    "model": "claude-opus-5-5",
+    "plugin": "surau-redaksi@0.2.3",
+    "skill": "intisari-bab@1",
+    "operator": "agen",
+    "dibuat": "2026-11-28T04:45:00+07:00"
+  },
+  "periksa": {
+    "mandiri": [
+      {
+        "ke": 1,
+        "nilai": "benar",
+        "catatan": "p343: doa malam pertama Rajab dari al-Ghunyah, ar-Raudhah tentang malam ijabah, as-Subki, Kamis pertama, dan zikir tiap sepuluh hari sesuai teks."
+      },
+      {
+        "ke": 2,
+        "nilai": "benar",
+        "catatan": "p343-p344: pahala per jumlah hari (satu, tiga, tujuh, delapan, dua puluh dicek) dari al-Ghunyah dan komentar penulis tentang hari kesembilan belas sesuai teks; catatan sumber tentang derajat riwayat tidak disalin."
+      },
+      {
+        "ke": 3,
+        "nilai": "benar",
+        "catatan": "p346: asy-Syafi'i qaul qadim, Izzuddin bin Abdussalam, bulan-bulan haram, dan koreksi penulis atas Ziyadat ar-Raudhah (yang di al-Bahr Muharram) sesuai teks; sikap penulis."
+      },
+      {
+        "ke": 4,
+        "nilai": "benar",
+        "catatan": "p345-p346: kisah Tsauban, panggilan ar-Rajabiyyun, dan anjuran sedekah roti atau tasbih bagi yang tak mampu puasa sesuai teks."
+      },
+      {
+        "ke": 5,
+        "nilai": "benar",
+        "catatan": "p347-p348: Adam dan pertengahan Rajab, 'Uyun al-Majalis (Musa diajak bicara, Idris diangkat), Muqatil, dan Wahb (tujuh puluh kali) sesuai teks."
+      },
+      {
+        "ke": 6,
+        "nilai": "benar",
+        "catatan": "p349-p350: puasa hari kedua puluh tujuh (enam puluh bulan), shalat malamnya, malam ar-Ragha'ib, dan kisah Isa dengan ahli ibadah enam ratus tahun sesuai teks."
+      },
+      {
+        "ke": 7,
+        "nilai": "benar",
+        "catatan": "p350-p351: lathifah huruf Rajab, nama al-Ashabb, al-Asham, Rajab, Rajam, dan pembagian tiga bulan sesuai teks."
+      }
+    ],
+    "independen": null,
+    "kode": {
+      "aturan": "konten@1",
+      "lolos": true,
+      "sumber_sha256": "6abc5fd28570ed9ad96e098f0f1ea5679bee5f2edd13c099fe771ff7d9477dfc",
+      "draf_sha256": "ae0509ee6b602b9199464dfb2c4b5ec9f93ac71cb89e65e483437e642098e81f",
+      "waktu": "2026-11-27T20:53:34.529Z"
+    }
+  }
+}

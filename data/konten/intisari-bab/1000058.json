@@ -1,0 +1,158 @@
+{
+  "format": "surau-konten/1",
+  "edition_id": 10,
+  "section_id": 1000058,
+  "lang": "id",
+  "versi": 1,
+  "menggantikan": null,
+  "status": "draf",
+  "asal": {
+    "pembuat": "claude-code",
+    "model": "claude-opus-5-5",
+    "plugin": "surau-redaksi@0.2.3",
+    "skill": "intisari-bab@1",
+    "operator": "agen",
+    "dibuat": "2026-11-28T16:00:00+07:00"
+  },
+  "periksa": {
+    "mandiri": [
+      {
+        "ke": 1,
+        "nilai": "benar",
+        "catatan": "p931: wajib membagi giliran, dosa besar, uzur tidak menggugurkan, yang tidak berhak sesuai."
+      },
+      {
+        "ke": 2,
+        "nilai": "benar",
+        "catatan": "p932: tidak berdosa karena haknya, anjuran tidak menelantarkan, satu dari empat malam sesuai; advice tepat."
+      },
+      {
+        "ke": 3,
+        "nilai": "benar",
+        "catatan": "p933-p936: darurat malam, keperluan siang, perbedaan Ibnu Hajar dan ar-Ramli, qadha sesuai."
+      },
+      {
+        "ke": 4,
+        "nilai": "benar",
+        "catatan": "p936: satu malam, tiga malam, Makkah dan Thaif, istri merdeka dua kali budak sesuai."
+      },
+      {
+        "ke": 5,
+        "nilai": "benar",
+        "catatan": "p937: tujuh dan tiga malam, pilihan janda, qadha dengan undian, dua belas dan delapan puluh empat malam sesuai."
+      },
+      {
+        "ke": 6,
+        "nilai": "benar",
+        "catatan": "p937-p942: tanda nusyuz, peringatan, larangan mendiamkan lebih tiga hari, batas pukulan, lebih utama memaafkan sesuai teks; tanpa nada perintah."
+      },
+      {
+        "ke": 7,
+        "nilai": "benar",
+        "catatan": "p942-p943: pembenaran suami, takzir, dua hakam, satu talak saja sesuai."
+      }
+    ],
+    "independen": null,
+    "kode": {
+      "aturan": "konten@1",
+      "lolos": true,
+      "sumber_sha256": "0042dbc8aa19666dc32b5094e8c04bd44019f57acb5a27e39309374f9b755dc6",
+      "draf_sha256": "658858d0b660ae7a6d3e5e6a1bfcc90f7fbac1c0b71fdf298b877057dda321f5",
+      "waktu": "2026-11-27T20:47:49.650Z"
+    }
+  },
+  "jenis": "intisari-bab",
+  "isi": {
+    "inti": "Menurut Syaikh Nawawi, suami wajib menyamakan giliran bermalam di antara istri-istrinya yang tidak nusyuz, dengan aturan masuk ke istri lain, hak istri baru, dan tahapan menghadapi nusyuz.",
+    "ringkasan": "Penulis menjelaskan kewajiban pembagian giliran bagi istri-istri yang tidak nusyuz dan siapa yang tidak berhak atasnya, lalu anjuran tidak menelantarkan istri. Ia merinci kapan suami boleh masuk ke istri lain pada malam atau siang giliran seseorang, perbedaan Ibnu Hajar dan ar-Ramli tentang berlama-lama, qadha giliran, serta batas paling sedikit dan paling banyak satu giliran. Ia lalu membahas hak istri baru yang gadis dan janda, cara menghadapi tanda nusyuz dan nusyuz yang nyata beserta batas-batasnya, perselisihan tentang sebab pemukulan, dan pengutusan dua hakam oleh kadi.",
+    "gagasan": [
+      {
+        "judul": "Pembagian giliran wajib bagi istri yang tidak nusyuz, menurut penulis",
+        "isi": "Menurut penulis, suami wajib membagi giliran bagi istri-istrinya walaupun mereka budak, bila ia bermalam atau tinggal siang hari di sisi sebagian mereka di tempat mukim; ia wajib tinggal selama itu pula di sisi yang lain, dan meninggalkannya termasuk dosa besar. Kewajiban ini tetap walaupun istri punya uzur seperti sakit, haid, ratq, qarn, ihram, atau gila yang tidak membahayakan, karena tujuannya kebersamaan, bukan persetubuhan. Yang tidak berhak giliran antara lain istri nusyuz, yaitu yang keluar tanpa izinnya atau menolak bersenang-senang dengannya, istri yang beridah karena syubhat, dan istri kecil yang belum kuat digauli.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [100002931],
+        "soal": {
+          "tanya": "Mengapa istri yang haid atau sakit tetap berhak atas giliran menurut penulis?",
+          "jawab": "Karena tujuan giliran adalah kebersamaan, bukan persetubuhan."
+        }
+      },
+      {
+        "judul": "Suami tidak berdosa bila tidak bermalam, tetapi dianjurkan tidak menelantarkan istri, menurut penulis",
+        "isi": "Penulis menyebut suami tidak berdosa bila sejak awal tidak bermalam pada satu-satunya istri, atau tidak bermalam pada semuanya sesudah satu putaran selesai, karena bermalam adalah haknya. Namun ia menganjurkan suami tidak meninggalkan istrinya dari persetubuhan dan bermalam, untuk menjaga istri agar tidak terjerumus atau tersakiti, terlebih bila suami punya budak perempuan cantik yang lebih ia utamakan. Dianjurkan pula tidak membiarkan istri tanpa satu malam dari setiap empat malam, dengan mengqiyaskan pada orang yang punya empat istri.",
+        "sikap": "author",
+        "jenis": "advice",
+        "dasar": [100002932],
+        "soal": {
+          "tanya": "Berapa kadar bermalam yang dianjurkan penulis agar istri tidak ditelantarkan?",
+          "jawab": "Satu malam dari setiap empat malam, dengan mengqiyaskan pada orang yang beristri empat."
+        }
+      },
+      {
+        "judul": "Masuk ke istri lain pada malam giliran hanya karena darurat, menurut penulis",
+        "isi": "Menurut penulis, suami yang giliran pokoknya malam boleh masuk ke istri lain pada malam giliran seseorang hanya karena darurat, seperti sakit istri yang dikhawatirkan walaupun sekadar dugaan, sakit melahirkan yang berat, atau takut penjarahan dan kebakaran; masuk karena sekadar keperluan haram. Pada siang hari ia boleh masuk karena keperluan, seperti menaruh atau mengambil barang dan menyerahkan nafkah, dan boleh bersenang-senang tanpa bersetubuh. Berlama-lama melebihi keperluan haram menurut yang dipegang Ibnu Hajar, sedangkan menurut yang dipegang ar-Ramli boleh tetapi menyalahi yang lebih utama. Bila masuk karena darurat lalu lama, ia mengqadha semuanya.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [100002933, 100002934, 100002935, 100002936],
+        "soal": {
+          "tanya": "Bagaimana perbedaan Ibnu Hajar dan ar-Ramli tentang berlama-lama di rumah istri lain pada siang hari menurut penulis?",
+          "jawab": "Ibnu Hajar mengharamkannya, sedangkan ar-Ramli membolehkannya walau menyalahi yang lebih utama."
+        }
+      },
+      {
+        "judul": "Giliran paling sedikit satu malam dan paling banyak tiga malam, menurut penulis",
+        "isi": "Penulis menyebut giliran paling sedikit satu malam satu malam, atau siang satu siang bagi orang yang bekerja malam seperti penjaga, dan tidak boleh dipotong kecuali dengan kerelaan para istri; satu malam lebih utama daripada lebih. Paling banyak tiga malam, sehingga lebih dari itu haram tanpa kerelaan mereka walaupun mereka tinggal di negeri berbeda, misalnya satu di Makkah dan satu di Thaif. Penyamaan kadar giliran wajib, tetapi istri merdeka mendapat dua kali giliran budak, dan budak yang dimerdekakan sebelum gilirannya selesai disamakan dengan istri merdeka.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [100002936],
+        "soal": {
+          "tanya": "Berapa giliran paling lama yang boleh tanpa kerelaan para istri menurut penulis?",
+          "jawab": "Tiga malam; lebih dari itu haram tanpa kerelaan mereka."
+        }
+      },
+      {
+        "judul": "Istri baru yang gadis mendapat tujuh malam dan janda tiga malam, menurut penulis",
+        "isi": "Menurut penulis, istri baru yang gadis, secara hakiki atau hukum, mendapat tujuh malam berturut-turut beserta siangnya tanpa qadha bagi istri lain, dan istri baru yang janda mendapat tiga malam berturut-turut tanpa qadha. Disunahkan memberi janda pilihan antara tiga malam tanpa qadha atau tujuh malam dengan qadha. Cara qadhanya dengan undian di antara istri-istri lain secara bergiliran, sehingga dalam setiap dua belas malam masing-masing mendapat satu malam, sampai genap tujuh malam bagi setiap istri dalam delapan puluh empat malam.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [100002937],
+        "soal": {
+          "tanya": "Pilihan apa yang disunahkan diberikan kepada istri baru yang janda menurut penulis?",
+          "jawab": "Pilihan antara tiga malam tanpa qadha atau tujuh malam dengan qadha."
+        }
+      },
+      {
+        "judul": "Penulis menetapkan tahapan dan batas dalam menghadapi nusyuz istri",
+        "isi": "Penulis menyebut bila tampak tanda nusyuz, seperti jawaban kasar, cemberut sesudah ceria, atau berpaling sesudah menghadap, suami dianjurkan memperingatkannya akan akibat dunia berupa pukulan serta gugurnya nafkah dan giliran, dan akibat akhirat, dengan menyebut riwayat tentang hal itu; tanpa mendiamkan dalam ucapan, yang haram lebih dari tiga hari kecuali karena uzur syar'i, dan tanpa memukul. Bila nusyuz nyata, suami menasihati, boleh berpisah ranjang, dan memukul bila tahu pukulan itu berguna, tetapi tidak boleh pukulan yang melukai, keras, mengenai wajah, atau membinasakan, dan yang lebih utama memaafkan.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [100002937, 100002938, 100002941, 100002942],
+        "soal": {
+          "tanya": "Pukulan apa yang tidak boleh dilakukan suami terhadap istri yang nusyuz menurut penulis?",
+          "jawab": "Pukulan yang melukai, yang keras, yang mengenai wajah, atau yang membinasakan."
+        }
+      },
+      {
+        "judul": "Kadi wajib mengutus dua hakam bila suami istri saling menuduh, menurut penulis",
+        "isi": "Menurut penulis, bila suami mengaku memukul karena nusyuz dan istri mengingkari, suami dibenarkan dengan sumpahnya selama tidak dikenal sering berbuat semena-mena; bila dikenal demikian, ia perlu bukti, dan bila tidak ada, istri dibenarkan dan kadi menakzir suami. Pembenaran suami itu hanya untuk menggugurkan takzir, bukan menggugurkan hak istri. Bila masing-masing menuduh yang lain berbuat zalim dan keadaannya samar bagi kadi, kadi wajib mengutus dua hakam dengan kerelaan keduanya, yang mendamaikan bila mudah atau memisahkan dengan satu talak saja bila sulit; bila keduanya berbeda pendapat, kadi mengutus dua hakam lain.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [100002942, 100002943],
+        "soal": {
+          "tanya": "Apa yang dilakukan dua hakam bila perdamaian suami istri sulit menurut penulis?",
+          "jawab": "Keduanya memisahkan suami istri itu dengan satu talak saja."
+        }
+      }
+    ],
+    "kutipan": [
+      {
+        "gagasan": 1,
+        "passage_id": 100002931,
+        "char_start": 288,
+        "char_end": 325,
+        "terjemahan": "Karena yang dimaksud adalah kebersamaan, bukan persetubuhan."
+      }
+    ],
+    "istilah": []
+  }
+}

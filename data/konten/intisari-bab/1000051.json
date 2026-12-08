@@ -1,0 +1,165 @@
+{
+  "format": "surau-konten/1",
+  "edition_id": 10,
+  "section_id": 1000051,
+  "lang": "id",
+  "versi": 1,
+  "menggantikan": null,
+  "status": "draf",
+  "asal": {
+    "pembuat": "claude-code",
+    "model": "claude-opus-5-5",
+    "plugin": "surau-redaksi@0.2.3",
+    "skill": "intisari-bab@1",
+    "operator": "agen",
+    "dibuat": "2026-11-28T16:00:00+07:00"
+  },
+  "periksa": {
+    "mandiri": [
+      {
+        "ke": 1,
+        "nilai": "benar",
+        "catatan": "p807-p811: rukun empat, syarat seperti wakil, tanggungan dari anak kecil dan pengecualiannya, syair ad-Damiri sesuai."
+      },
+      {
+        "ke": 2,
+        "nilai": "benar",
+        "catatan": "p811-p812: umumkan setahun, tempat pengumuman, memiliki dengan lafaz dan wajib mengembalikan, makanan basah sesuai."
+      },
+      {
+        "ke": 3,
+        "nilai": "benar",
+        "catatan": "p813-p815: kurma basah, hewan lemah di padang dan kota, pilihan yang paling menguntungkan, hewan kuat sesuai."
+      },
+      {
+        "ke": 4,
+        "nilai": "benar",
+        "catatan": "p816-p820: definisi, hakikat akad, syarat sunah, larangan kapur barus bila puasa tidak meredam, melihat calon sesuai."
+      },
+      {
+        "ke": 5,
+        "nilai": "benar",
+        "catatan": "p821-p831: khutbah, doa, sifat yang disunahkan dan dimakruhkan, urutan prioritas, Syawal dan Safar sesuai; jenis advice karena isinya anjuran."
+      },
+      {
+        "ke": 6,
+        "nilai": "benar",
+        "catatan": "p832-p837: rukun lima, lafaz tazwij/inkah, kabul harus menyebut nikah, terjemahan dan khilafnya sesuai."
+      },
+      {
+        "ke": 7,
+        "nilai": "benar",
+        "catatan": "p838-p842: larangan ta'liq dan tauqit, sejarah mut'ah Khaibar lalu Fathu Makkah lalu haram selamanya, syarat calon istri sesuai."
+      }
+    ],
+    "independen": null,
+    "kode": {
+      "aturan": "konten@1",
+      "lolos": true,
+      "sumber_sha256": "3be0977d8ed0bea6e3367bd726845e1aa55e3a330bb2716fe8ec20c7db15f310",
+      "draf_sha256": "769a953eb1298c76345e1271d115cb1c529a3e86af61b17dda9801272f964660",
+      "waktu": "2026-11-27T20:47:49.642Z"
+    }
+  },
+  "jenis": "intisari-bab",
+  "isi": {
+    "inti": "Menurut Syaikh Nawawi, titipan pada asalnya amanah yang bisa menjadi tanggungan karena sepuluh sebab, barang temuan diperlakukan menurut empat macamnya, dan nikah sah dengan rukun, lafaz, dan syarat calon istri yang ia rinci.",
+    "ringkasan": "Penulis membuka dengan rukun dan syarat titipan, tanggungan penerima titipan dari anak kecil, dan sepuluh sebab titipan menjadi tanggungan. Ia lalu membagi barang temuan menjadi empat macam beserta kewajiban mengumumkan dan cara memilikinya. Sesudah itu ia memulai bab nikah: definisinya, siapa yang disunahkan menikah, melihat calon pasangan, khutbah nikah, doa dan adab, sifat calon istri yang diutamakan, lalu rukun nikah, lafaz ijab dan kabul, larangan menggantungkan dan membatasi waktu nikah, sejarah nikah mut'ah, dan syarat calon istri.",
+    "gagasan": [
+      {
+        "judul": "Titipan pada asalnya amanah, tetapi menjadi tanggungan karena sepuluh sebab, menurut penulis",
+        "isi": "Penulis menyebut rukun titipan empat: barang titipan, lafaz, penitip, dan penerima titipan, dan syarat keduanya seperti syarat pemberi dan penerima wakil, sehingga orang ihram tidak menitipkan hewan buruan dan orang kafir tidak dititipi budak muslim atau mushaf. Orang dewasa yang menerima titipan dari anak kecil menanggungnya seperti barang rampasan, kecuali ia mengambilnya karena takut barang itu rusak di tangan anak itu demi pahala akhirat. Barang titipan harus barang terhormat walaupun najis, seperti anjing yang bermanfaat. Titipan pada asalnya amanah, dan ia menukil syair ad-Damiri tentang sepuluh sebab yang membuatnya menjadi tanggungan.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [100002807, 100002808, 100002809, 100002810, 100002811],
+        "soal": {
+          "tanya": "Kapan orang dewasa tidak menanggung titipan yang ia ambil dari anak kecil menurut penulis?",
+          "jawab": "Bila ia mengambilnya demi pahala akhirat karena takut barang itu rusak di tangan anak itu."
+        }
+      },
+      {
+        "judul": "Barang temuan yang tahan lama wajib diumumkan setahun, menurut penulis",
+        "isi": "Menurut penulis, barang temuan ada empat macam. Yang pertama, barang yang tahan lama, wajib diumumkan selama setahun, baik penemunya ingin memiliki maupun sekadar menjaga, terutama di pintu-pintu masjid saat orang keluar dari jamaah, di tempat ia ditemukan, dan di pasar. Bila pemiliknya tidak ditemukan, penemu boleh memilikinya dengan lafaz memiliki dan menjadi penanggungnya, dan bila pemiliknya datang sedangkan barang masih ada, ia wajib mengembalikannya. Yang kedua, barang yang tidak tahan lama seperti makanan basah: penemu boleh memakannya sesudah memilikinya dan mengganti nilainya, atau menjualnya dan menyimpan harganya lalu mengumumkannya.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [100002811, 100002812],
+        "soal": {
+          "tanya": "Di mana pengumuman barang temuan ditekankan menurut penulis?",
+          "jawab": "Di pintu-pintu masjid saat orang keluar dari jamaah, di tempat barang ditemukan, dan di pasar."
+        }
+      },
+      {
+        "judul": "Penemu harus memilih yang paling bermaslahat bagi pemilik barang dan hewan temuan, menurut penulis",
+        "isi": "Penulis menyebut macam ketiga, barang yang tahan lama dengan diolah, seperti kurma basah yang dikeringkan: penemu melakukan yang bermaslahat, menjualnya dengan izin hakim bila ada atau mengeringkannya. Macam keempat, yang butuh biaya seperti hewan: hewan lemah seperti kambing yang ditemukan di padang boleh dimakan dengan mengganti harganya, dipelihara dengan biaya sukarela, atau dijual dan harganya disimpan lalu diumumkan setahun; di kota tidak boleh dimakan. Pilihan itu bukan menurut selera, melainkan yang paling menguntungkan. Hewan yang mampu menjaga diri, seperti sapi, kuda, kelinci, dan merpati, di padang pada masa aman tidak boleh dipungut untuk dimiliki.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [100002813, 100002814, 100002815],
+        "soal": {
+          "tanya": "Bolehkah penemu memakan kambing temuan yang ia dapati di kota menurut penulis?",
+          "jawab": "Tidak boleh, karena di kota menjualnya mudah."
+        }
+      },
+      {
+        "judul": "Nikah hakikatnya akad dan kiasan untuk persetubuhan, menurut penulis",
+        "isi": "Penulis memulai bab nikah dengan definisinya: akad yang membolehkan persetubuhan dengan lafaz inkah atau tazwij dan turunannya, dan nikah hakikatnya berarti akad dan kiasan untuk persetubuhan. Nikah disunahkan bagi orang yang berhasrat dan mampu menanggung mahar, pakaian, dan nafkah sehari semalam; bila tidak mampu, lebih utama ia meninggalkannya dan meredam syahwat dengan puasa; bila puasa tidak meredamnya, haram meredamnya dengan obat seperti kapur barus, tetapi ia menikah. Disunahkan pula laki-laki dan perempuan saling melihat selain aurat sesudah berniat menikah dan sebelum meminang, dan bila tidak mudah, mengutus perempuan untuk melihat dan menggambarkannya.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [100002816, 100002817, 100002818, 100002820],
+        "soal": {
+          "tanya": "Bagian tubuh perempuan merdeka mana yang boleh dilihat calon suami menurut penulis?",
+          "jawab": "Wajah dan kedua telapak tangan, karena keduanya menunjukkan kecantikan dan kesuburan badan."
+        }
+      },
+      {
+        "judul": "Calon istri yang beragama didahulukan atas sifat lainnya, menurut penulis",
+        "isi": "Menurut penulis, disunahkan khutbah sebelum akad, doa keberkahan bagi pengantin sesudah akad, dan beberapa adab pada pertemuan dan persetubuhan pertama, termasuk doa yang dibaca keduanya. Disunahkan menikahi perempuan yang beragama dengan sifat adil, bernasab baik, cantik, kerabat jauh, gadis, dan subur, sedangkan makruh menikahi anak zina, anak orang fasik, anak temuan, perempuan yang terlalu cantik, dan kerabat dekat. Bila sifat-sifat itu bertentangan, yang beragama didahulukan, lalu akal dan akhlak, nasab, keperawanan, kesuburan, dan kecantikan. Ia juga menganjurkan menikah pada bulan Syawal dan Safar, di masjid, bersama orang banyak, pagi hari, dan hari Jumat.",
+        "sikap": "author",
+        "jenis": "advice",
+        "dasar": [100002821, 100002825, 100002826, 100002827, 100002830, 100002831],
+        "soal": {
+          "tanya": "Sifat apa yang didahulukan bila sifat-sifat calon istri saling bertentangan menurut penulis?",
+          "jawab": "Sifat beragama, baik ia cantik maupun tidak, lalu akal dan akhlak yang baik."
+        }
+      },
+      {
+        "judul": "Nikah hanya sah dengan lafaz turunan tazwij atau inkah, menurut penulis",
+        "isi": "Penulis menyebut rukun nikah lima: istri, suami, wali, dua saksi yang dihitung satu rukun, dan lafaz. Ijab harus memakai turunan kata tazwij atau inkah dan menyebut calon istri dengan nama, kata ganti, atau isyarat, sehingga nikah tidak sah dengan lafaz membolehkan, memberi milik, atau hibah; ia berdalil dengan sebuah sabda Nabi saw. Kabul harus bersambung dengan ijab dan menyebut nikah atau tazwijnya, sehingga kata menerima saja tidak cukup. Nikah sah dengan terjemahan lafaz itu bila kedua pihak dan saksi memahaminya, walaupun ada pendapat lain, dan sah walaupun kabul mendahului ijab.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [100002832, 100002834, 100002836, 100002837],
+        "soal": {
+          "tanya": "Lafaz apa yang tidak mengesahkan nikah menurut penulis?",
+          "jawab": "Lafaz membolehkan, memberi milik, dan hibah, karena nikah hanya sah dengan turunan tazwij atau inkah."
+        }
+      },
+      {
+        "judul": "Nikah tidak sah bila digantungkan atau dibatasi waktunya, menurut penulis",
+        "isi": "Menurut penulis, nikah tidak sah bila digantungkan pada syarat yang belum pasti, seperti menikahkan anak yang dikabarkan laki-laki bila ternyata perempuan, kecuali kata syarat bermakna karena dan kebenarannya diyakini. Nikah juga tidak sah bila dibatasi waktu, baik diketahui maupun tidak; kesepakatan sebelum akad yang tidak disebut dalam akad tidak merusak, tetapi semestinya makruh. Ia menyebut nikah berbatas waktu pernah dibolehkan di awal Islam sebagai keringanan, diharamkan pada tahun Khaibar, dibolehkan pada tahun Fathu Makkah, lalu diharamkan selamanya. Calon istri disyaratkan tidak sedang bersuami, tidak dalam idah dari orang lain, tidak sedang ihram, dan tertentu.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [100002838, 100002839, 100002840, 100002841, 100002842],
+        "soal": {
+          "tanya": "Kapan nikah berbatas waktu diharamkan selamanya menurut penulis?",
+          "jawab": "Sesudah dibolehkan pada tahun Fathu Makkah, setelah sebelumnya diharamkan pada tahun Khaibar."
+        }
+      }
+    ],
+    "kutipan": [
+      {
+        "gagasan": 4,
+        "passage_id": 100002816,
+        "char_start": 280,
+        "char_end": 359,
+        "terjemahan": "Nikah itu hakikat untuk akad dan kiasan untuk persetubuhan, karena sah menafikan kata nikah dari persetubuhan."
+      },
+      {
+        "gagasan": 5,
+        "passage_id": 100002830,
+        "char_start": 473,
+        "char_end": 706,
+        "terjemahan": "Bila sifat-sifat itu bertentangan, yang lebih utama adalah mendahulukan perempuan yang beragama secara mutlak, cantik atau tidak, lalu akal dan akhlak yang baik, lalu nasab, lalu keperawanan, lalu kesuburan, lalu kecantikan, lalu yang maslahatnya lebih tampak menurut ijtihadnya."
+      }
+    ],
+    "istilah": []
+  }
+}

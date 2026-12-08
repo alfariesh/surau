@@ -1,0 +1,126 @@
+{
+  "format": "surau-konten/1",
+  "edition_id": 10,
+  "section_id": 1000055,
+  "lang": "id",
+  "versi": 1,
+  "menggantikan": null,
+  "status": "draf",
+  "asal": {
+    "pembuat": "claude-code",
+    "model": "claude-opus-5-5",
+    "plugin": "surau-redaksi@0.2.3",
+    "skill": "intisari-bab@1",
+    "operator": "agen",
+    "dibuat": "2026-11-28T16:00:00+07:00"
+  },
+  "periksa": {
+    "mandiri": [
+      {
+        "ke": 1,
+        "nilai": "benar",
+        "catatan": "p894-p896: menolak aib, kerelaan perempuan atau bersama wali, gugur dengan dilepaskan, pekerjaan rendah butuh waktu sesuai."
+      },
+      {
+        "ke": 2,
+        "nilai": "benar",
+        "catatan": "p897-p901: lima sifat kafaah dan akibatnya sesuai teks."
+      },
+      {
+        "ke": 3,
+        "nilai": "benar",
+        "catatan": "p902: definisi pekerjaan rendah, kebiasaan negeri istri, urutan penyapu sampai pedagang, cacat sama tetap tidak sekufu sesuai."
+      },
+      {
+        "ke": 4,
+        "nilai": "benar",
+        "catatan": "p903-p904: cacat tanpa khiyar tidak berpengaruh, tidak saling menutupi, pendapat qila dan nukilan Ibnu Qasim dari ar-Ramli sesuai."
+      },
+      {
+        "ke": 5,
+        "nilai": "benar",
+        "catatan": "p904-p905: wali dengan kerelaan semua, kadi tidak sah, al-Bulqini, hakam adil, nukilan Ibnu Hajar sesuai; sikap reported."
+      }
+    ],
+    "independen": null,
+    "kode": {
+      "aturan": "konten@1",
+      "lolos": true,
+      "sumber_sha256": "0ec98ae86b150bb58d3d561057ca001c6cef67ae5cab9fa98fb53537e473d333",
+      "draf_sha256": "e2e7d2d582f26aca16685a7b29e144be1efacbcfa79640870efacf1dfb5bfd23",
+      "waktu": "2026-11-27T20:47:49.646Z"
+    }
+  },
+  "jenis": "intisari-bab",
+  "isi": {
+    "inti": "Menurut Syaikh Nawawi, kafaah dipertimbangkan dalam nikah untuk menolak aib, terdiri atas lima sifat pada calon suami, dan bisa gugur bila perempuan beserta walinya rela.",
+    "ringkasan": "Penulis menjelaskan bahwa kafaah dipertimbangkan untuk menolak aib, bukan syarat sah secara mutlak, dan gugur bila hak itu dilepaskan. Ia menyebut lima sifat kafaah: merdeka, menjaga diri dari kefasikan, nasab, pekerjaan, dan bebas dari cacat yang menimbulkan hak khiyar, lalu merinci pekerjaan rendah dan urutan derajat pekerjaan. Sifat-sifat itu tidak bisa saling menutupi, dan ia menukil pendapat tentang ilmu sebagai sifat kafaah. Bagian ditutup dengan siapa yang boleh menikahkan perempuan dengan laki-laki tidak sekufu dan jalan keluar bila kadi menolak.",
+    "gagasan": [
+      {
+        "judul": "Kafaah menolak aib dan bukan syarat sah secara mutlak, menurut penulis",
+        "isi": "Menurut penulis, kafaah dipertimbangkan dalam nikah untuk menolak aib, bukan syarat sah secara mutlak. Ia hanya dipertimbangkan bila tidak ada kerelaan: dari perempuan itu sendiri dalam kasus suami terpotong kemaluannya atau impoten, dan dari perempuan bersama wali terdekatnya dalam hal lainnya; kafaah gugur bila hak itu dilepaskan. Sifatnya ada lima dan yang dinilai adalah keadaan saat akad, kecuali pekerjaan rendah yang harus lewat masa cukup lama sampai orang tidak lagi dicela karenanya.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [100002894, 100002895, 100002896],
+        "soal": {
+          "tanya": "Kerelaan siapa yang menggugurkan kafaah dalam kasus suami impoten menurut penulis?",
+          "jawab": "Kerelaan perempuan itu sendiri, sedangkan dalam hal lain bersama wali terdekatnya."
+        }
+      },
+      {
+        "judul": "Lima sifat kafaah dihitung penulis, dari merdeka sampai bebas cacat",
+        "isi": "Penulis menghitung lima sifat kafaah: merdeka, pada suami dan pada para ayahnya; menjaga diri dari kefasikan, pada dirinya dan para ayahnya; nasab, yang diukur dari para ayah seperti halnya Islam; pekerjaan, pada dirinya atau salah satu ayahnya, yaitu usaha mencari rezeki dari kerajinan dan lainnya; dan bebas dari cacat yang menimbulkan hak khiyar. Karena itu, perempuan merdeka walaupun bekas budak atau sebagian merdeka, perempuan yang menjaga diri, yang bernasab seperti Hasyimiyah, Muthalibiyah, Quraisy, dan Arab, serta yang bebas dari pekerjaan rendah dan cacat nikah tidak sekufu dengan laki-laki yang tidak memiliki sifat itu.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [100002897, 100002898, 100002899, 100002900, 100002901],
+        "soal": {
+          "tanya": "Apa sifat kelima kafaah yang disebut penulis?",
+          "jawab": "Bebas dari cacat yang menimbulkan hak khiyar, seperti gila, kusta, dan belang."
+        }
+      },
+      {
+        "judul": "Pekerjaan rendah diukur menurut kebiasaan negeri si istri, menurut penulis",
+        "isi": "Penulis mendefinisikan pekerjaan rendah sebagai pekerjaan yang menunjukkan turunnya muruah. Pekerjaan yang sudah ditetapkan para ulama tidak diukur dengan kebiasaan umum, sedangkan yang tidak ditetapkan diukur dengan kebiasaan negeri si istri, bukan negeri akad, karena yang menjadi poros adalah aib baginya. Penyapu walaupun di Masjidil Haram bila diupah, penggembala, tukang bekam, penyamak kulit, dan pekerja yang bersentuhan dengan najis tidak sekufu dengan anak penjahit, dan penjahit tidak sekufu dengan anak pedagang atau penjual kain. Orang yang gila, berkusta, atau belang tidak sekufu walaupun dengan perempuan yang punya cacat sama.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [100002902],
+        "soal": {
+          "tanya": "Kebiasaan negeri mana yang dipakai untuk menilai pekerjaan rendah yang tidak ditetapkan ulama menurut penulis?",
+          "jawab": "Kebiasaan negeri si istri, bukan negeri tempat akad, karena yang dinilai aib baginya."
+        }
+      },
+      {
+        "judul": "Sifat kafaah tidak saling menutupi satu sama lain, menurut penulis",
+        "isi": "Menurut penulis, cacat yang tidak menimbulkan khiyar, seperti buta, terpotong anggota badan, dan rupa yang buruk, tidak berpengaruh. Sifat kafaah tidak saling menutupi, sehingga perempuan merdeka non-Arab tidak dinikahkan dengan budak Arab dan perempuan merdeka yang fasik tidak dengan budak yang menjaga diri. Ia menyebut ada pendapat bahwa rendahnya nasab tertutup oleh kesucian diri yang tampak, dan bahwa budak Arab sebanding dengan laki-laki merdeka non-Arab. Ia juga menukil Ibnu Qasim dari ar-Ramli bahwa ilmu dipertimbangkan pada suami dan para ayahnya.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [100002903, 100002904],
+        "soal": {
+          "tanya": "Mengapa perempuan merdeka non-Arab tidak dinikahkan dengan budak Arab menurut penulis?",
+          "jawab": "Karena sifat-sifat kafaah tidak bisa saling menutupi satu sama lain."
+        }
+      },
+      {
+        "judul": "Kadi tidak menikahkan perempuan dengan orang tidak sekufu, kecuali darurat menurut Ibnu Hajar",
+        "isi": "Penulis menyebut wali tunggal atau wali terdekat boleh menikahkan perempuan dengan laki-laki tidak sekufu bila semua pihak rela, dan sebagian wali yang sederajat dengan kerelaan yang lain, tetapi kadi tidak sah menikahkannya bila ia bertindak karena wali gaib, enggan, atau ihram, sebab hak dan perwalian wali masih ada, menurut yang lebih sahih sebagaimana disahihkan al-Bulqini. Bila perempuan itu meminta kadi lalu ditolak, sementara tidak ada kadi lain yang membolehkan, ia boleh mengangkat orang adil sebagai hakam untuk menikahkannya karena darurat. Ia menukil Ibnu Hajar: bila tidak ada hakim maupun orang adil itu, atau perempuan itu takut berzina, kadi wajib memenuhi permintaannya.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [100002904, 100002905],
+        "soal": {
+          "tanya": "Menurut Ibnu Hajar yang dinukil penulis, kapan kadi wajib memenuhi permintaan perempuan itu?",
+          "jawab": "Bila tidak ada hakim yang membolehkan dan tidak ada orang adil yang menikahkan, atau ia takut berzina."
+        }
+      }
+    ],
+    "kutipan": [
+      {
+        "gagasan": 1,
+        "passage_id": 100002894,
+        "char_start": 0,
+        "char_end": 207,
+        "terjemahan": "Kafaah dipertimbangkan dalam nikah untuk menolak aib, tidak dipertimbangkan bagi sahnya secara mutlak; ia hanya dipertimbangkan bila tidak ada kerelaan dari perempuan itu sendiri dalam kasus terpotong kemaluan dan impoten, dan bersama wali terdekatnya dalam hal selain keduanya, dan ia gugur dengan dilepaskan."
+      }
+    ],
+    "istilah": []
+  }
+}

@@ -1,0 +1,94 @@
+{
+  "format": "surau-konten/1",
+  "jenis": "intisari-bab",
+  "lang": "id",
+  "edition_id": 12,
+  "section_id": 1200125,
+  "versi": 1,
+  "menggantikan": null,
+  "status": "draf",
+  "isi": {
+    "inti": "Menurut al-Ghazali, ijma' penduduk Madinah saja, sebagaimana pendapat Malik, bukan hujjah, karena Madinah tidak pernah menghimpun seluruh ulama dan tempat tidak berpengaruh pada ijma'.",
+    "ringkasan": "Al-Ghazali menukil pendapat Malik bahwa hujjah hanya ada pada ijma' penduduk Madinah, dan pendapat kaum yang memakai ijma' penduduk Mekah, Madinah, Kufah, dan Bashrah. Ia menjelaskan bahwa maksud orang yang teliti hanyalah tempat-tempat itu pernah menghimpun ahli hall wal 'aqd. Ia menolak pendapat Malik dan alasan-alasan yang bisa diajukan untuknya, termasuk pujian Nabi saw. atas Madinah. Ia juga menolak pendapat bahwa kesepakatan empat khalifah adalah hujjah.",
+    "gagasan": [
+      {
+        "judul": "Ijma' tidak dibatasi penduduk Madinah, menolak pendapat Malik, menurut al-Ghazali",
+        "isi": "Malik berpendapat hujjah hanya ada pada ijma' penduduk Madinah, dan sebagian kaum memakai ijma' penduduk Mekah, Madinah, Kufah, dan Bashrah. Al-Ghazali menjelaskan bahwa maksud yang benar hanyalah tempat-tempat itu pernah menghimpun ahli hall wal 'aqd pada masa sahabat. Bila Madinah memang menghimpun mereka, itu diterima tetapi tempat tidak berpengaruh. Kenyataannya Madinah tidak pernah menghimpun seluruh ulama, sebelum maupun sesudah hijrah; mereka tersebar dalam perjalanan, peperangan, dan kota-kota.",
+        "sikap": "refuted",
+        "jenis": "idea",
+        "dasar": [120001261, 120001262, 120001263],
+        "soal": {
+          "tanya": "Mengapa al-Ghazali menolak pembatasan ijma' pada penduduk Madinah?",
+          "jawab": "Madinah tidak pernah menghimpun seluruh ulama, dan tempat tidak berpengaruh pada ijma'."
+        }
+      },
+      {
+        "judul": "Alasan mayoritas, wahyu, dan keutamaan Madinah tidak mengkhususkan ijma', menurut penulis",
+        "isi": "Penulis menimbang alasan yang mungkin bagi Malik. Bila amal penduduk Madinah dianggap hujjah karena mereka mayoritas, alasan itu sudah ia batalkan. Bila kesepakatan mereka dianggap menunjukkan sandaran pendengaran yang pasti karena wahyu turun di tengah mereka, itu sewenang-wenang, sebab orang lain bisa mendengar hadits dalam perjalanan atau keluar dari Madinah sebelum menukilnya. Pujian Nabi saw. atas Madinah hanya menunjukkan keutamaan dan banyaknya pahala penduduknya, bukan pengkhususan ijma'.",
+        "sikap": "refuted",
+        "jenis": "idea",
+        "dasar": [120001263],
+        "soal": {
+          "tanya": "Apa yang ditunjukkan pujian Nabi saw. atas Madinah menurut penulis?",
+          "jawab": "Keutamaan dan banyaknya pahala penduduknya, bukan pengkhususan ijma' bagi mereka."
+        }
+      },
+      {
+        "judul": "Kesepakatan empat khalifah bukan hujjah tersendiri, menurut al-Ghazali",
+        "isi": "Sebagian kaum berkata hujjah ada pada kesepakatan empat khalifah. Al-Ghazali menilainya sewenang-wenang tanpa dalil, kecuali anggapan sebagian orang bahwa pendapat sahabat adalah hujjah, yang akan ia bahas di tempatnya sendiri.",
+        "sikap": "refuted",
+        "jenis": "idea",
+        "dasar": [120001263],
+        "soal": {
+          "tanya": "Apa satu-satunya sandaran pendapat yang menjadikan kesepakatan empat khalifah sebagai hujjah, menurut al-Ghazali?",
+          "jawab": "Anggapan sebagian orang bahwa pendapat sahabat adalah hujjah."
+        }
+      }
+    ],
+    "kutipan": [
+      {
+        "gagasan": 1,
+        "passage_id": 120001263,
+        "char_start": 239,
+        "char_end": 437,
+        "terjemahan": "Hal itu tidak diterima; Madinah tidak pernah menghimpun seluruh ulama, tidak sebelum hijrah dan tidak sesudahnya; mereka selalu tersebar dalam perjalanan, peperangan, dan kota-kota."
+      }
+    ],
+    "istilah": []
+  },
+  "asal": {
+    "pembuat": "claude-code",
+    "model": "claude-opus-5-5",
+    "plugin": "surau-redaksi@0.2.3",
+    "skill": "intisari-bab@1",
+    "operator": "agen",
+    "dibuat": "2026-11-28T03:34:49+07:00"
+  },
+  "periksa": {
+    "mandiri": [
+      {
+        "ke": 1,
+        "nilai": "benar",
+        "catatan": "p1261-p1263: pendapat Malik dan kaum (dua kota suci dan dua kota), penjelasan maksud orang teliti dan bantahan penulis sesuai."
+      },
+      {
+        "ke": 2,
+        "nilai": "benar",
+        "catatan": "p1263: alasan mayoritas sudah dibatalkan, alasan wahyu dinilai sewenang-wenang, pujian Madinah hanya keutamaan; sesuai."
+      },
+      {
+        "ke": 3,
+        "nilai": "benar",
+        "catatan": "p1263 akhir: kesepakatan empat khalifah dinilai tanpa dalil, sandarannya anggapan pendapat sahabat hujjah yang dibahas kemudian."
+      }
+    ],
+    "independen": null,
+    "kode": {
+      "aturan": "konten@1",
+      "lolos": true,
+      "sumber_sha256": "da68185e83c8254c978aef7253c92203a5bd408b5180b4db164f2f464f2d4477",
+      "draf_sha256": "23b9b3a1fdb9ffd6628a3fd28e276893b4231ca03e937880388ea93a51bed09b",
+      "waktu": "2026-11-27T20:45:02.049Z"
+    }
+  }
+}

@@ -1,0 +1,158 @@
+{
+  "format": "surau-konten/1",
+  "edition_id": 11,
+  "section_id": 1100013,
+  "lang": "id",
+  "versi": 1,
+  "menggantikan": null,
+  "status": "draf",
+  "asal": {
+    "pembuat": "claude-code",
+    "model": "claude-opus-5-5",
+    "plugin": "surau-redaksi@0.2.3",
+    "skill": "intisari-bab@1",
+    "operator": "agen",
+    "dibuat": "2026-11-28T03:30:00+07:00"
+  },
+  "periksa": {
+    "mandiri": [
+      {
+        "ke": 1,
+        "nilai": "benar",
+        "catatan": "p168: rida lebih tinggi satu derajat dari sabar dengan alasannya adalah kalimat penulis; riwayat tanda iman dan ujian lalu pemilihan dinukil; kutipan sesuai."
+      },
+      {
+        "ke": 2,
+        "nilai": "benar",
+        "catatan": "p168-p169: teguran Rabi'ah dan definisinya, kisah Isa dan orang sakit, empat tanda orang arif dari Firdaus al-'Arifin sesuai teks."
+      },
+      {
+        "ke": 3,
+        "nilai": "benar",
+        "catatan": "p169: doa Tsabit al-Bunani ganjil tiga atau lima kali, Abu Bakar sakit gigi tujuh tahun, kisah al-Ashma'i dari Sabil al-Khairat sesuai teks."
+      },
+      {
+        "ke": 4,
+        "nilai": "benar",
+        "catatan": "p169-p171: demam sebagai penunggang dari al-'Aqa'iq, demam sehari menghapus dosa setahun, tiga ratus enam puluh sendi menurut al-Ghazali, ucapan tabib, sakit tiga hari dan orang sakit tamu Allah sesuai teks."
+      },
+      {
+        "ke": 5,
+        "nilai": "benar",
+        "catatan": "p171: ahli ibadah Bani Israil yang dikabarkan ahli neraka lalu diampuni dan wafat dalam sujud, kisah Masruq tentang ayam, anjing, keledai dan musuh sesuai teks."
+      },
+      {
+        "ke": 6,
+        "nilai": "benar",
+        "catatan": "p172-p175: kisah dari an-Nasafi, kisah istri Jabir saat Khandaq, ucapan Dzun Nun, dan syair sesuai teks; disajikan sebagai kisah yang dinukil."
+      },
+      {
+        "ke": 7,
+        "nilai": "benar",
+        "catatan": "p176-p177: Ya'qub tidak mengeluh kepada selain Allah, kendaraan Ibrahim bin Adham, al-Fudhail, dan jawaban penulis atas soal rida dan maksiat dengan contoh al-Ghazali (dua sisi maksiat) sesuai teks."
+      }
+    ],
+    "independen": null,
+    "kode": {
+      "aturan": "konten@1",
+      "lolos": true,
+      "sumber_sha256": "7b286691edf16ea760a7cbabe60d9bc15b1601c20fa397b9203eb8c3a296e45e",
+      "draf_sha256": "436d660c65600998bc6bef1b93f3a4e5377949a3a757d94934c1b45545a71053",
+      "waktu": "2026-11-27T20:51:58.587Z"
+    }
+  },
+  "jenis": "intisari-bab",
+  "isi": {
+    "inti": "Menurut ash-Shafuri, rida terhadap ketetapan Allah lebih tinggi derajatnya daripada sabar, dan ia menghimpun riwayat, kisah, serta ucapan kaum arif tentang rida atas sakit dan musibah.",
+    "ringkasan": "Penulis membuka dengan pernyataan bahwa rida lebih tinggi daripada sabar, lalu menukil riwayat tanda-tanda iman, ucapan Rabi'ah al-'Adawiyah, dan tanda-tanda orang arif. Ia menukil doa dan obat sakit, kisah Abu Bakar ra. yang tidak mengeluhkan sakit gigi, dan riwayat bahwa demam dan sakit menghapus dosa. Sesudahnya ia menyebut kisah-kisah orang yang rida atas ketetapan Allah, kisah para ibu yang sabar kehilangan anak, kesabaran Nabi Ya'qub as., kendaraan Ibrahim bin Adham, lalu menutup dengan jawaban atas soal rida terhadap ketetapan yang berupa maksiat.",
+    "gagasan": [
+      {
+        "judul": "Rida lebih tinggi derajatnya daripada sabar, menurut ash-Shafuri",
+        "isi": "Penulis menyatakan bahwa rida lebih tinggi satu derajat daripada sabar, karena orang yang rida pasti sabar, sedangkan orang yang sabar belum tentu rida. Ia lalu menukil riwayat tentang sekelompok sahabat yang menyebut tanda iman mereka: sabar atas bala, syukur atas kelapangan, dan rida atas ketetapan, serta sabda bahwa bila Allah mencintai hamba Ia mengujinya; bila ia sabar Ia memilihnya, dan bila ia rida Ia menjadikannya pilihan.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [110000168],
+        "soal": {
+          "tanya": "Mengapa rida lebih tinggi daripada sabar menurut ash-Shafuri?",
+          "jawab": "Karena orang yang rida pasti sabar, sedangkan orang yang sabar belum tentu rida."
+        }
+      },
+      {
+        "judul": "Orang rida bergembira atas musibah seperti atas nikmat, menurut Rabi'ah yang dinukil penulis",
+        "isi": "Penulis menukil teguran Rabi'ah al-'Adawiyah kepada Sufyan ats-Tsauri yang memohon rida Allah padahal ia sendiri belum rida, dan jawabannya bahwa hamba rida kepada Allah bila kegembiraannya atas musibah sama dengan kegembiraannya atas nikmat. Ia menyebut kisah Nabi Isa as. dengan orang buta, berpenyakit kulit, dan lumpuh yang memuji Allah karena dirinya lebih baik daripada orang yang tidak mengenal Tuhannya. Dari Firdaus al-'Arifin ia menukil empat tanda orang arif: dadanya lapang, tubuhnya terbaring, hatinya terluka, dan pintu malakut terbuka baginya.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [110000168, 110000169],
+        "soal": {
+          "tanya": "Kapan seorang hamba disebut rida kepada Allah menurut Rabi'ah al-'Adawiyah yang dinukil penulis?",
+          "jawab": "Bila kegembiraannya atas musibah sama dengan kegembiraannya atas nikmat."
+        }
+      },
+      {
+        "judul": "Abu Bakar tidak mengeluhkan sakit dari kekasihnya, menurut kisah yang dinukil penulis",
+        "isi": "Penulis menukil doa yang diajarkan Tsabit al-Bunani bagi orang yang sakit, dibaca ganjil tiga atau lima kali sambil meletakkan tangan di tempat sakit. Ia menyebut kisah Abu Bakar ra. yang menderita sakit gigi tujuh tahun dan tidak memberi tahu Nabi saw. karena tidak pantas mengeluh tentang kekasih, beserta resep untuk sakit gigi. Dari kitab Sabil al-Khairat ia menukil kisah al-Ashma'i tentang perempuan cantik yang rida bersuamikan lelaki buruk rupa karena boleh jadi suaminya ganjaran baginya dan dirinya hukuman bagi suaminya.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [110000169],
+        "soal": {
+          "tanya": "Berapa lama Abu Bakar ra. menderita sakit gigi dalam kisah yang dinukil penulis?",
+          "jawab": "Tujuh tahun, dan ia tidak memberi tahu Nabi saw. karena enggan mengeluh tentang kekasih."
+        }
+      },
+      {
+        "judul": "Demam dan sakit menghapus dosa, menurut riwayat dan ulama yang dinukil penulis",
+        "isi": "Penulis menukil kisah dari kitab al-'Aqa'iq tentang demam yang menampakkan diri sebagai penunggang kuda yang menggugurkan daun pohon, sebagai perumpamaan gugurnya dosa umat lewat keringat, dan sabda bahwa demam sehari menghapus dosa setahun. Ia menukil al-Ghazali bahwa manusia punya tiga ratus enam puluh sendi dan setiap sendi yang sakit menghapus dosa satu hari, serta seorang tabib yang berkata demam sehari menghilangkan kekuatan setahun. Ia juga menukil riwayat tentang sakit tiga hari yang mengeluarkan dari dosa dan orang sakit sebagai tamu Allah.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [110000169, 110000170, 110000171],
+        "soal": {
+          "tanya": "Berapa jumlah sendi manusia menurut al-Ghazali yang dinukil penulis tentang penghapusan dosa karena demam?",
+          "jawab": "Tiga ratus enam puluh sendi, dan setiap sendi menghapus dosa satu hari."
+        }
+      },
+      {
+        "judul": "Menyambut ketetapan Allah dengan rida berbuah ampunan, menurut kisah yang dinukil penulis",
+        "isi": "Penulis menyebut kisah seorang ahli ibadah Bani Israil yang meminta Nabi Musa as. memohonkan rida Allah, lalu dikabarkan bahwa ia termasuk ahli neraka; ia menyambut ketetapan itu dan tidak mau berpaling dari pintu Tuhannya, sehingga Allah mengampuninya dan ia wafat dalam sujud panjang. Ia juga menukil kisah dari Masruq tentang seorang lelaki di padang pasir yang kehilangan ayam jago, anjing, dan keledainya sambil berkata semoga itu baik, lalu selamat dari musuh yang menawan tetangganya karena tidak ada suara hewan di rumahnya.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [110000171],
+        "soal": {
+          "tanya": "Mengapa lelaki dalam kisah Masruq yang dinukil penulis selamat dari musuh?",
+          "jawab": "Karena hewan-hewannya sudah mati sehingga tidak ada suara yang menarik musuh ke rumahnya."
+        }
+      },
+      {
+        "judul": "Kesabaran para ibu yang kehilangan anak dikisahkan berbuah karunia, menurut nukilan penulis",
+        "isi": "Penulis menukil dari an-Nasafi kisah istri seorang ahli ibadah yang kedua anaknya wafat, lalu ia tetap melayani kaum fakir dan menyampaikan berita itu kepada suaminya dengan sabar, hingga keduanya ditemukan tertawa dan bermain berkat sabar dan rida. Ia juga menyebut kisah istri Jabir bin Abdullah ra. saat perang Khandaq yang menutupi kedua anaknya yang wafat dan tetap menyiapkan makanan untuk Nabi saw., lalu keduanya ditemukan hidup. Ia menukil ucapan Dzun Nun al-Mishri tentang hamba yang memandang bala sebagai nikmat, dan syair tentang lapang dada saat ditimpa musibah.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [110000172, 110000173, 110000174, 110000175],
+        "soal": {
+          "tanya": "Apa yang dilakukan istri Jabir bin Abdullah ra. setelah kedua anaknya wafat dalam kisah yang dinukil penulis?",
+          "jawab": "Ia menutupi keduanya dengan kain dan tetap menyiapkan makanan untuk Nabi saw."
+        }
+      },
+      {
+        "judul": "Maksiat diridai dari sisi ketetapan dan dibenci dari sisi perbuatan, menurut jawaban penulis",
+        "isi": "Penulis menyebut kesabaran Nabi Ya'qub as. yang tidak boleh mengeluh kepada selain Allah, kendaraan Ibrahim bin Adham berupa sabar, syukur, dan rida, serta ucapan al-Fudhail bahwa rida adalah derajat orang-orang yang dekat dengan Allah. Lalu ia menjawab soal bagaimana rida terhadap ketetapan dipadukan dengan wajibnya membenci maksiat, dengan contoh dari al-Ghazali dalam Ihya tentang dua musuh yang saling bermusuhan. Maksiat punya dua sisi: diridai dari sisi ketetapan Allah, dan dibenci dari sisi perbuatan hamba yang menjauhkannya dari Tuhannya.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [110000176, 110000177],
+        "soal": {
+          "tanya": "Dari sisi mana maksiat dibenci menurut jawaban penulis atas soal rida dan maksiat?",
+          "jawab": "Dari sisi perbuatan hamba yang menjadi sebab jauhnya ia dari Tuhannya."
+        }
+      }
+    ],
+    "kutipan": [
+      {
+        "gagasan": 1,
+        "passage_id": 110000168,
+        "char_start": 0,
+        "char_end": 45,
+        "terjemahan": "Rida lebih tinggi satu derajat daripada sabar, karena orang yang rida pasti sabar, dan tidak sebaliknya."
+      }
+    ],
+    "istilah": []
+  }
+}

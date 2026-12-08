@@ -1,0 +1,110 @@
+{
+  "format": "surau-konten/1",
+  "jenis": "intisari-bab",
+  "lang": "id",
+  "edition_id": 12,
+  "section_id": 1200122,
+  "versi": 1,
+  "menggantikan": null,
+  "status": "draf",
+  "isi": {
+    "inti": "Menurut al-Ghazali, penyelisihan pelaku bidah yang tidak kafir diperhitungkan dalam ijmak, sedangkan yang kafir tidak, asal kekafirannya dibuktikan dengan dalil lain, bukan dengan ijmak lawannya.",
+    "ringkasan": "Al-Ghazali menyamakan pelaku bidah yang tidak kafir dengan mujtahid fasik yang penyelisihannya diperhitungkan, karena ia tidak tahu dirinya fasik. Pelaku bidah yang kafir tidak termasuk umat, tetapi kekafirannya tidak boleh dibuktikan dengan ijmak lawannya. Faqih yang meninggalkan ijmak karena penyelisihan orang seperti itu dimaafkan hanya bila bidahnya tidak sampai kepadanya. Ia menutup dengan tiga bagian perkara yang mengkafirkan dan merujuk kitabnya Faishal at-Tafriqah.",
+    "gagasan": [
+      {
+        "judul": "Penyelisihan pelaku bidah yang tidak kafir tetap diperhitungkan dalam ijmak, menurut al-Ghazali",
+        "isi": "Al-Ghazali menyatakan pelaku bidah yang tidak dikafirkan seperti mujtahid fasik, dan penyelisihan mujtahid fasik diperhitungkan. Keberatan bahwa ia mungkin berdusta dalam menampakkan penyelisihan ia jawab: ia mungkin jujur, dan persetujuannya tetap diperlukan; keyakinan orang fasik juga bisa diketahui dari qarinah dalam debat dan pendalilannya. Menurutnya pelaku bidah dapat dipercaya ucapannya, karena ia tidak tahu bahwa dirinya fasik.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [120001233, 120001234],
+        "soal": {
+          "tanya": "Mengapa pelaku bidah yang tidak kafir dapat dipercaya ucapannya, menurut al-Ghazali?",
+          "jawab": "Ia tidak tahu bahwa dirinya fasik, sehingga tetap dapat dipercaya."
+        }
+      },
+      {
+        "judul": "Kekafiran pelaku bidah tidak boleh dibuktikan dengan ijmak lawannya, menurut penulis",
+        "isi": "Bila bidahnya membuatnya kafir, penyelisihannya tidak diperhitungkan walau ia shalat menghadap kiblat, sebab umat adalah kaum mukmin. Namun, menurut penulis, bila ia berpendapat tasybih dan tajsim, batalnya pendapat itu tidak boleh dibuktikan dengan ijmak lawan-lawannya, sebab mengeluarkannya dari umat bergantung pada dalil pengkafiran, sehingga terjadi pembuktian sesuatu dengan dirinya sendiri. Sesudah ia dikafirkan dengan dalil akal, penyelisihannya dalam masalah lain tidak dihiraukan, bahkan sesudah bertobat, kecuali menurut yang mensyaratkan berakhirnya generasi.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [120001234, 120001235],
+        "soal": {
+          "tanya": "Mengapa kekafiran penganut tajsim tidak boleh dibuktikan dengan ijmak lawan-lawannya, menurut penulis?",
+          "jawab": "Mengeluarkannya dari umat bergantung pada dalil pengkafiran, sehingga terjadi pembuktian sesuatu dengan dirinya sendiri."
+        }
+      },
+      {
+        "judul": "Faqih dimaafkan hanya bila bidah pelaku yang kafir tidak sampai kepadanya, menurut al-Ghazali",
+        "isi": "Al-Ghazali membedakan dua keadaan faqih yang meninggalkan ijmak karena penyelisihan pelaku bidah yang kafir. Bila ia berkata tidak tahu apakah bidah itu mengkafirkan, ia tidak dimaafkan, sebab wajib bertanya kepada ulama ushul, lalu bertaklid atau menanyakan dalilnya yang pasti. Bila bidah dan akidah orang itu tidak sampai kepadanya, ia dimaafkan seperti orang yang belum menerima dalil nasikh. Seperti itu pula hakim yang menerima kesaksian Khawarij keliru, karena dalil kekafiran mereka mudah diketahui, berbeda dengan hakim yang tertipu saksi palsu.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [120001236],
+        "soal": {
+          "tanya": "Kapan faqih yang meninggalkan ijmak karena pelaku bidah kafir dimaafkan, menurut al-Ghazali?",
+          "jawab": "Bila bidah dan akidah orang itu memang tidak sampai kepadanya."
+        }
+      },
+      {
+        "judul": "Perkara yang mengkafirkan kembali kepada tiga bagian, menurut penulis",
+        "isi": "Penulis menyebut bahwa pembahasan tentang yang mengkafirkan panjang dan sebagiannya ada dalam kitabnya Faishal at-Tafriqah. Ringkasnya ada tiga bagian: keyakinan yang sendirinya kekafiran, seperti mengingkari Pencipta, sifat-sifat-Nya, dan kenabian; keyakinan yang menghalangi pengakuan kepada Pencipta dan pembenaran rasul-Nya karena kontradiksi; dan apa yang ditetapkan wahyu hanya muncul dari orang kafir, seperti menyembah api, sujud kepada berhala, mengingkari satu surah, menghalalkan zina dan khamar, dan meninggalkan shalat, yakni mengingkari yang diketahui secara mutawatir dan pasti dari syariat.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [120001237, 120001238, 120001239, 120001241],
+        "soal": {
+          "tanya": "Apa ukuran umum bagian ketiga perkara yang mengkafirkan, menurut penulis?",
+          "jawab": "Mengingkari apa yang diketahui dari syariat secara mutawatir dan pasti."
+        }
+      }
+    ],
+    "kutipan": [
+      {
+        "gagasan": 1,
+        "passage_id": 120001234,
+        "char_start": 285,
+        "char_end": 367,
+        "terjemahan": "Pelaku bidah itu tepercaya dan diterima ucapannya, sebab ia tidak tahu bahwa dirinya fasik."
+      }
+    ],
+    "istilah": []
+  },
+  "asal": {
+    "pembuat": "claude-code",
+    "model": "claude-opus-5-5",
+    "plugin": "surau-redaksi@0.2.3",
+    "skill": "intisari-bab@1",
+    "operator": "agen",
+    "dibuat": "2026-11-28T04:30:00+07:00"
+  },
+  "periksa": {
+    "mandiri": [
+      {
+        "ke": 1,
+        "nilai": "benar",
+        "catatan": "p1233-p1234: pelaku bidah tidak kafir seperti mujtahid fasik, jawaban soal dusta, qarinah debat, dan alasan dapat dipercaya sesuai teks; kutipan tepat."
+      },
+      {
+        "ke": 2,
+        "nilai": "benar",
+        "catatan": "p1234-p1235: pelaku bidah kafir tidak diperhitungkan, larangan membuktikan dengan ijmak lawan (berputar), dan keadaan sesudah tobat beserta pengecualian syarat berakhirnya generasi sesuai teks."
+      },
+      {
+        "ke": 3,
+        "nilai": "benar",
+        "catatan": "p1236: dua keadaan faqih, kewajiban bertanya, perbandingan dengan dalil nasikh, dan contoh kesaksian Khawarij versus saksi palsu sesuai teks."
+      },
+      {
+        "ke": 4,
+        "nilai": "benar",
+        "catatan": "p1237-p1241: rujukan Faishal at-Tafriqah dan tiga bagian beserta contohnya sesuai teks; nada atribusi, bukan fatwa."
+      }
+    ],
+    "independen": null,
+    "kode": {
+      "aturan": "konten@1",
+      "lolos": true,
+      "sumber_sha256": "3118af46866cf8316277ca051b0e395988d019864579464fedcaf51e01f61246",
+      "draf_sha256": "affc9a55f99c7763f31984721cec6ab2b532bcb94d05fc21c84b4f06ce37bdc0",
+      "waktu": "2026-11-27T20:43:22.429Z"
+    }
+  }
+}

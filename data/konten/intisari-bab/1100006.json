@@ -1,0 +1,150 @@
+{
+  "format": "surau-konten/1",
+  "jenis": "intisari-bab",
+  "lang": "id",
+  "edition_id": 11,
+  "section_id": 1100006,
+  "versi": 1,
+  "menggantikan": null,
+  "status": "draf",
+  "isi": {
+    "inti": "Dalam pasal basmalah, ash-Shafuri menghimpun tafsir, riwayat, kisah, dan masalah fikih tentang keutamaan basmalah dan al-Fatihah, lalu tentang ayat dan surah pilihan serta membaca dari mushaf.",
+    "ringkasan": "Ash-Shafuri membuka dengan tafsir kaum sufi atas basmalah dan riwayat keutamaannya, lalu perbedaan makna ar-Rahman dan ar-Rahim menurut para ulama. Ia menukil banyak kisah tentang basmalah yang menyelamatkan, kisah Sulaiman as. dan Bilqis, serta masalah fikih basmalah dalam shalat, berburu, dan makan. Pembahasan berlanjut ke al-Fatihah: ta'awudz, isinya, dialog dalam shalat, amin, hukum membacanya, dan tafsir sebagian lafaznya. Bab ditutup dengan keutamaan ayat Kursi, akhir al-Baqarah, Yasin, al-Ikhlas, dan membaca dari mushaf.",
+    "gagasan": [
+      {
+        "judul": "Basmalah adalah kalimat takwa dan ilmu para nabi, menurut tafsir sufi yang dinukil penulis",
+        "isi": "Penulis menukil al-Junaidi bahwa ilmu yang diberikan kepada Dawud dan Sulaiman as. adalah basmalah, dan bahwa kalimat takwa adalah basmalah. Ia menukil makna huruf basmalah dari kitab 'Izhat al-Albab: ba keindahan-Nya, sin keluhuran-Nya, dan mim kemuliaan-Nya, beserta tafsir lain. Ia juga menukil riwayat bahwa ketika basmalah pertama turun, awan lari ke barat, angin diam, hewan mendengarkan, dan setan dilempar bintang, serta bahwa Allah bersumpah tidak disebut nama-Nya atas orang sakit kecuali Ia menyembuhkannya.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [110000057, 110000058],
+        "soal": {
+          "tanya": "Apa yang disebut sebagai kalimat takwa menurut tafsir yang dinukil penulis?",
+          "jawab": "Basmalah, menurut tafsir al-Junaidi yang dinukil penulis."
+        }
+      },
+      {
+        "judul": "Ar-Rahman dan ar-Rahim berbeda cakupannya, menurut ulama tafsir yang dinukil penulis",
+        "isi": "Penulis menukil bahwa tiga nama dalam basmalah sesuai dengan tiga golongan manusia: Allah bagi yang terdepan, ar-Rahman bagi yang pertengahan, dan ar-Rahim bagi yang menzalimi diri. Dari para ulama ia menukil perbedaan keduanya: menurut adh-Dhahhak ar-Rahman bagi penghuni langit dan ar-Rahim bagi penghuni bumi, menurut 'Ikrimah ar-Rahman dengan satu rahmat dan ar-Rahim dengan seratus rahmat. Ia menukil an-Naisaburi bahwa ar-Rahman khusus lafalnya karena hanya untuk Allah tetapi umum maknanya, sedangkan ar-Rahim umum lafalnya tetapi maknanya khusus bagi orang mukmin di akhirat.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [110000058, 110000059, 110000060],
+        "soal": {
+          "tanya": "Menurut 'Ikrimah yang dinukil penulis, apa beda ar-Rahman dan ar-Rahim?",
+          "jawab": "Ar-Rahman dengan satu rahmat, sedangkan ar-Rahim dengan seratus rahmat."
+        }
+      },
+      {
+        "judul": "Basmalah menyelamatkan para nabi dan orang beriman, menurut kisah-kisah yang dinukil penulis",
+        "isi": "Ash-Shafuri menukil kisah putri Namrud yang melihat Ibrahim as. selamat di dalam api karena basmalah di lisannya, lalu ia beriman. Dari an-Nasafi ia menukil bahwa basmalah turun kepada Adam, Nuh, Ibrahim, Musa, Sulaiman, dan Isa as., lalu terangkat setiap kali mereka wafat, sampai turun kepada Nabi saw. hingga hari kiamat. Ia menyebut pula kisah ruh orang arif yang terbang karena rindu saat melihat tulisan basmalah ketika malaikat maut datang, kisah seorang Yahudi yang masuk Islam lewat Syekh Atha, dan kisah ular yang racunnya batal karena basmalah.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [110000059, 110000062, 110000063],
+        "soal": {
+          "tanya": "Kepada siapa basmalah turun dan tetap ada sampai hari kiamat menurut nukilan dari an-Nasafi?",
+          "jawab": "Kepada Nabi Muhammad saw., sesudah turun dan terangkat dari para nabi sebelumnya."
+        }
+      },
+      {
+        "judul": "Sulaiman mendahulukan namanya dalam surat kepada Bilqis karena beberapa alasan, menurut jawaban penulis",
+        "isi": "Penulis menukil al-Qurthubi bahwa basmalah termasuk keistimewaan umat ini, dan ar-Razi bahwa ulama sepakat dianjurkan memulai setiap amal dengan basmalah. Ia menyebut kisah hudhud yang pergi sendirian kepada Bilqis berbekal basmalah. Atas pertanyaan mengapa Sulaiman as. mendahulukan namanya dari nama Allah, ia memberi beberapa jawaban: khawatir Bilqis mencaci nama Allah, kalimat itu ucapan Bilqis sendiri, atau nama itu ditulis sebagai alamat di luar surat. Ia juga menukil bahwa Nuh as. diperintah menulis basmalah tanpa ar-Rahman ar-Rahim di kapalnya karena rahmat dan azab tidak berkumpul.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [110000064, 110000065],
+        "soal": {
+          "tanya": "Apa salah satu jawaban ash-Shafuri atas pertanyaan mengapa Sulaiman as. mendahulukan namanya dalam surat?",
+          "jawab": "Ia khawatir Bilqis yang keras akan mencaci nama Allah bila nama itu didahulukan."
+        }
+      },
+      {
+        "judul": "Para imam mazhab berbeda tentang basmalah dan tasmiyah, menurut nukilan penulis",
+        "isi": "Penulis menyebut mazhab asy-Syafi'i bahwa basmalah ayat dari al-Fatihah, dan menurut pendapat yang lebih kuat ia Al-Qur'an secara hukum, bukan pasti, sehingga orang yang menafikan atau menetapkannya tidak dikafirkan; adapun dalam surah an-Naml ia disepakati. Kalangan Malikiyah berpendapat basmalah bukan ayat di awal surah. Tasmiyah saat melepas buruan dianjurkan; menurut asy-Syafi'i buruan tetap halal walau sengaja ditinggalkan, menurut Abu Hanifah halal bila lupa saja, dan menurut Ahmad tidak halal sama sekali. Kaum muslimin sepakat tasmiyah ketika makan dianjurkan.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [110000068],
+        "soal": {
+          "tanya": "Bagaimana pendapat asy-Syafi'i tentang buruan yang dilepas tanpa tasmiyah dengan sengaja menurut nukilan penulis?",
+          "jawab": "Buruan itu tetap halal walaupun tasmiyah sengaja ditinggalkan."
+        }
+      },
+      {
+        "judul": "Al-Fatihah menghimpun isi Al-Qur'an, menurut ulama yang dinukil penulis",
+        "isi": "Penulis menukil bahwa ta'awudz sebelum membaca dianjurkan menurut kebanyakan ulama, beserta beberapa lafaznya dari para sahabat. Ia menyebut bahwa seluruh pujian, nama Allah, rahmat, ancaman, ibadah, permohonan, dan doa hidayah dalam Al-Qur'an terkandung dalam lafaz-lafaz al-Fatihah. Tentang amin, ia menukil maknanya Ya Allah kabulkanlah serta pendapat lain, dan dari Syarh al-Muhadzdzab bahwa amin disunahkan dan dikeraskan oleh imam, makmum, dan yang shalat sendirian dalam shalat jahar. Ia menukil pula bahwa menurut asy-Syafi'i al-Fatihah wajib di setiap rakaat kecuali bagi masbuq, sedangkan menurut Malik dan Ahmad tidak wajib bagi makmum.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [110000073, 110000074, 110000075, 110000076, 110000079],
+        "soal": {
+          "tanya": "Bagaimana hukum membaca al-Fatihah bagi makmum menurut Malik dan Ahmad dalam nukilan penulis?",
+          "jawab": "Tidak wajib bagi makmum, berbeda dengan asy-Syafi'i yang mewajibkannya di setiap rakaat."
+        }
+      },
+      {
+        "judul": "Membaca dari mushaf lebih utama daripada dari hafalan, menurut al-Adzkar yang dinukil penulis",
+        "isi": "Penulis menukil tafsir mimpi membaca setiap surah, lalu riwayat keutamaan ayat Kursi, dua ayat akhir al-Baqarah, dan Yasin yang disebut hati Al-Qur'an. Ia menjelaskan al-Ikhlas setara sepertiga Al-Qur'an karena Al-Qur'an terdiri dari hukum, janji dan ancaman, serta nama dan sifat, dan ketiganya terhimpun di dalamnya; ia menyebut pula kisah Tsabit al-Bunani yang menghadiahkan bacaan al-Ikhlas kepada para penghuni kubur. Ia menukil dari al-Adzkar bahwa membaca dari mushaf lebih utama daripada dari hafalan, dan bahwa Abu Bakar ra. yang pertama menamainya mushaf.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [110000070, 110000085, 110000088, 110000091, 110000093, 110000096],
+        "soal": {
+          "tanya": "Mengapa al-Ikhlas disetarakan dengan sepertiga Al-Qur'an menurut penjelasan yang disebut penulis?",
+          "jawab": "Karena hukum, janji dan ancaman, serta nama dan sifat terhimpun di dalamnya."
+        }
+      }
+    ],
+    "kutipan": [],
+    "istilah": []
+  },
+  "asal": {
+    "pembuat": "claude-code",
+    "model": "claude-opus-5-5",
+    "plugin": "surau-redaksi@0.2.3",
+    "skill": "intisari-bab@1",
+    "operator": "agen",
+    "dibuat": "2026-11-28T03:31:40+07:00"
+  },
+  "periksa": {
+    "mandiri": [
+      {
+        "ke": 1,
+        "nilai": "benar",
+        "catatan": "p110000057-p110000058: tafsir al-Junaidi (ilmu Dawud dan Sulaiman, kalimat takwa), makna huruf dari 'Izhat al-Albab, dan riwayat turunnya basmalah (awan, angin, hewan, setan, sumpah tentang orang sakit) sesuai teks; tanpa status."
+      },
+      {
+        "ke": 2,
+        "nilai": "benar",
+        "catatan": "p110000058-p110000060: tiga nama untuk tiga golongan, adh-Dhahhak (langit dan bumi), 'Ikrimah (satu dan seratus rahmat), dan an-Naisaburi (khusus lafal, umum makna, dan sebaliknya) sesuai teks; bilangan disalin."
+      },
+      {
+        "ke": 3,
+        "nilai": "benar",
+        "catatan": "p110000059, p110000062-p110000063: putri Namrud, urutan nabi penerima basmalah dari an-Nasafi, ruh orang arif dan malaikat maut, Yahudi dan Syekh Atha, ular dan Isa as. sesuai teks; frasa malaikat maut dirapikan karena teks tidak menyebut basmalah di tangannya."
+      },
+      {
+        "ke": 4,
+        "nilai": "benar",
+        "catatan": "p110000064-p110000065: al-Qurthubi (keistimewaan umat), ijmak menurut ar-Razi, hudhud, tiga jawaban penulis soal Sulaiman as., dan Nuh as. tanpa ar-Rahman ar-Rahim sesuai teks; sikap penulis karena jawabannya ia susun."
+      },
+      {
+        "ke": 5,
+        "nilai": "benar",
+        "catatan": "p110000068: mazhab asy-Syafi'i (ayat al-Fatihah, Al-Qur'an secara hukum, tidak mengkafirkan), ijmak di an-Naml, Malikiyah, tasmiyah buruan menurut asy-Syafi'i, Abu Hanifah, dan Ahmad, serta ijmak tasmiyah makan sesuai teks."
+      },
+      {
+        "ke": 6,
+        "nilai": "benar",
+        "catatan": "p110000073-p110000079: ta'awudz menurut kebanyakan ulama, cakupan al-Fatihah, makna amin dan jaharnya dari Syarh al-Muhadzdzab, kewajiban al-Fatihah menurut asy-Syafi'i (kecuali masbuq) serta Malik dan Ahmad sesuai teks."
+      },
+      {
+        "ke": 7,
+        "nilai": "benar",
+        "catatan": "p110000070, p110000085-p110000096: tafsir mimpi surah, ayat Kursi, akhir al-Baqarah, Yasin hati Al-Qur'an, sepertiga Al-Qur'an karena tiga isi, Tsabit al-Bunani, dan al-Adzkar soal mushaf serta Abu Bakar ra. sesuai teks; tanpa status riwayat."
+      }
+    ],
+    "independen": null,
+    "kode": {
+      "aturan": "konten@1",
+      "lolos": true,
+      "sumber_sha256": "1f44f5b35635e67957d8041464eefb663a2b53469e7af0f03795559f6b0f37c6",
+      "draf_sha256": "dd8b1e803dbd7dcbe590aa8a191b1bec522fbbd7ddaa26a440495919b5e06336",
+      "waktu": "2026-11-27T20:39:08.413Z"
+    }
+  }
+}

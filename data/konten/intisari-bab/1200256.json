@@ -1,0 +1,83 @@
+{
+  "format": "surau-konten/1",
+  "jenis": "intisari-bab",
+  "lang": "id",
+  "edition_id": 12,
+  "section_id": 1200256,
+  "versi": 1,
+  "menggantikan": null,
+  "status": "draf",
+  "isi": {
+    "inti": "Menurut al-Ghazali, illat pokok tidak terbukti hanya karena bebas dari pembatal, karena selalu menyertai hukum, atau karena thard dan 'aks, kecuali bila disertai sabr dan taqsim.",
+    "ringkasan": "Al-Ghazali menyebut tiga jalan rusak dalam menetapkan illat pokok. Pertama, menganggap illat sah karena tidak ada illat lain yang menentangnya. Kedua, berdalil dengan selalu berlakunya illat bersama hukum. Ketiga, thard dan 'aks yang dipegang suatu kaum. Ketiganya ia tolak karena penyertaan tidak menunjukkan sandaran hukum, kecuali bila dipadukan dengan sabr dan taqsim. Ia lalu menimbang jawaban al-Qadhi tentang mujtahid yang berpegang pada thard dan memberi jawabannya sendiri.",
+    "gagasan": [
+      {
+        "judul": "Bebasnya illat dari penentang tidak membuktikan keabsahannya, menurut al-Ghazali",
+        "isi": "Jalan rusak pertama adalah berkata bahwa bukti sahnya illat pokok adalah bebasnya dari illat lain yang menuntut lawan hukumnya. Al-Ghazali menilainya rusak: bebas dari satu pembatal belum tentu bebas dari pembatal lain, dan bebas dari semua pembatal pun tidak membuktikan sah, seperti saksi yang tidak dikenal tidak menjadi hujah hanya karena tidak ada cacat sampai ada yang menyatakannya adil. Bila dikatakan bukti sahnya adalah tidak adanya pembatal, ia membalik: bukti rusaknya adalah tidak adanya penguat.",
+        "sikap": "refuted",
+        "jenis": "idea",
+        "dasar": [120002617, 120002618],
+        "soal": {
+          "tanya": "Perumpamaan apa yang dipakai al-Ghazali untuk menolak jalan rusak pertama?",
+          "jawab": "Saksi yang tidak dikenal tidak menjadi hujah hanya karena tidak tampak cacatnya, sampai ada yang menyatakannya adil."
+        }
+      },
+      {
+        "judul": "Selalu berlakunya illat bersama hukum tidak menunjukkan ia illat, menurut al-Ghazali",
+        "isi": "Jalan kedua adalah berdalil dengan ittirad, yaitu illat selalu berjalan bersama hukumnya. Menurut al-Ghazali ini hanya berarti bebas dari satu pembatal, yaitu naqdh, seperti orang yang berkata seseorang alim karena tidak ada dalil yang membatalkan klaim ilmunya, padahal bisa dibalas ia bodoh karena tidak ada dalil yang membatalkan klaim kebodohannya. Yang benar adalah tawaqquf sampai ada dalil. Penyertaan juga tidak menunjukkan sandaran: warna dan rasa khamar menyertai haramnya, padahal illatnya kerasnya. Menetapkan illat butuh dalil seperti menetapkan hukum.",
+        "sikap": "refuted",
+        "jenis": "idea",
+        "dasar": [120002619, 120002620, 120002621],
+        "soal": {
+          "tanya": "Mengapa penyertaan hukum dengan suatu sifat tidak cukup menurut al-Ghazali?",
+          "jawab": "Penyertaan tidak menunjukkan sandaran hukum; warna dan rasa khamar menyertai haramnya padahal illatnya kerasnya."
+        }
+      },
+      {
+        "judul": "Thard dan 'aks bukan bukti illat kecuali disertai sabr dan taqsim, menurut al-Ghazali",
+        "isi": "Suatu kaum berkata bahwa sifat yang hukum ada bersamanya dan hilang bersama hilangnya adalah illat. Al-Ghazali menolaknya: bau khas khamar menyertai kerasnya dan haramnya hilang serta kembali bersamanya, padahal bau itu bukan illat. 'Aks bukan syarat illat syariat, dan hilangnya hukum bersama sifat bisa karena sifat itu menyertai illat atau bagian dari illat. Namun bila thard dipadukan dengan sabr dan taqsim, yaitu hukum muncul bersama suatu kejadian dan semua kemungkinan lain batal, itu menjadi hujah walau tanpa 'aks.",
+        "sikap": "refuted",
+        "jenis": "idea",
+        "dasar": [120002622, 120002623, 120002624, 120002625],
+        "soal": {
+          "tanya": "Kapan thard menjadi hujah menurut al-Ghazali?",
+          "jawab": "Bila dipadukan dengan sabr dan taqsim yang membatalkan semua kemungkinan illat selain sifat itu."
+        }
+      },
+      {
+        "judul": "Mujtahid yang berpegang pada thard semata keliru karena belum menyempurnakan nazhar, menurut al-Ghazali",
+        "isi": "Ditanyakan: penulis membenarkan setiap mujtahid, sedangkan thard menimbulkan zhan bagi sebagian orang. Al-Qadhi menjawab bahwa thard batal bagi orang yang tidak menduganya, tetapi sah bagi yang menduganya. Al-Ghazali meragukan jawaban itu: mujtahid benar bila menyempurnakan nazhar, sedangkan yang memutus dengan pendapat awal dan waham keliru. Berdalil bahwa yang menyertai sesuatu adalah illatnya tanpa sabr adalah sewenang-wenang. Siapa yang paham hal ini tidak lagi menduga dengan thard semata, kecuali orang yang belum layak berijtihad. Berbeda menurut penulis dengan munasib gharib dan istidlal mursal, yang bisa menimbulkan zhan bagi sebagian mujtahid.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [120002626, 120002627, 120002628, 120002629, 120002630],
+        "soal": {
+          "tanya": "Apa beda thard semata dengan munasib gharib menurut al-Ghazali?",
+          "jawab": "Munasib gharib bisa menimbulkan zhan bagi mujtahid, sedangkan zhan karena thard semata hilang bagi yang memahaminya."
+        }
+      }
+    ],
+    "kutipan": [
+      {
+        "gagasan": 4,
+        "passage_id": 120002628,
+        "char_start": 38,
+        "char_end": 233,
+        "terjemahan": "Mujtahid itu benar bila ia menuntaskan dan menyempurnakan nazhar; adapun bila ia memutus dengan pendapat yang mendahului dan waham yang pertama muncul, ia keliru. Bila ia melakukan sabr dan taqsim, ia telah menyempurnakan nazhar dan benar."
+      }
+    ],
+    "istilah": []
+  },
+  "asal": {
+    "pembuat": "claude-code",
+    "model": "claude-opus-5-5",
+    "plugin": "surau-redaksi@0.2.3",
+    "skill": "intisari-bab@1",
+    "operator": "agen",
+    "dibuat": "2026-11-28T03:52:42+07:00"
+  },
+  "periksa": {
+    "mandiri": [],
+    "independen": null,
+    "kode": null
+  }
+}

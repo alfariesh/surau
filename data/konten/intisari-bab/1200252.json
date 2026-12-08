@@ -1,0 +1,72 @@
+{
+  "format": "surau-konten/1",
+  "jenis": "intisari-bab",
+  "lang": "id",
+  "edition_id": 12,
+  "section_id": 1200252,
+  "versi": 1,
+  "menggantikan": null,
+  "status": "draf",
+  "isi": {
+    "inti": "Menurut al-Ghazali, illat yang disepakati berpengaruh tidak perlu dibuktikan lagi, dan tuntutan untuk menunjukkan mengapa pengaruhnya berlaku di cabang tidak patut diterima dalam munazharah.",
+    "ringkasan": "Al-Ghazali memberi contoh illat yang disepakati berpengaruh, seperti bercampurnya dua jalur persaudaraan dalam warisan dan ketidaktahuan imbalan dalam jual beli. Lalu ia membahas pertanyaan yang tersisa: mengapa pengaruh di pokok harus berlaku di cabang. Mujtahid menjawabnya dengan mengenali kesesuaian sifat itu atau menunjukkan tidak adanya pembeda. Dalam munazharah, penanya cukup diminta menunjukkan pembeda; desakan tanpa itu tidak diterima karena bersumber dari khayalan pengingkar qiyas.",
+    "gagasan": [
+      {
+        "judul": "Illat yang disepakati berpengaruh tidak perlu dibuktikan lagi, menurut al-Ghazali",
+        "isi": "Al-Ghazali memberi contoh: saudara sekandung didahulukan atas saudara seayah dalam warisan karena bercampurnya dua jalur persaudaraan, maka ia juga didahulukan dalam perwalian nikah; ketidaktahuan mahar merusak nikah seperti ketidaktahuan imbalan merusak jual beli; pencuri tetap menanggung barang walau dipotong tangannya, seperti perampas. Pada contoh semacam ini tuntutan membuktikan illat pokok terputus, karena pengaruhnya disepakati. Yang tersisa hanya pertanyaan mengapa pengaruh itu harus berlaku pula di cabang.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [120002572],
+        "soal": {
+          "tanya": "Pertanyaan apa yang masih tersisa pada illat yang disepakati berpengaruh, menurut al-Ghazali?",
+          "jawab": "Mengapa pengaruh illat itu pada pokok harus berlaku pula pada cabang."
+        }
+      },
+      {
+        "judul": "Mujtahid menjawab pertanyaan itu dengan kesesuaian atau dengan meniadakan pembeda, menurut al-Ghazali",
+        "isi": "Menurut al-Ghazali, mujtahid yang bertanya kepada dirinya sendiri menjawab dengan dua cara. Pertama, ia mengenali kesesuaian sifat itu, seperti usia kecil yang memberi wali kuasa menikahkan karena ketidakmampuan, dan janda kecil sama dengan gadis kecil dalam hal itu. Kedua, ia menunjukkan bahwa tidak ada pembeda antara cabang dan pokok kecuali hal yang tidak berpengaruh, seperti menyamakan budak perempuan dengan budak laki-laki dalam menjalarnya pembebasan. Bila kesesuaian sudah tampak, tidak perlu lagi menyinggung pembeda.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [120002573, 120002574],
+        "soal": {
+          "tanya": "Apa dua cara mujtahid menjawab mengapa pengaruh illat berlaku di cabang, menurut al-Ghazali?",
+          "jawab": "Mengenali kesesuaian sifat itu, atau menunjukkan tidak ada pembeda yang berpengaruh antara cabang dan pokok."
+        }
+      },
+      {
+        "judul": "Desakan tanpa menunjukkan pembeda tidak patut diterima dalam munazharah, menurut al-Ghazali",
+        "isi": "Bila pertanyaan itu diajukan lawan dalam munazharah, menurut al-Ghazali cukup dijawab bahwa qiyas memang memindahkan illat dari satu tempat ke tempat lain, dan setiap pemindahan bisa ditanya seperti itu. Penanya harus menunjukkan pembeda atau sumber dugaan pembeda; tuntutan dalam bentuk itu diterima. Bila ia hanya terus mendesak, para munazhir tidak patut menerimanya karena membuka perdebatan tanpa ujung, dan juga tidak boleh menuntut kesesuaian, sebab yang tampak pengaruhnya adalah illat, sesuai atau tidak. Penulis menilai pertanyaan itu bersumber dari khayalan pengingkar qiyas.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [120002574, 120002575, 120002576, 120002577],
+        "soal": {
+          "tanya": "Mengapa para munazhir tidak patut menerima desakan tanpa pembeda, menurut al-Ghazali?",
+          "jawab": "Karena membuka pintu perdebatan yang tidak tertutup dan bersumber dari khayalan pengingkar qiyas."
+        }
+      }
+    ],
+    "kutipan": [
+      {
+        "gagasan": 3,
+        "passage_id": 120002577,
+        "char_start": 23,
+        "char_end": 117,
+        "terjemahan": "Pertanyaan ini bersumber dari khayalan para pengingkar qiyas, maka tidak patut diterima."
+      }
+    ],
+    "istilah": []
+  },
+  "asal": {
+    "pembuat": "claude-code",
+    "model": "claude-opus-5-5",
+    "plugin": "surau-redaksi@0.2.3",
+    "skill": "intisari-bab@1",
+    "operator": "agen",
+    "dibuat": "2026-11-28T03:50:39+07:00"
+  },
+  "periksa": {
+    "mandiri": [],
+    "independen": null,
+    "kode": null
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "format": "surau-konten/1",
+  "jenis": "intisari-bab",
+  "lang": "id",
+  "edition_id": 12,
+  "section_id": 1200232,
+  "versi": 1,
+  "menggantikan": null,
+  "status": "draf",
+  "isi": {
+    "inti": "Menurut al-Ghazali, iqtidha' adalah makna yang tidak diucapkan lafaz tetapi menjadi keharusannya, demi kebenaran pembicara, keabsahan syar'i, atau kemungkinan akal.",
+    "ringkasan": "Al-Ghazali membuka fann kedua tentang makna yang diambil dari kandungan dan isyarat lafaz, yang terdiri atas lima macam. Macam pertama adalah iqtidha', yaitu makna yang tidak diucapkan tetapi wajib ada karena salah satu dari tiga keharusan: supaya pembicara benar, supaya yang diucapkan sah menurut syariat, atau supaya ia masuk akal. Ia memberi contoh tiap macamnya dan menyatakan bahwa makna yang tetap karena iqtidha' tidak berlaku umum.",
+    "gagasan": [
+      {
+        "judul": "Makna iqtidha' tidak bersifat umum karena tetap dari keharusan, bukan lafaz, menurut al-Ghazali",
+        "isi": "Al-Ghazali mendefinisikan iqtidha' sebagai makna yang tidak ditunjuk lafaz dan tidak diucapkan, tetapi menjadi keharusan lafaz: tanpanya pembicara tidak bisa benar, yang diucapkan tidak bisa ada secara syar'i, atau tidak bisa tetap secara akal. Contoh keharusan kebenaran adalah sabda yang meniadakan puasa bagi orang yang tidak berniat di malam hari: yang ditiadakan adalah hukum puasa, sah atau sempurnanya, bukan wujudnya. Karena hukum itu tetap lewat iqtidha', bukan lafaz, ia menyatakan iqtidha' tidak punya keumuman. Ia menambahkan bahwa contoh ini hanya tepat menurut orang yang mengingkari nama-nama syar'i.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [120002194, 120002195, 120002196],
+        "soal": {
+          "tanya": "Mengapa makna yang tetap karena iqtidha' tidak punya keumuman, menurut al-Ghazali?",
+          "jawab": "Karena makna itu tetap sebagai keharusan agar ucapan benar, bukan karena diucapkan lafaz."
+        }
+      },
+      {
+        "judul": "Perintah memerdekakan budak atas nama penyuruh mengandung kepemilikan secara syar'i, menurut penulis",
+        "isi": "Untuk iqtidha' yang dituntut keabsahan syar'i, penulis mencontohkan ucapan seseorang agar budak orang lain dimerdekakan atas namanya. Ucapan itu mengandung pemindahan kepemilikan walau tidak disebut, sebab memerdekakan baru berlaku bila didahului kepemilikan. Begitu pula orang yang bersumpah akan memerdekakan budak milik orang lain: ia wajib mengusahakan kepemilikan budak itu bila ingin menepati sumpah, walau tidak menyebutnya.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [120002196],
+        "soal": {
+          "tanya": "Mengapa ucapan memerdekakan budak atas nama penyuruh mengandung kepemilikan, menurut penulis?",
+          "jawab": "Karena memerdekakan baru berlaku secara syar'i bila didahului kepemilikan, sehingga kepemilikan menjadi keharusan lafaz."
+        }
+      },
+      {
+        "judul": "Keharaman yang disandarkan kepada benda menuntut perbuatan yang tersirat, menurut al-Ghazali",
+        "isi": "Untuk iqtidha' yang dituntut akal, al-Ghazali menyebut ayat-ayat yang menyandarkan keharaman atau kehalalan kepada benda atau orang. Hukum tidak bisa berkait dengan benda, hanya dengan perbuatan orang mukalaf, sehingga lafaz menuntut adanya perbuatan yang tersirat; perbuatan yang dimaksud ditentukan oleh kebiasaan pemakaian bahasa, seperti bersetubuh atau makan. Ia mendekatkan contoh bertanya kepada sebuah negeri, yang menuntut makna penduduknya, dan membolehkan hal ini disebut idhmar (penyisipan) alih-alih iqtidha'.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [120002197, 120002198],
+        "soal": {
+          "tanya": "Mengapa keharaman yang disandarkan kepada benda menuntut perbuatan yang tersirat, menurut al-Ghazali?",
+          "jawab": "Karena hukum tidak berkait dengan benda, hanya dengan perbuatan orang mukalaf."
+        }
+      }
+    ],
+    "kutipan": [
+      {
+        "gagasan": 2,
+        "passage_id": 120002196,
+        "char_start": 460,
+        "char_end": 768,
+        "terjemahan": "Adapun contoh makna yang tetap karena iqtidha' supaya yang diucapkan sah secara syar'i adalah ucapan seseorang: merdekakanlah budakmu atas namaku. Ucapan itu mengandung dan menuntut kepemilikan walau tidak diucapkan, karena memerdekakan yang diucapkan itu syarat berlakunya secara syar'i adalah didahului kepemilikan, sehingga kepemilikan menjadi tuntutan lafaz."
+      }
+    ],
+    "istilah": []
+  },
+  "asal": {
+    "pembuat": "claude-code",
+    "model": "claude-opus-5-5",
+    "plugin": "surau-redaksi@0.2.3",
+    "skill": "intisari-bab@1",
+    "operator": "agen",
+    "dibuat": "2026-11-28T03:49:39+07:00"
+  },
+  "periksa": {
+    "mandiri": [],
+    "independen": null,
+    "kode": null
+  }
+}

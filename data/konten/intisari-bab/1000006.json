@@ -1,0 +1,70 @@
+{
+  "format": "surau-konten/1",
+  "edition_id": 10,
+  "section_id": 1000006,
+  "lang": "id",
+  "versi": 1,
+  "menggantikan": null,
+  "status": "draf",
+  "asal": {
+    "pembuat": "claude-code",
+    "model": "claude-opus-5-5",
+    "plugin": "surau-redaksi@0.2.3",
+    "skill": "intisari-bab@1",
+    "operator": "agen",
+    "dibuat": "2026-11-28T11:00:00+07:00"
+  },
+  "periksa": {
+    "mandiri": [
+      {
+        "ke": 1,
+        "nilai": "benar",
+        "catatan": "p683-p686: daftar shalat jahr, sunah malam mutlak di tengah, qadha ikut waktu qadha (muktamad), pengecualian id dan witir, rawatib sirr, perempuan dan khuntsa sesuai teks."
+      },
+      {
+        "ke": 2,
+        "nilai": "benar",
+        "catatan": "p687-p688: amin sesudah al-Fatihah atau pengganti berdoa, luput bila diselingi zikir kecuali rabbighfir li, diam lama vs diam sebentar sesuai teks."
+      }
+    ],
+    "independen": null,
+    "kode": {
+      "aturan": "konten@1",
+      "lolos": true,
+      "sumber_sha256": "23180b919e42400efc7c76dd9c98c0eb59c805e2af517c9a61053994f75af88a",
+      "draf_sha256": "84282afe5129bb60b07a12b43562357a5984181fc04790950f5cbd310a727e04",
+      "waktu": "2026-11-27T20:38:45.842Z"
+    }
+  },
+  "jenis": "intisari-bab",
+  "isi": {
+    "inti": "Menurut Syaikh Nawawi, bacaan dikeraskan atau dipelankan sesuai tempatnya, dengan qadha mengikuti waktu qadhanya, dan amin disunahkan langsung sesudah al-Fatihah tanpa diselingi zikir lain.",
+    "ringkasan": "Penulis menyebut sunah hai'at berupa mengeraskan bacaan di tempatnya dan memelankannya di tempatnya. Ia menghitung shalat yang dikeraskan, menyebut shalat sunah malam yang mutlak dibaca di antara keras dan pelan, dan menetapkan bahwa qadha mengikuti waktu qadhanya menurut pendapat muktamad. Ia mengecualikan shalat dua hari raya dan witir, menyebut rawatib dibaca pelan, dan membatasi suara keras perempuan. Terakhir ia menjelaskan sunah amin sesudah al-Fatihah dan hal yang membuatnya luput.",
+    "gagasan": [
+      {
+        "judul": "Qadha shalat mengikuti waktu qadhanya dalam keras dan pelan, menurut pendapat muktamad",
+        "isi": "Penulis menyebut bacaan dikeraskan pada shalat subuh, Jumat, dua hari raya, gerhana bulan, istisqa, tarawih, witir Ramadan, dua rakaat thawaf pada malam atau waktu subuh, dan dua rakaat pertama magrib dan isya; selain itu dipelankan, kecuali shalat sunah malam yang mutlak, yang dibaca di antara keduanya selama tidak mengganggu orang tidur atau shalat. Menurut pendapat muktamad, qadha mengikuti waktu qadhanya. Shalat dua hari raya tetap dikeraskan baik qadha maupun ada', rawatib dipelankan, dan perempuan tidak mengeraskan bacaan di hadapan laki-laki bukan mahram; khuntsa sama dengannya.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [100000683, 100000684, 100000685, 100000686],
+        "soal": {
+          "tanya": "Bagaimana bacaan qadha zuhur yang dikerjakan pada malam hari menurut penulis?",
+          "jawab": "Dikeraskan, karena qadha mengikuti waktu qadhanya menurut pendapat muktamad."
+        }
+      },
+      {
+        "judul": "Amin luput bila diselingi zikir lain, kata penulis",
+        "isi": "Penulis menyebut disunahkan mengucapkan amin sesudah al-Fatihah, atau sesudah penggantinya bila pengganti itu memuat doa. Bila ia memisahkannya dari al-Fatihah dengan zikir lain, amin itu luput, kecuali ucapan seperti rabbighfir li. Diam yang lama sama dengan zikir dalam hal ini, berbeda dengan diam sebentar, yang justru disunahkan di antara al-Fatihah atau penggantinya dan amin.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [100000687, 100000688],
+        "soal": {
+          "tanya": "Apa yang membuat sunah amin luput menurut penulis?",
+          "jawab": "Memisahkannya dari al-Fatihah dengan zikir lain atau dengan diam yang lama."
+        }
+      }
+    ],
+    "kutipan": [],
+    "istilah": []
+  }
+}

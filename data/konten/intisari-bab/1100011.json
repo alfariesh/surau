@@ -1,0 +1,70 @@
+{
+  "format": "surau-konten/1",
+  "edition_id": 11,
+  "section_id": 1100011,
+  "lang": "id",
+  "versi": 1,
+  "menggantikan": null,
+  "status": "draf",
+  "asal": {
+    "pembuat": "claude-code",
+    "model": "claude-opus-5-5",
+    "plugin": "surau-redaksi@0.2.3",
+    "skill": "intisari-bab@1",
+    "operator": "agen",
+    "dibuat": "2026-11-28T03:30:00+07:00"
+  },
+  "periksa": {
+    "mandiri": [
+      {
+        "ke": 1,
+        "nilai": "benar",
+        "catatan": "p154: perintah memendekkan angan-angan, arti malu yang sebenarnya, doa perlindungan, ucapan Ali ra. dan Dawud ath-Tha'i sesuai teks; dinukil, ayat hanya disebut."
+      },
+      {
+        "ke": 2,
+        "nilai": "benar",
+        "catatan": "p154: kisah Isa dan orang tua ahli ibadah dari Raudh al-Afkar, tujuh ratus tahun dan seratus tahun sesuai teks."
+      }
+    ],
+    "independen": null,
+    "kode": {
+      "aturan": "konten@1",
+      "lolos": true,
+      "sumber_sha256": "d7dc052c5145baa9b04966c95a4ad5c6fa1221e47a430afd3ac9f865516f3d5f",
+      "draf_sha256": "9805558869ed75ab7c40d8524793b050c2c74dbf982cb8ec67e3117cca480e99",
+      "waktu": "2026-11-27T20:51:58.584Z"
+    }
+  },
+  "jenis": "intisari-bab",
+  "isi": {
+    "inti": "Menurut riwayat dan kisah yang dinukil ash-Shafuri, angan-angan yang panjang melalaikan akhirat dan merusak amal, sedangkan memendekkannya termasuk tanda malu yang sebenarnya kepada Allah.",
+    "ringkasan": "Penulis berdalil dengan dua ayat tentang angan-angan dan lamanya masa, lalu menukil sabda tentang memendekkan angan-angan dan arti malu yang sebenarnya kepada Allah, doa perlindungan dari angan-angan yang menghalangi amal, ucapan Ali ra. dan Dawud ath-Tha'i, serta kisah Nabi Isa as. dengan seorang tua ahli ibadah yang tidak membangun rumah.",
+    "gagasan": [
+      {
+        "judul": "Memendekkan angan-angan termasuk malu kepada Allah, menurut sabda yang dinukil penulis",
+        "isi": "Penulis menukil sabda Nabi saw. yang menyuruh para sahabat memendekkan angan-angan, menghadirkan ajal di depan mata, dan malu kepada Allah dengan sebenar-benarnya. Malu yang sebenarnya dijelaskan sebagai menjaga kepala dan isinya, perut dan isinya, mengingat kematian dan kebinasaan, serta meninggalkan perhiasan dunia bagi yang menginginkan akhirat. Ia juga menukil doa perlindungan Nabi saw. dari angan-angan yang menghalangi kebaikan amal, ucapan Ali ra. bahwa angan-angan melupakan akhirat, dan ucapan Dawud ath-Tha'i bahwa orang yang panjang angan-angannya buruk amalnya.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [110000154],
+        "soal": {
+          "tanya": "Apa akibat panjang angan-angan menurut ucapan Dawud ath-Tha'i yang dinukil penulis?",
+          "jawab": "Orang yang panjang angan-angannya menjadi buruk amalnya."
+        }
+      },
+      {
+        "judul": "Seorang tua enggan membangun rumah karena umurnya terbatas, menurut kisah yang dinukil penulis",
+        "isi": "Penulis menyebut kisah dari kitab Raudh al-Afkar tentang Nabi Isa as. yang menjumpai seorang tua beribadah di gunung dalam panas dan dingin, lalu menyarankannya membuat rumah. Orang tua itu menjawab bahwa para nabi sebelumnya mengabarkan umurnya tidak lebih dari tujuh ratus tahun, sehingga akalnya tidak memilih sibuk membangun daripada menaati Tuhannya. Nabi Isa as. lalu menyebut akan datang umat di akhir zaman yang umurnya tidak lebih dari seratus tahun tetapi membangun istana-istana.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [110000154],
+        "soal": {
+          "tanya": "Berapa batas umur orang tua ahli ibadah itu menurut kabar para nabi dalam kisah yang dinukil penulis?",
+          "jawab": "Tidak lebih dari tujuh ratus tahun."
+        }
+      }
+    ],
+    "kutipan": [],
+    "istilah": []
+  }
+}

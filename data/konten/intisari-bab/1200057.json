@@ -1,0 +1,165 @@
+{
+  "format": "surau-konten/1",
+  "jenis": "intisari-bab",
+  "lang": "id",
+  "edition_id": 12,
+  "section_id": 1200057,
+  "versi": 1,
+  "menggantikan": null,
+  "status": "draf",
+  "isi": {
+    "inti": "Menurut al-Ghazali, al-Qur'an adalah yang dinukil secara mutawatir di antara dua sampul mushaf, dan basmalah termasuk al-Qur'an walau letaknya di awal surah menjadi masalah ijtihad.",
+    "ringkasan": "Al-Ghazali membatasi al-Qur'an sebagai yang dinukil mutawatir di antara dua sampul mushaf, bukan dengan kemukjizatannya, karena status kalam Allah tidak bisa ditetapkan dengan dugaan. Dari situ ia menolak wajibnya puasa kafarat sumpah berturut-turut berdasar bacaan Ibnu Mas'ud. Lalu ia membahas basmalah: al-Qadhi memastikan salahnya yang menjadikannya al-Qur'an selain di surah an-Naml, sedangkan al-Ghazali membela asy-Syafi'i karena basmalah ditulis dengan tulisan al-Qur'an atas perintah Nabi saw. Ia mengakui masalah letaknya bersifat ijtihad, bukan pokok al-Qur'an.",
+    "gagasan": [
+      {
+        "judul": "Al-Qur'an dibatasi dengan nukilan mutawatir dalam mushaf, bukan dengan kemukjizatannya, menurut al-Ghazali",
+        "isi": "Menurut al-Ghazali, batasan al-Qur'an adalah yang dinukil di antara dua sampul mushaf menurut tujuh huruf yang masyhur secara mutawatir. Para sahabat sangat berhati-hati sampai tidak suka tanda persepuluhan dan titik, sehingga yang di luar mushaf bukan al-Qur'an. Ia tidak membatasinya dengan kemukjizatan, karena mukjizat menunjukkan kejujuran Rasul, bukan pasti bahwa itu kalam Allah, dan sebagian ayat tidak bersifat mukjizat. Mutawatir disyaratkan karena status kalam Allah adalah perkara hakiki, sehingga menetapkannya dengan dugaan adalah kebodohan.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [120000612],
+        "soal": {
+          "tanya": "Mengapa al-Qur'an tidak dibatasi dengan kemukjizatannya, menurut al-Ghazali?",
+          "jawab": "Karena kemukjizatan menunjukkan kejujuran Rasul, bukan pasti kalam Allah, dan sebagian ayat tidak bersifat mukjizat."
+        }
+      },
+      {
+        "judul": "Bacaan Ibnu Mas'ud yang tidak mutawatir tidak mewajibkan puasa berturut-turut, menurut penulis",
+        "isi": "Menurut salah satu pendapat yang diikuti penulis, puasa kafarat sumpah tidak wajib berturut-turut walau Ibnu Mas'ud membacanya dengan tambahan kata berturut-turut, sebab tambahan itu tidak mutawatir sehingga bukan al-Qur'an; mungkin ia menyebutnya sebagai penjelasan mazhabnya. Abu Hanifah mewajibkannya karena tambahan itu sekurang-kurangnya kabar ahad. Penulis menilai alasan itu lemah: bila dijadikan al-Qur'an, jelas salah karena Nabi wajib menyampaikannya kepada banyak orang; bila tidak, ia ragu antara mazhab dan kabar, sehingga tidak boleh diamalkan.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [120000614],
+        "soal": {
+          "tanya": "Mengapa penulis menolak alasan Abu Hanifah tentang bacaan Ibnu Mas'ud?",
+          "jawab": "Karena bacaan itu ragu antara mazhab Ibnu Mas'ud dan kabar, sedangkan yang ragu tidak boleh diamalkan."
+        }
+      },
+      {
+        "judul": "Basmalah termasuk al-Qur'an di mana pun ditulis dengan tulisan mushaf, menurut al-Ghazali",
+        "isi": "Al-Ghazali menyatakan basmalah adalah ayat al-Qur'an, tetapi diperselisihkan apakah ia ayat di awal setiap surah. Asy-Syafi'i condong menganggapnya ayat dari al-Fatihah dan surah lain; di awal setiap surah ia ayat tersendiri, atau bersama ayat pertama menjadi satu ayat, dan riwayat dari asy-Syafi'i di sini ragu. Menurut al-Ghazali, keraguan itu lebih tepat dipahami demikian daripada dianggap ragu apakah basmalah al-Qur'an. Yang benar menurutnya, di mana pun basmalah ditulis bersama al-Qur'an dengan tulisan al-Qur'an, ia termasuk al-Qur'an.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [120000617],
+        "soal": {
+          "tanya": "Kapan basmalah termasuk al-Qur'an, menurut al-Ghazali?",
+          "jawab": "Di mana pun ia ditulis bersama al-Qur'an dengan tulisan al-Qur'an."
+        }
+      },
+      {
+        "judul": "Yang menganggap basmalah ayat setiap surah keliru tetapi tidak kafir, menurut al-Qadhi",
+        "isi": "Ada keberatan: al-Qur'an hanya tetap dengan jalan pasti yang mutawatir, jadi bagaimana diperselisihkan? Bila boleh dengan dugaan, kaum Rafidhah bisa mengaku ada ayat tentang imamah Ali yang disembunyikan. Berdasarkan makna ini, al-Qadhi memastikan salahnya orang yang menjadikan basmalah al-Qur'an selain di surah an-Naml, karena Nabi wajib menjelaskannya secara pasti. Namun ia tidak mengafirkannya, sebab penafiannya juga tidak tetap dengan nash mutawatir. Ia mengakui basmalah turun di awal setiap surah dan ditulis atas perintah Nabi saw., dan membela Utsman ra. dari tuduhan bid'ah.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [120000618, 120000619, 120000620],
+        "soal": {
+          "tanya": "Mengapa al-Qadhi tidak mengafirkan orang yang menganggap basmalah ayat setiap surah?",
+          "jawab": "Karena penafian basmalah dari al-Qur'an juga tidak tetap dengan nash mutawatir yang tegas."
+        }
+      },
+      {
+        "judul": "Al-Qadhi tidak berdasar memastikan salahnya asy-Syafi'i soal basmalah, menurut al-Ghazali",
+        "isi": "Al-Ghazali menjawab bahwa al-Qadhi tidak punya dasar memastikan salahnya asy-Syafi'i, karena memasukkan yang bukan al-Qur'an ke dalamnya adalah kekufuran, seperti memasukkan qunut atau tasyahud. Menurutnya, bila basmalah bukan al-Qur'an, Nabi saw. wajib menyatakannya dan menyebarkannya, sebab penulisannya dengan tulisan al-Qur'an pasti menimbulkan kesan bahwa ia al-Qur'an. Tidak dinyatakannya sebagai al-Qur'an karena bersandar pada keadaan saat Nabi mendiktekan. Sebagian kaum mengira ia ditulis untuk mencari berkah, dan al-Ghazali menilai dugaan itu keliru.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [120000620, 120000621, 120000624, 120000625],
+        "soal": {
+          "tanya": "Mengapa Nabi saw. wajib menyatakan bila basmalah bukan al-Qur'an, menurut al-Ghazali?",
+          "jawab": "Karena penulisannya dengan tulisan al-Qur'an atas perintahnya pasti menimbulkan kesan bahwa ia al-Qur'an."
+        }
+      },
+      {
+        "judul": "Ijtihad tidak menyentuh pokok al-Qur'an, hanya letak basmalah, menurut al-Ghazali",
+        "isi": "Atas keberatan bahwa basmalah menjadi masalah ijtihad, al-Ghazali menyebut al-Qadhi sendiri membolehkan perbedaan jumlah ayat. Basmalah di surah an-Naml pasti al-Qur'an; yang diperselisihkan apakah ia al-Qur'an sekali atau berkali-kali. Buktinya, yang menafikan dan yang menetapkan tidak saling mengafirkan, berbeda dengan qunut. Secara jujur ia mengakui masalah ini bukan pasti tetapi ijtihad, dan dirinya ragu soal basmalah tetapi pasti soal ta'awwudz dan qunut. Kesimpulannya, ijtihad tidak menyentuh pokok al-Qur'an, tetapi hanya penentuan letaknya.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [120000626, 120000627, 120000628, 120000629],
+        "soal": {
+          "tanya": "Apa yang diperselisihkan tentang basmalah, menurut al-Ghazali?",
+          "jawab": "Apakah ia al-Qur'an sekali di surah an-Naml atau berkali-kali di awal setiap surah."
+        }
+      },
+      {
+        "judul": "Wajibnya membaca basmalah dalam shalat berbeda dari bacaan Ibnu Mas'ud, menurut al-Ghazali",
+        "isi": "Ada yang bertanya: mengapa membaca basmalah dalam shalat diwajibkan padahal status al-Qur'annya tidak tetap dengan dugaan, mirip bacaan Ibnu Mas'ud? Al-Ghazali menjawab bahwa ada riwayat tegas tentang wajibnya membaca basmalah, dan status basmalah sebagai al-Qur'an diketahui secara mutawatir; yang diragukan hanya apakah ia al-Qur'an sekali atau berkali-kali. Bacaan Ibnu Mas'ud tidak menetapkan al-Qur'an dan bukan pula kabar, sehingga menurutnya perbedaan kedua masalah itu jelas.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [120000630],
+        "soal": {
+          "tanya": "Mengapa basmalah tidak sama dengan bacaan Ibnu Mas'ud dalam soal wajib dibaca, menurut al-Ghazali?",
+          "jawab": "Karena basmalah diketahui mutawatir sebagai al-Qur'an dan ada riwayat tegas tentang wajib membacanya."
+        }
+      }
+    ],
+    "kutipan": [
+      {
+        "gagasan": 5,
+        "passage_id": 120000620,
+        "char_start": 818,
+        "char_end": 983,
+        "terjemahan": "Jawabannya, kami katakan: tidak ada alasan bagi al-Qadhi untuk memastikan kesalahan asy-Syafi'i, sebab memasukkan yang bukan al-Qur'an ke dalam al-Qur'an adalah kekufuran."
+      },
+      {
+        "gagasan": 6,
+        "passage_id": 120000627,
+        "char_start": 592,
+        "char_end": 669,
+        "terjemahan": "Kami katakan: yang adil adalah bahwa masalah ini bukan masalah pasti, melainkan masalah ijtihad."
+      }
+    ],
+    "istilah": []
+  },
+  "asal": {
+    "pembuat": "claude-code",
+    "model": "claude-opus-5-5",
+    "plugin": "surau-redaksi@0.2.3",
+    "skill": "intisari-bab@1",
+    "operator": "agen",
+    "dibuat": "2026-11-28T03:39:24+07:00"
+  },
+  "periksa": {
+    "mandiri": [
+      {
+        "ke": 1,
+        "nilai": "benar",
+        "catatan": "p612: batasan mushaf mutawatir, penolakan batasan mukjizat dan alasan syarat mutawatir sesuai teks."
+      },
+      {
+        "ke": 2,
+        "nilai": "benar",
+        "catatan": "p614: tambahan Ibnu Mas'ud tidak mutawatir, alasan Abu Hanifah dinilai lemah dengan dua kemungkinan sesuai teks."
+      },
+      {
+        "ke": 3,
+        "nilai": "benar",
+        "catatan": "p617: kecenderungan asy-Syafi'i dan yang dinilai benar (basmalah al-Qur'an di mana ditulis) sesuai teks."
+      },
+      {
+        "ke": 4,
+        "nilai": "benar",
+        "catatan": "p618-p620: keberatan, sikap al-Qadhi (salah tetapi tidak kafir) dan pembelaannya atas Utsman dinukil tepat, sikap reported."
+      },
+      {
+        "ke": 5,
+        "nilai": "benar",
+        "catatan": "p620-p625: jawaban al-Ghazali atas al-Qadhi dan penolakan dugaan tabarruk sesuai teks; kutipan tepat."
+      },
+      {
+        "ke": 6,
+        "nilai": "benar",
+        "catatan": "p626-p629: masalah letak basmalah ijtihad, pengakuan ragu, ijtihad tidak menyentuh pokok al-Qur'an sesuai teks; kutipan tepat."
+      },
+      {
+        "ke": 7,
+        "nilai": "benar",
+        "catatan": "p630: perbedaan basmalah dengan bacaan Ibnu Mas'ud sesuai teks tanpa menilai status riwayat."
+      }
+    ],
+    "independen": null,
+    "kode": {
+      "aturan": "konten@1",
+      "lolos": true,
+      "sumber_sha256": "4bbb6cea1c92f362bc846acc8be291d4da8d28b520c98ca8f6ddbba1ef2b3968",
+      "draf_sha256": "392d48e48793f2f5d1b2d5701aea0e1e80a61f14428971db3013716c113dca7b",
+      "waktu": "2026-11-27T20:43:09.005Z"
+    }
+  }
+}

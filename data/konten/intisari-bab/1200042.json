@@ -1,0 +1,117 @@
+{
+  "format": "surau-konten/1",
+  "jenis": "intisari-bab",
+  "lang": "id",
+  "edition_id": 12,
+  "section_id": 1200042,
+  "versi": 1,
+  "menggantikan": null,
+  "status": "draf",
+  "isi": {
+    "inti": "Menurut al-Ghazali, larangan bisa tertuju pada zat perbuatan, pada hal lain di luarnya, atau pada sifatnya, dan tugas ahli ushul hanya memetakan tiga bagian itu beserta hukum pertentangannya.",
+    "ringkasan": "Masalah ini memaparkan pembagian larangan menurut para ulama: larangan atas zat perbuatan, atas hal lain di luarnya, dan atas sifatnya. Abu Hanifah menjadikan bagian ketiga berdiri sendiri, sedangkan asy-Syafi'i menyamakannya dengan larangan atas pokok perbuatan. Al-Ghazali lalu menguji mana yang masuk akal dihimpun dengan contoh tuan yang menyuruh menjahit, menjawab keberatan tentang shalat di waktu dan tempat makruh, dan menutup bahwa penentuan bagian setiap masalah diserahkan kepada mujtahid fikih.",
+    "gagasan": [
+      {
+        "judul": "Larangan atas sifat perbuatan merusak sifatnya saja menurut Abu Hanifah, bukan menurut asy-Syafi'i",
+        "isi": "Para ulama membagi larangan menjadi tiga: yang kembali kepada zat perbuatan sehingga bertentangan dengan wajibnya, yang kembali kepada hal lain sehingga tidak bertentangan, dan yang kembali kepada sifatnya, seperti thawaf dalam keadaan hadas atau puasa pada hari Nahar. Abu Hanifah menjadikan bagian ketiga berdiri sendiri dan menganggapnya merusak sifat, bukan meniadakan pokok. Asy-Syafi'i menyamakannya dengan larangan atas pokok, dan ketika talak saat haid tetap jatuh, larangannya dialihkan kepada panjangnya idah atau penyesalan.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [120000468, 120000469],
+        "soal": {
+          "tanya": "Apa perbedaan Abu Hanifah dan asy-Syafi'i tentang larangan yang tertuju pada sifat perbuatan?",
+          "jawab": "Abu Hanifah menjadikannya bagian ketiga yang merusak sifat saja, sedangkan asy-Syafi'i menyamakannya dengan larangan atas pokok."
+        }
+      },
+      {
+        "judul": "Perintah dan larangan atas satu perbuatan yang sama tidak masuk akal, menurut al-Ghazali",
+        "isi": "Al-Ghazali menjelaskan bahwa tuan tidak masuk akal berkata kepada budaknya bahwa ia menyuruh menjahit sekaligus melarangnya, karena satu hal menjadi dituntut dan dibenci sekaligus. Masuk akal bila ia menuntut jahitan dan membenci masuk ke rumah tertentu; bila budak menjahit di rumah itu, ia menunaikan yang dituntut dan yang dibenci sekaligus. Adapun larangan menjahit pada waktu zawal, pendapat yang benar menurutnya adalah budak tidak menunaikan yang dituntut, karena terjadinya pada waktu itu tidak terpisah dari perbuatannya.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [120000470, 120000471],
+        "soal": {
+          "tanya": "Bagaimana hukum budak yang menjahit pada waktu zawal padahal hal itu dilarang, menurut al-Ghazali?",
+          "jawab": "Ia tidak menunaikan yang dituntut, sebab yang dibenci adalah jahitan yang terjadi pada waktu zawal itu sendiri."
+        }
+      },
+      {
+        "judul": "Sahnya shalat di waktu makruh menuntut larangannya dialihkan ke hal lain, jawab al-Ghazali",
+        "isi": "Bila ditanyakan mengapa shalat pada waktu makruh dan di tujuh tempat seperti dasar lembah dan kandang unta dianggap sah, berbeda dengan puasa hari Nahar, al-Ghazali menjawab bahwa siapa yang mensahkannya harus mengalihkan larangan dari pokok dan sifat shalat kepada hal lain. Para ulama berbeda tentang shalat di waktu makruh karena ragu arah larangannya. Asy-Syafi'i memastikan batalnya puasa hari Nahar dan tidak menerima alasan bahwa larangannya karena menolak undangan makan, sebab makan adalah lawan puasa.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [120000472, 120000473],
+        "soal": {
+          "tanya": "Mengapa asy-Syafi'i tidak menerima alasan bahwa puasa hari Nahar dilarang karena menolak undangan makan?",
+          "jawab": "Karena makan adalah lawan puasa, sehingga tidak masuk akal disuruh memenuhi undangan makan sambil tetap berpuasa."
+        }
+      },
+      {
+        "judul": "Penentuan bagian setiap masalah adalah tugas mujtahid fikih, bukan ahli ushul, menurut penulis",
+        "isi": "Penulis menegaskan bahwa perincian masalah-masalah ini bukan tugas ahli ushul, tetapi diserahkan kepada pertimbangan para mujtahid dalam cabang fikih. Ahli ushul hanya bertugas membatasi tiga bagian larangan dan menjelaskan hukumnya dalam hal bertentangan atau tidak. Menentukan sebuah masalah masuk bagian mana adalah urusan mujtahid, yang kadang mengetahuinya dengan dalil pasti dan kadang dengan dugaan. Pembahasan arti larangan mutlak ditunda ke bab perintah dan larangan.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [120000473, 120000474],
+        "soal": {
+          "tanya": "Apa tugas ahli ushul dalam masalah pembagian larangan, menurut penulis?",
+          "jawab": "Hanya membatasi tiga bagian larangan dan menjelaskan hukumnya dalam hal bertentangan atau tidak."
+        }
+      }
+    ],
+    "kutipan": [
+      {
+        "gagasan": 2,
+        "passage_id": 120000471,
+        "char_start": 904,
+        "char_end": 1167,
+        "terjemahan": "Yang benar adalah ia tidak menunaikan yang dituntut, dan yang dibenci adalah jahitan yang terjadi pada waktu zawal, bukan terjadinya pada waktu zawal sementara jahitan itu tetap dituntut, sebab terjadinya pada suatu waktu bukan sesuatu yang terpisah dari perbuatan yang terjadi."
+      },
+      {
+        "gagasan": 4,
+        "passage_id": 120000473,
+        "char_start": 386,
+        "char_end": 647,
+        "terjemahan": "Perincian masalah-masalah ini bukan tugas ahli ushul, tetapi diserahkan kepada pertimbangan para mujtahid dalam cabang fikih; ahli ushul hanya bertugas membatasi tiga bagian ini dan menjelaskan hukumnya dalam hal bertentangan dan tidak bertentangan."
+      }
+    ],
+    "istilah": []
+  },
+  "asal": {
+    "pembuat": "claude-code",
+    "model": "claude-opus-5-5",
+    "plugin": "surau-redaksi@0.2.3",
+    "skill": "intisari-bab@1",
+    "operator": "agen",
+    "dibuat": "2026-11-28T03:33:44+07:00"
+  },
+  "periksa": {
+    "mandiri": [
+      {
+        "ke": 1,
+        "nilai": "benar",
+        "catatan": "p468-p469 dibaca ulang: tiga bagian larangan, Abu Hanifah (bagian ketiga merusak sifat) dan asy-Syafi'i (disamakan dengan pokok) dinisbahkan tepat, sikap reported."
+      },
+      {
+        "ke": 2,
+        "nilai": "benar",
+        "catatan": "p470-p471: contoh tuan dan budak penjahit serta pendapat yang benar (tidak menunaikan yang dituntut saat zawal) sesuai teks; kutipan tepat."
+      },
+      {
+        "ke": 3,
+        "nilai": "benar",
+        "catatan": "p472-p473: keberatan shalat di waktu dan tempat makruh, jawaban pengalihan larangan, dan penolakan asy-Syafi'i atas alasan undangan makan sesuai teks."
+      },
+      {
+        "ke": 4,
+        "nilai": "benar",
+        "catatan": "p473-p474: tugas ahli ushul hanya membatasi tiga bagian, penentuan masalah diserahkan kepada mujtahid dengan dalil pasti atau dugaan; kutipan tepat."
+      }
+    ],
+    "independen": null,
+    "kode": {
+      "aturan": "konten@1",
+      "lolos": true,
+      "sumber_sha256": "f5978a01afbf545fb888a0559b7df56986e7a4bef6ee1431abe0983e05e4872f",
+      "draf_sha256": "088aff928f7037023dea850079514a6b30a314471bd874a55f67595ac24a6e9f",
+      "waktu": "2026-11-27T20:43:08.995Z"
+    }
+  }
+}

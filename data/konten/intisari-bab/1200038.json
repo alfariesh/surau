@@ -1,0 +1,110 @@
+{
+  "format": "surau-konten/1",
+  "jenis": "intisari-bab",
+  "lang": "id",
+  "edition_id": 12,
+  "section_id": 1200038,
+  "versi": 1,
+  "menggantikan": null,
+  "status": "draf",
+  "isi": {
+    "inti": "Menurut al-Ghazali, yang boleh tidak memuat perintah dan mubah tidak diperintahkan, karena perintah adalah tuntutan sedangkan mubah hanya diizinkan.",
+    "ringkasan": "Al-Ghazali menegaskan bahwa jawaz tidak memuat perintah, berbeda dengan al-Balkhi yang menganggap mubah diperintahkan dengan derajat di bawah sunah. Ia menjawab keberatan bahwa mubah menjadi sarana meninggalkan yang haram, karena alasan itu berujung pada pertentangan. Ia lalu menjelaskan dalam arti apa mubah bisa disebut taklif, menilai penamaan Ustadz Abu Ishaq jauh, dan merinci kapan mubah disebut hasan.",
+    "gagasan": [
+      {
+        "judul": "Pendapat al-Balkhi bahwa mubah diperintahkan di bawah sunah ditolak al-Ghazali",
+        "isi": "Al-Ghazali menyatakan yang boleh tidak memuat perintah dan mubah tidak diperintahkan, karena batasan keduanya bertentangan. Ia menyebut al-Balkhi berpendapat lain: mubah diperintahkan tetapi di bawah sunah, sebagaimana sunah diperintahkan tetapi di bawah wajib. Menurut al-Ghazali ini mustahil, sebab perintah adalah tuntutan, sedangkan mubah tidak dituntut, hanya diizinkan dan dilepaskan; bila lafaz perintah dipakai untuk izin, itu pemakaian kiasan.",
+        "sikap": "refuted",
+        "jenis": "idea",
+        "dasar": [120000424, 120000425],
+        "soal": {
+          "tanya": "Mengapa al-Ghazali menolak pendapat al-Balkhi bahwa mubah diperintahkan?",
+          "jawab": "Perintah adalah tuntutan, sedangkan mubah tidak dituntut, hanya diizinkan."
+        }
+      },
+      {
+        "judul": "Keberatan bahwa mubah wajib karena dipakai meninggalkan haram ditolak penulis",
+        "isi": "Penulis menukil keberatan: meninggalkan yang haram itu wajib, dan diam atau bicara yang mubah dipakai meninggalkan zina, pencurian, kekufuran, dan dusta, sehingga mubah diperintahkan. Ia menjawab: yang haram kadang ditinggalkan dengan sunah, maka sunah mesti wajib, dan kadang dengan haram lain, maka satu hal mesti wajib sekaligus haram, dan itu bertentangan. Konsekuensi ini juga menimpa mazhab yang menganggap perintah atas sesuatu larangan atas lawannya, sampai shalat orang yang meninggalkan zakat menjadi haram, walau mereka tidak berpendapat begitu.",
+        "sikap": "refuted",
+        "jenis": "idea",
+        "dasar": [120000425, 120000426, 120000427],
+        "soal": {
+          "tanya": "Apa akibat yang ditunjukkan penulis bila mubah dianggap wajib karena dipakai meninggalkan haram?",
+          "jawab": "Satu perbuatan haram yang dipakai meninggalkan haram lain menjadi wajib sekaligus haram, dan itu bertentangan."
+        }
+      },
+      {
+        "judul": "Mubah disebut taklif hanya menurut sebagian arti, menurut al-Ghazali",
+        "isi": "Al-Ghazali merinci apakah mubah termasuk taklif. Bila taklif berarti tuntutan atas sesuatu yang berat, mubah tidak termasuk. Bila berarti sesuatu yang diketahui dari syariat sebagai dilepas dan diizinkan, mubah termasuk. Bila berarti sesuatu yang wajib diyakini berasal dari syariat, keyakinan itu memang dibebankan, tetapi karena pokok iman, bukan karena kebolehannya. Ustadz Abu Ishaq menamainya taklif dengan arti terakhir ini; al-Ghazali menilainya jauh, walau hanya perselisihan nama.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [120000428, 120000429],
+        "soal": {
+          "tanya": "Bagaimana al-Ghazali menilai penamaan mubah sebagai taklif oleh Ustadz Abu Ishaq?",
+          "jawab": "Ia menilainya jauh, walaupun perselisihan itu hanya tentang nama."
+        }
+      },
+      {
+        "judul": "Hasan atau tidaknya mubah bergantung pada arti hasan, menurut penulis",
+        "isi": "Penulis menjelaskan: bila hasan berarti sesuatu yang boleh dikerjakan pelakunya, mubah termasuk hasan. Bila hasan berarti sesuatu yang pelakunya diperintahkan untuk dimuliakan dan dipuji, atau wajib diyakini berhak dipuji, sedangkan qabih wajib diyakini berhak dicela atau dihukum, mubah tidak hasan. Kata meyakini keberhakan dipakai untuk kasus kesalahan para nabi as.: dalil menunjukkan terjadinya, tetapi tidak diperintahkan mencela mereka; keberhakan itu diyakini disertai karunia Allah yang menggugurkannya, karena Allah memerintahkan memuliakan mereka.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [120000429, 120000430],
+        "soal": {
+          "tanya": "Dalam arti apa mubah tidak termasuk hasan, menurut penulis?",
+          "jawab": "Bila hasan berarti perbuatan yang pelakunya diperintahkan untuk dipuji atau wajib diyakini berhak dipuji."
+        }
+      }
+    ],
+    "kutipan": [
+      {
+        "gagasan": 1,
+        "passage_id": 120000425,
+        "char_start": 290,
+        "char_end": 475,
+        "terjemahan": "Ini mustahil, sebab perintah adalah tuntutan dan permintaan, sedangkan mubah tidak dituntut, melainkan diizinkan dan dilepaskan baginya; bila lafaz perintah dipakai untuk izin, itu pemakaian kiasan."
+      }
+    ],
+    "istilah": []
+  },
+  "asal": {
+    "pembuat": "claude-code",
+    "model": "claude-opus-5-5",
+    "plugin": "surau-redaksi@0.2.3",
+    "skill": "intisari-bab@1",
+    "operator": "agen",
+    "dibuat": "2026-11-28T03:37:02+07:00"
+  },
+  "periksa": {
+    "mandiri": [
+      {
+        "ke": 1,
+        "nilai": "benar",
+        "catatan": "p424-p425: pendapat al-Balkhi dinisbahkan benar, dibantah dengan perintah = tuntutan, pemakaian kiasan; kutipan tepat."
+      },
+      {
+        "ke": 2,
+        "nilai": "benar",
+        "catatan": "p425-p427: keberatan fa in qila dan jawaban (sunah menjadi wajib, haram menjadi wajib-haram, konsekuensi mazhab perintah = larangan lawan, mereka tidak berpendapat begitu) setia."
+      },
+      {
+        "ke": 3,
+        "nilai": "benar",
+        "catatan": "p428-p429: tiga arti taklif dan penilaian jauh atas Ustadz Abu Ishaq sebagai perselisihan nama sesuai teks."
+      },
+      {
+        "ke": 4,
+        "nilai": "benar",
+        "catatan": "p429-p430: dua arti hasan dan pengecualian kesalahan para nabi (diyakini berhak, digugurkan karunia, diperintah memuliakan) setia sesudah dirapikan."
+      }
+    ],
+    "independen": null,
+    "kode": {
+      "aturan": "konten@1",
+      "lolos": true,
+      "sumber_sha256": "7b64e49ab82f5eb7081eccd10c4fe889cd520e6faf8bbaa22bca1e90e2b37d72",
+      "draf_sha256": "79f52214823cac29368e4666c9450a44af5d4eaa3e0a5fbf9b0ad4b117a5e7fd",
+      "waktu": "2026-11-27T20:39:23.007Z"
+    }
+  }
+}

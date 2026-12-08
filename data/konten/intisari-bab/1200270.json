@@ -1,0 +1,126 @@
+{
+  "format": "surau-konten/1",
+  "jenis": "intisari-bab",
+  "lang": "id",
+  "edition_id": 12,
+  "section_id": 1200270,
+  "versi": 1,
+  "menggantikan": null,
+  "status": "draf",
+  "isi": {
+    "inti": "Menurut al-Ghazali, perusak 'illah ada yang pasti, bersumber dari asal, cabang, jalan penetapan 'illah, dan salah tempat kias, dan ada yang dugaan, yang menjadi lahan ijtihad.",
+    "ringkasan": "Penutup bab ini memilah perusak 'illah. Yang pasti ada empat sumber: syarat asal, keadaan cabang, jalan penetapan 'illah, dan pemakaian kias di luar tempatnya, seperti menetapkan pokok kias atau khabar ahad dengan kias. Yang dugaan ada sembilan, dan rusaknya hanya menurut mujtahid yang tidak menduganya kuat; dalam lahan ini tidak ada dosa. Al-Ghazali menutup dengan menilai bahwa sanggahan debat lainnya termasuk ilmu jadal, bukan ushul fikih, sehingga sebaiknya dibahas terpisah.",
+    "gagasan": [
+      {
+        "judul": "Asal kias wajib hukum syar'i yang ditetapkan nash dan belum dihapus, menurut al-Ghazali",
+        "isi": "Sumber pertama rusaknya 'illah secara pasti adalah asal, dengan empat syarat: hukumnya syar'i, bukan akal; ditetapkan nash atau ijmak, sebab mengiaskan pada cabang batal bila penghubungnya bukan 'illah asal pertama dan sia-sia bila sama; asalnya bisa dita'lil, berbeda dengan kewajiban bulan Ramadan atau tiga rakaat maghrib; dan asalnya tidak mansukh. Mengiaskan Ramadan pada puasa Asyura dalam niat malam menurutnya bukan termasuk yang terlarang, karena yang dihapus hanya kewajibannya, walau hal itu pun belum lepas dari tinjauan.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [120002833, 120002835, 120002836, 120002837, 120002838],
+        "soal": {
+          "tanya": "Apa empat syarat asal kias menurut al-Ghazali?",
+          "jawab": "Hukumnya syar'i, ditetapkan nash atau ijmak, bisa dita'lil, dan tidak mansukh."
+        }
+      },
+      {
+        "judul": "Kias batal pasti bila cabang tidak menerima hukum asal sebagaimana adanya, menurut al-Ghazali",
+        "isi": "Sumber kedua ada pada cabang, dengan tiga bentuk. Pertama, cabang diberi hukum yang berlawanan dengan hukum asal, seperti menuntut alat tukar dalam salam mencapai tingkat utang tertinggi karena modalnya mencapai tingkat barang tertinggi. Kedua, hukum hanya bisa diberlakukan di cabang dengan tambahan atau kekurangan, seperti mengiaskan rukuk tambahan shalat gerhana pada khutbah Jumat dan takbir shalat Id. Keduanya batal karena bukan perluasan hukum. Ketiga, hukumnya berupa nama bahasa, yang tidak ditetapkan dengan kias.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [120002839, 120002840, 120002841, 120002842, 120002843],
+        "soal": {
+          "tanya": "Mengapa rukuk tambahan shalat gerhana tidak bisa dikiaskan pada khutbah Jumat, menurut al-Ghazali?",
+          "jawab": "Hukumnya tidak bisa diberlakukan pada cabang sesuai bentuk dan rinciannya, sehingga bukan perluasan hukum."
+        }
+      },
+      {
+        "judul": "Jalan 'illah tanpa dalil syar'i atau yang melawan nash merusak kias, menurut al-Ghazali",
+        "isi": "Sumber ketiga ada pada jalan penetapan 'illah: 'illah tanpa dalil keabsahan, misalnya berdalil bahwa tidak ada dalil yang merusaknya, atau hanya dengan ath-thard tanpa as-sabr; 'illah yang dibuktikan dengan dalil akal, karena keberadaan 'illah adalah perkara syar'i; dan 'illah yang menolak nash, ijmak, atau 'illah manshush. Menurutnya ta'lil riba dengan takaran tidak termasuk, karena nash atas satu 'illah tidak menghalangi 'illah lain, dan boleh menta'lil dengan selain 'illah yang dipakai sahabat selama 'illah mereka tidak ditolak.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [120002844, 120002845, 120002846, 120002847],
+        "soal": {
+          "tanya": "Mengapa 'illah yang dibuktikan dengan dalil akal batal menurut al-Ghazali?",
+          "jawab": "Karena keberadaan sesuatu sebagai 'illah bagi hukum adalah perkara syar'i, bukan perkara akal."
+        }
+      },
+      {
+        "judul": "Kias tidak boleh dipakai di luar tempatnya, seperti menetapkan pokok kias, menurut al-Ghazali",
+        "isi": "Sumber keempat adalah meletakkan kias bukan pada tempatnya: menetapkan pokok kias atau pokok khabar ahad dengan kias, misalnya mengiaskan periwayatan pada kesaksian. Masalah ushul yang bersifat akal juga tidak bisa ditetapkan dengan kias dugaan. Sesudah itu al-Ghazali menyebut sembilan perusak dugaan yang rusaknya hanya bagi mujtahid yang tidak menduganya kuat, sedangkan bagi yang menduganya kuat tetap sah; dalam lahan ijtihad tidak ada dosa, tetapi yang menyelisihi dalil pasti berdosa. Di antaranya 'illah yang dikhususkan, yang mengkhususkan keumuman Al-Qur'an, dan yang menyelisihi mazhab sahabat.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [120002848, 120002849, 120002850, 120002852, 120002853, 120002854],
+        "soal": {
+          "tanya": "Siapa yang berdosa menurut al-Ghazali dalam pembahasan perusak 'illah?",
+          "jawab": "Tidak ada dosa dalam lahan ijtihad; yang berdosa adalah orang yang menyelisihi dalil pasti."
+        }
+      },
+      {
+        "judul": "Melarang 'illah diambil dari khabar ahad adalah pendapat kaum yang rusak, menurut al-Ghazali",
+        "isi": "Salah satu perusak dugaan yang disebut adalah pendapat suatu kaum bahwa 'illah tidak boleh diambil dari khabar ahad dan harus dari asal yang pasti. Al-Ghazali menilai pendapat ini rusak dan tidak jauh bila rusaknya dipastikan. Ia juga menyebut 'illah yang menyelisihi mazhab sahabat, yang rusak bagi yang mewajibkan mengikuti sahabat, dan ia tidak menganggap jauh bila batalnya pendapat itu dipastikan. Sanggahan debat lain seperti man', kasr, dan farq menurutnya ilmu jadal, sehingga sebaiknya dibahas terpisah dari ushul fikih.",
+        "sikap": "refuted",
+        "jenis": "idea",
+        "dasar": [120002856, 120002857, 120002858, 120002859, 120002862],
+        "soal": {
+          "tanya": "Bagaimana penilaian al-Ghazali terhadap kaum yang melarang 'illah diambil dari khabar ahad?",
+          "jawab": "Pendapat itu rusak, dan tidak jauh bila rusaknya dinilai pasti."
+        }
+      }
+    ],
+    "kutipan": [
+      {
+        "gagasan": 3,
+        "passage_id": 120002846,
+        "char_start": 72,
+        "char_end": 155,
+        "terjemahan": "Itu batal secara pasti, karena keberadaan sesuatu sebagai 'illah bagi hukum adalah perkara syar'i."
+      }
+    ],
+    "istilah": []
+  },
+  "asal": {
+    "pembuat": "claude-code",
+    "model": "claude-opus-5-5",
+    "plugin": "surau-redaksi@0.2.3",
+    "skill": "intisari-bab@1",
+    "operator": "agen",
+    "dibuat": "2026-11-28T03:51:53+07:00"
+  },
+  "periksa": {
+    "mandiri": [
+      {
+        "ke": 1,
+        "nilai": "benar",
+        "catatan": "p2833-p2838: empat syarat asal dan catatan qiyas Ramadan pada Asyura yang 'tidak lepas dari tinjauan' sesuai teks."
+      },
+      {
+        "ke": 2,
+        "nilai": "benar",
+        "catatan": "p2839-p2843: tiga bentuk kerusakan dari cabang dengan contoh salam dan shalat gerhana sesuai."
+      },
+      {
+        "ke": 3,
+        "nilai": "benar",
+        "catatan": "p2844-p2847: tiga bentuk kerusakan dari jalan 'illah, catatan ta'lil dengan takaran dan 'illah sahabat sesuai; kutipan tepat."
+      },
+      {
+        "ke": 4,
+        "nilai": "benar",
+        "catatan": "p2848-p2854: salah tempat kias dan penjelasan perusak dugaan (rusak bagi yang tidak menduga kuat, tanpa dosa kecuali menyelisihi dalil pasti) sesuai."
+      },
+      {
+        "ke": 5,
+        "nilai": "benar",
+        "catatan": "p2856-p2862: kaum yang melarang 'illah dari khabar ahad dinilai rusak, catatan mazhab sahabat, dan penilaian sanggahan debat sebagai ilmu jadal sesuai; sikap refuted untuk tesis utama."
+      }
+    ],
+    "independen": null,
+    "kode": {
+      "aturan": "konten@1",
+      "lolos": true,
+      "sumber_sha256": "bfc02770f07c5340c70983fb13fce0d4aeb9cd981c97bf9e55513125ae83f0d5",
+      "draf_sha256": "6efa09506df882a37b93a112ffafcb34366bb3848e731d2dd1048d473526f230",
+      "waktu": "2026-11-27T20:55:56.949Z"
+    }
+  }
+}

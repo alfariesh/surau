@@ -1,0 +1,54 @@
+{
+  "format": "surau-konten/1",
+  "edition_id": 10,
+  "section_id": 1000033,
+  "lang": "id",
+  "versi": 1,
+  "menggantikan": null,
+  "status": "draf",
+  "asal": {
+    "pembuat": "claude-code",
+    "model": "claude-opus-5-5",
+    "plugin": "surau-redaksi@0.2.3",
+    "skill": "intisari-bab@1",
+    "operator": "agen",
+    "dibuat": "2026-11-28T03:28:20+07:00"
+  },
+  "periksa": {
+    "mandiri": [
+      {
+        "ke": 1,
+        "nilai": "benar",
+        "catatan": "p2403: tiga keadaan bertentangan, tanggal lebih dahulu kecuali barang di tangan salah satunya, dan penisbahan kepada asy-Syabramallisi sesuai teks."
+      }
+    ],
+    "independen": null,
+    "kode": {
+      "aturan": "konten@1",
+      "lolos": true,
+      "sumber_sha256": "f21c8dd601557351f7049d1eef3c64da1a7bee66cbf888b4823ff91c2da72158",
+      "draf_sha256": "52277ff29ab5d55e0e6fdd188c5f15ff44fbbc66f535e14fef0164c024a5d40a",
+      "waktu": "2026-11-27T20:44:11.636Z"
+    }
+  },
+  "jenis": "intisari-bab",
+  "isi": {
+    "inti": "Menurut keterangan yang dinukil Syaikh Nawawi dari asy-Syabramallisi, bila dua orang sama-sama membuktikan gadai atas barang yang sama, tanggal bukti dan penguasaan barang menentukan bukti mana yang dipakai.",
+    "ringkasan": "Far' pendek ini membahas dua orang yang masing-masing mendakwa seorang lainnya telah menggadaikan budaknya kepadanya, dan masing-masing mendatangkan bukti. Penulis menyebut kedua bukti saling bertentangan bila tanggalnya sama atau tidak disebutkan; bila tanggalnya berbeda, bukti yang lebih dahulu dipakai, kecuali barang itu berada di tangan salah satunya. Ia menutup dengan menyebut bahwa keterangan ini berasal dari asy-Syabramallisi.",
+    "gagasan": [
+      {
+        "judul": "Bukti yang didukung penguasaan barang didahulukan, menurut asy-Syabramallisi yang dinukil penulis",
+        "isi": "Bila dua orang masing-masing mendakwa seseorang telah menggadaikan budaknya kepadanya dan keduanya mendatangkan bukti, kedua bukti saling bertentangan jika tanggalnya sama, jika keduanya tidak menyebut tanggal, atau jika salah satunya tidak bertanggal. Bila keduanya bertanggal berbeda, yang diamalkan bukti bertanggal lebih dahulu, selama barang itu tidak berada di tangan salah satu dari keduanya. Bila berada di tangan salah satunya, buktinya didahulukan walau tanggalnya lebih belakangan, karena dikuatkan oleh penguasaan. Penulis menyebut keterangan ini dari asy-Syabramallisi.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [100002403],
+        "soal": {
+          "tanya": "Bukti siapa yang didahulukan bila barang gadai berada di tangan salah satu pendakwa, menurut keterangan asy-Syabramallisi?",
+          "jawab": "Bukti orang yang menguasai barang itu, walau tanggalnya lebih belakangan."
+        }
+      }
+    ],
+    "kutipan": [],
+    "istilah": []
+  }
+}

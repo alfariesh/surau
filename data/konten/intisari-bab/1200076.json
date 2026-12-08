@@ -1,0 +1,158 @@
+{
+  "format": "surau-konten/1",
+  "jenis": "intisari-bab",
+  "lang": "id",
+  "edition_id": 12,
+  "section_id": 1200076,
+  "versi": 1,
+  "menggantikan": null,
+  "status": "draf",
+  "isi": {
+    "inti": "Menurut al-Ghazali, setiap hukum syariat bisa dinasakh, bacaan dan hukum ayat bisa dinasakh terpisah, Al-Qur'an dan sunah saling menasakh, tetapi ijmak, qiyas zanni, dan ucapan sahabat tanpa sandaran tidak menasakh dalil pasti.",
+    "ringkasan": "Al-Ghazali menolak pendapat Mu'tazilah bahwa sebagian hukum tidak bisa dinasakh, membolehkan nasakh bacaan ayat tanpa hukumnya dan sebaliknya, serta membolehkan Al-Qur'an dinasakh sunah dan sebaliknya sambil menjawab keberatan yang dinisbahkan kepada asy-Syafi'i. Ia lalu menjelaskan bahwa ijmak tidak menasakh, mutawatir boleh dinasakh khabar ahad hanya di masa wahyu, nas pasti tidak dinasakh qiyas yang bersifat dugaan, dan bahwa ucapan sahabat tentang nasakh diterima menurut pendapat yang ia nilai lebih sahih.",
+    "gagasan": [
+      {
+        "judul": "Setiap hukum syariat bisa dinasakh, berbeda dengan Mu'tazilah, menurut al-Ghazali",
+        "isi": "Mu'tazilah berpendapat sebagian perbuatan punya sifat zati yang menuntut baik atau buruknya, seperti mengenal Allah dan syukur kepada pemberi nikmat, atau kekafiran dan kezaliman, sehingga hukumnya tidak bisa dinasakh. Al-Ghazali menyatakan dasar mereka, yaitu penilaian baik-buruk oleh akal dan kewajiban berbuat yang paling maslahat atas Allah, sudah ia batalkan. Namun ia mengakui dua batas: sesudah membebani, Allah tidak mungkin menasakh seluruh beban, karena kewajiban mengetahui nasakh dan dalilnya pasti tersisa, dan tidak mungkin membebani hamba agar tidak mengenal-Nya.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [120000802, 120000803],
+        "soal": {
+          "tanya": "Mengapa Allah tidak mungkin menasakh seluruh beban sesudah membebani hamba, menurut al-Ghazali?",
+          "jawab": "Karena kewajiban mengetahui nasakh, penasakh, dan dalilnya pasti tetap tersisa."
+        }
+      },
+      {
+        "judul": "Bacaan ayat dan hukumnya boleh dinasakh terpisah, menurut penulis, walau sebagian kaum menganggapnya mustahil",
+        "isi": "Menurut penulis, bacaan ayat boleh dinasakh tanpa hukumnya, hukumnya tanpa bacaannya, atau keduanya, dan hal itu boleh menurut akal serta terjadi dalam syariat. Bacaan, penulisan di mushaf, dan sahnya salat dengannya adalah hukum juga, dan setiap hukum bisa dinasakh. Kepada yang menganggap hukum mengikuti bacaan, ia menjawab bahwa dalil adalah tanda, bukan sebab, dan nasakh hanya memutus hubungan ayat dengan hamba, bukan meniadakan zatnya. Contohnya ayat fidyah bagi yang mampu berpuasa yang bacaannya tetap, dan riwayat tentang bacaan ayat rajam yang dinasakh sedangkan hukumnya tetap.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [120000806, 120000807, 120000808, 120000809, 120000810],
+        "soal": {
+          "tanya": "Apa jawaban penulis kepada yang berkata hukum ikut terhapus bila bacaan ayat dinasakh?",
+          "jawab": "Dalil hanyalah tanda, bukan sebab, sehingga hukum boleh tetap walau dalilnya tidak lagi dibaca."
+        }
+      },
+      {
+        "judul": "Al-Qur'an boleh dinasakh dengan sunah dan sebaliknya, menurut al-Ghazali, karena semuanya dari Allah",
+        "isi": "Al-Ghazali membolehkan Al-Qur'an dinasakh dengan sunah dan sunah dengan Al-Qur'an, karena semuanya dari Allah dan kesamaan jenis tidak disyaratkan. Contohnya, menghadap Baitul Maqdis ditetapkan sunah lalu dinasakh Al-Qur'an, demikian pula puasa Asyura dan bolehnya menunda salat sampai perang usai. Untuk arah sebaliknya, ia menilai contoh wasiat kerabat dan hukuman pezina masih perlu dikaji. Terhadap pendapat asy-Syafi'i yang melarang keduanya, ia menjawab bahwa bila maksudnya mustahil menurut akal, itu jelas tidak benar, dan bila maksudnya tidak terjadi, kejadiannya sudah dinukil.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [120000813, 120000814, 120000815, 120000816],
+        "soal": {
+          "tanya": "Apa contoh sunah yang dinasakh oleh Al-Qur'an menurut al-Ghazali?",
+          "jawab": "Menghadap Baitul Maqdis yang ditetapkan sunah lalu dinasakh oleh perintah menghadap Kakbah dalam Al-Qur'an."
+        }
+      },
+      {
+        "judul": "Penasakh hakiki tetap Allah Swt. walau disampaikan lewat lisan Rasul saw., menurut penulis",
+        "isi": "Pihak yang melarang nasakh Al-Qur'an dengan sunah berdalil dengan dua ayat. Penulis menjawab bahwa tidak ada yang berselisih bahwa Nabi saw. tidak menasakh dari dirinya sendiri, melainkan dengan wahyu yang bukan susunan Al-Qur'an. Kalam Allah satu; bila disampaikan dengan lafaz yang diperintahkan dibaca disebut Al-Qur'an, dan bila tanpa lafaz yang dibaca disebut sunah, tetapi penasakhnya tetap Allah. Janji mendatangkan yang lebih baik tidak mensyaratkan ayat baru itu sendiri yang menasakh, dan yang lebih baik adalah amalnya, karena lebih ringan atau lebih besar pahalanya.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [120000817, 120000818, 120000820, 120000821],
+        "soal": {
+          "tanya": "Apa beda Al-Qur'an dan sunah sebagai penyampai kalam Allah, menurut penulis?",
+          "jawab": "Al-Qur'an berlafaz tersusun yang diperintahkan dibaca, sedangkan sunah menyampaikan kalam itu tanpa lafaz yang dibaca."
+        }
+      },
+      {
+        "judul": "Ijmak tidak menasakh, dan khabar ahad hanya menasakh mutawatir di masa wahyu, menurut al-Ghazali",
+        "isi": "Menurut al-Ghazali, ijmak tidak menasakh karena tidak ada nasakh sesudah wahyu terputus; ijmak hanya menunjukkan adanya penasakh dari Al-Qur'an atau sunah. Tentang nasakh mutawatir dengan khabar ahad, ia memilih bahwa hal itu boleh menurut akal dan pernah terjadi di masa Nabi saw., seperti jamaah Quba yang berpaling ke Kakbah karena kabar satu orang. Sesudah beliau wafat, hal itu terlarang berdasarkan ijmak sahabat. Ia menolak anggapan bahwa itu mengangkat yang pasti dengan dugaan, sebab yang pasti itu pasti dengan syarat tidak datang kabar nasakhnya.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [120000823, 120000824, 120000825],
+        "soal": {
+          "tanya": "Mengapa ijmak tidak bisa menjadi penasakh menurut al-Ghazali?",
+          "jawab": "Karena tidak ada nasakh sesudah wahyu terputus; ijmak hanya menunjukkan penasakh yang datang di masa wahyu."
+        }
+      },
+      {
+        "judul": "Nas pasti yang mutawatir tidak dinasakh dengan qiyas yang bersifat dugaan, menurut penulis",
+        "isi": "Menurut penulis, sejalan dengan jumhur, nas pasti yang mutawatir tidak dinasakh dengan qiyas yang diketahui lewat dugaan, jelas maupun samar. Sebagian kecil berkata yang boleh mengkhususkan boleh menasakh; ia membantah karena pengkhususan adalah penjelasan, sedangkan nasakh adalah pembatalan. Kepada sebagian pengikut asy-Syafi'i yang membolehkan qiyas jali, ia menjawab: boleh bila yang dimaksud qiyas yang pasti. Yang dikira pasti ada tiga tingkat, misalnya larangan memukul orang tua dari larangan berkata kasar. Larangan ini berdasarkan wahyu, bukan akal, antara lain ijmak bahwa qiyas yang menyelisihi nas batal.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [120000827, 120000828, 120000830, 120000833, 120000834, 120000835],
+        "soal": {
+          "tanya": "Mengapa penulis menolak pendapat bahwa yang boleh mengkhususkan pasti boleh menasakh?",
+          "jawab": "Karena pengkhususan adalah penjelasan yang menetapkan, sedangkan nasakh adalah pengangkatan yang membatalkan."
+        }
+      },
+      {
+        "judul": "Ucapan sahabat bahwa suatu hukum telah dinasakh diterima, menurut pilihan al-Ghazali",
+        "isi": "Teks menetapkan bahwa bila sahabat menukil sabda Nabi saw. tentang nasakh, hukum yang ditetapkan khabar ahad menjadi dinasakh, tetapi hukum yang pasti tidak. Tentang ucapan sahabat bahwa suatu hukum telah dinasakh, al-Qadhi menolaknya, sebab sahabat mungkin mengira sesuatu sebagai nasakh padahal bukan; bila ia menyebut penasakhnya, dalil itu ditelaah sendiri, dan bila tidak, ia tidak diikuti. Menurut al-Ghazali, yang lebih sahih adalah menerimanya, sama seperti ucapan sahabat bahwa Nabi saw. memerintahkan atau melarang sesuatu, karena kedua lafaz itu tidak berbeda.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [120000838, 120000839],
+        "soal": {
+          "tanya": "Mengapa al-Ghazali menerima ucapan sahabat bahwa suatu hukum telah dinasakh?",
+          "jawab": "Karena ucapan itu sama dengan ucapan sahabat bahwa Nabi saw. memerintahkan atau melarang sesuatu, yang juga diterima."
+        }
+      }
+    ],
+    "kutipan": [
+      {
+        "gagasan": 2,
+        "passage_id": 120000808,
+        "char_start": 984,
+        "char_end": 1136,
+        "terjemahan": "Bila kami berkata ayat itu dinasakh, yang kami maksud adalah terputusnya hubungannya dengan hamba serta terangkatnya kandungan dan hukumnya, bukan terangkatnya zat ayat itu."
+      }
+    ],
+    "istilah": []
+  },
+  "asal": {
+    "pembuat": "claude-code",
+    "model": "claude-opus-5-5",
+    "plugin": "surau-redaksi@0.2.3",
+    "skill": "intisari-bab@1",
+    "operator": "agen",
+    "dibuat": "2026-11-28T12:00:00+07:00"
+  },
+  "periksa": {
+    "mandiri": [
+      {
+        "ke": 1,
+        "nilai": "benar",
+        "catatan": "p802-p803: pendapat Mu'tazilah dan dasarnya dibantah, dua batas (tidak menasakh semua beban, tidak melarang mengenal-Nya) sesuai teks."
+      },
+      {
+        "ke": 2,
+        "nilai": "benar",
+        "catatan": "p806-p810: tiga bentuk nasakh bacaan/hukum, jawaban dalil sebagai tanda, contoh fidyah dan rajam tanpa isi ayat; kutipan tepat."
+      },
+      {
+        "ke": 3,
+        "nilai": "benar",
+        "catatan": "p813-p816: contoh sunah dinasakh Al-Qur'an, contoh sebaliknya dinilai perlu dikaji, jawaban atas pendapat asy-Syafi'i sesuai teks."
+      },
+      {
+        "ke": 4,
+        "nilai": "benar",
+        "catatan": "p817-p821: jawaban atas dua dalil ayat, kalam satu disebut Al-Qur'an atau sunah, penasakh tetap Allah, dan makna lebih baik pada amal sesuai teks."
+      },
+      {
+        "ke": 5,
+        "nilai": "benar",
+        "catatan": "p823-p825: ijmak bukan penasakh, pilihan penulis (boleh akal, terjadi di masa Nabi, terlarang sesudahnya), kisah Quba, dan bantahan sesuai teks."
+      },
+      {
+        "ke": 6,
+        "nilai": "benar",
+        "catatan": "p827-p835: sikap jumhur yang diikuti penulis, bantahan atas yang menyamakan takhsis dan nasakh, jawaban soal qiyas jali, larangan bersifat wahyu sesuai teks."
+      },
+      {
+        "ke": 7,
+        "nilai": "benar",
+        "catatan": "p838-p839: pendapat al-Qadhi dilaporkan, pilihan al-Ghazali (lebih sahih menerima seperti amara/naha) sesuai teks; batas khabar ahad dan pasti dipertahankan."
+      }
+    ],
+    "independen": null,
+    "kode": {
+      "aturan": "konten@1",
+      "lolos": true,
+      "sumber_sha256": "d3e5bdbdb2d86db2b936a4d07f54c0459a92aec852e7360c2214610c4c79b76b",
+      "draf_sha256": "c214a719e7c1838335b81e976a3e1b6f96d8d1986e60489b0ad66e0e2734b823",
+      "waktu": "2026-11-27T20:37:21.174Z"
+    }
+  }
+}

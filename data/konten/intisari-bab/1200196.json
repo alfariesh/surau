@@ -1,0 +1,165 @@
+{
+  "format": "surau-konten/1",
+  "jenis": "intisari-bab",
+  "lang": "id",
+  "edition_id": 12,
+  "section_id": 1200196,
+  "versi": 1,
+  "menggantikan": null,
+  "status": "draf",
+  "isi": {
+    "inti": "Menurut al-Ghazali, bahasa memang punya bentuk lafaz umum, terbukti dari cara orang berakal menilai taat dan durhaka, walau banyak dalil kaum penganut umum sendiri lemah.",
+    "ringkasan": "Al-Ghazali memetakan lima jenis bentuk umum menurut penganutnya dan tiga mazhab: penganut khusus, penganut umum, dan kaum waqifiyyah. Ia mengkritik ketidakkonsistenan sebagian waqifiyyah, lalu menyanggah lima dalil penganut umum, membantah penganut khusus, dan menjawab tiga syubhat kaum yang tawaqquf seperti al-Qadhi dan al-Asy'ari. Sesudah itu ia menyajikan jalan yang ia pilih untuk menetapkan umum, yaitu kebiasaan orang berakal dalam menilai taat dan durhaka tanpa qarinah. Penutupnya membahas lafaz umum yang dikhususkan: apakah menjadi kiasan, dan bahwa ia tetap menjadi hujah pada sisanya.",
+    "gagasan": [
+      {
+        "judul": "Lima bentuk lafaz umum diperselisihkan tiga mazhab, menurut nukilan al-Ghazali",
+        "isi": "Al-Ghazali menukil lima bentuk umum menurut penganutnya: lafaz jamak, kata man dan ma untuk syarat, lafaz penafian, kata tunggal beralif lam, dan kata penguat seperti kullu dan jami'. Penganut khusus menganggapnya untuk jamak paling sedikit, penganut umum untuk seluruh cakupan, dan kaum waqifiyyah menganggapnya musytarak. Di antara penganut umum ada perbedaan rinci; al-Ghazali menilai lebih kuat bahwa jamak tanpa alif lam tidak mencakup semua, sedangkan jamak beralif lam lebih kuat untuk seluruh cakupan.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [120001907, 120001908, 120001909, 120001910, 120001914, 120001916],
+        "soal": {
+          "tanya": "Apa pendapat kaum waqifiyyah tentang bentuk-bentuk lafaz umum?",
+          "jawab": "Bentuk itu musytarak, layak untuk seluruh cakupan, jamak paling sedikit, atau bilangan di antaranya."
+        }
+      },
+      {
+        "judul": "Membatasi tawaqquf hanya pada berita bertentangan dengan dalil waqifiyyah sendiri, menurut al-Ghazali",
+        "isi": "Sebagian waqifiyyah berkata tawaqquf hanya pada lafaz umum dalam berita, janji, dan ancaman, bukan dalam perintah dan larangan, karena perintah harus dipahami. Al-Ghazali menilai pendapat ini rusak dan tidak pantas bagi mazhab waqifiyyah, sebab dalil mereka tidak membedakan jenis kalimat, dan ada berita yang juga wajib dipahami. Ia juga mengoreksi ungkapan yang dipakai Syekh Abul Hasan al-Asy'ari dan sekelompok ulama: orang yang tawaqquf tidak semestinya menyebutnya lafaz umum, melainkan berkata tawaqquf wajib pada bentuk jamak dan alat syarat.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [120001917, 120001918],
+        "soal": {
+          "tanya": "Mengapa al-Ghazali menolak tawaqquf yang hanya berlaku pada berita, bukan perintah?",
+          "jawab": "Dalil waqifiyyah tidak membedakan jenis kalimat, dan ada berita yang juga wajib dipahami."
+        }
+      },
+      {
+        "judul": "Lima dalil penganut umum disanggah satu per satu oleh al-Ghazali",
+        "isi": "Al-Ghazali menyanggah dalil penganut umum. Kebutuhan manusia akan lafaz umum adalah kias dalam bahasa, padahal bahasa ditetapkan lewat nukilan, dan orang Arab pun tidak membuat kata khusus untuk masa sekarang dan bau. Pengecualian bisa berfungsi memutus kemungkinan masuk, bukan hanya mengeluarkan yang pasti masuk. Penguat seperti kullu cocok untuk jamak berapa pun. Qarinah keadaan bisa menghasilkan ilmu pasti tentang maksud umum. Ijmak sahabat mungkin hanya dari sebagian, atau disertai qarinah. Walau begitu, kesimpulan umumnya tetap ia tetapkan lewat jalan lain.",
+        "sikap": "refuted",
+        "jenis": "idea",
+        "dasar": [120001920, 120001921, 120001922, 120001924, 120001926, 120001927],
+        "soal": {
+          "tanya": "Apa kegunaan kedua pengecualian menurut sanggahan al-Ghazali?",
+          "jawab": "Memutus kemungkinan masuknya sesuatu yang layak tercakup, bukan hanya mengeluarkan yang pasti tercakup."
+        }
+      },
+      {
+        "judul": "Jamak paling sedikit yang pasti tidak menjadikan sisanya kiasan, bantah al-Ghazali atas penganut khusus",
+        "isi": "Sebagian kaum berkata kata fakir, miskin, dan musyrik dibawa kepada jamak paling sedikit karena itulah yang pasti, sedangkan sisanya diragukan. Al-Ghazali menilai penalaran ini rusak: kepastian sebagian tidak menunjukkan bahwa pemakaian untuk lebih banyak adalah kiasan, seperti tiga yang pasti dari kata sepuluh tidak membuat sisanya kiasan. Ia juga menunjukkan pertentangan: bila hanya tiga yang dipahami, sisanya pasti tidak masuk; bila sisanya diragukan, mereka meragukan inti masalah itu sendiri.",
+        "sikap": "refuted",
+        "jenis": "idea",
+        "dasar": [120001935, 120001936],
+        "soal": {
+          "tanya": "Contoh apa yang dipakai al-Ghazali untuk menolak penganut khusus?",
+          "jawab": "Tiga sudah pasti tercakup dalam kata sepuluh, tetapi itu tidak membuat sisanya menjadi kiasan."
+        }
+      },
+      {
+        "judul": "Syubhat kaum yang tawaqquf dalam umum hanyalah tuntutan dalil, jawab al-Ghazali",
+        "isi": "Al-Qadhi, al-Asy'ari, dan sekelompok ahli kalam memilih tawaqquf dengan tiga syubhat: makna umum tidak diketahui lewat akal atau nukilan mutawatir; orang Arab memakai bentuk itu untuk umum dan khusus sehingga musytarak; dan pertanyaan apakah yang dimaksud sebagian atau semua dianggap wajar. Al-Ghazali menjawab bahwa dua syubhat pertama hanya menuntut dalil, bukan dalil, karena orang Arab juga memakai hakikat dan kiasan. Pertanyaan dianggap wajar karena kiasan sering dipakai, atau karena kebiasaan pembicara menjadi qarinah yang bertentangan dengan lafaz.",
+        "sikap": "refuted",
+        "jenis": "idea",
+        "dasar": [120001936, 120001937, 120001938, 120001939, 120001940],
+        "soal": {
+          "tanya": "Mengapa al-Ghazali menilai syubhat pertama kaum yang tawaqquf bukan dalil?",
+          "jawab": "Syubhat itu hanya menuntut dalil; ia mengakui tanpa dalil umum tidak bisa ditetapkan, lalu ia menyebut dalilnya."
+        }
+      },
+      {
+        "judul": "Penilaian orang berakal atas taat dan durhaka membuktikan lafaz umum, menurut al-Ghazali",
+        "isi": "Jalan yang dipilih al-Ghazali: semua bahasa butuh bentuk umum, dan buktinya ada empat, yaitu celaan atas yang durhaka terhadap perintah umum, gugurnya celaan atas yang taat, dustanya berita umum yang terbantah, dan bolehnya menghalalkan sesuatu berdasar lafaz umum. Tuan yang menyuruh memberi setiap orang yang masuk rumah tidak bisa mencela budak karena memberi orang pendek. Setiap qarinah yang diandaikan lawan bisa diandaikan tidak ada, misalnya perintah tertulis dari orang jujur yang segera wafat. Karena itu sahabat berpegang pada lafaz umum semata selama tidak ada qarinah pengkhusus.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [120001941, 120001942, 120001943, 120001944, 120001945, 120001946],
+        "soal": {
+          "tanya": "Apa empat hal yang menurut al-Ghazali membuktikan adanya bentuk umum?",
+          "jawab": "Celaan atas yang durhaka, gugurnya celaan atas yang taat, dustanya berita umum, dan bolehnya menghalalkan berdasar lafaz umum."
+        }
+      },
+      {
+        "judul": "Lafaz umum yang dikhususkan tetap menjadi hujah pada sisanya, menurut al-Ghazali",
+        "isi": "Tentang lafaz umum yang dikhususkan ada empat pendapat apakah ia menjadi kiasan; al-Qadhi menganggapnya kiasan bila pengkhususnya dalil terpisah, bukan pengecualian yang bersambung. Al-Ghazali menambahkan bahwa pengecualian lebih tepat dipahami sebagai penarikan sesudah penetapan. Sebagian penganut umum dan kaum Qadariyah menganggapnya menjadi mujmal. Al-Ghazali menilai yang benar: ia tetap hujah pada sisanya, kecuali yang dikecualikan tidak diketahui, karena dalil pengkhusus hanya memalingkan sebagian, dan sahabat tetap berpegang pada lafaz umum walau hampir semua lafaz umum dikhususkan.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [120001951, 120001952, 120001953, 120001954, 120001955, 120001956],
+        "soal": {
+          "tanya": "Kapan lafaz umum yang dikhususkan tidak lagi menjadi hujah menurut al-Ghazali?",
+          "jawab": "Bila yang dikecualikan darinya tidak diketahui, misalnya pengecualian seorang lelaki tanpa ditentukan."
+        }
+      }
+    ],
+    "kutipan": [
+      {
+        "gagasan": 6,
+        "passage_id": 120001945,
+        "char_start": 558,
+        "char_end": 696,
+        "terjemahan": "Dengan ini jelas bahwa para sahabat berpegang pada lafaz-lafaz umum semata-mata karena lafaznya dan tidak adanya qarinah yang mengkhususkan."
+      },
+      {
+        "gagasan": 7,
+        "passage_id": 120001955,
+        "char_start": 805,
+        "char_end": 881,
+        "terjemahan": "Yang benar, ia tetap menjadi hujah, kecuali bila yang dikecualikan darinya sesuatu yang tidak diketahui."
+      }
+    ],
+    "istilah": []
+  },
+  "asal": {
+    "pembuat": "claude-code",
+    "model": "claude-opus-5-5",
+    "plugin": "surau-redaksi@0.2.3",
+    "skill": "intisari-bab@1",
+    "operator": "agen",
+    "dibuat": "2026-11-28T12:45:00+07:00"
+  },
+  "periksa": {
+    "mandiri": [
+      {
+        "ke": 1,
+        "nilai": "benar",
+        "catatan": "p1907-p1916: lima bentuk, tiga mazhab, dan preferensi penulis dalam dua masalah rinci penganut umum (p1916 yang tanpa alif lam tidak mencakup semua; p1917 alif lam lebih kuat) sesuai teks; sikap reported untuk peta mazhab."
+      },
+      {
+        "ke": 2,
+        "nilai": "benar",
+        "catatan": "p1917-p1918: pembatasan tawaqquf pada berita dinilai rusak dengan dua alasan, dan tanbih atas ungkapan al-Asy'ari dan sekelompok ulama setia."
+      },
+      {
+        "ke": 3,
+        "nilai": "benar",
+        "catatan": "p1920-p1930: sanggahan atas lima dalil (tawqif bahasa, masa sekarang dan bau, dua fungsi pengecualian, penguat, qarinah, ijmak sebagian) sesuai teks; draf menyebut penulis tetap menetapkan umum lewat jalan lain."
+      },
+      {
+        "ke": 4,
+        "nilai": "benar",
+        "catatan": "p1935-p1936: argumen kadar pasti penganut khusus, contoh sepuluh, dan pertentangan dalam ucapan mereka sesuai teks."
+      },
+      {
+        "ke": 5,
+        "nilai": "benar",
+        "catatan": "p1936-p1940: pemegang tawaqquf (al-Qadhi, al-Asy'ari, sekelompok ahli kalam), tiga syubhat, dan jawaban penulis sesuai teks."
+      },
+      {
+        "ke": 6,
+        "nilai": "benar",
+        "catatan": "p1941-p1946: empat bukti, contoh tuan dan budak, andaian tanpa qarinah, dan kesimpulan tentang sahabat sesuai teks; kutipan tepat."
+      },
+      {
+        "ke": 7,
+        "nilai": "benar",
+        "catatan": "p1951-p1956: empat pendapat kiasan, pendapat al-Qadhi, tambahan penulis tentang pengecualian, pendapat mujmal (Qadariyah), dan pilihan penulis tetap hujah kecuali yang dikecualikan tidak diketahui sesuai teks; kutipan tepat."
+      }
+    ],
+    "independen": null,
+    "kode": {
+      "aturan": "konten@1",
+      "lolos": true,
+      "sumber_sha256": "d820b8251f940c286480076a5d84f0aedb75a27b45e4ce813328bce56dd63f0f",
+      "draf_sha256": "d74a9048dbf56906d97c82e79580f5ee85655bfc14ad643a35cc2a20c1a315b3",
+      "waktu": "2026-11-27T20:41:42.692Z"
+    }
+  }
+}

@@ -1,0 +1,86 @@
+{
+  "format": "surau-konten/1",
+  "edition_id": 10,
+  "section_id": 1000031,
+  "lang": "id",
+  "versi": 1,
+  "menggantikan": null,
+  "status": "draf",
+  "asal": {
+    "pembuat": "claude-code",
+    "model": "claude-opus-5-5",
+    "plugin": "surau-redaksi@0.2.3",
+    "skill": "intisari-bab@1",
+    "operator": "agen",
+    "dibuat": "2026-11-28T10:30:00+07:00"
+  },
+  "periksa": {
+    "mandiri": [
+      {
+        "ke": 1,
+        "nilai": "benar",
+        "catatan": "p353-p356: perselisihan sifat akad sah, sumpah satu dengan penafian dulu, sumpah ahli waris, akad tidak batal dengan sumpah, pembatalan oleh pihak atau hakim, pengembalian barang sesuai."
+      },
+      {
+        "ke": 2,
+        "nilai": "benar",
+        "catatan": "p357: tanpa saling sumpah pada beda jenis akad, pengembalian seribu dan barang, pengaku sah dibenarkan pada umumnya beserta contoh pengecualian sesuai."
+      },
+      {
+        "ke": 3,
+        "nilai": "kurang",
+        "catatan": "p357-p358: dua kasus barang cacat sesuai teks, tetapi rumusan pihak yang dibenarkan pada kasus tanggungan agak ringkas dibanding contoh di teks."
+      }
+    ],
+    "independen": null,
+    "kode": {
+      "aturan": "konten@1",
+      "lolos": true,
+      "sumber_sha256": "4b453786542a11bd50f618574e83dd53ba88e1535856ec2bc0a7c290e03cb5b9",
+      "draf_sha256": "c5334e8b923e68aac593bfe928b68433b6ed0f54993b40033e8cc92c6782f73b",
+      "waktu": "2026-11-27T20:40:41.760Z"
+    }
+  },
+  "jenis": "intisari-bab",
+  "isi": {
+    "inti": "Menurut Syaikh Nawawi, dua pihak akad yang berselisih tentang sifat akad yang sah tanpa bukti saling bersumpah, lalu akad dapat dibatalkan bila mereka tetap berselisih.",
+    "ringkasan": "Syaikh Nawawi menjelaskan perselisihan dua pihak akad atau ahli waris mereka tentang kadar, jenis, sifat, atau barang dalam akad yang sah, tata cara sumpah yang menggabungkan penafian dan penetapan, dan kewenangan hakim membatalkan akad bila mereka bersikeras, beserta akibatnya. Ia lalu membahas perselisihan tentang jenis akad, seperti jual beli melawan gadai atau hibah, perselisihan tentang sah tidaknya akad dengan pengecualiannya, dan perselisihan tentang barang yang dikembalikan karena cacat.",
+    "gagasan": [
+      {
+        "judul": "Dua pihak akad yang berselisih tanpa bukti saling bersumpah, menurut penulis",
+        "isi": "Menurut penulis, bila dua pihak akad, wakil, atau ahli waris mereka berselisih tentang sifat akad yang sah, seperti kadar, jenis, sifat, atau barang yang diakadkan, dan tidak ada bukti atau bukti keduanya saling bertentangan, masing-masing bersumpah. Sumpahnya satu, mendahulukan penafian lalu penetapan, seperti tidak menjual dengan seratus tetapi dengan seribu. Ahli waris bersumpah pasti dalam penetapan dan dengan tidak tahu dalam penafian. Akad tidak batal karena sumpah; hakim mengajak keduanya sepakat, dan bila bersikeras, masing-masing atau hakim boleh membatalkannya. Pembeli lalu mengembalikan barang dengan tambahan yang menyatu, atau nilainya bila rusak.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [100002353, 100002354, 100002355, 100002356],
+        "soal": {
+          "tanya": "Apakah akad batal dengan sumpah kedua pihak menurut penulis?",
+          "jawab": "Tidak; hakim mengajak mereka sepakat, dan bila bersikeras akad boleh dibatalkan."
+        }
+      },
+      {
+        "judul": "Pengaku akad yang sah dibenarkan pada umumnya, menurut penulis",
+        "isi": "Penulis menyebut bila satu pihak mengaku jual beli dan yang lain mengaku gadai atau hibah, tidak ada saling sumpah karena mereka tidak sepakat pada satu akad; masing-masing bersumpah menafikan klaim lawannya, lalu pengaku jual beli mengembalikan seribu dan mengambil barangnya beserta tambahannya. Bila berselisih tentang sah tidaknya akad, yang mengaku sah dibenarkan dengan sumpah pada umumnya, karena lahirnya akad adalah sah. Pengecualiannya antara lain penjual yang mengaku maksudnya satu hasta tertentu dari tanah, dan orang yang mengaku menjual saat masih kecil bila itu mungkin.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [100002357],
+        "soal": {
+          "tanya": "Mengapa pengaku sahnya akad dibenarkan pada umumnya menurut penulis?",
+          "jawab": "Karena yang lahir dalam akad-akad adalah sah."
+        }
+      },
+      {
+        "judul": "Penulis membedakan sengketa barang cacat dari tanggungan dan barang tertentu",
+        "isi": "Menurut penulis, bila barang yang dikembalikan karena cacat diterima sebagai pelunasan sesuatu dalam tanggungan, seperti harga atau barang pesanan salam, lalu pihak lain mengingkari bahwa itu barang yang ia serahkan, pihak yang menerima dan mengembalikannya dibenarkan dengan sumpah, karena asalnya barang masih dalam tanggungan. Bila yang dikembalikan barang tertentu dalam akad, pihak yang mengingkari dibenarkan dengan sumpah, karena keduanya sepakat barang telah diterima dan berselisih tentang sebab pembatalan, sedangkan asalnya tidak ada cacat. Perampas yang mengembalikan barang dan penerima titipan juga dibenarkan.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [100002357, 100002358],
+        "soal": {
+          "tanya": "Siapa yang dibenarkan bila barang tertentu dalam akad dikembalikan karena cacat lalu diingkari menurut penulis?",
+          "jawab": "Pihak yang mengingkari, karena asalnya tidak ada cacat dan akad tetap berlaku."
+        }
+      }
+    ],
+    "kutipan": [],
+    "istilah": []
+  }
+}

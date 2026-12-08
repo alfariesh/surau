@@ -1,0 +1,126 @@
+{
+  "format": "surau-konten/1",
+  "edition_id": 10,
+  "section_id": 1000028,
+  "lang": "id",
+  "versi": 1,
+  "menggantikan": null,
+  "status": "draf",
+  "asal": {
+    "pembuat": "claude-code",
+    "model": "claude-opus-5-5",
+    "plugin": "surau-redaksi@0.2.3",
+    "skill": "intisari-bab@1",
+    "operator": "agen",
+    "dibuat": "2026-11-28T10:30:00+07:00"
+  },
+  "periksa": {
+    "mandiri": [
+      {
+        "ke": 1,
+        "nilai": "benar",
+        "catatan": "p307-p312: definisi, dua macam khiyar, khiyar majelis, berakhir dengan memilih atau berpisah menurut kebiasaan sekitar tiga hasta, tidak dengan mati, pindah ke ahli waris sesuai."
+      },
+      {
+        "ke": 2,
+        "nilai": "benar",
+        "catatan": "p313-p317: khiyar syarat untuk kedua pihak, satu pihak, atau orang lain, tiga hari atau kurang, tidak pada riba dan salam, kepemilikan selama khiyar sesuai."
+      },
+      {
+        "ke": 3,
+        "nilai": "benar",
+        "catatan": "p318-p320: tiga sumber khiyar kekurangan, syarat sifat, definisi cacat lama, cacat sesudah akad sebelum serah terima, kecuali perbuatan pembeli sesuai."
+      },
+      {
+        "ke": 4,
+        "nilai": "benar",
+        "catatan": "p321-p330: enam macam cacat dan contoh cacat budak, tujuh tahun untuk mengompol, hidung berlubang bukan cacat menurut nukilan asy-Syabramallisi sesuai."
+      },
+      {
+        "ke": 5,
+        "nilai": "benar",
+        "catatan": "p331-p333: penipuan yang memberi khiyar dan yang tidak, kaca dikira permata, khiyar segera secara ijmak, uzur orang jahil dengan sumpah, tanpa ganti rugi bila lalai sesuai."
+      }
+    ],
+    "independen": null,
+    "kode": {
+      "aturan": "konten@1",
+      "lolos": true,
+      "sumber_sha256": "f27cff62a583cb953d0ac5b414e772855ced4889cefebacd3576a24ee40f710b",
+      "draf_sha256": "440859ac24da611cb9cde20dea89549bda1e95f580ac21beec79096f38eef3d3",
+      "waktu": "2026-11-27T20:40:41.249Z"
+    }
+  },
+  "jenis": "intisari-bab",
+  "isi": {
+    "inti": "Menurut Syaikh Nawawi, khiyar dalam jual beli ada dua macam, khiyar menimbang lewat majelis dan syarat, serta khiyar kekurangan karena syarat yang tidak terpenuhi, cacat lama, atau penipuan.",
+    "ringkasan": "Syaikh Nawawi mendefinisikan khiyar sebagai memilih yang lebih baik antara meneruskan dan membatalkan jual beli, lalu membaginya menjadi khiyar menimbang dan khiyar kekurangan. Ia menjelaskan khiyar majelis dan apa yang memutusnya, khiyar syarat dengan batas tiga hari dan kepemilikan selama masa khiyar, lalu khiyar kekurangan karena syarat yang tidak terpenuhi dan cacat lama. Sesudah itu ia menyebut enam macam cacat dan contoh cacat budak dan hewan, penipuan yang memberi khiyar dan yang tidak, serta kewajiban segera mengembalikan barang cacat.",
+    "gagasan": [
+      {
+        "judul": "Khiyar majelis berakhir dengan saling memilih atau berpisah badan, menurut penulis",
+        "isi": "Penulis mendefinisikan khiyar sebagai memilih yang lebih baik dari dua hal, yaitu meneruskan atau membatalkan jual beli. Ia ada dua: khiyar menimbang, dengan sebab majelis dan syarat, dan khiyar kekurangan. Khiyar majelis berlaku pada setiap tukar-menukar murni atas barang selama keduanya di majelis. Ia berakhir bila keduanya memilih akad mengikat, secara tegas atau tersirat, atau bila berpisah badan menurut kebiasaan, seperti berjalan sekitar tiga hasta, walau karena lupa. Ia tidak berakhir karena mati, gila, pingsan, atau tidur; khiyar berpindah kepada ahli waris. Menurunkan tirai atau membangun dinding tidak dihitung berpisah.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [100002307, 100002309, 100002310, 100002311, 100002312],
+        "soal": {
+          "tanya": "Apakah khiyar majelis berakhir bila salah satu pihak wafat di majelis menurut penulis?",
+          "jawab": "Tidak; khiyarnya berpindah kepada ahli waris yang layak."
+        }
+      },
+      {
+        "judul": "Khiyar syarat paling lama tiga hari berturut-turut, menurut penulis",
+        "isi": "Menurut penulis, khiyar syarat boleh untuk kedua pihak atau salah satunya, dan boleh juga disyaratkan untuk orang lain yang lebih paham, asal masanya dijelaskan. Masanya tiga hari berturut-turut atau kurang, tidak lebih, mengikuti batas nash, dan dihitung dari akad bila disyaratkan di dalamnya. Khiyar syarat tidak boleh pada akad yang mengharamkan berpisah sebelum serah terima, seperti barang riba dan salam. Selama masa khiyar, barang milik penjual bila khiyar miliknya, milik pembeli bila khiyar milik pembeli, dan tertangguh bila milik keduanya, lalu ditetapkan sejak akad sesuai hasilnya.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [100002313, 100002315, 100002316, 100002317],
+        "soal": {
+          "tanya": "Berapa lama paling banyak masa khiyar syarat menurut penulis?",
+          "jawab": "Tiga hari berturut-turut, dan boleh kurang dari itu asal ditentukan."
+        }
+      },
+      {
+        "judul": "Cacat lama memberi khiyar kepada pihak yang tidak mengetahuinya, menurut penulis",
+        "isi": "Penulis menyebut khiyar kekurangan muncul karena luputnya tujuan yang diduga, akibat syarat, kebiasaan umum, atau penipuan perbuatan. Bila disyaratkan sifat yang dituju, seperti budak pandai menulis, lalu tidak ada, pembeli berhak khiyar segera. Cacat lama, yaitu segala yang mengurangi barang atau nilainya sehingga luput tujuan yang benar dan umumnya tidak ada pada jenisnya, memberi khiyar kepada pihak yang tidak tahu. Cacat yang muncul sesudah akad sebelum serah terima juga memberi khiyar, karena barang masih tanggungan penjual, kecuali bila disebabkan perbuatan pembeli sendiri.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [100002318, 100002319, 100002320],
+        "soal": {
+          "tanya": "Apakah pembeli punya khiyar bila cacat terjadi karena perbuatannya sebelum serah terima menurut penulis?",
+          "jawab": "Tidak, bahkan perbuatan itu menghalanginya mengembalikan barang karena cacat lama."
+        }
+      },
+      {
+        "judul": "Penulis membagi cacat menjadi enam macam sesuai babnya",
+        "isi": "Menurut penulis, cacat ada enam macam: cacat barang jualan, cacat hewan kurban, hadyu, dan akikah (yang mengurangi daging), cacat sewa (yang memengaruhi manfaat sampai tampak beda upah), cacat nikah (yang membuat enggan bersetubuh), cacat mahar bila talak sebelum bersetubuh, dan cacat kafarat (yang merugikan kerja secara nyata). Contoh cacat budak antara lain istihadhah, mencuri, kabur kecuali dengan alasan yang dibenarkan, berzina walau sekali dan sudah bertobat, dan mengompol yang menjadi kebiasaan sesudah usia tujuh tahun. Hidung atau telinga berlubang tidak termasuk cacat karena untuk hiasan, sebagaimana ia nukil dari asy-Syabramallisi.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [100002321, 100002326, 100002327, 100002328, 100002329, 100002330],
+        "soal": {
+          "tanya": "Kapan mengompol dihitung cacat pada budak menurut penulis?",
+          "jawab": "Bila menjadi kebiasaan, usianya sudah tujuh tahun, dan masih terjadi di tangan pembeli."
+        }
+      },
+      {
+        "judul": "Mengembalikan barang cacat harus segera menurut ijmak, dengan uzur bagi orang jahil",
+        "isi": "Penulis menyebut penipuan perbuatan haram dan memberi pembeli khiyar, seperti menahan susu hewan, memerahkan pipi, atau menghitamkan rambut budak. Tidak ada khiyar karena mengotori baju budak dengan tinta agar dikira penulis, atau karena kerugian besar seperti mengira kaca sebagai permata, karena pembeli lalai tidak meneliti. Khiyar karena cacat wajib segera menurut ijmak, karena asal jual beli adalah mengikat. Orang yang tidak tahu haknya, seperti baru masuk Islam atau tumbuh jauh dari ulama, dimaafkan dengan sumpah. Bila hak mengembalikan gugur karena kelalaiannya, ia tidak berhak ganti rugi.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [100002331, 100002332, 100002333],
+        "soal": {
+          "tanya": "Mengapa pembeli yang mengira kaca sebagai permata tidak punya khiyar menurut penulis?",
+          "jawab": "Karena ia lalai, membeli menurut dugaannya tanpa meneliti."
+        }
+      }
+    ],
+    "kutipan": [
+      {
+        "gagasan": 5,
+        "passage_id": 100002332,
+        "char_start": 149,
+        "char_end": 299,
+        "terjemahan": "Karena asal dalam jual beli adalah mengikat, sehingga khiyar itu batal dengan menunda tanpa uzur, dan karena ia khiyar yang ditetapkan syariat untuk menolak bahaya dari harta, maka ia bersifat segera seperti syuf'ah."
+      }
+    ],
+    "istilah": []
+  }
+}

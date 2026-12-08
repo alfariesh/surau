@@ -1,0 +1,165 @@
+{
+  "format": "surau-konten/1",
+  "jenis": "intisari-bab",
+  "lang": "id",
+  "edition_id": 12,
+  "section_id": 1200172,
+  "versi": 1,
+  "menggantikan": null,
+  "status": "draf",
+  "isi": {
+    "inti": "Menurut al-Ghazali, ta'wil adalah kemungkinan yang didukung dalil sampai lebih kuat daripada makna zhahir; makin jauh kemungkinannya, makin kuat dalil yang dibutuhkan, dan banyak ta'wil yang diperselisihkan masuk wilayah ijtihad.",
+    "ringkasan": "Al-Ghazali menjelaskan tiga pemakaian istilah nash dan memilih yang kedua, yaitu lafaz tanpa kemungkinan lain sama sekali. Ia lalu menetapkan dasar ta'wil: kemungkinan yang didukung dalil, dengan kekuatan dalil sebanding jauhnya kemungkinan. Sepuluh contoh menyusul. Lima tentang ta'wil zhahir, seperti ta'wil Abu Hanifah atas hadits Ghailan, zakat dengan nilai, golongan penerima zakat, dan memberi makan enam puluh miskin. Lima tentang pengkhususan yang umum, kuat atau lemah. Ia menutup dengan kaidah bahwa mengeluarkan kasus langka dari keumuman itu dekat, sedangkan membatasi lafaz pada kasus langka tidak bisa diterima.",
+    "gagasan": [
+      {
+        "judul": "Nash paling tepat berarti lafaz tanpa kemungkinan makna lain, menurut al-Ghazali",
+        "isi": "Al-Ghazali menyebut nash sebagai istilah bersama dengan tiga pemakaian. Pertama, pemakaian asy-Syafi'i yang menyebut zhahir sebagai nash, sesuai bahasa karena nash berarti tampak. Kedua, yang paling masyhur: lafaz yang sama sekali tidak mengandung kemungkinan lain, seperti bilangan lima. Ketiga, lafaz yang tidak mengandung kemungkinan yang didukung dalil. Ketiganya boleh dipakai, tetapi menurutnya pemakaian kedua paling tepat dan paling jauh dari kerancuan dengan zhahir. Satu lafaz bisa sekaligus nash, zhahir, dan mujmal terhadap tiga makna yang berbeda.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [120001681, 120001682, 120001683, 120001684, 120001685],
+        "soal": {
+          "tanya": "Pemakaian istilah nash mana yang dinilai paling tepat oleh al-Ghazali?",
+          "jawab": "Lafaz yang sama sekali tidak mengandung kemungkinan makna lain, baik dekat maupun jauh."
+        }
+      },
+      {
+        "judul": "Kemungkinan makna yang jauh butuh dalil kuat agar ta'wil diterima, menurut penulis",
+        "isi": "Penulis mendefinisikan ta'wil sebagai kemungkinan yang didukung dalil sehingga lebih kuat dalam dugaan daripada makna zhahir, dan hampir setiap ta'wil memalingkan lafaz dari hakikat ke majaz. Kemungkinan yang dekat cukup didukung dalil yang dekat, sedangkan yang jauh butuh dalil kuat. Dalil itu bisa berupa qarinah, qiyas, atau zhahir lain yang lebih kuat, seperti memaknai riba hanya pada penundaan sebagai pertukaran dua jenis berbeda demi mengompromikannya dengan nash riba kelebihan. Dalam perkara akal, hanya nash tanpa kemungkinan sama sekali yang boleh dipegang.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [120001686, 120001687, 120001688, 120001689],
+        "soal": {
+          "tanya": "Dalil seperti apa yang dibutuhkan ta'wil dengan kemungkinan makna yang jauh, menurut penulis?",
+          "jawab": "Dalil yang kuat, sehingga mengambil kemungkinan jauh itu lebih kuat dugaannya daripada menyelisihi dalil tersebut."
+        }
+      },
+      {
+        "judul": "Qarinah yang berhimpun melemahkan ta'wil Abu Hanifah atas hadits Ghailan, menurut al-Ghazali",
+        "isi": "Abu Hanifah memaknai perintah untuk mempertahankan empat istri kepada Ghailan sebagai perintah menikah baru, padahal zhahirnya kelanjutan nikah. Al-Ghazali mengakui ta'wil itu mungkin dan didukung qiyas, tetapi sejumlah qarinah menguatkan zhahir: pemahaman sahabat yang hadir, pemberian pilihan, tidak disebutnya syarat nikah, dan lainnya. Satu per satu tidak membatalkan ta'wil, tetapi bersama-sama membuat zhahir lebih kuat. Ia menegaskan tidak memastikan batalnya ta'wil itu. Ta'wil lain, bahwa peristiwanya terjadi sebelum ada pembatasan jumlah istri, ia nilai tidak berdasar nukilan.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [120001691, 120001692, 120001693, 120001699, 120001701],
+        "soal": {
+          "tanya": "Apakah al-Ghazali memastikan batalnya ta'wil Abu Hanifah atas hadits Ghailan?",
+          "jawab": "Tidak; ia hanya menilai qarinah yang berhimpun membuat makna zhahir lebih kuat dalam jiwa."
+        }
+      },
+      {
+        "judul": "Membolehkan nilai sebagai pengganti kambing zakat tidak menghapus nash, menurut al-Ghazali",
+        "isi": "Sebagian ahli ushul berkata setiap ta'wil yang mengangkat nash itu batil, dengan contoh pendapat Abu Hanifah bahwa yang wajib adalah nilai kambing, bukan kambingnya. Al-Ghazali tidak menerima alasan itu: kewajiban kambing hanya gugur bila boleh ditinggalkan tanpa pengganti, sedangkan di sini kewajibannya diperluas, seperti kafarat pilihan. Menurutnya asy-Syafi'i menolak ta'wil itu karena dua alasan lain: tujuan zakat bukan hanya menutup kebutuhan tetapi juga ibadah, dan illat yang disimpulkan menghapus zhahir. Ia menilai masalah ini ijtihad, tetapi qarinah menunjukkan sisi ibadah.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [120001703, 120001704, 120001705, 120001706, 120001709, 120001711],
+        "soal": {
+          "tanya": "Mengapa membolehkan nilai sebagai ganti kambing zakat tidak menghapus nash, menurut al-Ghazali?",
+          "jawab": "Kambing tidak boleh ditinggalkan tanpa pengganti, sehingga kewajibannya hanya diperluas seperti kafarat pilihan."
+        }
+      },
+      {
+        "judul": "Ayat golongan zakat dan enam puluh miskin bukan nash mutlak, menurut penulis",
+        "isi": "Sebagian kaum berkata ayat tentang golongan penerima zakat adalah nash untuk membagi kepada semua golongan, dan ayat tentang memberi makan enam puluh miskin adalah nash untuk menjaga jumlah orang. Menurut penulis, keduanya mengandung kemungkinan lain: yang pertama bisa dipahami sebagai penjelasan siapa yang berhak menerima, yang kedua sebagai ukuran kadar makanan. Bila kemungkinan itu ditolak, alasannya lemahnya dalil ta'wil, bukan karena tidak mungkin. Asy-Syafi'i memandang syariat bisa bermaksud menghidupkan enam puluh jiwa; maka ayat golongan zakat disebut nash dalam pemakaian pertama atau ketiga, dan ayat enam puluh miskin dalam pemakaian pertama.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [120001714, 120001716, 120001717],
+        "soal": {
+          "tanya": "Mengapa ayat tentang enam puluh miskin tidak dianggap nash pada makna kedua oleh penulis?",
+          "jawab": "Penyebutan miskin mungkin dimaksudkan untuk menjelaskan kadar makanan yang wajib, dan itu tidak mustahil dalam bahasa Arab."
+        }
+      },
+      {
+        "judul": "Keumuman yang kuat tidak boleh dibatasi pada kasus langka, tegas al-Ghazali",
+        "isi": "Al-Ghazali membagi keumuman menjadi kuat, lemah, dan menengah. Contoh yang kuat adalah hadits tentang perempuan yang menikah tanpa izin wali; membawanya kepada budak lalu kepada mukatabah adalah pemaksaan, karena lafaznya diawali kata syarat, dikuatkan, dan disusun sebagai balasan. Mengkhususkan hadits tentang memiliki kerabat mahram hanya kepada ayah juga jauh. Contoh yang lemah adalah hadits sepersepuluh dan seperdua puluh: sebagian menolak memakai keumumannya karena maksudnya membedakan kadar, tetapi menurut penulis keumumannya tetap berlaku, walau cukup dikhususkan dengan dalil paling ringan.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [120001721, 120001722, 120001726, 120001727, 120001731, 120001732],
+        "soal": {
+          "tanya": "Mengapa membawa hadits nikah tanpa wali kepada mukatabah dinilai pemaksaan oleh al-Ghazali?",
+          "jawab": "Keumumannya kuat, sedangkan mukatabah sangat langka dibanding seluruh perempuan, dan tidak ada qarinah yang menyertai lafaz."
+        }
+      },
+      {
+        "judul": "Mengeluarkan kasus langka itu dekat, sedangkan membatasi lafaz padanya tertolak, menurut penulis",
+        "isi": "Abu Hanifah mensyaratkan kebutuhan pada kerabat penerima khumus; para sahabat asy-Syafi'i menyebutnya pengkhususan batil, sedangkan penulis menilainya wilayah ijtihad, seperti asy-Syafi'i yang mensyaratkan kebutuhan pada anak yatim. Abu Hanifah juga membawa hadits tentang niat puasa di malam hari kepada qadha dan nazar. Para ulama Syafi'iyah menilai qadha dan nazar sama langkanya dengan mukatabah, tetapi penulis menilainya tidak selangka itu, sehingga butuh dalil kuat walau tidak jelas batalnya. Kaidahnya: mengeluarkan kasus langka itu dekat, membatasi lafaz pada kasus langka tertolak, dan di antara keduanya ada banyak tingkatan.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [120001734, 120001735, 120001736, 120001738, 120001739, 120001741],
+        "soal": {
+          "tanya": "Bagaimana penulis menilai pembatasan hadits niat puasa malam pada qadha dan nazar?",
+          "jawab": "Butuh dalil kuat, tetapi batalnya tidak sejelas pembatasan hadits nikah tanpa wali pada mukatabah."
+        }
+      }
+    ],
+    "kutipan": [
+      {
+        "gagasan": 2,
+        "passage_id": 120001686,
+        "char_start": 34,
+        "char_end": 181,
+        "terjemahan": "Ta'wil adalah ungkapan tentang kemungkinan yang didukung dalil, sehingga dengan dalil itu ia lebih kuat dalam dugaan daripada makna yang ditunjukkan zhahir."
+      },
+      {
+        "gagasan": 7,
+        "passage_id": 120001741,
+        "char_start": 0,
+        "char_end": 194,
+        "terjemahan": "Dari sini diketahui bahwa mengeluarkan kasus yang langka itu dekat, sedangkan membatasi lafaz pada kasus yang langka tertolak, dan di antara keduanya ada tingkatan-tingkatan dekat dan jauh yang tidak terhitung."
+      }
+    ],
+    "istilah": []
+  },
+  "asal": {
+    "pembuat": "claude-code",
+    "model": "claude-opus-5-5",
+    "plugin": "surau-redaksi@0.2.3",
+    "skill": "intisari-bab@1",
+    "operator": "agen",
+    "dibuat": "2026-11-28T03:42:08+07:00"
+  },
+  "periksa": {
+    "mandiri": [
+      {
+        "ke": 1,
+        "nilai": "benar",
+        "catatan": "p1681-p1685 dibaca ulang: tiga pemakaian nash (asy-Syafi'i, yang masyhur, yang tanpa kemungkinan berdalil), pilihan pemakaian kedua, dan satu lafaz terhadap tiga makna sesuai teks."
+      },
+      {
+        "ke": 2,
+        "nilai": "benar",
+        "catatan": "p1686-p1689: definisi ta'wil, dekat dan jauhnya kemungkinan, contoh riba penundaan dengan kompromi, dan perkara akal hanya dengan nash sesuai teks; kutipan tepat."
+      },
+      {
+        "ke": 3,
+        "nilai": "benar",
+        "catatan": "p1691-p1701: ta'wil Abu Hanifah, pengakuan bahwa ia mungkin dan didukung qiyas, qarinah yang berhimpun, penegasan tidak memastikan batalnya, dan penolakan ta'wil sebelum pembatasan sesuai teks."
+      },
+      {
+        "ke": 4,
+        "nilai": "benar",
+        "catatan": "p1703-p1711: pendapat sebagian ahli ushul, penolakan penulis lewat perluasan kewajiban, dua alasan asy-Syafi'i, dan penilaian ijtihad dengan qarinah ibadah sesuai teks."
+      },
+      {
+        "ke": 5,
+        "nilai": "benar",
+        "catatan": "p1714-p1717: klaim sebagian kaum, kemungkinan lain menurut penulis, penolakan karena lemahnya dalil, dan pemakaian nash pertama atau ketiga serta pertama sesuai teks; pembagian dua ayat diperjelas sesudah dibaca ulang."
+      },
+      {
+        "ke": 6,
+        "nilai": "benar",
+        "catatan": "p1721-p1732: tiga tingkat keumuman, tiga alasan kuatnya hadits nikah tanpa wali, kerabat mahram, dan hadits sepersepuluh dengan penilaian penulis sesuai teks."
+      },
+      {
+        "ke": 7,
+        "nilai": "benar",
+        "catatan": "p1734-p1741: khumus kerabat (Abu Hanifah, sahabat asy-Syafi'i, penilaian ijtihad), niat puasa malam, dan kaidah kasus langka sesuai teks; pemilik penilaian langka diperbaiki menjadi ulama Syafi'iyah; kutipan tepat."
+      }
+    ],
+    "independen": null,
+    "kode": {
+      "aturan": "konten@1",
+      "lolos": true,
+      "sumber_sha256": "d8d4d6fb3beb717a2b41afc3af99da5d44e3bdbf928d95cfbe03381df3c20d7b",
+      "draf_sha256": "8f1dddeff505fb149acc447b8fc2813da58eda8aeabe66525008c3afb8b1908e",
+      "waktu": "2026-11-27T20:42:08.417Z"
+    }
+  }
+}

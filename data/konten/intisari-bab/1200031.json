@@ -1,0 +1,110 @@
+{
+  "format": "surau-konten/1",
+  "jenis": "intisari-bab",
+  "lang": "id",
+  "edition_id": 12,
+  "section_id": 1200031,
+  "versi": 1,
+  "menggantikan": null,
+  "status": "draf",
+  "isi": {
+    "inti": "Menurut al-Ghazali, wajib bisa berupa satu perkara yang tidak ditentukan di antara beberapa pilihan terbatas, dan hal itu mungkin secara akal serta terjadi dalam syariat, berbeda dengan Mu'tazilah.",
+    "ringkasan": "Al-Ghazali membagi wajib menjadi yang tertentu dan yang samar di antara pilihan terbatas, disebut wajib mukhayyar, seperti pilihan kafarat. Mu'tazilah mengingkarinya karena menganggap wajib dan pilihan bertentangan. Ia membuktikan kemungkinannya dengan contoh tuan dan budak, lalu terjadinya dalam syariat. Ia menjawab keberatan bahwa semua pilihan wajib, argumen sifat perbuatan, argumen ilmu Allah, dan pertanyaan mengapa tidak boleh mewajibkan salah satu dari dua orang.",
+    "gagasan": [
+      {
+        "judul": "Wajib mukhayyar mungkin secara akal dan terjadi dalam syariat, menurut al-Ghazali",
+        "isi": "Al-Ghazali menyebut wajib yang samar di antara pilihan terbatas sebagai wajib mukhayyar, seperti satu dari pilihan kafarat. Mu'tazilah mengingkarinya karena menganggap mewajibkan dan memberi pilihan saling bertentangan. Al-Ghazali menegaskan hal itu mungkin secara akal: tuan yang berkata kepada budaknya bahwa ia mewajibkan menjahit baju atau membangun tembok hari itu, mana saja yang dikerjakan cukup, dan meninggalkan semuanya dihukum, berbicara masuk akal. Dalam syariat, contohnya pilihan kafarat, memerdekakan budak, menikahkan gadis dengan salah satu dari dua pelamar sekufu, dan mengangkat salah satu dari dua calon imam.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [120000374, 120000375, 120000376],
+        "soal": {
+          "tanya": "Mengapa ucapan tuan kepada budaknya tentang menjahit atau membangun menunjukkan wajib, menurut al-Ghazali?",
+          "jawab": "Karena budak itu dihukum bila meninggalkan semuanya, sehingga perintah itu tidak lepas dari kewajiban."
+        }
+      },
+      {
+        "judul": "Anggapan semua pilihan kafarat wajib ditolak penulis",
+        "isi": "Penulis menukil keberatan bahwa yang wajib adalah semua pilihan kafarat, lalu gugur dengan mengerjakan salah satunya. Ia menjawab bahwa hal ini tidak berlaku pada dua calon imam dan dua pelamar sekufu, karena menggabungkannya haram, dan menyalahi ijmak umat bahwa semua pilihan kafarat tidak wajib. Mereka juga berdalil: bila ketiga pilihan setara sifatnya bagi kemaslahatan hamba, semuanya mesti wajib; bila satu lebih unggul, itulah yang wajib. Ia menjawab bahwa tidak diterima bahwa perbuatan punya sifat pada zatnya yang membuat Allah mewajibkannya; mewajibkan adalah hak-Nya.",
+        "sikap": "refuted",
+        "jenis": "idea",
+        "dasar": [120000377, 120000378],
+        "soal": {
+          "tanya": "Mengapa keberatan bahwa semua pilihan wajib tidak berlaku pada dua calon imam, menurut penulis?",
+          "jawab": "Karena menggabungkan dua imam itu haram, maka tidak mungkin keduanya wajib."
+        }
+      },
+      {
+        "judul": "Anggapan wajib sudah tertentu dalam ilmu Allah ditolak al-Ghazali",
+        "isi": "Mereka berdalil bahwa wajib adalah yang terkait dengan pewajiban, dan Allah mengetahui mana yang terkait, sehingga yang itulah wajib. Al-Ghazali menjawab: bila Allah mewajibkan satu yang tidak ditentukan, Ia mengetahuinya sebagaimana sifatnya, yaitu tidak tertentu. Wajib tidak punya sifat zati; ia hanya nisbah kepada khithab, dan khithab mengikuti ucapan. Menciptakan warna hitam pada salah satu dari dua benda tanpa ditentukan tidak mungkin, tetapi menyebut salah satu dari dua tanpa ditentukan mungkin, seperti ucapan talak kepada salah satu dari dua istri. Tuntutan pun bisa tertuju pada salah satu dari dua hal.",
+        "sikap": "refuted",
+        "jenis": "idea",
+        "dasar": [120000378, 120000379, 120000380, 120000381],
+        "soal": {
+          "tanya": "Mengapa mewajibkan salah satu dari dua hal tanpa ditentukan dianggap mungkin oleh al-Ghazali?",
+          "jawab": "Pewajiban adalah ucapan, dan menyebut salah satu dari dua tanpa menentukannya memang mungkin."
+        }
+      },
+      {
+        "judul": "Kewajiban tidak bisa dibebankan kepada salah satu dari dua orang tanpa ditentukan, menurut penulis",
+        "isi": "Penulis menjawab keberatan bahwa Allah tahu pilihan mana yang akan dikerjakan sehingga sudah tertentu dalam ilmu-Nya: Allah mengetahuinya tidak tertentu, lalu mengetahui bahwa ia menjadi tertentu dengan perbuatan hamba; bila semua dikerjakan atau semua ditinggalkan, tidak ada satu yang tertentu. Lalu ditanya mengapa tidak boleh mewajibkan atas salah satu dari dua orang, dan mengapa fardu kifayah atas semua padahal gugur oleh satu orang. Ia menjawab bahwa wajib terwujud dengan hukuman, dan menghukum salah satu dari dua orang tanpa ditentukan tidak mungkin.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [120000382],
+        "soal": {
+          "tanya": "Mengapa fardu kifayah dibebankan kepada semua orang, menurut penulis?",
+          "jawab": "Wajib terwujud dengan hukuman, dan menghukum salah satu dari dua orang tanpa ditentukan tidak mungkin."
+        }
+      }
+    ],
+    "kutipan": [
+      {
+        "gagasan": 4,
+        "passage_id": 120000382,
+        "char_start": 627,
+        "char_end": 813,
+        "terjemahan": "Karena kewajiban terwujud dengan hukuman, dan tidak mungkin menghukum salah satu dari dua orang tanpa ditentukan, sedangkan boleh dikatakan bahwa ia dihukum atas salah satu dari dua perbuatan tanpa ditentukan."
+      }
+    ],
+    "istilah": []
+  },
+  "asal": {
+    "pembuat": "claude-code",
+    "model": "claude-opus-5-5",
+    "plugin": "surau-redaksi@0.2.3",
+    "skill": "intisari-bab@1",
+    "operator": "agen",
+    "dibuat": "2026-11-28T03:38:08+07:00"
+  },
+  "periksa": {
+    "mandiri": [
+      {
+        "ke": 1,
+        "nilai": "benar",
+        "catatan": "p374-p376: definisi wajib mukhayyar, pengingkaran Mu'tazilah, dalil akal tuan-budak dan contoh syariat (kafarat, budak, dua pelamar, dua imam) sesuai teks."
+      },
+      {
+        "ke": 2,
+        "nilai": "benar",
+        "catatan": "p377-p378: keberatan semua pilihan wajib dijawab dengan dua imam/pelamar dan ijmak; argumen kesetaraan sifat dijawab penolakan sifat zati; sikap refuted."
+      },
+      {
+        "ke": 3,
+        "nilai": "benar",
+        "catatan": "p378-p381: argumen ilmu Allah, wajib sebagai nisbah kepada khithab, contoh warna hitam dan talak, tuntutan atas salah satu dua hal setia."
+      },
+      {
+        "ke": 4,
+        "nilai": "benar",
+        "catatan": "p382: jawaban tentang ilmu Allah dan fardu kifayah (wajib terwujud dengan hukuman) sesuai teks; kutipan tepat."
+      }
+    ],
+    "independen": null,
+    "kode": {
+      "aturan": "konten@1",
+      "lolos": true,
+      "sumber_sha256": "15264d85c8c3aa525f0f25c938d143d7c65c1c55329951c90a0946d7f7779645",
+      "draf_sha256": "21904b3382dd1e14bc43cd3c6f170385ea73805416d50f3c7d3211e7b3731950",
+      "waktu": "2026-11-27T20:39:23.138Z"
+    }
+  }
+}

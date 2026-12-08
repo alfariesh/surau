@@ -1,0 +1,165 @@
+{
+  "format": "surau-konten/1",
+  "edition_id": 10,
+  "section_id": 1000005,
+  "lang": "id",
+  "versi": 1,
+  "menggantikan": null,
+  "status": "draf",
+  "asal": {
+    "pembuat": "claude-code",
+    "model": "claude-opus-5-5",
+    "plugin": "surau-redaksi@0.2.3",
+    "skill": "intisari-bab@1",
+    "operator": "agen",
+    "dibuat": "2026-11-28T11:00:00+07:00"
+  },
+  "periksa": {
+    "mandiri": [
+      {
+        "ke": 1,
+        "nilai": "benar",
+        "catatan": "p606-p618: tiga tingkat niat, pengecualian shalat anak kecil, salah jumlah rakaat batal dan salah hari tidak berpengaruh sesuai teks."
+      },
+      {
+        "ke": 2,
+        "nilai": "benar",
+        "catatan": "p623-p627: lafaz Allahu Akbar, dua puluh syarat, batas empat belas harakat, tujuh keadaan masbuq dengan satu yang sah sesuai teks."
+      },
+      {
+        "ke": 3,
+        "nilai": "benar",
+        "catatan": "p628-p633: istihdhar dan muqaranah hakiki/'urfi, nukilan al-Hifni, pilihan sebagian ulama terkemuka (sikap reported), dan penilaian was-was sesuai teks."
+      },
+      {
+        "ke": 4,
+        "nilai": "benar",
+        "catatan": "p636-p645: tempat mengangkat tangan termasuk duduk istirahat (muktamad), bukan saat bangkit dari sujud, dua hikmah, enam keadaan jari, letak tangan sesuai teks."
+      },
+      {
+        "ke": 5,
+        "nilai": "benar",
+        "catatan": "p646-p652: berdiri rukun fardu, urutan keringanan sampai dalam hati, shalat tidak gugur selama akal tetap, separuh pahala bila mampu sesuai teks."
+      },
+      {
+        "ke": 6,
+        "nilai": "benar",
+        "catatan": "p653-p666: pengecualian masbuq, empat belas tasydid, 141 dan 155 huruf, akibat salah huruf/harakat, muwalah, dan urutan pengganti sesuai teks."
+      },
+      {
+        "ke": 7,
+        "nilai": "benar",
+        "catatan": "p667-p677: empat syarat iftitah, ta'awudz tiap rakaat dan juga di jenazah, pelan, lafaz paling utama (muktamad), wakaf tiap ayat sesuai teks."
+      }
+    ],
+    "independen": null,
+    "kode": {
+      "aturan": "konten@1",
+      "lolos": true,
+      "sumber_sha256": "ca38a55f32a7f3e0baae13660c9f394bf95b1a84dcceb75ba2a8ca7de02f76c8",
+      "draf_sha256": "680837567395223b2b442d7e26c62ee458e698420ecff15282f7b20adb5e7454",
+      "waktu": "2026-11-27T20:38:45.687Z"
+    }
+  },
+  "jenis": "intisari-bab",
+  "isi": {
+    "inti": "Menurut Syaikh Nawawi, rukun shalat berjumlah empat belas, dan uraiannya tentang niat, takbiratul ihram, berdiri, dan al-Fatihah memuat syarat serta pengecualian yang ia hitung satu per satu.",
+    "ringkasan": "Penulis membuka fasal ini dengan membagi unsur shalat menjadi rukun, syarat, ab'adh, dan hai'at, lalu menyebut rukun shalat empat belas. Ia menguraikan tiga tingkat niat menurut jenis shalat dan hal yang disunahkan dalam niat, kemudian dua puluh syarat takbiratul ihram, tujuh keadaan masbuq, serta istihdhar dan muqaranah niat. Sesudah itu ia membahas mengangkat tangan dan enam keadaan jari, berdiri bagi yang mampu dan urutan keringanan bagi yang tidak mampu, kewajiban al-Fatihah beserta tasydid, huruf, makhraj, dan muwalah, lalu doa iftitah dan ta'awudz.",
+    "gagasan": [
+      {
+        "judul": "Niat shalat bertingkat tiga menurut jenis shalatnya, kata penulis",
+        "isi": "Penulis menyimpulkan bahwa tingkat shalat dalam niat ada tiga. Shalat fardu dengan segala macamnya membutuhkan tiga hal: menyengaja perbuatan, menentukan shalatnya, dan niat fardu, kecuali shalat anak kecil yang tidak wajib niat fardu karena jatuh sebagai sunah. Shalat sunah yang berwaktu atau bersebab membutuhkan dua hal, menyengaja dan menentukan, tanpa niat sunah. Shalat sunah mutlak cukup dengan menyengaja perbuatannya. Ia juga menyebut kesalahan dalam jumlah rakaat yang diniatkan membuat shalat tidak sah, sedangkan kesalahan menentukan hari tidak berpengaruh.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [100000606, 100000608, 100000610, 100000611, 100000612, 100000618],
+        "soal": {
+          "tanya": "Apa saja tiga hal yang diperhitungkan dalam niat shalat fardu menurut penulis?",
+          "jawab": "Menyengaja perbuatan, menentukan shalatnya, dan niat fardu."
+        }
+      },
+      {
+        "judul": "Takbiratul ihram punya dua puluh syarat, menurut Syaikh Nawawi",
+        "isi": "Menurut Syaikh Nawawi, lafaz takbir yang wajib bagi yang mampu adalah Allahu Akbar, dan orang yang shalat wajib memperdengarkannya kepada dirinya sendiri. Ia merinci dua puluh syaratnya, antara lain dilakukan saat berdiri dalam shalat fardu, dengan bahasa Arab bagi yang mampu, lafaz Allah didahulukan, tanpa memanjangkan hamzah, tanpa jeda panjang, dan alif antara lam dan ha tidak dipanjangkan melebihi empat belas harakat. Masbuq yang mendapati imam rukuk punya tujuh keadaan, dan takbirnya sah hanya pada satu: ia yakin berniat takbir ihram saja dan seluruh takbirnya jatuh di tempat yang sah untuk membaca.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [100000623, 100000624, 100000625, 100000626, 100000627],
+        "soal": {
+          "tanya": "Dalam berapa keadaan dari tujuh keadaan masbuq takbir ihramnya sah menurut Syaikh Nawawi?",
+          "jawab": "Hanya satu, yaitu bila ia yakin berniat ihram saja dan takbirnya selesai di tempat sahnya bacaan."
+        }
+      },
+      {
+        "judul": "Sebagian ulama memadakan istihdhar dan muqaranah secara kebiasaan",
+        "isi": "Penulis menjelaskan dua macam istihdhar dan muqaranah niat. Istihdhar hakiki menghadirkan semua rukun shalat secara rinci, sedangkan istihdhar 'urfi menghadirkannya secara global, cukup dengan menyengaja, menentukan, dan niat fardu, sebagaimana dinukil al-Hifni dari Syaikhul Islam. Muqaranah hakiki menyertakan niat pada seluruh bagian takbir, sedangkan muqaranah 'urfi pada salah satu bagiannya. Ia menukil bahwa sebagian ulama terkemuka memilih cukup dengan yang 'urfi dan menyebutnya layak dengan keindahan syariat. Was-was saat takbiratul ihram ia sebut permainan setan yang menunjukkan cacat akal atau kebodohan dalam agama.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [100000628, 100000629, 100000630, 100000631, 100000632, 100000633],
+        "soal": {
+          "tanya": "Apa beda istihdhar hakiki dan istihdhar 'urfi dalam penjelasan penulis?",
+          "jawab": "Hakiki menghadirkan semua rukun secara rinci, 'urfi menghadirkannya secara global."
+        }
+      },
+      {
+        "judul": "Penulis merinci tempat mengangkat tangan dan enam keadaan jari",
+        "isi": "Penulis menyebut disunahkan mengangkat kedua telapak tangan sejajar bahu saat takbiratul ihram, saat turun rukuk, saat bangkit darinya, dan saat berdiri dari tasyahud awal, juga dari duduk istirahat menurut pendapat yang muktamad, tetapi tidak saat berdiri dari sujud. Hikmahnya menurutnya isyarat terangkatnya hijab antara hamba dan Tuhannya, sedangkan asy-Syafi'i menyebutnya mengagungkan Allah dan mengharap pahala-Nya. Ia lalu menghitung enam keadaan jari, dari direnggangkan saat mengangkat tangan sampai tangan kanan digenggam kecuali telunjuk saat tasyahud, dan menyebut kedua tangan diletakkan di bawah dada di atas pusar.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [100000636, 100000637, 100000638, 100000639, 100000644, 100000645],
+        "soal": {
+          "tanya": "Pada saat berdiri dari apa mengangkat tangan tidak disunahkan menurut penulis?",
+          "jawab": "Saat berdiri dari sujud."
+        }
+      },
+      {
+        "judul": "Kewajiban berdiri turun bertahap bagi yang tidak mampu, kata penulis",
+        "isi": "Menurut penulis, berdiri adalah rukun dalam shalat fardu bagi yang mampu, sedangkan shalat sunah boleh duduk walau berdiri lebih utama. Orang yang berat berdiri sampai hilang khusyuknya boleh shalat duduk. Bila tidak mampu duduk, ia berbaring miring menghadap kiblat, yang kanan lebih utama; bila tidak mampu, ia telentang; lalu berisyarat dengan kepala, kemudian dengan kelopak mata, kemudian menjalankan shalat di dalam hati. Shalat tidak gugur selama akalnya tetap. Ia menyebut orang yang shalat sunah sambil duduk mendapat separuh pahala orang berdiri, dan yang berbaring separuh pahala yang duduk, bila ia mampu.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [100000646, 100000647, 100000649, 100000651, 100000652],
+        "soal": {
+          "tanya": "Kapan shalat tidak gugur dari orang sakit menurut penulis?",
+          "jawab": "Selama akalnya masih tetap, walau ia hanya mampu menjalankan shalat di dalam hati."
+        }
+      },
+      {
+        "judul": "Al-Fatihah wajib dibaca utuh dengan basmalah dan empat belas tasydid, menurut penulis",
+        "isi": "Penulis menyebut al-Fatihah wajib di setiap rakaat kecuali rakaat masbuq, yang bacaannya ditanggung imam bila imam layak menanggung. Basmalah termasuk ayatnya, tasydidnya empat belas, hurufnya seratus empat puluh satu menurut bacaan malik tanpa alif, atau seratus lima puluh lima bila tasydid dihitung dua huruf. Mengganti huruf atau salah harakat yang mengubah makna dengan sengaja dan tahu membatalkan shalat; bila lupa atau tidak tahu, bacaannya batal dan wajib diulang sebelum rukuk. Muwalah terputus oleh zikir asing dan diam lama tanpa uzur. Bila tidak mampu, ia membaca tujuh ayat, lalu tujuh macam zikir, lalu berdiri seukuran al-Fatihah.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [100000653, 100000656, 100000657, 100000658, 100000661, 100000666],
+        "soal": {
+          "tanya": "Berapa jumlah tasydid al-Fatihah menurut penulis?",
+          "jawab": "Al-Fatihah memuat empat belas tasydid."
+        }
+      },
+      {
+        "judul": "Doa iftitah disunahkan dengan empat syarat, menurut Syaikh Nawawi",
+        "isi": "Menurut Syaikh Nawawi, doa iftitah disunahkan sesudah takbiratul ihram dengan empat syarat: bukan shalat jenazah, waktu masih cukup untuk shalat, makmum tidak khawatir tertinggal sebagian al-Fatihah, dan ia mendapati imam saat berdiri. Ta'awudz disunahkan di setiap rakaat dan juga dalam shalat jenazah, dibaca pelan baik dalam shalat sirr maupun jahr, dan luput bila sudah memulai bacaan sesudahnya dengan sengaja atau lupa. Lafaz ta'awudz yang paling utama menurut pendapat muktamad adalah a'udzu billahi minasy syaithanir rajim. Ia juga menyebut sunah berhenti di setiap ujung ayat al-Fatihah.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [100000667, 100000673, 100000674, 100000675, 100000676, 100000677],
+        "soal": {
+          "tanya": "Apakah ta'awudz disunahkan dalam shalat jenazah menurut Syaikh Nawawi?",
+          "jawab": "Ya, ta'awudz tetap disunahkan dalam shalat jenazah, berbeda dengan doa iftitah."
+        }
+      }
+    ],
+    "kutipan": [
+      {
+        "gagasan": 1,
+        "passage_id": 100000610,
+        "char_start": 0,
+        "char_end": 159,
+        "terjemahan": "Kesimpulannya, tingkatan shalat ada tiga. Tingkat pertama adalah fardu dengan segala macamnya; di dalamnya diperhitungkan tiga hal: menyengaja, menentukan, dan niat fardu."
+      },
+      {
+        "gagasan": 3,
+        "passage_id": 100000633,
+        "char_start": 0,
+        "char_end": 116,
+        "terjemahan": "Sebagian ulama terkemuka memilih cukup dengan istihdhar 'urfi dan muqaranah 'urfi, dan itulah yang layak dengan keindahan syariat."
+      }
+    ],
+    "istilah": []
+  }
+}

@@ -1,0 +1,126 @@
+{
+  "format": "surau-konten/1",
+  "jenis": "intisari-bab",
+  "lang": "id",
+  "edition_id": 12,
+  "section_id": 1200129,
+  "versi": 1,
+  "menggantikan": null,
+  "status": "draf",
+  "isi": {
+    "inti": "Menurut al-Ghazali, ijma' terjadi begitu kata umat sepakat walau sesaat, tanpa menunggu berakhirnya masa dan wafatnya semua pelakunya, karena hujjahnya ada pada kesepakatan, bukan kematian.",
+    "ringkasan": "Al-Ghazali menolak pendapat kaum yang mensyaratkan berakhirnya masa dan wafatnya seluruh pelaku ijma'. Menurutnya hujjah ada pada kesepakatan, ruju' seluruh umat mustahil, dan ruju' sebagian adalah maksiat. Ia menunjukkan bahwa tabi'in berhujjah dengan ijma' sahabat ketika sebagian sahabat masih hidup, dan bahwa syarat itu membuat ijma' mustahil. Lalu ia menjawab empat syubhat: kekeliruan pelaku, berubahnya ijtihad, wafatnya penyelisih, dan ucapan Ali tentang penjualan umm walad.",
+    "gagasan": [
+      {
+        "judul": "Ijma' tidak menunggu berakhirnya masa dan wafatnya semua pelaku, menurut al-Ghazali",
+        "isi": "Sebagian kaum mensyaratkan berakhirnya masa dan wafatnya semua pelaku ijma'. Al-Ghazali menilainya rusak: hujjah ada pada kesepakatan mereka, bukan kematian mereka, dan dalil ijma' tidak menuntut syarat masa. Atas keberatan bahwa selama hidup mereka bisa ruju', ia menjawab bahwa ruju' seluruhnya mustahil karena salah satu dari dua ijma' menjadi salah, sedangkan sebagian mereka tidak halal ruju'. Ruju' sebagian bisa terjadi, tetapi pelakunya bermaksiat dan fasik, sebab maksiat mungkin pada sebagian umat, tidak pada seluruhnya.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [120001304, 120001305, 120001306],
+        "soal": {
+          "tanya": "Mengapa ruju' seluruh pelaku ijma' mustahil, menurut al-Ghazali?",
+          "jawab": "Karena salah satu dari dua ijma' itu pasti salah, dan itu mustahil."
+        }
+      },
+      {
+        "judul": "Ijma' sudah sempurna dengan kesepakatan fatwa, sesudahnya hanya kelanjutan, menurut penulis",
+        "isi": "Penulis menegaskan bahwa ijma' tidak lain kesepakatan fatwa mereka; bila kesepakatan sudah ada, yang sesudahnya hanya kelanjutan, bukan penyempurnaan. Menolak penamaan ijma' sebelum masanya berakhir menyalahi bahasa dan kebiasaan. Tabi'in berhujjah dengan ijma' sahabat semasa Anas bin Malik dan sahabat terakhir masih hidup. Pendapat bahwa cukup wafatnya mayoritas adalah kesewenang-wenangan lain, dan syarat itu membuat ijma' tidak pernah mantap, karena selalu ada orang dari masa itu yang masih hidup.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [120001306, 120001307, 120001308],
+        "soal": {
+          "tanya": "Apa bukti penulis bahwa ijma' sahabat dipakai sebelum masa sahabat berakhir?",
+          "jawab": "Tabi'in berhujjah dengan ijma' sahabat ketika Anas bin Malik dan sahabat terakhir masih hidup."
+        }
+      },
+      {
+        "judul": "Kekeliruan dan berubahnya ijtihad tidak membenarkan ruju' dari ijma', jawab al-Ghazali",
+        "isi": "Syubhat lawan: seseorang mungkin berkata karena salah lalu menyadarinya, atau berpendapat dengan ijtihad yang kemudian berubah. Al-Ghazali menjawab bahwa kematian pun tidak menjamin bebas dari salah; yang menjamin hanya nash tentang keterjagaan umat. Orang yang ruju' karena merasa salah hanya mungkin salah bila ia sendirian, sedangkan pendapatnya yang sesuai umat tidak mungkin salah; paling jauh ia salah dalam jalan pendalilan, bukan dalam hukumnya. Mujtahid boleh ruju' bila ijtihadnya sendirian, tetapi tidak dari yang sesuai ijtihad umat.",
+        "sikap": "refuted",
+        "jenis": "idea",
+        "dasar": [120001309, 120001310, 120001311, 120001312],
+        "soal": {
+          "tanya": "Kapan mujtahid boleh ruju' dari ijtihadnya, menurut jawaban al-Ghazali?",
+          "jawab": "Bila ia sendirian dalam ijtihad itu, bukan bila ijtihadnya sesuai ijtihad umat."
+        }
+      },
+      {
+        "judul": "Wafatnya penyelisih tidak menjadikan sisanya ijma', menurut al-Ghazali, bukan karena syarat masa",
+        "isi": "Syubhat ketiga: bila penyelisih wafat, masalah itu tidak menjadi ijma', padahal yang tersisa adalah seluruh umat, sehingga syarat masa tampak berlaku. Sebagian kaum menjawab bahwa pendapat penyelisih itu batal dan tertinggal. Al-Ghazali menilainya tidak benar; menurutnya yang tersisa bukan seluruh umat untuk masalah yang telah difatwakan orang yang wafat, karena hukum fatwanya tidak putus dengan kematiannya. Ini bukan karena syarat masa, sebab berlaku juga pada sahabat yang pendapatnya diselisihi tabi'in sepanjang masa mereka.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [120001313, 120001314],
+        "soal": {
+          "tanya": "Mengapa pendapat penyelisih yang wafat tidak batal, menurut al-Ghazali?",
+          "jawab": "Karena hukum fatwanya tidak putus dengan kematiannya, sehingga yang tersisa bukan seluruh umat untuk masalah itu."
+        }
+      },
+      {
+        "judul": "Ucapan Ali tentang penjualan umm walad tidak menunjukkan syarat berakhirnya masa, menurut penulis",
+        "isi": "Syubhat keempat adalah riwayat bahwa Ali berkata pendapatnya dan pendapat Umar pernah sama tentang larangan menjual umm walad, lalu kini ia membolehkannya, dan Ubaidah as-Salmani berkata pendapatnya bersama jamaah lebih disukai. Penulis menjawab: andai ijma' seluruh sahabat terjadi pun, itu tidak menunjukkan Ali mensyaratkan berakhirnya masa, dan andai ia tegas berpendapat begitu pun tidak wajib ditaklidi. Yang sama hanya pendapatnya dan pendapat Umar. Maksud Ubaidah adalah masa persatuan dan ketaatan kepada imam, dibanding masa fitnah dan perpecahan.",
+        "sikap": "refuted",
+        "jenis": "idea",
+        "dasar": [120001315],
+        "soal": {
+          "tanya": "Apa maksud ucapan Ubaidah tentang pendapat Ali bersama jamaah, menurut penulis?",
+          "jawab": "Pendapat Ali pada masa persatuan dan ketaatan kepada imam lebih disukai daripada pada masa fitnah."
+        }
+      }
+    ],
+    "kutipan": [
+      {
+        "gagasan": 1,
+        "passage_id": 120001305,
+        "char_start": 0,
+        "char_end": 228,
+        "terjemahan": "Ini rusak, karena hujjah ada pada kesepakatan mereka, bukan pada kematian mereka; kesepakatan itu sudah ada sebelum kematian, dan kematian tidak menambah kekuatannya. Hujjah ijma' adalah ayat dan kabar, dan keduanya tidak menuntut pertimbangan masa."
+      }
+    ],
+    "istilah": []
+  },
+  "asal": {
+    "pembuat": "claude-code",
+    "model": "claude-opus-5-5",
+    "plugin": "surau-redaksi@0.2.3",
+    "skill": "intisari-bab@1",
+    "operator": "agen",
+    "dibuat": "2026-11-28T03:37:47+07:00"
+  },
+  "periksa": {
+    "mandiri": [
+      {
+        "ke": 1,
+        "nilai": "benar",
+        "catatan": "p1304-p1306: penolakan syarat berakhirnya masa, mustahilnya ruju' seluruhnya, dan maksiat ruju' sebagian sesuai; kutipan tepat."
+      },
+      {
+        "ke": 2,
+        "nilai": "benar",
+        "catatan": "p1306-p1308: ijma' kesepakatan fatwa, Anas bin Malik, wafatnya mayoritas sebagai kesewenang-wenangan lain, dan tak mantapnya ijma' sesuai."
+      },
+      {
+        "ke": 3,
+        "nilai": "benar",
+        "catatan": "p1309-p1312: syubhat salah dan berubahnya ijtihad serta jawaban (salah jalan, bukan hukum; ruju' hanya bila sendirian) sesuai."
+      },
+      {
+        "ke": 4,
+        "nilai": "benar",
+        "catatan": "p1313-p1314: syubhat wafatnya penyelisih, pendapat kaum dibantah, pilihan penulis sesuai."
+      },
+      {
+        "ke": 5,
+        "nilai": "benar",
+        "catatan": "p1315: riwayat Ali dan Ubaidah as-Salmani, tiga jawaban penulis dan maksud masa persatuan sesuai."
+      }
+    ],
+    "independen": null,
+    "kode": {
+      "aturan": "konten@1",
+      "lolos": true,
+      "sumber_sha256": "22c3a0eeb6ac00ebcef05d7f855e6854ff36cb6e60b62510d9e8ddf7c3966e56",
+      "draf_sha256": "1fb8c856364568b1d78fcaec11f6ff25068741705567b2f15a918654fb664473",
+      "waktu": "2026-11-27T20:45:02.591Z"
+    }
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "format": "surau-konten/1",
+  "jenis": "intisari-bab",
+  "lang": "id",
+  "edition_id": 12,
+  "section_id": 1200235,
+  "versi": 1,
+  "menggantikan": null,
+  "status": "draf",
+  "isi": {
+    "inti": "Menurut al-Ghazali, makna yang tidak diucapkan bisa dipahami dari yang diucapkan lewat konteks dan tujuan kalimat, dan ini bukan qiyas yang menuntut penggalian 'illat.",
+    "ringkasan": "Macam keempat adalah memahami yang tidak diucapkan dari yang diucapkan lewat konteks dan maksud kalimat, seperti memahami larangan memukul dari larangan berkata kasar kepada orang tua. Al-Ghazali menjawab dua keberatan: bahwa ini peringatan dari yang rendah kepada yang tinggi, dan bahwa ini qiyas. Ia menerima nama yang pertama dengan syarat konteks dipahami, dan menolak menyebutnya qiyas bila yang dimaksud butuh penggalian 'illat. Hal ini juga disebut mafhum al-muwafaqah atau fahwa al-lafzh.",
+    "gagasan": [
+      {
+        "judul": "Larangan yang lebih berat dipahami dari yang lebih ringan lewat konteks, menurut al-Ghazali",
+        "isi": "Al-Ghazali menjelaskan bahwa dari larangan berkata kasar kepada orang tua dipahami larangan mencaci, memukul, dan membunuh; dari ancaman memakan harta anak yatim dipahami larangan membakar dan merusaknya; dan dari penyebutan zarah dan dinar dipahami yang lebih besar darinya. Begitu pula ucapan orang yang bersumpah tidak memakan sebutir gandum pun dari hartanya, yang menunjuk lebih dari itu. Semua ini dipahami dari konteks dan tujuan kalimat.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [120002208],
+        "soal": {
+          "tanya": "Dari mana larangan memukul orang tua dipahami, menurut al-Ghazali?",
+          "jawab": "Dari larangan berkata kasar kepada keduanya, lewat konteks dan tujuan kalimat."
+        }
+      },
+      {
+        "judul": "Peringatan dari yang rendah ke yang tinggi butuh pemahaman konteks, menurut al-Ghazali",
+        "isi": "Bila dikatakan ini adalah peringatan dengan yang lebih rendah atas yang lebih tinggi, al-Ghazali tidak keberatan dengan nama itu, tetapi mensyaratkan bahwa penyebutan yang rendah saja tidak menghasilkan peringatan sampai maksud kalimat dipahami. Tanpa mengetahui bahwa ayatnya disampaikan untuk memuliakan orang tua, larangan memukul tidak akan dipahami. Ia mencontohkan penguasa yang memerintahkan membunuh seorang raja sambil melarang berkata kasar kepadanya, dan orang yang bersumpah tidak memakan harta seseorang padahal ia membakarnya, sehingga tidak melanggar sumpah.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [120002209],
+        "soal": {
+          "tanya": "Mengapa penyebutan yang lebih rendah saja tidak cukup menghasilkan peringatan, menurut al-Ghazali?",
+          "jawab": "Karena larangan yang lebih berat baru dipahami bila tujuan kalimat diketahui, seperti memuliakan orang tua."
+        }
+      },
+      {
+        "judul": "Pemahaman ini bukan qiyas bila qiyas berarti penggalian 'illat, menurut al-Ghazali",
+        "isi": "Kepada yang berkata bahwa memukul diharamkan karena qiyas kepada berkata kasar, sebab keduanya menyakiti, al-Ghazali menjawab: bila yang dimaksud qiyas adalah sesuatu yang butuh perenungan dan penggalian 'illat, itu keliru; bila yang dimaksud adalah makna yang tidak diucapkan dipahami dari yang diucapkan, itu benar, dengan syarat makna itu lebih dahulu dipahami atau bersamaan, tidak sesudahnya. Hal ini disebut mafhum al-muwafaqah atau fahwa al-lafzh, dan yang penting memahami hakikatnya, bukan istilahnya.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [120002209, 120002210, 120002211],
+        "soal": {
+          "tanya": "Dalam arti apa pemahaman larangan memukul boleh disebut qiyas, menurut al-Ghazali?",
+          "jawab": "Bila maksudnya makna yang tidak diucapkan dipahami dari yang diucapkan, bukan hasil penggalian 'illat."
+        }
+      }
+    ],
+    "kutipan": [
+      {
+        "gagasan": 3,
+        "passage_id": 120002210,
+        "char_start": 9,
+        "char_end": 184,
+        "terjemahan": "Jika yang engkau maksud dengan qiyas adalah bahwa ia membutuhkan perenungan dan penggalian 'illat, itu keliru; dan jika yang engkau maksud adalah bahwa ia makna yang tidak diucapkan yang dipahami dari yang diucapkan, itu benar."
+      }
+    ],
+    "istilah": []
+  },
+  "asal": {
+    "pembuat": "claude-code",
+    "model": "claude-opus-5-5",
+    "plugin": "surau-redaksi@0.2.3",
+    "skill": "intisari-bab@1",
+    "operator": "agen",
+    "dibuat": "2026-11-28T03:49:39+07:00"
+  },
+  "periksa": {
+    "mandiri": [],
+    "independen": null,
+    "kode": null
+  }
+}

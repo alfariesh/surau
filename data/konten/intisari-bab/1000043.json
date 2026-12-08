@@ -1,0 +1,126 @@
+{
+  "format": "surau-konten/1",
+  "edition_id": 10,
+  "section_id": 1000043,
+  "lang": "id",
+  "versi": 1,
+  "menggantikan": null,
+  "status": "draf",
+  "asal": {
+    "pembuat": "claude-code",
+    "model": "claude-opus-5-5",
+    "plugin": "surau-redaksi@0.2.3",
+    "skill": "intisari-bab@1",
+    "operator": "agen",
+    "dibuat": "2026-11-28T03:36:45+07:00"
+  },
+  "periksa": {
+    "mandiri": [
+      {
+        "ke": 1,
+        "nilai": "benar",
+        "catatan": "p2535: tiga macam pemberian, sedekah paling utama lalu hadiah, setiap sedekah dan hadiah hibah tanpa sebaliknya, dan yang dikeluarkan dari batasan sesuai teks."
+      },
+      {
+        "ke": 2,
+        "nilai": "benar",
+        "catatan": "p2535-p2538: hibah berimbalan diketahui sebagai jual beli, imbalan tak diketahui dengan pendapat lain, empat rukun, sebutir gandum, dan larangan hibah tanggungan sesuai teks."
+      },
+      {
+        "ke": 3,
+        "nilai": "benar",
+        "catatan": "p2539-p2542: ijab kabul dan kinayah, perlengkapan pengantin tanpa sighat sebagai pinjaman, sedekah dan hadiah tanpa sighat, penggantungan, serta umra dan ruqba sesuai teks."
+      },
+      {
+        "ke": 4,
+        "nilai": "benar",
+        "catatan": "p2543-p2548: serah terima nyata dengan izin, pengecualian makan dan memerdekakan, pemberi dibenarkan soal izin, dan riwayat serta nukilan Kifayat al-Akhyar tanpa status sesuai teks."
+      },
+      {
+        "ke": 5,
+        "nilai": "benar",
+        "catatan": "p2549-p2552: hak orang tua menarik selama dalam kuasa anak, kasus cucu, cara menarik, hibah utang sebagai pembebasan, dan khilaf hibah utang kepada orang lain sesuai teks."
+      }
+    ],
+    "independen": null,
+    "kode": {
+      "aturan": "konten@1",
+      "lolos": true,
+      "sumber_sha256": "dedad8acf6913ccc6af1cf98083911067ae57149040bb1718c5c3478a01825a9",
+      "draf_sha256": "adba7094c44bcb4ad185c0c9e50777e5a7d9fe55faa65b9572b39f9a88d0450e",
+      "waktu": "2026-11-27T20:44:11.652Z"
+    }
+  },
+  "jenis": "intisari-bab",
+  "isi": {
+    "inti": "Menurut Syaikh Nawawi, hibah dalam arti luas mencakup hibah, sedekah, dan hadiah, yaitu pemberian milik secara sukarela semasa hidup tanpa imbalan, yang baru mengikat sesudah serah terima.",
+    "ringkasan": "Penulis membagi hibah mutlak menjadi hibah, sedekah, dan hadiah, menyebut sedekah paling utama, lalu membatasi hibah dengan pemberian milik sukarela semasa hidup tanpa imbalan; hibah dengan imbalan yang diketahui menjadi jual beli. Ia menguraikan empat rukunnya, sighat ijab kabul, tidak adanya penggantungan, serta umra dan ruqba. Sesudah itu ia menjelaskan bahwa hibah mengikat dengan serah terima yang diizinkan, dengan riwayat dan atsar yang ia nukil dari Kifayat al-Akhyar, hak orang tua menarik pemberian kepada anak, dan hibah utang kepada orang berutang atau orang lain.",
+    "gagasan": [
+      {
+        "judul": "Sedekah paling utama di antara tiga macam pemberian, menurut penulis",
+        "isi": "Penulis membagi hibah mutlak menjadi tiga: hibah, sedekah, dan hadiah. Pemberian tanpa imbalan kepada orang yang membutuhkan, atau kepada orang kaya demi pahala akhirat, adalah sedekah, dan itu yang paling utama, lalu hadiah, yaitu yang dibawa pemberi ke tempat penerima untuk memuliakan dan berkasih sayang. Setiap sedekah dan hadiah adalah hibah, tidak sebaliknya. Hibah adalah pemberian milik secara sukarela semasa hidup, sehingga 'ariyah, jamuan, wakaf, jual beli, zakat, nazar, kafarat, dan wasiat tidak termasuk.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [100002535],
+        "soal": {
+          "tanya": "Mengapa wasiat tidak termasuk hibah menurut penulis?",
+          "jawab": "Karena pemilikan dalam wasiat baru sempurna dengan kabul sesudah kematian, bukan semasa hidup."
+        }
+      },
+      {
+        "judul": "Hibah dengan imbalan yang diketahui pada hakikatnya jual beli, menurut penulis",
+        "isi": "Menurut penulis, hibah dengan syarat imbalan yang diketahui, seperti memberi dengan syarat dibalas sekian lalu diterima, pada hakikatnya jual beli, sehingga berlaku khiyar, syuf'ah, dan pemilikan dengan akad, bukan dengan serah terima. Hibah dengan imbalan yang tidak diketahui bukan jual beli dan bukan hibah, walau ada pendapat bahwa ia hibah. Rukun hibah empat: dua pihak, dengan syarat pemberi cakap berderma dan penerima cakap memiliki walau safih, barang yang sah dijadikan imbalan kecuali seperti sebutir gandum, dan sighat. Hibah atas sesuatu dalam tanggungan tidak sah, karena hibah hanya berlaku atas barang.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [100002535, 100002536, 100002537, 100002538],
+        "soal": {
+          "tanya": "Mengapa hibah atas sesuatu yang berada dalam tanggungan tidak sah, menurut penulis?",
+          "jawab": "Karena hibah hanya berlaku atas barang, berbeda dengan jual beli yang berlaku atas keduanya."
+        }
+      },
+      {
+        "judul": "Perlengkapan pengantin tanpa sighat tidak menjadi milik anak, menurut penulis",
+        "isi": "Penulis menyebut hibah butuh ijab dan kabul yang bersambung, atau kinayah dengan niat. Karena itu, bila ayah atau ibu memberi perlengkapan kepada putri atau putranya yang kecil tanpa sighat pemilikan, anak tidak memilikinya; cukup salah satunya berkata saat membawanya ke rumah suami bahwa ini perlengkapan putrinya, dan bila tidak, ia pinjaman. Sedekah dan hadiah tidak butuh sighat. Hibah tidak sah bila digantungkan atau dibatasi umur pemberi, tetapi sah bila dibatasi umur penerima. Pada umra dan ruqba, hibah sah dan syarat kembalinya barang gugur, dengan riwayat yang ia nukil.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [100002539, 100002541, 100002542],
+        "soal": {
+          "tanya": "Kapan perlengkapan dari orang tua menjadi milik putrinya, menurut penulis?",
+          "jawab": "Bila ada sighat pemilikan, misalnya orang tua menyatakan saat membawanya ke rumah suami bahwa itu perlengkapan putrinya."
+        }
+      },
+      {
+        "judul": "Hibah hanya mengikat dengan serah terima nyata atas izin pemberi, menurut penulis",
+        "isi": "Menurut penulis, hibah mengikat dengan serah terima yang diizinkan pemberi atau wakilnya sesudah sighat sempurna, dan tidak dimiliki kecuali dengan serah terima nyata, walau barangnya sudah di tangan penerima. Merusak atau meletakkan di depannya tanpa izin tidak cukup, kecuali makan atau memerdekakan dengan izin pemberi. Bila berselisih soal izin serah terima, pemberi dibenarkan. Ia berdalil dengan riwayat hadiah Nabi saw. kepada an-Najasyi, ucapan Abu Bakar ra. kepada Aisyah ra., dan ucapan Umar ra., serta menukil dari Kifayat al-Akhyar bahwa tidak dikenal sahabat yang menyelisihinya.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [100002543, 100002544, 100002547, 100002548],
+        "soal": {
+          "tanya": "Siapa yang dibenarkan bila pemberi dan penerima berselisih tentang izin serah terima, menurut penulis?",
+          "jawab": "Pemberi hibah yang dibenarkan."
+        }
+      },
+      {
+        "judul": "Orang tua boleh menarik pemberian kepada anak selama masih dalam kuasanya, menurut penulis",
+        "isi": "Penulis menyebut orang tua, walau jauh atau perempuan, boleh menarik kembali barang yang ia hibahkan, sedekahkan, atau hadiahkan kepada keturunannya, selama barang itu masih dalam kuasa anak dan tidak terkait hak orang lain, misalnya belum digadaikan dan diserahkan. Bila anak menghibahkannya kepada cucu, kakek tidak bisa menariknya. Penarikan terjadi dengan ucapan menarik kembali atau membatalkan hibah, atau kinayah dengan niat, bukan dengan menjualnya, dan tidak boleh digantungkan. Hibah utang kepada orang berutang adalah pembebasan tanpa butuh kabul; kepada selain orang berutang batal menurut pendapat yang lebih sahih, dan ada pendapat yang menyebutnya sah.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [100002549, 100002550, 100002552],
+        "soal": {
+          "tanya": "Apa hukum menghibahkan utang kepada orang yang berutang itu sendiri, menurut penulis?",
+          "jawab": "Itu pembebasan utang, sehingga tidak membutuhkan kabul."
+        }
+      }
+    ],
+    "kutipan": [
+      {
+        "gagasan": 1,
+        "passage_id": 100002535,
+        "char_start": 357,
+        "char_end": 397,
+        "terjemahan": "Setiap sedekah dan hadiah adalah hibah, dan tidak sebaliknya."
+      }
+    ],
+    "istilah": []
+  }
+}

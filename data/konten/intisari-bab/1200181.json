@@ -1,0 +1,133 @@
+{
+  "format": "surau-konten/1",
+  "jenis": "intisari-bab",
+  "lang": "id",
+  "edition_id": 12,
+  "section_id": 1200181,
+  "versi": 1,
+  "menggantikan": null,
+  "status": "draf",
+  "isi": {
+    "inti": "Menurut al-Ghazali, perintah adalah ucapan yang menuntut ketaatan orang yang diperintah, dan hakikatnya tuntutan di dalam jiwa, bukan sekadar bentuk kata atau kehendak seperti diklaim sebagian Mu'tazilah.",
+    "ringkasan": "Al-Ghazali membuka pembahasan perintah dengan batasannya: ucapan yang menuntut ketaatan, tanpa syarat datang dari yang lebih tinggi derajatnya. Ia lalu membagi manusia dua kelompok. Yang menetapkan kalam nafsi memahami perintah sebagai tuntutan di dalam jiwa yang ditunjukkan oleh isyarat dan lafaz. Yang mengingkarinya terbagi tiga golongan: al-Balkhi yang menganggap bentuk kata itu perintah dengan sendirinya, sebagian fuqaha yang mensyaratkan tiadanya qarinah, dan Mu'tazilah yang mensyaratkan tiga kehendak. Ketiganya ia bantah, lalu ia menyinggung alasan para sahabatnya memisahkan perintah dari kehendak.",
+    "gagasan": [
+      {
+        "judul": "Perintah adalah ucapan yang menuntut ketaatan, tanpa syarat derajat lebih tinggi, menurut al-Ghazali",
+        "isi": "Al-Ghazali mendefinisikan perintah sebagai ucapan yang menuntut ketaatan orang yang diperintah untuk melakukan yang diperintahkan, dan larangan sebagai ucapan yang menuntut meninggalkan perbuatan. Ada yang menambahkan syarat bahwa tuntutan itu datang dari yang lebih tinggi derajatnya, agar doa dan permintaan budak kepada tuannya tidak termasuk. Menurutnya syarat itu tidak perlu: budak dan anak bisa memerintah tuan dan ayahnya walau tidak wajib ditaati, sebab ketaatan hanya wajib kepada Allah Swt., dan orang Arab pun menyebutnya perintah.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [120001746, 120001747],
+        "soal": {
+          "tanya": "Mengapa al-Ghazali menolak syarat bahwa perintah harus datang dari yang lebih tinggi derajatnya?",
+          "jawab": "Budak dan anak bisa memerintah tuan dan ayahnya walau tidak wajib ditaati, dan orang Arab menyebutnya perintah."
+        }
+      },
+      {
+        "judul": "Hakikat perintah adalah tuntutan di dalam jiwa, menurut kelompok yang menetapkan kalam nafsi",
+        "isi": "Ketika ditanya apakah yang dimaksud ucapan lisan atau kalam jiwa, al-Ghazali menjelaskan pandangan kelompok yang menetapkan kalam nafsi: perintah adalah tuntutan ketaatan yang ada di dalam jiwa, dan ucapan hanyalah ungkapan serta petunjuknya, seperti kekuasaan yang bergantung pada objeknya. Ia ditunjukkan kadang dengan isyarat atau perbuatan, kadang dengan lafaz yang menunjuk wajib atau sunah. Menyebut isyarat sebagai perintah adalah majaz, sedangkan nama perintah bagi lafaz bisa hakikat bersama atau majaz.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [120001747, 120001748, 120001749],
+        "soal": {
+          "tanya": "Apa kedudukan isyarat yang memberi tahu tuntutan, menurut kelompok yang menetapkan kalam nafsi?",
+          "jawab": "Menyebutnya perintah adalah majaz, karena isyarat hanya petunjuk atas perintah, bukan perintah itu sendiri."
+        }
+      },
+      {
+        "judul": "Bentuk kata perintah bukan perintah karena zatnya, menurut penulis yang membantah al-Balkhi",
+        "isi": "Di antara yang mengingkari kalam nafsi, al-Balkhi dari Mu'tazilah menganggap bentuk kata perintah adalah perintah karena zatnya; ketika ditunjukkan bahwa bentuk itu juga dipakai untuk ancaman dan pembolehan, ia menyebutnya jenis lain, dan penulis menilainya mengingkari indra. Sebagian fuqaha berkata bentuk itu menjadi perintah bila lepas dari qarinah. Penulis membantah bahwa memasrahkan sebagian makna kepada bentuk kata dan sisanya kepada qarinah adalah klaim sewenang-wenang tanpa dasar akal maupun nukilan ahli bahasa, sehingga wajib tawaqquf.",
+        "sikap": "refuted",
+        "jenis": "idea",
+        "dasar": [120001752, 120001753, 120001754],
+        "soal": {
+          "tanya": "Mengapa pendapat sebagian fuqaha tentang bentuk kata perintah tanpa qarinah ditolak penulis?",
+          "jawab": "Membagi makna antara bentuk kata dan qarinah adalah klaim sewenang-wenang tanpa dasar akal maupun nukilan."
+        }
+      },
+      {
+        "judul": "Syarat tiga kehendak dari Mu'tazilah untuk menjadikan perintah itu rusak, menurut penulis",
+        "isi": "Kalangan Mu'tazilah yang teliti berkata bentuk kata menjadi perintah dengan tiga kehendak: menghendaki perbuatan, menghendaki terucapnya bentuk kata, dan menghendaki penunjukannya kepada perintah; sebagian mereka cukup dengan kehendak atas perbuatan. Penulis membantahnya: ucapan kepada penghuni surga akan menjadi beban taklif di akhirat, padahal itu menyalahi ijmak. Orang yang berkata kepada dirinya sendiri untuk berbuat juga punya kehendak itu tetapi tidak sedang memerintah, maka hakikat perintah adalah tuntutan ketaatan yang ada di jiwa dan pasti tertuju kepada pihak lain.",
+        "sikap": "refuted",
+        "jenis": "idea",
+        "dasar": [120001755, 120001756, 120001757, 120001758],
+        "soal": {
+          "tanya": "Apa bukti bahwa kehendak saja tidak membuat sebuah ucapan menjadi perintah, menurut penulis?",
+          "jawab": "Orang yang berkata kepada dirinya untuk berbuat punya kehendak itu, tetapi tidak sedang memerintah."
+        }
+      },
+      {
+        "judul": "Tuan bisa memerintah sesuatu yang tidak ia kehendaki, menurut para sahabat al-Ghazali",
+        "isi": "Ada keberatan bahwa tuan yang menyuruh budaknya hanya merasakan kehendak, sehingga bila perintah kembali kepada kehendak, maksiat yang terjadi tentu diperintahkan, atau terjadi di luar kehendak Allah. Penulis menjelaskan bahwa kesulitan inilah yang mendorong para sahabatnya membedakan perintah dari kehendak, dengan contoh tuan yang dituduh di depan sultan lalu menyuruh budaknya, padahal ia ingin budak itu membangkang. Ia menyebut ini puncak argumen mereka dan menambahkan bahwa di baliknya ada kedalaman yang panjang dan di luar maksud ilmu ushul.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [120001758, 120001759],
+        "soal": {
+          "tanya": "Contoh apa yang dipakai para sahabat al-Ghazali untuk membuktikan perintah tanpa kehendak?",
+          "jawab": "Tuan yang dituduh di depan sultan menyuruh budaknya padahal ia ingin budak itu tidak menaatinya."
+        }
+      }
+    ],
+    "kutipan": [
+      {
+        "gagasan": 1,
+        "passage_id": 120001746,
+        "char_start": 166,
+        "char_end": 262,
+        "terjemahan": "Batasan perintah adalah ucapan yang menuntut ketaatan orang yang diperintah dengan melakukan apa yang diperintahkan."
+      },
+      {
+        "gagasan": 4,
+        "passage_id": 120001758,
+        "char_start": 309,
+        "char_end": 577,
+        "terjemahan": "Karena itu, bila seseorang berkata kepada dirinya sendiri \"lakukan\" lalu diam, di situ ada kehendak atas bentuk kata dan kehendak atas yang diperintahkan, padahal itu bukan perintah. Ini menunjukkan bahwa hakikatnya adalah tuntutan ketaatan, yaitu makna yang ada di dalam jiwa yang mesti tertuju kepada selain dirinya."
+      }
+    ],
+    "istilah": []
+  },
+  "asal": {
+    "pembuat": "claude-code",
+    "model": "claude-opus-5-5",
+    "plugin": "surau-redaksi@0.2.3",
+    "skill": "intisari-bab@1",
+    "operator": "agen",
+    "dibuat": "2026-11-28T03:36:22+07:00"
+  },
+  "periksa": {
+    "mandiri": [
+      {
+        "ke": 1,
+        "nilai": "benar",
+        "catatan": "p1746-p1747 dibaca ulang: batasan perintah dan larangan, penolakan syarat derajat lebih tinggi dengan alasan budak dan anak serta ketaatan hanya wajib kepada Allah sesuai teks; kutipan tepat."
+      },
+      {
+        "ke": 2,
+        "nilai": "benar",
+        "catatan": "p1747-p1749: jawaban atas pertanyaan lisan atau kalam jiwa, pandangan kelompok penetap kalam nafsi, isyarat sebagai majaz, dan dua kemungkinan nama bagi lafaz sesuai teks; sikap author karena penulis membela pandangan ini di p1758."
+      },
+      {
+        "ke": 3,
+        "nilai": "benar",
+        "catatan": "p1752-p1754: al-Balkhi dari Mu'tazilah, penilaian mengingkari indra, sebagian fuqaha dengan syarat tanpa qarinah, dan bantahan klaim sewenang-wenang serta tawaqquf sesuai teks; isi ayat tidak disebut."
+      },
+      {
+        "ke": 4,
+        "nilai": "benar",
+        "catatan": "p1755-p1758: tiga kehendak Mu'tazilah, bantahan taklif di akhirat yang menyalahi ijmak dan contoh berkata kepada diri sendiri sesuai teks; kutipan tepat."
+      },
+      {
+        "ke": 5,
+        "nilai": "benar",
+        "catatan": "p1758-p1759: keberatan perintah sama dengan kehendak, alasan para sahabat dengan contoh tuan di depan sultan, dan catatan penulis bahwa di baliknya ada kedalaman di luar ushul sesuai teks; sikap reported."
+      }
+    ],
+    "independen": null,
+    "kode": {
+      "aturan": "konten@1",
+      "lolos": true,
+      "sumber_sha256": "4e35ec43449d99882d664159cad1050d01e4583b307074f1bfe1528a1bf8b19a",
+      "draf_sha256": "bead10dc2d8984cb39e0a867998406335bfc0ef3f2f3cf71a58ce741891684ec",
+      "waktu": "2026-11-27T20:36:22.794Z"
+    }
+  }
+}

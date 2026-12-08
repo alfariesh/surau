@@ -1,0 +1,142 @@
+{
+  "format": "surau-konten/1",
+  "jenis": "intisari-bab",
+  "lang": "id",
+  "edition_id": 12,
+  "section_id": 1200104,
+  "versi": 1,
+  "menggantikan": null,
+  "status": "draf",
+  "isi": {
+    "inti": "Menurut al-Ghazali, tazkiyah perawi cukup satu orang, penyebutan sebabnya tergantung keahlian pemberinya, celaan didahulukan, dan keadilan sahabat sudah diketahui tanpa perlu tazkiyah.",
+    "ringkasan": "Bab ini terdiri atas empat pasal. Pertama, al-Ghazali menetapkan bilangan pemberi tazkiyah disyaratkan dalam kesaksian, bukan riwayat. Kedua, perlu tidaknya menyebut sebab celaan dan penilaian adil tergantung keahlian pemberinya, dan celaan didahulukan bila bertentangan. Ketiga, tazkiyah terjadi lewat ucapan, periwayatan, amal, dan putusan hakim, masing-masing dengan syaratnya. Keempat, keadilan sahabat diketahui dari pujian Allah Swt. dan keadaan mereka; pendapat yang memfasikkan sebagian sahabat ia sebut kelancangan, lalu ia menjelaskan siapa yang disebut sahabat.",
+    "gagasan": [
+      {
+        "judul": "Bilangan pemberi tazkiyah disyaratkan dalam kesaksian, bukan dalam riwayat, menurut al-Ghazali",
+        "isi": "Sebagian ahli hadits mensyaratkan bilangan pada pemberi tazkiyah dan pencela perawi seperti pada saksi; al-Qadhi tidak mensyaratkannya pada keduanya walau lebih hati-hati menambah dalam kesaksian; kaum lain mensyaratkannya hanya pada kesaksian. Al-Ghazali memilih pendapat terakhir, sebab syarat sesuatu tidak melebihi pokoknya, dan riwayat sendiri cukup dengan satu orang. Keberatan bahwa sahabat tidak terbukti menerima tazkiyah satu orang ia jawab: mereka yang menerima hadits Abu Bakar ra. juga menerima penilaian adilnya atas perawi. Tazkiyah budak dan perempuan dalam riwayat juga diterima.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [120001092, 120001093],
+        "soal": {
+          "tanya": "Mengapa al-Ghazali tidak mensyaratkan dua pemberi tazkiyah dalam riwayat?",
+          "jawab": "Syarat sesuatu tidak melebihi pokoknya, dan riwayat sendiri tetap dengan satu orang."
+        }
+      },
+      {
+        "judul": "Perlu tidaknya menyebut sebab celaan tergantung keahlian pemberi tazkiyah, menurut al-Ghazali",
+        "isi": "Asy-Syafi'i mewajibkan menyebut sebab celaan, tidak sebab penilaian adil; kaum lain membalikkannya; kaum lain lagi mewajibkan keduanya; al-Qadhi tidak mewajibkan keduanya. Menurut al-Ghazali yang benar, hal itu berbeda menurut keadaan pemberi tazkiyah: yang dipercaya keahlian dan kecermatannya cukup dengan ucapan umum, sedangkan yang hanya dikenal adil tetapi tidak dikenal keahliannya dimintai rincian bila tidak ada ahli lain. Bila celaan dan penilaian adil bertentangan, celaan didahulukan karena pencela melihat tambahan, dan banyaknya penilai adil tidak mengubahnya.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [120001096],
+        "soal": {
+          "tanya": "Mengapa celaan didahulukan atas penilaian adil yang bertentangan dengannya, menurut al-Ghazali?",
+          "jawab": "Pencela mengetahui tambahan yang tidak diketahui penilai adil dan tidak ia nafikan."
+        }
+      },
+      {
+        "judul": "Tazkiyah terjadi lewat empat cara, yang tertinggi ucapan tegas, menurut penulis",
+        "isi": "Penulis menyebut empat cara tazkiyah: ucapan, meriwayatkan darinya, beramal dengan kabarnya, dan memutus perkara dengan kesaksiannya. Ucapan tegas yang tertinggi, dan cukup tanpa sebab bila pengucapnya ahli. Meriwayatkan darinya baru dianggap tazkiyah bila perawi dikenal hanya meriwayatkan dari orang adil, sebab kebanyakan meriwayatkan dari siapa saja yang didengarnya. Beramal dengan kabar dianggap tazkiyah bila pasti bukan karena kehati-hatian atau dalil lain. Putusan hakim dengan kesaksiannya lebih kuat dari ucapan, tetapi tidak memutus dengan kesaksian atau kabar seseorang bukanlah celaan.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [120001098, 120001099, 120001100, 120001101, 120001102],
+        "soal": {
+          "tanya": "Kapan periwayatan dari seseorang dianggap sebagai tazkiyah atasnya, menurut penulis?",
+          "jawab": "Bila perawi dikenal dari kebiasaan atau ucapannya hanya meriwayatkan dari orang adil."
+        }
+      },
+      {
+        "judul": "Keadilan para sahabat sudah diketahui sehingga tidak perlu tazkiyah, menurut al-Ghazali",
+        "isi": "Al-Ghazali menyatakan bahwa pegangan salaf dan mayoritas khalaf, yang juga ia yakini, adalah bahwa keadilan sahabat diketahui dari penilaian adil dan pujian Allah Swt. dalam kitab-Nya serta sabda Nabi saw., kecuali bila terbukti dengan jalan pasti seseorang melakukan kefasikan dengan sadar, dan hal itu tidak terbukti. Menurutnya, seandainya pujian itu tidak ada pun, keadaan mereka yang masyhur dalam hijrah, jihad, mengorbankan jiwa dan harta, dan membela Nabi saw. sudah cukup untuk memastikan keadilan mereka.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [120001105, 120001106, 120001107],
+        "soal": {
+          "tanya": "Selain pujian dalam wahyu, apa yang cukup memastikan keadilan sahabat menurut al-Ghazali?",
+          "jawab": "Keadaan mereka yang masyhur dalam hijrah, jihad, pengorbanan jiwa dan harta, serta membela Nabi saw."
+        }
+      },
+      {
+        "judul": "Mu'tazilah dan kaum lain mencela sahabat yang berperang, dan al-Ghazali menyebutnya lancang",
+        "isi": "Penulis menukil beberapa pendapat: kaum yang menyamakan sahabat dengan orang lain dalam keharusan diteliti; kaum yang menganggap mereka adil hanya sampai munculnya perang; mayoritas Mu'tazilah yang menganggap Aisyah ra., Thalhah, az-Zubair, dan penduduk Irak dan Syam fasik karena memerangi imam yang benar; dan sebagian Qadariyah awal yang menolak kesaksian Ali, Thalhah, dan az-Zubair. Semua itu ia nilai kelancangan terhadap salaf yang menyelisihi sunah. Lebih dekat menurutnya pendapat bahwa perselisihan itu hasil ijtihad, atau bahwa pembunuh Utsman dan Khawarij keliru tetapi menakwil, sehingga riwayatnya tidak ditolak.",
+        "sikap": "refuted",
+        "jenis": "idea",
+        "dasar": [120001107, 120001108, 120001109],
+        "soal": {
+          "tanya": "Bagaimana al-Ghazali menilai pendapat yang memfasikkan para sahabat yang terlibat perang?",
+          "jawab": "Ia menilainya kelancangan terhadap salaf yang menyelisihi sunah."
+        }
+      },
+      {
+        "judul": "Nama sahabat menurut kebiasaan khusus bagi yang lama menyertai Nabi saw., menurut penulis",
+        "isi": "Atas pertanyaan siapa yang disebut sahabat, penulis menjawab bahwa nama itu hanya untuk orang yang menyertai Nabi saw. Menurut asal bahasanya, menyertai walau sesaat sudah cukup, tetapi kebiasaan mengkhususkan nama itu bagi yang banyak menyertai beliau. Hal itu diketahui lewat kabar mutawatir, nukilan yang sahih, atau ucapan sahabat itu sendiri bahwa ia lama menyertai. Banyaknya penyertaan itu tidak punya batas pasti, hanya perkiraan.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [120001110, 120001111, 120001112],
+        "soal": {
+          "tanya": "Apakah lamanya penyertaan seorang sahabat punya batas tertentu, menurut penulis?",
+          "jawab": "Tidak ada batas pasti; banyaknya penyertaan hanya ditentukan dengan perkiraan."
+        }
+      }
+    ],
+    "kutipan": [
+      {
+        "gagasan": 2,
+        "passage_id": 120001096,
+        "char_start": 703,
+        "char_end": 854,
+        "terjemahan": "Yang benar menurut kami, hal ini berbeda menurut keadaan pemberi tazkiyah: orang yang dipercaya keahlian dan kecermatannya cukup dengan ucapan umumnya."
+      }
+    ],
+    "istilah": []
+  },
+  "asal": {
+    "pembuat": "claude-code",
+    "model": "claude-opus-5-5",
+    "plugin": "surau-redaksi@0.2.3",
+    "skill": "intisari-bab@1",
+    "operator": "agen",
+    "dibuat": "2026-11-28T03:52:00+07:00"
+  },
+  "periksa": {
+    "mandiri": [
+      {
+        "ke": 1,
+        "nilai": "benar",
+        "catatan": "p1092-p1093: tiga pendapat (sebagian ahli hadits, al-Qadhi, kaum), pilihan penulis, alasan syarat tidak melebihi pokok, dan jawaban soal Abu Bakar sesuai teks."
+      },
+      {
+        "ke": 2,
+        "nilai": "benar",
+        "catatan": "p1096: empat pendapat dinisbahkan dengan benar, pilihan penulis menurut keadaan pemberi tazkiyah, didahulukannya celaan, dan lemahnya pendapat banyaknya penilai sesuai teks; kutipan tepat."
+      },
+      {
+        "ke": 3,
+        "nilai": "benar",
+        "catatan": "p1098-p1102: empat cara beserta syaratnya, dan bahwa tidak memutus dengan kesaksian bukan celaan, sesuai teks."
+      },
+      {
+        "ke": 4,
+        "nilai": "benar",
+        "catatan": "p1105-p1107: pegangan salaf dan jumhur yang diyakini penulis, pengecualian kefasikan yang terbukti pasti, dan keadaan sahabat yang masyhur sesuai teks; isi ayat tidak diparafrasekan."
+      },
+      {
+        "ke": 5,
+        "nilai": "benar",
+        "catatan": "p1107-p1109: pendapat kaum-kaum, mayoritas Mu'tazilah, dan sebagian Qadariyah awal dinisbahkan dengan benar, penilaian lancang dan pendapat yang lebih dekat sesuai teks; sikap refuted tepat."
+      },
+      {
+        "ke": 6,
+        "nilai": "benar",
+        "catatan": "p1110-p1112: makna bahasa sesaat, kebiasaan yang mengkhususkan, cara mengetahuinya, dan tidak ada batas pasti sesuai teks."
+      }
+    ],
+    "independen": null,
+    "kode": {
+      "aturan": "konten@1",
+      "lolos": true,
+      "sumber_sha256": "2b89eb7541e51bcf6f49069814961a6305214a2f996f1cd4db2601544e413e74",
+      "draf_sha256": "fb9a78c16cb3999cd3fdd5d3380d4c9a0562ccf60d3397659f049311141be374",
+      "waktu": "2026-11-27T20:38:03.618Z"
+    }
+  }
+}

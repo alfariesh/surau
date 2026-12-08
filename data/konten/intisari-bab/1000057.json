@@ -1,0 +1,158 @@
+{
+  "format": "surau-konten/1",
+  "edition_id": 10,
+  "section_id": 1000057,
+  "lang": "id",
+  "versi": 1,
+  "menggantikan": null,
+  "status": "draf",
+  "asal": {
+    "pembuat": "claude-code",
+    "model": "claude-opus-5-5",
+    "plugin": "surau-redaksi@0.2.3",
+    "skill": "intisari-bab@1",
+    "operator": "agen",
+    "dibuat": "2026-11-28T16:00:00+07:00"
+  },
+  "periksa": {
+    "mandiri": [
+      {
+        "ke": 1,
+        "nilai": "benar",
+        "catatan": "p917: definisi mahar, kasus dua istri menyusui, saksi yang mencabut kesaksian sesuai."
+      },
+      {
+        "ke": 2,
+        "nilai": "benar",
+        "catatan": "p919-p920: sunah menyebut mahar, kadang wajib, sepuluh dan lima ratus dirham, ucapan Umar, memberi sebagian sebelum menggauli sesuai."
+      },
+      {
+        "ke": 3,
+        "nilai": "benar",
+        "catatan": "p921: yang sah jadi harga sah jadi mahar, hak menahan diri, mahar ditangguhkan tidak, tuan dan wali menahan sesuai."
+      },
+      {
+        "ke": 4,
+        "nilai": "benar",
+        "catatan": "p922-p924: di bawah mahar mitsil diganti mahar mitsil, mahar rahasia dan terbuka, akad pertama sesuai."
+      },
+      {
+        "ke": 5,
+        "nilai": "benar",
+        "catatan": "p925: nikah fasid, tetap karena kematian dan persetubuhan, gugur, terbagi dua sesuai."
+      },
+      {
+        "ke": 6,
+        "nilai": "benar",
+        "catatan": "p926-p927: suami dibenarkan menyangkal persetubuhan, kasus syarat gadis, saling bersumpah dimulai suami, mahar mitsil sesuai."
+      },
+      {
+        "ke": 7,
+        "nilai": "benar",
+        "catatan": "p927-p929: definisi mahar mitsil, urutan kerabat, sifat yang dipertimbangkan, qaul jadid dan qadim sesuai."
+      }
+    ],
+    "independen": null,
+    "kode": {
+      "aturan": "konten@1",
+      "lolos": true,
+      "sumber_sha256": "f5d26820a4902e4f1256a0604e1fafcd578533b52babdf7dee00aa596edf7ae4",
+      "draf_sha256": "5c7f5a42714c90973b514827414c92987325537f6a2950e09ceb81609ae4a79e",
+      "waktu": "2026-11-27T20:47:49.649Z"
+    }
+  },
+  "jenis": "intisari-bab",
+  "isi": {
+    "inti": "Menurut Syaikh Nawawi, mahar wajib karena akad, persetubuhan, atau hilangnya hak suami secara paksa, disunahkan disebut dalam akad, dan bila rusak atau diperselisihkan diganti mahar mitsil.",
+    "ringkasan": "Penulis membuka fasal mahar dengan definisinya dan siapa yang bisa wajib membayarnya, lalu sunah menyebut mahar dalam akad, keadaan yang mewajibkan atau mengharamkannya, serta kadar yang dianjurkan. Ia menjelaskan bahwa apa yang sah menjadi harga sah menjadi mahar, hak istri menahan diri sampai menerima mahar, dan akibat mahar di bawah mahar mitsil atau mahar rahasia dan terbuka. Sesudah itu ia membahas mahar dalam nikah fasid, hal yang menetapkan, menggugurkan, dan membagi dua mahar, perselisihan suami istri, ukuran mahar mitsil, dan pendapat qadim serta jadid tentang wali yang memaafkan mahar.",
+    "gagasan": [
+      {
+        "judul": "Mahar bisa wajib karena akad, persetubuhan, atau hilangnya hak secara paksa, menurut penulis",
+        "isi": "Penulis mendefinisikan mahar sebagai apa yang wajib karena akad pada selain perempuan mufawwidhah, karena persetubuhan pada mufawwidhah, pada persetubuhan syubhat dan nikah fasid, atau karena hilangnya hak suami secara paksa. Contohnya istri yang lebih tua menyusui istri yang masih kecil: suami wajib memberi istri kecil separuh mahar yang disebut bila sah, atau separuh mahar mitsil, dan istri tua wajib membayar separuh mahar mitsilnya kepada suami. Saksi yang mencabut kesaksian talak bain, persusuan, atau li'an wajib membayar seluruh mahar kepada suami walaupun sebelum digauli.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [100002917],
+        "soal": {
+          "tanya": "Apa kewajiban para saksi yang mencabut kesaksian talak bain menurut penulis?",
+          "jawab": "Mereka wajib membayar seluruh mahar kepada suami, walaupun sebelum persetubuhan."
+        }
+      },
+      {
+        "judul": "Menyebut mahar dalam akad disunahkan dan kadang wajib atau haram, menurut penulis",
+        "isi": "Menurut penulis, menyebut mahar dalam akad disunahkan karena Nabi saw. tidak pernah membiarkan nikah tanpa mahar dan karena lebih mencegah perselisihan, kecuali tuan yang menikahkan budak laki-lakinya dengan budak perempuannya. Menyebutnya kadang wajib, misalnya bila perempuan atau suami tidak cakap bertindak; bila tidak disebut, yang menikahkan berdosa dan akad sah dengan mahar mitsil. Ia menganjurkan mahar tidak kurang dari sepuluh dirham murni dan tidak lebih dari lima ratus dirham perak murni, tidak berlebihan, dengan menukil ucapan Umar ra., serta tidak menggauli istri sebelum memberinya sebagian mahar untuk keluar dari khilaf ulama yang mewajibkannya.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [100002919, 100002920],
+        "soal": {
+          "tanya": "Berapa batas kadar mahar yang dianjurkan menurut penulis?",
+          "jawab": "Tidak kurang dari sepuluh dirham murni dan tidak lebih dari lima ratus dirham perak murni."
+        }
+      },
+      {
+        "judul": "Istri boleh menahan diri sampai menerima mahar yang tidak ditangguhkan, menurut penulis",
+        "isi": "Penulis menyebut apa yang sah menjadi harga sah menjadi mahar, sehingga penyebutan sesuatu yang bukan harta, atau permata dalam tanggungan, tidak berlaku. Perempuan yang mengurus dirinya sendiri dan belum digauli boleh menahan dirinya sampai menerima mahar yang ia miliki karena nikah, bila mahar itu tertentu atau tunai seluruh atau sebagiannya, untuk menolak mudarat. Bila mahar ditangguhkan, ia tidak boleh menahan diri walaupun tempo jatuh sebelum ia menyerahkan diri, karena ia sudah rela dengan penangguhan. Tuan menahan budaknya, dan wali menahan perempuan yang di bawah perwalian kecuali bila maslahat ada pada penyerahan.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [100002921],
+        "soal": {
+          "tanya": "Mengapa istri tidak boleh menahan diri bila maharnya ditangguhkan menurut penulis?",
+          "jawab": "Karena ia sudah rela dengan penangguhan, sehingga kewajiban menyerahkan diri tidak gugur saat tempo jatuh."
+        }
+      },
+      {
+        "judul": "Mahar di bawah mahar mitsil tanpa izin diganti mahar mitsil, menurut penulis",
+        "isi": "Menurut penulis, bila wali menikahkan gadis kecil, perempuan gila, atau safih di bawah mahar mitsil, atau gadis rasyid tanpa izinnya di bawah mahar mitsil dengan selisih yang tidak dimaafkan, mahar yang disebut rusak dan nikah sah dengan mahar mitsil, karena rusaknya mahar tidak merusak nikah. Begitu pula bila perempuan rasyid menentukan kadar lalu wali menguranginya, atau memberi izin umum lalu wali menikahkan di bawah mahar mitsil atau tanpa mahar. Bila mereka sepakat mahar secara rahasia lalu mengumumkan jumlah lebih besar, yang wajib adalah mahar akad pertama, karena mahar hanya wajib dengan akad.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [100002922, 100002923, 100002924],
+        "soal": {
+          "tanya": "Mahar mana yang wajib bila akad diulang dengan mahar rahasia dan mahar terbuka menurut penulis?",
+          "jawab": "Mahar pada akad yang pertama, karena mahar hanya wajib dengan akad."
+        }
+      },
+      {
+        "judul": "Mahar ditetapkan, digugurkan, atau dibagi dua sesuai sebab perpisahan, menurut penulis",
+        "isi": "Penulis menyebut persetubuhan dalam nikah fasid mewajibkan mahar mitsil pada waktu persetubuhan, dan persetubuhan berulang dengan satu syubhat hanya satu mahar. Seluruh mahar menjadi tetap dengan kematian salah satu pasangan dalam nikah sah sebelum persetubuhan, kecuali misalnya budak yang bunuh diri atau dibunuh tuannya, dan dengan persetubuhan berupa masuknya hasyafah walaupun keperawanan tidak hilang. Seluruh mahar gugur karena perpisahan dari pihak istri sebelum persetubuhan, seperti fasakh karena cacat suami. Mahar terbagi dua karena talak sebelum persetubuhan, termasuk khulu', serta Islam atau murtadnya suami sendiri dan li'annya.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [100002925],
+        "soal": {
+          "tanya": "Apa akibat talak sebelum persetubuhan terhadap mahar menurut penulis?",
+          "jawab": "Mahar terbagi dua, walaupun talak itu berupa khulu' atau talak raj'i."
+        }
+      },
+      {
+        "judul": "Bila kadar mahar diperselisihkan tanpa bukti, keduanya bersumpah, menurut penulis",
+        "isi": "Menurut penulis, suami yang menyangkal persetubuhan dibenarkan dengan sumpahnya karena sesuai hukum asal, dan mahar terbagi dua, kecuali bila ia menikahi istri dengan syarat gadis lalu mengaku mendapatinya janda, sedangkan istri berkata keperawanannya hilang karena suami: istri dibenarkan dengan sumpahnya. Bila keduanya berselisih tentang kadar atau sifat mahar dan tidak ada bukti, atau bukti saling bertentangan, keduanya saling bersumpah seperti dalam jual beli, dimulai dari suami. Sesudah itu mahar yang disebut difasakh, dan yang wajib mahar mitsil walaupun melebihi tuntutan istri.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [100002926, 100002927],
+        "soal": {
+          "tanya": "Siapa yang lebih dulu bersumpah bila suami istri berselisih tentang kadar mahar menurut penulis?",
+          "jawab": "Suami, karena pihaknya lebih kuat dengan tetapnya hak atas istri padanya."
+        }
+      },
+      {
+        "judul": "Mahar mitsil diukur dengan kerabat ashabah terdekat, menurut penulis",
+        "isi": "Penulis mendefinisikan mahar mitsil sebagai kadar yang biasa diinginkan untuk perempuan sepertinya dalam nasab dan sifat. Ukurannya kerabat perempuan ashabah terdekat: saudari seayah seibu, lalu saudari seayah, anak perempuan saudara laki-laki, bibi dari ayah, anak paman, lalu kerabat ibu bila tidak ada; juga dipertimbangkan usia, kesucian, akal, kecantikan, kekayaan, kefasihan, gadis atau janda, ilmu, dan kemuliaan, dan kelebihan atau kekurangan disesuaikan dengan ijtihad kadi. Menurut qaul jadid, wali tidak boleh memaafkan mahar, sedangkan menurut qaul qadim boleh dengan beberapa syarat, di antaranya wali itu ayah atau kakek dan sebelum persetubuhan.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [100002927, 100002928, 100002929],
+        "soal": {
+          "tanya": "Mengapa harta dan kecantikan dipertimbangkan pada mahar mitsil tetapi tidak pada kafaah menurut penulis?",
+          "jawab": "Karena kafaah berporos pada menolak aib, sedangkan mahar berporos pada hal yang membuat keinginan berbeda."
+        }
+      }
+    ],
+    "kutipan": [
+      {
+        "gagasan": 7,
+        "passage_id": 100002928,
+        "char_start": 318,
+        "char_end": 450,
+        "terjemahan": "Harta, kecantikan, dan semacamnya tidak dipertimbangkan dalam kafaah karena porosnya adalah menolak aib, sedangkan poros mahar adalah hal-hal yang membuat keinginan orang berbeda-beda."
+      }
+    ],
+    "istilah": []
+  }
+}

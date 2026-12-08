@@ -1,0 +1,150 @@
+{
+  "format": "surau-konten/1",
+  "jenis": "intisari-bab",
+  "lang": "id",
+  "edition_id": 11,
+  "section_id": 1100028,
+  "versi": 1,
+  "menggantikan": null,
+  "status": "draf",
+  "isi": {
+    "inti": "Ash-Shafuri menghimpun riwayat dan kisah tentang keutamaan hari Arafah, dua hari raya, takbir, dan kurban, disertai penjelasan para ulama dan beberapa masalah fikih yang berkaitan.",
+    "ringkasan": "Penulis membuka dengan ayat yang turun di Arafah dan penjelasannya tentang beda sempurna dan lengkap, lalu menukil banyak riwayat tentang pahala puasa Arafah dan hikmah penghapusan dosa dua tahun. Ia menyebut kisah-kisah tentang Iblis yang menyesal pada hari Arafah, dakwah Nabi saw. ke Thaif, dan doa orang saleh. Sesudahnya ia menukil kisah penyembelihan Ismail as., keterangan tentang takbir dan nama hari raya, kisah hidangan Nabi Isa as., keutamaan kurban, lalu menutup dengan masalah fikih dan dua faedah akhir tahun.",
+    "gagasan": [
+      {
+        "judul": "Agama yang sempurna tidak bertambah, sedangkan nikmat Allah terus bertambah, menurut jawaban penulis",
+        "isi": "Ash-Shafuri menukil bahwa ketika ayat tentang sempurnanya agama turun di Arafah, para sahabat bergembira kecuali Abu Bakr ash-Shiddiq ra., karena sesudah kesempurnaan hanya ada kekurangan, dan Nabi saw. hidup delapan puluh hari sesudahnya. Lalu ia menjawab pertanyaan tentang beda kata sempurna dan lengkap: kesempurnaan tidak menuntut tambahan, sedangkan kelengkapan menuntut tambahan. Menurutnya nikmat Allah terus bertambah tanpa batas, sedangkan kewajiban-Nya tidak bertambah kecuali bagi yang mau menambah dengan amalan sunah.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [110000377],
+        "soal": {
+          "tanya": "Apa beda kesempurnaan dan kelengkapan menurut jawaban ash-Shafuri di awal bab Arafah?",
+          "jawab": "Kesempurnaan tidak menuntut tambahan, sedangkan kelengkapan menuntut tambahan."
+        }
+      },
+      {
+        "judul": "Puasa Arafah menghapus dosa dua tahun, menurut riwayat dan hikmah yang dinukil penulis",
+        "isi": "Penulis menukil banyak riwayat tentang pahala puasa Arafah, di antaranya bahwa puasa itu menghapus dosa setahun yang lalu dan setahun yang akan datang. Hikmahnya, hari itu berada di antara dua hari raya, sedangkan Asyura hanya menghapus dosa setahun karena hari itu milik Nabi Musa as. Ar-Ruyani berkata tidak ada ibadah yang menghapus dosa sesudahnya selain puasa Arafah, tetapi az-Zarkasyi menolaknya dengan riwayat tentang Jumat ke Jumat. Bagi yang tidak berdosa, penghapusan itu diganti pahala seukurannya.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [110000377, 110000378],
+        "soal": {
+          "tanya": "Mengapa puasa Asyura hanya menghapus dosa setahun, sedangkan puasa Arafah dua tahun, menurut hikmah yang dinukil penulis?",
+          "jawab": "Arafah berada di antara dua hari raya, sedangkan Asyura adalah hari milik Nabi Musa as."
+        }
+      },
+      {
+        "judul": "Iblis menaburkan tanah di kepalanya pada hari Arafah, dalam kisah yang dinukil penulis",
+        "isi": "Penulis menukil kisah Ibnu Jarud yang bertemu seorang lelaki di negeri kaum Luth pada sore Arafah; lelaki itu mengaku Iblis yang datang dari Arafah dan menaburkan tanah di kepalanya karena rahmat turun atas kaum yang telah berdosa sejak lima puluh tahun. Ia juga menukil kisah dari al-Abbas bin Mirdas: Nabi saw. berdoa untuk umatnya pada sore Arafah, doanya dikabulkan di Muzdalifah, lalu beliau tertawa melihat Iblis menaburkan tanah ke kepalanya sambil meratap.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [110000378, 110000379],
+        "soal": {
+          "tanya": "Mengapa Nabi saw. tertawa di Muzdalifah menurut kisah dari al-Abbas bin Mirdas yang dinukil penulis?",
+          "jawab": "Beliau melihat Iblis menaburkan tanah ke kepalanya karena doa beliau untuk umatnya dikabulkan."
+        }
+      },
+      {
+        "judul": "Dakwah ke Thaif pada hari Arafah berakhir dengan doa rahmat, dalam kisah dinukil penulis",
+        "isi": "Penulis menukil kisah dari Ibnu Abbas bahwa Jibril turun pada hari Arafah dan memerintahkan Nabi saw. pergi ke Thaif yang memiliki seribu lima ratus berhala. Seorang budak perempuan masuk Islam setelah melihat tanda kenabian, lalu disiksa ayahnya sampai wafat. Penduduk Thaif melepas anjing kepada beliau; dengan doa demi hari Arafah anjing itu tunduk. Ketika malaikat datang menawarkan bantuan, beliau menangis, menyebut dirinya diutus sebagai rahmat, dan mendoakan mereka beriman. Penulis juga menukil kisah seorang saleh yang diampuni karena doa demi orang-orang yang berpuasa Arafah.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [110000379, 110000380],
+        "soal": {
+          "tanya": "Apa yang dilakukan Nabi saw. ketika malaikat menawarkan diri untuk menaatinya dalam kisah Thaif yang dinukil penulis?",
+          "jawab": "Beliau menangis, menyebut dirinya diutus sebagai rahmat, lalu mendoakan mereka diberi iman."
+        }
+      },
+      {
+        "judul": "Pisau tidak memotong leher Ismail, menurut kisah penyembelihan yang dinukil penulis",
+        "isi": "Penulis menukil bahwa pada hari Arafah Allah memuliakan empat nabi: Adam dengan tobat, Musa dengan pembicaraan, Muhammad dengan haji dan sempurnanya agama, serta Ibrahim dengan tebusan Ismail. Dalam kisah yang ia nukil, Ibrahim as. bermimpi pada malam Arafah, setan menggoda Hajar, Ismail, dan Ibrahim tetapi ditolak, dan usia Ismail disebut tujuh atau tiga belas tahun. Pisau tidak memotong apa pun, lalu Jibril datang membawa kibas tebusan. Doa Ibrahim yang dikabulkan agar tidak ada umat Muhammad yang diazab, lalu takbir Jibril, Ismail, dan Ibrahim, menutup kisah itu.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [110000381, 110000382],
+        "soal": {
+          "tanya": "Berapa usia Ismail ketika hendak disembelih menurut dua pendapat yang dinukil penulis?",
+          "jawab": "Tujuh tahun, dan menurut pendapat lain tiga belas tahun."
+        }
+      },
+      {
+        "judul": "Hari raya dinamai id karena kebaikan yang berulang, menurut penjelasan yang dinukil penulis",
+        "isi": "Penulis menukil riwayat anjuran menghiasi hari raya dengan takbir dan dari ar-Raudhah bahwa takbir malam Idul Fitri lebih ditekankan daripada Idul Adha, serta waktu takbir dari subuh Arafah sampai asar akhir hari tasyriq. Hari raya dinamai id karena di dalamnya ada kebiasaan kebaikan Allah kepada hamba-Nya, atau karena berulang tiap tahun dengan kegembiraan baru. Ia menukil kisah hidangan yang turun kepada Nabi Isa as. dan kaumnya, yang hari turunnya menjadi hari raya Nasrani, serta tiga jawaban atas pertanyaan para hawari yang tampak meragukan kuasa Allah.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [110000383, 110000384],
+        "soal": {
+          "tanya": "Mengapa hari raya dinamai id menurut salah satu penjelasan yang dinukil penulis?",
+          "jawab": "Karena di dalamnya ada kebiasaan kebaikan Allah kepada hamba-Nya, atau karena berulang tiap tahun dengan kegembiraan baru."
+        }
+      },
+      {
+        "judul": "Hewan kurban menjadi tunggangan pemiliknya, menurut riwayat yang dinukil penulis",
+        "isi": "Penulis menukil riwayat bahwa hewan kurban menemui pemiliknya saat ia keluar dari kubur dan menjadi tunggangannya, bahwa tetes darah pertamanya menghapus dosa, dan bahwa setiap bulunya bernilai kebaikan. Ia menukil pula keutamaan zikir pada hari raya, menghidupkan lima malam, dan sepuluh hari Dzulhijjah. Dalam masalah fikih ia menyebut bahwa talak yang digantungkan pada hari paling utama jatuh pada hari Arafah, suami tidak berhak melarang istrinya berpuasa Arafah dan Asyura, dan puasa Arafah bagi yang berada di Arafah makruh.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [110000384, 110000385, 110000386],
+        "soal": {
+          "tanya": "Pada hari apa jatuh talak yang digantungkan pada hari paling utama menurut masalah fikih yang dinukil penulis?",
+          "jawab": "Talak itu jatuh pada hari Arafah."
+        }
+      }
+    ],
+    "kutipan": [],
+    "istilah": []
+  },
+  "asal": {
+    "pembuat": "claude-code",
+    "model": "claude-opus-5-5",
+    "plugin": "surau-redaksi@0.2.3",
+    "skill": "intisari-bab@1",
+    "operator": "agen",
+    "dibuat": "2026-11-28T03:43:16+07:00"
+  },
+  "periksa": {
+    "mandiri": [
+      {
+        "ke": 1,
+        "nilai": "benar",
+        "catatan": "p377: kegembiraan sahabat kecuali Abu Bakr, delapan puluh hari, dan jawaban penulis tentang beda sempurna dan lengkap (fa in qila ... fal-jawab) sesuai teks; sikap author tepat."
+      },
+      {
+        "ke": 2,
+        "nilai": "benar",
+        "catatan": "p377-p378: kafarat dua tahun, hikmah di antara dua hari raya, Asyura setahun karena milik Musa, ar-Ruyani dibantah az-Zarkasyi, dan pahala pengganti bagi yang tak berdosa sesuai teks."
+      },
+      {
+        "ke": 3,
+        "nilai": "benar",
+        "catatan": "p378-p379: kisah Ibnu Jarud (kaum yang berdosa sejak 50 tahun, sudah dibetulkan dari tambahan ia goda) dan kisah al-Abbas bin Mirdas di Muzdalifah sesuai teks."
+      },
+      {
+        "ke": 4,
+        "nilai": "benar",
+        "catatan": "p379-p380: kisah Thaif (1.500 berhala, budak perempuan wafat disiksa, anjing tunduk, malaikat menawarkan diri, doa iman) dan kisah orang saleh yang diampuni sesuai teks; disajikan sebagai kisah."
+      },
+      {
+        "ke": 5,
+        "nilai": "benar",
+        "catatan": "p381-p382: empat nabi yang dimuliakan, godaan setan, usia tujuh atau tiga belas tahun, pisau tak memotong, kibas, doa Ibrahim, dan takbir sesuai teks."
+      },
+      {
+        "ke": 6,
+        "nilai": "benar",
+        "catatan": "p383-p384: takbir hari raya dari ar-Raudhah, dua alasan nama id, kisah hidangan Nabi Isa dan tiga jawaban atas pertanyaan hawari sesuai teks; isi ayat tidak diparafrasekan."
+      },
+      {
+        "ke": 7,
+        "nilai": "benar",
+        "catatan": "p384-p386: kurban sebagai tunggangan, tetes darah pertama, lima malam, masalah talak hari paling utama, larangan suami, dan makruh puasa Arafah di Arafah sesuai teks."
+      }
+    ],
+    "independen": null,
+    "kode": {
+      "aturan": "konten@1",
+      "lolos": true,
+      "sumber_sha256": "53563cdfd10cfaf32140cf457d3aaa13bccd98c73e9631e9760a4817cfd56a06",
+      "draf_sha256": "38ca2a851a5046724b3d118ad9cd3c51ae4b85858c736df9129d790b155fea06",
+      "waktu": "2026-11-27T20:51:10.916Z"
+    }
+  }
+}

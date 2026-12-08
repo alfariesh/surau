@@ -1,0 +1,158 @@
+{
+  "format": "surau-konten/1",
+  "edition_id": 10,
+  "section_id": 1000002,
+  "lang": "id",
+  "versi": 1,
+  "menggantikan": null,
+  "status": "draf",
+  "asal": {
+    "pembuat": "claude-code",
+    "model": "claude-opus-5-5",
+    "plugin": "surau-redaksi@0.2.3",
+    "skill": "intisari-bab@1",
+    "operator": "agen",
+    "dibuat": "2026-11-28T03:40:00+07:00"
+  },
+  "periksa": {
+    "mandiri": [
+      {
+        "ke": 1,
+        "nilai": "benar",
+        "catatan": "p43-p48: hakikat dan empat macam shalat, lima shalat tidak lebih, pengingkar kafir, Mi'raj, pembagian kepada para nabi dengan qila, dan isya kekhususan umat menurut nukilan asy-Syabramalisi dari Ibnu Qasim sesuai."
+      },
+      {
+        "ke": 2,
+        "nilai": "benar",
+        "catatan": "p51-p53, p56: kafir asli dituntut di akhirat bukan di dunia, murtad mengqadha termasuk masa gila kecuali haid dan nifas, orang di gunung mengqadha dan buta-tuli tidak, sesuai."
+      },
+      {
+        "ke": 3,
+        "nilai": "benar",
+        "catatan": "p57-p61: dipenggal bila keluar waktu jamak, zuhur sampai terbenam, subuh sesudah terbit, tuntutan imam atau wakilnya, waktu perintah dan waktu hukuman, sebab hukuman, perlakuan jenazah sesuai."
+      },
+      {
+        "ke": 4,
+        "nilai": "benar",
+        "catatan": "p62, p65-p67, p69, p70: qadha segera tanpa uzur, pengecualian, anjuran bila uzur, tidur sebelum waktu, lupa bukan karena lalai, al-Qaffal dan al-mu'tamad al-Qadhi Husain, tertib sunah sesuai."
+      },
+      {
+        "ke": 5,
+        "nilai": "benar",
+        "catatan": "p71-p73: perintah sesudah genap tujuh tahun dengan ancaman, pukulan tidak melukai pada sepuluh, puasa bila mampu, upah dari harta anak lalu ayah lalu ibu sesuai; riwayat p72 tidak dinilai."
+      },
+      {
+        "ke": 6,
+        "nilai": "benar",
+        "catatan": "p74-p77: makrifat dengan dalil global, kasyf, definisi makrifat, nazar pada diri, alam atas, alam bawah sesuai."
+      },
+      {
+        "ke": 7,
+        "nilai": "benar",
+        "catatan": "p78-p82: nukilan as-Sam'ani, umur empat puluh, Senin Rabiul Awal, isra pada lima puluh satu setengah, hijrah lima puluh tiga, wafat enam puluh tiga dua belas Rabiul Awal, kamar Aisyah sesuai; sikap reported karena tesis dari as-Sam'ani."
+      }
+    ],
+    "independen": null,
+    "kode": {
+      "aturan": "konten@1",
+      "lolos": true,
+      "sumber_sha256": "4e0af23115a53c92049ac3595307f545097f433c735b99cfb380e17345c2d37e",
+      "draf_sha256": "25a93f46d8531ce38f755b10df8351f8bc4944861f76b9e150b6eb1eadb746b9",
+      "waktu": "2026-11-27T20:34:28.762Z"
+    }
+  },
+  "jenis": "intisari-bab",
+  "isi": {
+    "inti": "Menurut Syaikh Nawawi, shalat lima waktu hanya wajib atas muslim mukallaf yang suci, sedangkan yang meninggalkannya, yang mengqadha, anak mumayiz, dan kewajiban pertama mukallaf masing-masing punya ketentuan yang ia rinci.",
+    "ringkasan": "Penulis membuka Bab Shalat dengan hakikat shalat dan empat macamnya, lima shalat fardu yang diwajibkan pada malam Mi'raj, serta pendapat tentang nabi yang pertama melakukannya. Ia lalu menjelaskan syarat wajibnya: muslim, mukallaf, dan suci dari haid dan nifas, berikut keadaan kafir asli, murtad, dan orang yang tidak sampai dakwah. Sesudah itu ia membahas hukuman bagi yang meninggalkan shalat karena malas, kewajiban dan anjuran segera mengqadha serta urutannya, perintah kepada anak mumayiz umur tujuh dan pukulan umur sepuluh, kewajiban pertama berupa makrifat dan nazar, lalu ringkasan sirah Nabi saw.",
+    "gagasan": [
+      {
+        "judul": "Shalat fardu ada lima dan isya khusus umat ini, menurut pendapat terkuat",
+        "isi": "Penulis mendefinisikan shalat secara syar'i sebagai ucapan dan perbuatan yang dibuka dengan takbir yang disertai niat dan ditutup dengan salam, dan membaginya empat: fardu 'ain karena syariat, fardu 'ain karena nazar, fardu kifayah yaitu shalat jenazah, dan sunah. Fardu 'ain karena syariat adalah lima shalat sehari semalam, tidak lebih, diwajibkan pada malam Mi'raj, dan kewajibannya diketahui secara pasti sehingga pengingkarnya kafir. Ia menyebut shalat-shalat itu tersebar pada para nabi, subuh untuk Adam dan zuhur untuk Ibrahim, dengan pendapat lain yang ia awali kata qila, lalu menukil dari asy-Syabramalisi dari Ibnu Qasim bahwa yang lebih sahih isya kekhususan umat ini.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [100000043, 100000044, 100000045, 100000046, 100000047, 100000048],
+        "soal": {
+          "tanya": "Apa empat macam shalat yang disebut penulis dalam Bab Shalat?",
+          "jawab": "Fardu 'ain karena syariat, fardu 'ain karena nazar, fardu kifayah, dan sunah."
+        }
+      },
+      {
+        "judul": "Kafir asli tidak dituntut shalat di dunia tetapi dihukum di akhirat, kata penulis",
+        "isi": "Menurut penulis, shalat fardu hanya wajib atas muslim, mukallaf, dan suci dari haid dan nifas. Kafir asli tidak dituntut di dunia karena shalatnya tidak sah, tetapi dihukum di akhirat, dan tidak mengqadha bila masuk Islam; murtad mengqadha bila kembali, termasuk masa gilanya dalam kemurtadan, kecuali masa haid dan nifas. Anak kecil, orang gila yang tidak sengaja, dan orang mabuk tanpa dosa tidak wajib. Orang yang tumbuh di puncak gunung tanpa sampai dakwah dan orang yang lahir buta tuli tidak dibebani apa pun; yang pertama wajib mengqadha bila masuk Islam, sedangkan yang kedua tidak bila penghalangnya hilang.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [100000051, 100000052, 100000053, 100000056],
+        "soal": {
+          "tanya": "Apakah murtad yang kembali masuk Islam mengqadha shalat masa gilanya menurut penulis?",
+          "jawab": "Ya, ia mengqadha termasuk masa gila dalam kemurtadan, tetapi tidak masa haid dan nifas."
+        }
+      },
+      {
+        "judul": "Waktu shalat terbagi waktu perintah dan waktu hukuman, menurut uraian penulis",
+        "isi": "Penulis menyebut orang yang meninggalkan shalat karena malas sambil meyakini wajibnya dihukum mati dengan dipenggal, walau satu shalat, bila ia mengeluarkannya dari waktu jamaknya, sehingga karena zuhur ia tidak dihukum sebelum matahari terbenam, sedangkan karena subuh ia dihukum sesudah matahari terbit. Syaratnya ia dituntut lebih dahulu oleh imam atau wakilnya ketika waktu sempit dan diancam, sedangkan tuntutan orang lain tidak berlaku; karena itu waktu terbagi waktu perintah dan waktu hukuman. Hukuman itu menurutnya bukan karena qadha semata, melainkan karena meninggalkan tanpa uzur sesudah dituntut. Sesudahnya ia tetap dimandikan, dikafani, dishalatkan, dan dikuburkan seperti muslim lain.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [100000057, 100000058, 100000059, 100000060, 100000061],
+        "soal": {
+          "tanya": "Siapa yang tuntutannya berlaku sebelum hukuman bagi peninggal shalat menurut penulis?",
+          "jawab": "Hanya imam atau wakilnya; tuntutan dan ancaman orang lain tidak berlaku."
+        }
+      },
+      {
+        "judul": "Qadha wajib segera bila shalat terlewat tanpa uzur, menurut penulis",
+        "isi": "Menurut penulis, shalat yang terlewat tanpa uzur wajib segera diqadha, sehingga waktunya tidak boleh dipakai untuk sunah atau fardu lain kecuali yang darurat seperti tidur dan nafkah, dengan beberapa pengecualian, misalnya bila takut kehilangan shalat yang hadir atau ada orang tenggelam yang wajib ditolong. Bila terlewat karena uzur, seperti tidur sebelum masuk waktu atau lupa yang bukan karena lalai, segera mengqadha hanya dianjurkan. Untuk jumlah yang tidak diketahui, ia menyebut pendapat al-Qaffal lalu menilai al-mu'tamad pendapat al-Qadhi Husain: mengqadha selain yang yakin telah dikerjakan. Mengurutkan qadha dan mendahulukannya atas shalat hadir disunahkan dengan rincian.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [100000062, 100000065, 100000066, 100000067, 100000069, 100000070],
+        "soal": {
+          "tanya": "Pendapat siapa yang dinilai mu'tamad oleh penulis tentang qadha shalat yang jumlahnya tidak diketahui?",
+          "jawab": "Pendapat al-Qadhi Husain, yaitu mengqadha selain yang yakin telah dikerjakan."
+        }
+      },
+      {
+        "judul": "Anak mumayiz diperintah shalat umur tujuh dan dipukul umur sepuluh, menurut penulis",
+        "isi": "Penulis menyebut kedua orang tua, lalu wali atau pengasuh, wajib memerintah anak laki-laki dan perempuan yang mumayiz untuk shalat sesudah genap tujuh tahun, disertai ancaman, dan memukulnya dengan pukulan yang tidak melukai bila meninggalkannya pada umur sepuluh, karena itu masa yang diduga baligh, sehingga boleh dipukul di tengah tahun kesepuluh. Puasa diperlakukan sama bila anak mampu. Mereka juga wajib melarangnya dari yang haram dan mengajarkan kewajiban. Upah pengajaran kewajiban diambil dari harta anak, bila tidak ada maka atas ayah lalu ibu, dan kewajiban wali berakhir bila anak baligh dalam keadaan rasyid.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [100000071, 100000072, 100000073],
+        "soal": {
+          "tanya": "Dari harta siapa upah mengajarkan kewajiban kepada anak diambil menurut penulis?",
+          "jawab": "Dari harta anak itu sendiri; bila tidak ada, atas ayah lalu ibu."
+        }
+      },
+      {
+        "judul": "Kewajiban pertama adalah makrifat akidah dengan dalil global, menurut penulis",
+        "isi": "Menurut penulis, kewajiban pertama dari sisi tujuan atas setiap mukallaf adalah mengenal setiap akidah dengan dalil global, dan pengenalan lewat kasyf dapat menggantikannya. Makrifat ia definisikan sebagai keyakinan pasti yang sesuai kenyataan dan lahir dari dalil, sehingga dugaan, keraguan, dan sangkaan dalam akidah tidak termasuk. Kewajiban pertama dari sisi sarana adalah nazar, yaitu merenungkan ciptaan: sifat-sifat diri yang berubah dari tiada ke ada, alam atas seperti langit dan bintang, dan alam bawah seperti udara, bumi, dan tumbuhan, yang semuanya baru dan menunjukkan adanya Pencipta yang Mahatahu, Mahakuasa, dan berkehendak.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [100000074, 100000075, 100000076, 100000077],
+        "soal": {
+          "tanya": "Apa kewajiban pertama dari sisi sarana menurut penulis?",
+          "jawab": "Nazar, yaitu merenungkan ciptaan untuk menyimpulkan adanya Pencipta dan sifat-sifat-Nya."
+        }
+      },
+      {
+        "judul": "Menurut as-Sam'ani, orang tua wajib mengajarkan tempat Nabi saw. diutus dan dimakamkan",
+        "isi": "Penulis menukil as-Sam'ani bahwa para ayah, lalu wali, wajib mengajarkan anak mumayiz bahwa Nabi saw. diutus di Makkah kepada seluruh jin dan manusia, dimakamkan di Madinah, serta wajib ditaati dan dicintai. Ia lalu merangkum sirah: beliau diangkat menjadi nabi pada umur empat puluh tahun pada hari Senin bulan Rabiul Awal, diisra' dan dimi'rajkan dengan jasad dan ruh pada umur lima puluh satu setengah tahun, saat itu lima shalat diwajibkan, hijrah pada umur lima puluh tiga, dan wafat pada umur enam puluh tiga pada hari Senin dua belas Rabiul Awal, lalu dimakamkan di kamar Aisyah ra.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [100000078, 100000079, 100000080, 100000081, 100000082],
+        "soal": {
+          "tanya": "Pada umur berapa Nabi saw. diisra' dan dimi'rajkan menurut ringkasan sirah dalam bab ini?",
+          "jawab": "Pada umur lima puluh satu setengah tahun, dengan jasad dan ruh dalam keadaan terjaga."
+        }
+      }
+    ],
+    "kutipan": [
+      {
+        "gagasan": 6,
+        "passage_id": 100000075,
+        "char_start": 0,
+        "char_end": 56,
+        "terjemahan": "Makrifat adalah keyakinan pasti terhadap akidah yang sesuai dengan kenyataan dan lahir dari dalil."
+      }
+    ],
+    "istilah": []
+  }
+}

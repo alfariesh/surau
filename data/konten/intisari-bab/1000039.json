@@ -1,0 +1,70 @@
+{
+  "format": "surau-konten/1",
+  "edition_id": 10,
+  "section_id": 1000039,
+  "lang": "id",
+  "versi": 1,
+  "menggantikan": null,
+  "status": "draf",
+  "asal": {
+    "pembuat": "claude-code",
+    "model": "claude-opus-5-5",
+    "plugin": "surau-redaksi@0.2.3",
+    "skill": "intisari-bab@1",
+    "operator": "agen",
+    "dibuat": "2026-11-28T03:33:07+07:00"
+  },
+  "periksa": {
+    "mandiri": [
+      {
+        "ke": 1,
+        "nilai": "benar",
+        "catatan": "p2506: pemilik dibenarkan dengan sumpah karena dibenarkan dalam pokok izin, tanpa upah, dua cara hitung Ibnu Hajar dan ar-Ramli, serta pencabutan benang sesuai teks."
+      },
+      {
+        "ke": 2,
+        "nilai": "benar",
+        "catatan": "p2506: izin bersyarat yang tidak terwujud, izin mutlak sesudah jawaban ya, dan saling bersumpah lalu fasakh dengan upah sepadan sesuai teks."
+      }
+    ],
+    "independen": null,
+    "kode": {
+      "aturan": "konten@1",
+      "lolos": true,
+      "sumber_sha256": "cbf45afe7dd3b9d782442934171dc67d351500c7d0c09c2f740eb3d87e3499a2",
+      "draf_sha256": "86a1fc96c71f44322a1fb3ff4e6ab1a39fed8ee729a8bc36b003a38556fe4e05",
+      "waktu": "2026-11-27T20:44:11.648Z"
+    }
+  },
+  "jenis": "intisari-bab",
+  "isi": {
+    "inti": "Menurut Syaikh Nawawi, dalam perselisihan penjahit dan pemilik kain tentang bentuk potongan, pemilik dibenarkan dengan sumpahnya, sedangkan kadar ganti rugi penjahit diperselisihkan Ibnu Hajar dan ar-Ramli.",
+    "ringkasan": "Far' ini membahas pemilik kain yang menyuruh penjahit memotong dan menjahit, lalu keduanya berselisih apakah yang diminta jubah atau gamis. Penulis menyebut pemilik yang dibenarkan dengan sumpah, tanpa upah, dan penjahit menanggung kekurangan nilai kain menurut dua cara hitung yang dipegang Ibnu Hajar dan ar-Ramli. Ia lalu membedakan izin bersyarat dari izin mutlak, dan menutup dengan perselisihan tentang upah, manfaat, atau masa sewa yang diselesaikan dengan saling bersumpah lalu fasakh.",
+    "gagasan": [
+      {
+        "judul": "Pemilik kain dibenarkan dalam perselisihan bentuk potongan, menurut penulis",
+        "isi": "Bila penjahit memotong kain menjadi jubah dan berkata pemilik memintanya demikian, sedangkan pemilik berkata ia meminta gamis, menurut penulis pemilik dibenarkan dengan sumpahnya, karena ia yang dibenarkan dalam pokok izin sehingga juga dalam sifatnya. Ia tidak wajib membayar upah, dan penjahit menanggung kekurangan nilai kain. Menurut al-mu'tamad Ibnu Hajar, kekurangan itu selisih nilai kain utuh dan terpotong; menurut al-mu'tamad ar-Ramli, selisih nilai potongan gamis dan potongan jubah, sehingga bila jubah tidak kurang nilainya penjahit tidak menanggung apa pun. Penjahit boleh mencabut benangnya.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [100002506],
+        "soal": {
+          "tanya": "Bagaimana ar-Ramli menghitung ganti rugi penjahit dalam kasus jubah dan gamis, menurut penulis?",
+          "jawab": "Selisih nilai kain terpotong gamis dan terpotong jubah, sehingga tanpa kekurangan ia tidak menanggung apa pun."
+        }
+      },
+      {
+        "judul": "Izin bersyarat berbeda dari izin mutlak dalam memotong kain, menurut penulis",
+        "isi": "Penulis menyebut bila pemilik berkata jika kain ini cukup untuk gamis, potonglah, lalu ternyata tidak cukup, penjahit menanggung kekurangan karena potongan, yaitu selisih nilai utuh dan terpotong, sebab syaratnya tidak terwujud. Berbeda bila pemilik bertanya apakah cukup, penjahit menjawab ya, lalu pemilik menyuruh memotong, karena izinnya mutlak. Bila penyewa dan yang menyewakan berselisih tentang upah, manfaat, masa, atau kadar yang disewa, keduanya saling bersumpah, ijarah difasakh, dan penyewa wajib membayar upah sepadan untuk yang sudah ia manfaatkan.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [100002506],
+        "soal": {
+          "tanya": "Apa akibat perselisihan tentang besarnya upah sewa menurut penulis?",
+          "jawab": "Keduanya saling bersumpah, ijarah difasakh, dan penyewa membayar upah sepadan atas yang telah dimanfaatkan."
+        }
+      }
+    ],
+    "kutipan": [],
+    "istilah": []
+  }
+}

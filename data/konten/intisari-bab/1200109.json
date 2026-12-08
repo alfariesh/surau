@@ -1,0 +1,165 @@
+{
+  "format": "surau-konten/1",
+  "jenis": "intisari-bab",
+  "lang": "id",
+  "edition_id": 12,
+  "section_id": 1200109,
+  "versi": 1,
+  "menggantikan": null,
+  "status": "draf",
+  "isi": {
+    "inti": "Menurut al-Ghazali, perawi hanya boleh meriwayatkan yang ia yakini didengarnya dengan ungkapan yang sesuai, dan kabar orang adil diterima selama kejujurannya mungkin, tetapi mursal ditolak.",
+    "ringkasan": "Al-Ghazali membuka dengan lima sandaran perawi beserta ungkapan yang boleh dipakai pada masing-masing, lalu menegaskan perawi hanya meriwayatkan yang ia yakini. Masalah-masalah turunannya: ragu atas pendengaran, syaikh yang mengingkari atau lupa, tambahan perawi tepercaya, meriwayatkan sebagian kabar, dan riwayat dengan makna bagi orang alim. Ia memilih menolak mursal, kecuali dari orang yang diketahui hanya meriwayatkan dari sahabat. Bab ditutup dengan diterimanya kabar ahad tentang perkara yang umum dialami orang, karena kewajiban menyebarkan hukum bergantung pada perintah Allah.",
+    "gagasan": [
+      {
+        "judul": "Sandaran perawi ada lima tingkat, yang tertinggi bacaan syaikh, menurut al-Ghazali",
+        "isi": "Al-Ghazali menyebut lima sandaran perawi: syaikh membacakan kepadanya, ia membaca kepada syaikh, ijazah, munawalah, dan melihat tulisan syaikh. Bacaan syaikh yang tertinggi dan membolehkan ucapan haddatsana dan akhbarana. Membaca kepada syaikh yang diam sah untuk meriwayatkan, berbeda dengan sebagian ahli zahir, kecuali bila ada tanda syaikh lalai, tetapi perawi hanya boleh berkata dengan tambahan keterangan dibacakan kepadanya, bukan haddatsana secara mutlak. Ijazah membolehkan riwayat dengan menyebut ijazah, sedangkan ucapan bahwa kitab ini hasil dengarannya tanpa izin tidak membolehkan riwayat.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [120001116, 120001117, 120001118, 120001119, 120001120, 120001121],
+        "soal": {
+          "tanya": "Mengapa perawi yang membaca kepada syaikh tidak boleh berkata haddatsana secara mutlak, menurut al-Ghazali?",
+          "jawab": "Ucapan itu menunjukkan syaikh berbicara kepadanya, sehingga menjadi dusta."
+        }
+      },
+      {
+        "judul": "Munawalah tanpa izin tidak berarti, dan tulisan saja tidak membolehkan riwayat, menurut penulis",
+        "isi": "Menurut penulis, munawalah hanya bermakna bila disertai ucapan agar meriwayatkan kitab itu darinya; bila ucapan itu ada, penyerahan kitab hanyalah tambahan beban yang diada-adakan sebagian ahli hadits. Riwayat dengan ijazah wajib diamalkan, berbeda dengan sebagian ahli zahir, sebab yang dituju adalah mengetahui benarnya kabar. Melihat tulisan syaikh tidak membolehkan meriwayatkan darinya, sebab riwayat adalah kesaksian atasnya, kecuali dengan menyebut dugaan bahwa itu tulisannya. Pada akhirnya perawi hanya meriwayatkan apa yang ia yakini didengar dan dijaganya tanpa berubah satu huruf pun.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [120001122, 120001123, 120001124, 120001126, 120001127],
+        "soal": {
+          "tanya": "Mengapa melihat tulisan syaikh tidak membolehkan meriwayatkan darinya, menurut penulis?",
+          "jawab": "Riwayat adalah kesaksian atas syaikh, sedangkan tulisan tidak memastikan bahwa ia mengucapkannya."
+        }
+      },
+      {
+        "judul": "Ragu atas pendengaran mencegah riwayat, tetapi lupa syaikh tidak membatalkan hadits, menurut al-Ghazali",
+        "isi": "Al-Ghazali menyatakan perawi yang ragu apakah satu hadits ia dengar dari az-Zuhri tidak boleh berkata az-Zuhri berkata, sebab itu kesaksian; dugaan kuat pun tidak cukup, berbeda dengan kaum yang membolehkannya. Bila syaikh mengingkari dengan tegas, perawi tidak menjadi tercela, sebab keduanya adil dan saling mendustakan; bila syaikh hanya berkata tidak ingat, hadits diamalkan. Ia menolak al-Karkhi yang menganggap lupanya syaikh membatalkan hadits, dan menyebut Malik, asy-Syafi'i, dan mayoritas mutakallimin mengamalkannya, karena lupa itu umum dan tidak ada ahli hadits yang mengingat semua riwayatnya.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [120001130, 120001131, 120001132, 120001135, 120001136],
+        "soal": {
+          "tanya": "Apa hukum riwayat bila syaikh hanya berkata tidak ingat, menurut al-Ghazali?",
+          "jawab": "Hadits itu tetap diamalkan, sebab perawi yakin mendengarnya dan syaikh tidak tegas mendustakannya."
+        }
+      },
+      {
+        "judul": "Tambahan dari perawi tepercaya diterima, dan meriwayatkan sebagian kabar bersyarat, menurut jumhur dan penulis",
+        "isi": "Tambahan yang diriwayatkan seorang perawi tepercaya sendirian, berbeda dari para penukil lain, diterima menurut jumhur, baik tambahan lafaz maupun makna, sebab bila ia meriwayatkan satu hadits sendirian pun diterima. Penulis menjelaskan banyak kemungkinan, seperti Nabi saw. menyebutnya di dua majelis atau sebagian pendengar terlambat datang atau lalai, sehingga orang adil tidak didustakan selama mungkin. Meriwayatkan sebagian kabar dilarang oleh kebanyakan yang melarang riwayat dengan makna; yang membolehkannya mensyaratkan bagian yang ditinggalkan tidak mengubah makna, dan menurut penulis perawi harus berhati-hati bila dituduh goyah nukilannya.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [120001138, 120001140, 120001141],
+        "soal": {
+          "tanya": "Mengapa tambahan dari satu perawi adil tetap diterima walau perawi lain tidak menyebutnya, menurut penulis?",
+          "jawab": "Ada banyak kemungkinan ia mendengar sendirian, sehingga orang adil tidak didustakan selama mungkin."
+        }
+      },
+      {
+        "judul": "Orang alim boleh meriwayatkan hadits dengan makna, sejalan dengan jumhur, menurut al-Ghazali",
+        "isi": "Meriwayatkan hadits dengan makna haram bagi orang yang tidak paham letak dan seluk-beluk lafaz. Bagi yang paham, asy-Syafi'i, Malik, Abu Hanifah, dan jumhur fuqaha' membolehkannya, sedangkan satu golongan hanya membolehkan mengganti lafaz dengan sinonim. Al-Ghazali membatasinya pada makna yang dipahami secara pasti. Dalilnya ijmak bolehnya menjelaskan syariat kepada orang ajam dengan bahasa mereka, dan utusan Nabi saw. menyampaikan perintah beliau dengan bahasa setempat; berbeda dengan tasyahud dan takbir yang lafaznya diperintahkan. Sabda yang dijadikan keberatan justru diriwayatkan dengan lafaz berbeda-beda.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [120001143, 120001144, 120001145, 120001146, 120001147],
+        "soal": {
+          "tanya": "Apa batas riwayat dengan makna yang dibolehkan al-Ghazali bagi orang alim?",
+          "jawab": "Hanya pada makna yang dipahami secara pasti, bukan yang dipahami lewat istidlal yang diperselisihkan."
+        }
+      },
+      {
+        "judul": "Kabar mursal tidak diterima, menurut pilihan al-Ghazali mengikuti asy-Syafi'i dan al-Qadhi",
+        "isi": "Mursal diterima menurut Malik, Abu Hanifah, dan jumhur, tetapi ditolak menurut asy-Syafi'i dan al-Qadhi, dan inilah pilihan al-Ghazali. Alasannya, bila guru disebut tetapi tidak dikenal keadaannya pun tidak diterima, apalagi bila tidak disebut sama sekali. Ia menolak anggapan bahwa riwayat orang adil darinya adalah penilaian adil, sebab orang adil kadang meriwayatkan dari orang yang ia ragukan. Dalil bahwa sahabat dan tabiin menerima mursal ia jawab: itu menunjukkan sebagian menerimanya, tanpa ijmak. Pilihannya, mursal sahabat atau tabiin diterima bila diketahui ia hanya meriwayatkan dari sahabat.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [120001149, 120001150, 120001152, 120001157, 120001159, 120001162],
+        "soal": {
+          "tanya": "Kapan mursal sahabat atau tabiin diterima menurut pilihan al-Ghazali?",
+          "jawab": "Bila diketahui dari ucapan atau kebiasaannya bahwa ia hanya meriwayatkan dari sahabat."
+        }
+      },
+      {
+        "judul": "Kabar ahad tentang perkara yang umum menimpa orang tetap diterima, bantah al-Ghazali kepada al-Karkhi",
+        "isi": "Al-Ghazali menerima kabar ahad dalam perkara yang umum dialami orang, seperti menyentuh kemaluan, berbeda dengan al-Karkhi dan sebagian ahli ra'yu, sebab kejujuran perawinya mungkin. Lain halnya dengan peristiwa besar yang mustahil tidak tersebar, atau Al-Qur'an yang wajib disebarkan. Keberatan bahwa hukum seperti itu wajib disebarkan ia jawab: mereka sendiri menetapkan witir, bekam, dan tertawa dalam shalat dengan kabar ahad. Menurutnya, sebab penyebaran adalah perintah Allah, bukan luasnya kebutuhan; dari penelusuran, hukum syariat terbagi empat: Al-Qur'an, lima rukun Islam, pokok muamalah, dan rincian yang sebagiannya dinukil secara ahad.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [120001165, 120001166, 120001167, 120001168, 120001169, 120001170],
+        "soal": {
+          "tanya": "Apa sebab suatu hukum wajib disebarkan luas oleh Nabi saw., menurut al-Ghazali?",
+          "jawab": "Perintah dan pembebanan dari Allah, bukan luas atau jarangnya kebutuhan orang."
+        }
+      }
+    ],
+    "kutipan": [
+      {
+        "gagasan": 5,
+        "passage_id": 120001145,
+        "char_start": 201,
+        "char_end": 324,
+        "terjemahan": "Hal ini karena kami tahu bahwa tidak ada ibadah pada lafaznya; yang dituju hanyalah memahami makna dan menyampaikannya kepada manusia."
+      },
+      {
+        "gagasan": 7,
+        "passage_id": 120001168,
+        "char_start": 1395,
+        "char_end": 1516,
+        "terjemahan": "Sebab penyebaran bukanlah luasnya kebutuhan atau jarangnya, tetapi sebabnya adalah perintah ibadah dan pembebanan dari Allah."
+      }
+    ],
+    "istilah": []
+  },
+  "asal": {
+    "pembuat": "claude-code",
+    "model": "claude-opus-5-5",
+    "plugin": "surau-redaksi@0.2.3",
+    "skill": "intisari-bab@1",
+    "operator": "agen",
+    "dibuat": "2026-11-28T04:02:00+07:00"
+  },
+  "periksa": {
+    "mandiri": [
+      {
+        "ke": 1,
+        "nilai": "benar",
+        "catatan": "p1116-p1121: lima sandaran, bacaan syaikh tertinggi, membaca kepada syaikh sah berbeda dengan sebagian ahli zahir, larangan haddatsana mutlak, dan ijazah sesuai teks."
+      },
+      {
+        "ke": 2,
+        "nilai": "benar",
+        "catatan": "p1122-p1127: munawalah tanpa ucapan, ijazah wajib diamalkan berbeda dengan sebagian ahli zahir, tulisan tidak membolehkan riwayat, dan prinsip hanya meriwayatkan yang diyakini sesuai teks."
+      },
+      {
+        "ke": 3,
+        "nilai": "benar",
+        "catatan": "p1130-p1136: ragu atas az-Zuhri, dugaan kuat tidak cukup berbeda dengan kaum, beda ingkar tegas dan tidak ingat, bantahan al-Karkhi, dan nama Malik serta asy-Syafi'i sesuai teks."
+      },
+      {
+        "ke": 4,
+        "nilai": "benar",
+        "catatan": "p1138-p1141: tambahan perawi tepercaya diterima menurut jumhur, kemungkinan-kemungkinannya, dan syarat riwayat sebagian kabar sesuai teks."
+      },
+      {
+        "ke": 5,
+        "nilai": "benar",
+        "catatan": "p1143-p1147: haram bagi yang tidak paham, izin imam-imam bagi yang paham, golongan sinonim, batas pemahaman pasti, dan dalil ijmak serta utusan sesuai teks; tanpa status hadits."
+      },
+      {
+        "ke": 6,
+        "nilai": "benar",
+        "catatan": "p1149-p1162: penisbahan Malik, Abu Hanifah, asy-Syafi'i, al-Qadhi, pilihan penulis, jawaban atas tazkiyah dan ijmak, serta pengecualian yang ia pilih sesuai teks."
+      },
+      {
+        "ke": 7,
+        "nilai": "benar",
+        "catatan": "p1165-p1172: kabar ahad dalam umum al-balwa diterima berbeda dengan al-Karkhi, pengecualian peristiwa besar dan Al-Qur'an, bantahan dengan witir dan bekam, sebab penyebaran, dan empat bagian sesuai teks."
+      }
+    ],
+    "independen": null,
+    "kode": {
+      "aturan": "konten@1",
+      "lolos": true,
+      "sumber_sha256": "1279cc65748e825234b7fcd7ccdfbdefdbe11b021c0c7a7a24ba5a1d8dac56d1",
+      "draf_sha256": "9e7a5cb4037832387f203320adedee73450a448e9559c83d005d08d61c2071ef",
+      "waktu": "2026-11-27T20:39:46.550Z"
+    }
+  }
+}

@@ -1,0 +1,165 @@
+{
+  "format": "surau-konten/1",
+  "jenis": "intisari-bab",
+  "lang": "id",
+  "edition_id": 12,
+  "section_id": 1200277,
+  "versi": 1,
+  "menggantikan": null,
+  "status": "draf",
+  "isi": {
+    "inti": "Menurut al-Ghazali, dosa dan kekeliruan selalu bergandengan, sehingga kekeliruan dalam perkara pasti berdosa, sedangkan mujtahid dalam fikih dugaan tidak berdosa dan tidak keliru.",
+    "ringkasan": "Al-Ghazali membuka hukum-hukum ijtihad dengan masalah dosa orang yang keliru. Ia membagi perkara nalar menjadi pasti dan dugaan; perkara pasti mencakup kalam, ushul, dan fikih yang diketahui pasti, dan yang keliru di dalamnya berdosa, bahkan kafir bila menyangkut iman atau mengingkari yang diketahui secara niscaya. Dalam fikih dugaan tidak ada dosa. Ia lalu membantah tiga tokoh: al-Jahizh yang memaafkan non-muslim yang gagal menemukan kebenaran, al-'Anbari yang membenarkan setiap mujtahid dalam perkara akal, dan Bisyr al-Marisi yang menganggap berdosa mujtahid yang keliru dalam furu'.",
+    "gagasan": [
+      {
+        "judul": "Dosa dan kekeliruan selalu bergandengan, dan kekeliruan dalam kalam berdosa, menurut al-Ghazali",
+        "isi": "Menurut al-Ghazali setiap ijtihad sempurna dari ahlinya di tempat yang tepat buahnya benar, dan ia memilih bahwa dosa dan kekeliruan saling melekat: setiap yang keliru berdosa dan yang tidak berdosa tidak keliru. Perkara nalar ada yang dugaan, tanpa dosa karena tanpa kekeliruan, dan ada yang pasti. Perkara pasti dalam kalam, yakni yang bisa dicapai akal sebelum syariat, kebenarannya satu. Yang keliru di dalamnya kafir bila menyangkut iman kepada Allah dan rasul-Nya; bila tidak, seperti masalah ru'yah, ia berdosa, keliru, dan ahli bid'ah, tetapi tidak kafir.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [120002922, 120002923, 120002924, 120002925],
+        "soal": {
+          "tanya": "Kapan kekeliruan dalam masalah kalam membuat seseorang kafir menurut al-Ghazali?",
+          "jawab": "Bila kekeliruannya menyangkut iman kepada Allah dan rasul-Nya; selain itu ia berdosa dan ahli bid'ah, tetapi tidak kafir."
+        }
+      },
+      {
+        "judul": "Pengingkar perkara niscaya agama kafir, sedangkan fikih dugaan tanpa dosa, menurut al-Ghazali",
+        "isi": "Perkara pasti dalam ushul, seperti kehujjahan ijmak, kias, dan khabar ahad, juga keyakinan bahwa yang benar hanya satu dalam perkara dugaan, menurut al-Ghazali dalilnya pasti, dan penyelisihnya berdosa. Dalam fikih, yang pasti seperti wajibnya shalat lima waktu dan haramnya zina. Yang mengingkari perkara yang diketahui niscaya dari agama kafir karena pengingkaran itu hanya lahir dari pendustaan; yang diketahui pasti lewat nalar, seperti kehujjahan ijmak, pengingkarnya berdosa tetapi tidak kafir. Menurutnya fikih dugaan tanpa dalil pasti tidak punya kebenaran tertentu; tidak ada dosa di dalamnya, menurut mazhab mayoritas.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [120002926, 120002927, 120002928, 120002929],
+        "soal": {
+          "tanya": "Apa beda pengingkar wajibnya shalat dan pengingkar kehujjahan ijmak menurut al-Ghazali?",
+          "jawab": "Yang pertama kafir karena mendustakan syariat, yang kedua berdosa dan keliru tetapi tidak kafir."
+        }
+      },
+      {
+        "judul": "Pendapat al-Jahizh bahwa non-muslim yang gagal menemukan kebenaran dimaafkan ditolak al-Ghazali",
+        "isi": "Al-Jahizh berpendapat Yahudi, Nasrani, dan Dahriyah yang menentang keyakinannya sendiri berdosa, tetapi yang sudah menalar lalu gagal, atau tidak menalar karena tak tahu wajibnya, dimaafkan, sebab Allah tidak membebani di luar kemampuan. Al-Ghazali menilai pendapat itu tidak mustahil menurut akal seandainya syariat datang dengannya, tetapi kenyataannya batal oleh dalil syariat yang niscaya: Nabi saw. memerintahkan mereka beriman, mencela kebertahanan mereka, dan memerangi semuanya, padahal kebanyakan mereka hanya bertaklid. Allah memberi mereka kemampuan lewat akal, dalil, dan para rasul.",
+        "sikap": "refuted",
+        "jenis": "idea",
+        "dasar": [120002932, 120002933, 120002934, 120002936],
+        "soal": {
+          "tanya": "Mengapa pendapat al-Jahizh batal walau tidak mustahil menurut akal, menurut al-Ghazali?",
+          "jawab": "Dalil syariat yang niscaya menunjukkan Nabi saw. memerintah dan mencela mereka, padahal kebanyakan mereka hanya bertaklid."
+        }
+      },
+      {
+        "judul": "Pendapat al-'Anbari bahwa setiap mujtahid benar dalam perkara akal ditolak keras al-Ghazali",
+        "isi": "'Abdullah bin al-Hasan al-'Anbari berpendapat setiap mujtahid benar dalam perkara akal seperti dalam furu'. Al-Ghazali menjawab: bila maksudnya mereka hanya diperintah sebatas kemampuan, itu batal oleh ijmak dan syariat seperti bantahan atas al-Jahizh. Bila maksudnya setiap keyakinan sesuai kenyataan, mustahil alam qadim dan baru sekaligus atau rasul benar dan dusta sekaligus, sebab perkara yang hakiki tidak mengikuti keyakinan. Menurutnya pendapat ini lebih buruk daripada al-Jahizh, bahkan daripada kaum sofis, dan tetap mustahil walau seandainya syariat datang dengannya.",
+        "sikap": "refuted",
+        "jenis": "idea",
+        "dasar": [120002937, 120002938, 120002939],
+        "soal": {
+          "tanya": "Mengapa pendapat al-'Anbari dinilai lebih buruk dari kaum sofis menurut al-Ghazali?",
+          "jawab": "Kaum sofis menafikan hakikat, sedangkan al-'Anbari menetapkan hakikat lalu menjadikannya mengikuti keyakinan."
+        }
+      },
+      {
+        "judul": "Takwil Mu'tazilah bahwa yang berselisih dalam masalah kalam dimaafkan dibantah al-Ghazali",
+        "isi": "Kawan-kawan al-'Anbari dari Mu'tazilah menakwilkan pendapatnya pada perselisihan muslim dalam masalah kalam yang tidak mengafirkan, seperti ru'yah dan khalq al-Qur'an, karena dalilnya samar. Al-Ghazali menjawab: bila maksudnya semua benar, mustahil, sebab Al-Qur'an tidak mungkin qadim dan makhluk sekaligus. Bila maksudnya yang benar satu dan yang keliru dimaafkan, batal oleh syariat dan kesepakatan salaf mencela ahli bid'ah, sementara mereka tidak keras terhadap perbedaan furu'. Keliru tentang sifat Allah adalah kebodohan tentang Allah yang haram, dan dalilnya pasti walau samar.",
+        "sikap": "refuted",
+        "jenis": "idea",
+        "dasar": [120002940, 120002941, 120002942, 120002943, 120002944, 120002947],
+        "soal": {
+          "tanya": "Apa dalil syariat yang dipakai al-Ghazali untuk menolak pemaafan orang yang keliru dalam masalah kalam?",
+          "jawab": "Kesepakatan salaf mencela dan menjauhi ahli bid'ah, sementara mereka tidak keras terhadap perbedaan dalam furu'."
+        }
+      },
+      {
+        "judul": "Bisyr al-Marisi yang menganggap mujtahid furu' yang keliru berdosa dibantah al-Ghazali",
+        "isi": "Bisyr al-Marisi berpendapat dalam furu' ada kebenaran tertentu dengan dalil pasti, sehingga yang keliru berdosa; ia diikuti Ibnu 'Ulayyah, Abu Bakar al-Asham, dan semua penolak kias termasuk Imamiyah. Menurut al-Ghazali pendapat itu hanya lurus bagi yang menolak kias dan khabar ahad, dan membawa konsekuensi melarang orang awam meminta fatwa kepada yang berbeda. Bantahannya: dalam masalah itu tidak ada dalil pasti, sehingga menuntut kebenaran tanpa dalil pasti adalah beban di luar kemampuan; tanpa beban tidak ada dosa.",
+        "sikap": "refuted",
+        "jenis": "idea",
+        "dasar": [120002948, 120002949, 120002950, 120002952, 120002954, 120002955],
+        "soal": {
+          "tanya": "Bagaimana al-Ghazali membantah pendapat Bisyr al-Marisi tentang dosa mujtahid furu'?",
+          "jawab": "Tidak ada dalil pasti di sana, sehingga tidak ada beban mencapai kebenaran tertentu, dan tanpa beban tidak ada dosa."
+        }
+      },
+      {
+        "judul": "Sahabat bersepakat tidak mencela yang berbeda ijtihad, sehingga tidak ada dosa, menurut al-Ghazali",
+        "isi": "Dalil kedua al-Ghazali adalah ijmak sahabat yang tidak mengingkari perbedaan dalam masalah kakek dan saudara, 'aul, dan lainnya: mereka bermusyawarah lalu berpisah dengan pendapat berbeda, saling menghormati, dan membiarkan awam bertaklid, sedangkan terhadap Khawarij dan penolak zakat mereka sangat keras. Celaan Ibnu Abbas kepada Zaid bin Tsabit dan ucapan Aisyah ra. tentang Zaid bin Arqam menurutnya tidak menandingi kabar yang tersebar luas itu. Lagi pula keduanya mengira dalilnya pasti, dan menurut penulis mereka keliru dalam dugaan itu.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [120002957, 120002958, 120002959, 120002960, 120002961, 120002964],
+        "soal": {
+          "tanya": "Bagaimana al-Ghazali menjelaskan celaan Ibnu Abbas dan Aisyah ra. dalam masalah ijtihad?",
+          "jawab": "Keduanya mengira dalil masalah itu pasti, padahal menurut penulis masalahnya dugaan dan mereka keliru dalam dugaan itu."
+        }
+      }
+    ],
+    "kutipan": [
+      {
+        "gagasan": 1,
+        "passage_id": 120002922,
+        "char_start": 311,
+        "char_end": 376,
+        "terjemahan": "Yang kami pilih adalah bahwa dosa dan kekeliruan saling melekat."
+      },
+      {
+        "gagasan": 6,
+        "passage_id": 120002955,
+        "char_start": 144,
+        "char_end": 255,
+        "terjemahan": "Ketiadaan dalil yang pasti menghasilkan ketiadaan beban, dan ketiadaan beban menghasilkan ketiadaan dosa."
+      }
+    ],
+    "istilah": []
+  },
+  "asal": {
+    "pembuat": "claude-code",
+    "model": "claude-opus-5-5",
+    "plugin": "surau-redaksi@0.2.3",
+    "skill": "intisari-bab@1",
+    "operator": "agen",
+    "dibuat": "2026-11-28T03:55:18+07:00"
+  },
+  "periksa": {
+    "mandiri": [
+      {
+        "ke": 1,
+        "nilai": "benar",
+        "catatan": "p2922-p2925: talazum dosa dan kekeliruan (pilihan penulis), pembagian, dan tingkat kafir atau bid'ah dalam kalam sesuai; kutipan tepat."
+      },
+      {
+        "ke": 2,
+        "nilai": "benar",
+        "catatan": "p2926-p2929: perkara pasti ushul dan fikih, kafir bagi pengingkar yang niscaya, berdosa tanpa kafir bagi yang lewat nalar, dan tanpa dosa dalam fikih dugaan menurut jumhur sesuai."
+      },
+      {
+        "ke": 3,
+        "nilai": "benar",
+        "catatan": "p2932-p2936: pendapat al-Jahizh dinukil, dinilai tidak mustahil secara akal tetapi batal oleh dalil syariat yang niscaya; sikap refuted tepat."
+      },
+      {
+        "ke": 4,
+        "nilai": "benar",
+        "catatan": "p2937-p2939: dua kemungkinan maksud al-'Anbari dan penilaian lebih buruk dari al-Jahizh dan kaum sofis sesuai."
+      },
+      {
+        "ke": 5,
+        "nilai": "benar",
+        "catatan": "p2940-p2947: takwil kawan Mu'tazilah, dua jawaban penulis, kesepakatan salaf mencela ahli bid'ah, dan dalil pasti walau samar sesuai."
+      },
+      {
+        "ke": 6,
+        "nilai": "benar",
+        "catatan": "p2948-p2955: Bisyr al-Marisi dan pengikutnya, konsekuensi larangan awam, serta bantahan tanpa dalil pasti tanpa beban dan dosa sesuai; kutipan tepat."
+      },
+      {
+        "ke": 7,
+        "nilai": "benar",
+        "catatan": "p2957-p2964: ijmak sahabat tidak mengingkari, celaan Ibnu Abbas dan Aisyah ra. dijawab sebagai dugaan dalil pasti yang keliru menurut penulis sesuai."
+      }
+    ],
+    "independen": null,
+    "kode": {
+      "aturan": "konten@1",
+      "lolos": true,
+      "sumber_sha256": "0753fd57f79ce02a052aca5424edcac40d38ce5c498e88cc5f5d5aed9a2a0b92",
+      "draf_sha256": "cbc65b11ad2e256d85e2deb6905808c572c1ef9a1ae313ce854907f6638b4b05",
+      "waktu": "2026-11-27T20:55:57.213Z"
+    }
+  }
+}

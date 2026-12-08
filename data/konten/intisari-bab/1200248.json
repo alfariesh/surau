@@ -1,0 +1,105 @@
+{
+  "format": "surau-konten/1",
+  "jenis": "intisari-bab",
+  "lang": "id",
+  "edition_id": 12,
+  "section_id": 1200248,
+  "versi": 1,
+  "menggantikan": null,
+  "status": "draf",
+  "isi": {
+    "inti": "Al-Ghazali membantah tujuh syubhat penolak qiyas dari al-Qur'an dan sunah, dengan menegaskan bahwa qiyas ditetapkan oleh ijmak dan sunah, dan bahwa nash tidak meliputi semua masalah.",
+    "ringkasan": "Al-Ghazali menyebut tujuh syubhat penolak qiyas dari al-Qur'an dan sunah. Enam yang pertama bersandar pada ayat dan riwayat: kelengkapan Kitab, perintah berhukum dengan yang diturunkan, celaan atas dugaan, celaan atas perdebatan, perintah mengembalikan perkara kepada Allah dan Rasul, dan riwayat yang mencela qiyas. Ia menjawab masing-masing, sering dengan membalikkan dalil kepada penolak sendiri. Syubhat ketujuh dari Syiah dan ahl at-ta'lim bahwa nash meliputi semua masalah dan hanya diketahui imam maksum; ia membantahnya dengan perselisihan para sahabat.",
+    "gagasan": [
+      {
+        "judul": "Kelengkapan Kitab tidak meniadakan qiyas, menurut bantahan al-Ghazali",
+        "isi": "Penolak qiyas berdalil dengan ayat tentang kelengkapan Kitab: setiap yang disyariatkan ada di dalamnya, dan yang tidak ada tetap pada ketiadaan asal. Al-Ghazali menjawab bahwa masalah kakek bersama saudara, 'aul, perempuan yang ditalak tiga, mufawwadah, dan ucapan suami yang mengharamkan istrinya tidak ada di dalam Kitab, padahal para sahabat sepakat mencari hukum Allah padanya. Kitab menjelaskannya dengan membuka jalan i'tibar atau menunjuk kepada ijmak dan sunah, sedangkan qiyas ditetapkan keduanya. Lagi pula mereka mengharamkan qiyas padahal Kitab tidak menyebut keharamannya, jadi mereka sendiri harus mengkhususkan keumuman ayat itu.",
+        "sikap": "refuted",
+        "jenis": "idea",
+        "dasar": [120002448, 120002449, 120002450, 120002451],
+        "soal": {
+          "tanya": "Bagaimana al-Ghazali membalikkan dalil kelengkapan Kitab kepada penolak qiyas?",
+          "jawab": "Mereka mengharamkan qiyas padahal keharamannya tidak disebut Kitab, sehingga mereka sendiri harus mengkhususkan keumuman ayat itu."
+        }
+      },
+      {
+        "judul": "Berhukum dengan makna yang digali dari wahyu termasuk berhukum dengan wahyu, menurut al-Ghazali",
+        "isi": "Syubhat kedua: ada perintah berhukum dengan apa yang diturunkan Allah, sedangkan qiyas dianggap berhukum dengan selainnya. Al-Ghazali menjawab bahwa qiyas ditetapkan sunah dan ijmak serta ditunjukkan Kitab, dan orang yang berhukum dengan makna yang digali dari wahyu berarti berhukum dengan wahyu. Lagi pula perintah itu ditujukan kepada Rasul saw., lalu mereka memberlakukannya kepada orang lain, sehingga mereka mengakui qiyas ketika hendak membatalkannya, padahal perbedaan bisa saja dibuat, karena ada kaum yang berkata Rasul tidak boleh berijtihad. Jawaban yang sama berlaku bagi dua ayat serupa.",
+        "sikap": "refuted",
+        "jenis": "idea",
+        "dasar": [120002452, 120002453, 120002454],
+        "soal": {
+          "tanya": "Mengapa penolak qiyas dinilai mengakui qiyas ketika berdalil dengan perintah berhukum dengan yang diturunkan?",
+          "jawab": "Perintah itu ditujukan kepada Rasul saw., lalu mereka memberlakukannya kepada orang lain dengan cara qiyas."
+        }
+      },
+      {
+        "judul": "Hukum hasil qiyas bersifat pasti walau jalannya dugaan, menurut bantahan al-Ghazali",
+        "isi": "Syubhat ketiga bersandar pada ayat-ayat yang mencela ucapan tanpa ilmu dan mengikuti dugaan. Al-Ghazali menjawab: bila diketahui bahwa ketika suatu dugaan muncul maka hukum tertentu berlaku, hukum itu pasti, bukan dugaan, sebagaimana hakim yang menduga kejujuran saksi, arah kiblat, denda buruan, dan tahqiq al-manath. Ayat-ayat itu umum dan yang dimaksud adalah dugaan orang kafir yang menyelisihi dalil pasti. Ia juga membalikkan: mereka memastikan batalnya qiyas, padahal ia memastikan kesalahan mereka. Menurutnya, jawaban bahwa dugaan adalah ilmu secara lahir tidak memuaskan, sebab ilmu tidak punya lahir dan batin.",
+        "sikap": "refuted",
+        "jenis": "idea",
+        "dasar": [120002455, 120002456],
+        "soal": {
+          "tanya": "Mengapa al-Ghazali tidak menerima jawaban bahwa dugaan adalah ilmu secara lahir?",
+          "jawab": "Karena ilmu tidak memiliki sisi lahir dan sisi batin."
+        }
+      },
+      {
+        "judul": "Qiyas mengembalikan perkara kepada makna nash, bukan kepada pendapat bebas, menurut al-Ghazali",
+        "isi": "Syubhat keempat: ayat yang mencela perdebatan, sedangkan pengguna qiyas berdebat. Al-Ghazali menjawab bahwa penolak qiyas pun berdebat untuk meniadakannya; bila yang dicela perdebatan batil, itulah alasan pengguna qiyas, karena yang dicela adalah perdebatan kaum musyrik yang menyelisihi nash. Syubhat kelima: perintah mengembalikan perselisihan kepada Allah dan Rasul, sedangkan qiyas dianggap kembali kepada pendapat. Ia menjawab bahwa qiyas kembali kepada illat yang digali dari nash Nabi saw., sedangkan penolak justru menolak qiyas tanpa kembali kepada nash ataupun makna yang digali darinya.",
+        "sikap": "refuted",
+        "jenis": "idea",
+        "dasar": [120002457, 120002458],
+        "soal": {
+          "tanya": "Apa hakikat qiyas yang dikemukakan al-Ghazali saat menjawab syubhat kelima?",
+          "jawab": "Memahami makna nash dengan memurnikan manath hukum dan membuang tambahan yang tidak berpengaruh pada hukum."
+        }
+      },
+      {
+        "judul": "Riwayat yang mencela qiyas dimaknai sebagai pendapat yang menyelisihi nash, menurut al-Ghazali",
+        "isi": "Syubhat keenam bersandar pada sebuah riwayat bahwa umat ini akan beramal dengan Kitab, sunah, lalu qiyas, dan ketika itu mereka sesat. Al-Ghazali menjawab bahwa yang dimaksud adalah pendapat yang menyelisihi nash. Buktinya riwayat lain tentang perpecahan umat yang menyebut golongan paling besar fitnahnya sebagai kaum yang mengqiyaskan perkara dengan pendapat mereka sehingga menghalalkan yang haram dan mengharamkan yang halal. Adapun atsar para sahabat yang mencela pendapat dan qiyas, menurutnya sudah dibahas sebelumnya.",
+        "sikap": "refuted",
+        "jenis": "idea",
+        "dasar": [120002459],
+        "soal": {
+          "tanya": "Riwayat apa yang dipakai al-Ghazali untuk memaknai celaan atas qiyas?",
+          "jawab": "Riwayat tentang kaum yang mengqiyaskan perkara dengan pendapatnya sehingga menghalalkan yang haram dan mengharamkan yang halal."
+        }
+      },
+      {
+        "judul": "Klaim Syiah bahwa nash meliputi semua masalah dibantah dengan perselisihan para sahabat, menurut al-Ghazali",
+        "isi": "Syubhat ketujuh dari Syiah dan ahl at-ta'lim: nash meliputi semua masalah dan hanya diketahui imam maksum pengganti Rasul. Mereka mengakui bahwa hukum individu yang tak terbatas diketahui dengan ijtihad tahqiq al-manath, tetapi kaidah umum hukum bisa dinashkan. Al-Ghazali menerima kemungkinan kaidah umum itu, tetapi menyebut klaim mereka buatan. Para sahabat berselisih tentang kakek, ucapan haram, dan mufawwadah, mencari hadits dari siapa saja yang adil, dan bermusyawarah dengan orang yang mereka anggap maksum, kadang menyetujui, kadang menyelisihinya, tanpa ia menukil nash. Maka nash tidak meliputi semuanya dan mereka dibebani ijtihad.",
+        "sikap": "refuted",
+        "jenis": "idea",
+        "dasar": [120002460, 120002461, 120002462],
+        "soal": {
+          "tanya": "Apa yang membuktikan bahwa nash tidak meliputi semua masalah, menurut al-Ghazali?",
+          "jawab": "Perselisihan dan ijtihad para sahabat, padahal orang yang dianggap maksum ada di antara mereka tanpa menukil nash."
+        }
+      }
+    ],
+    "kutipan": [
+      {
+        "gagasan": 4,
+        "passage_id": 120002458,
+        "char_start": 233,
+        "char_end": 378,
+        "terjemahan": "Qiyas adalah memahami makna-makna nash dengan memurnikan manath hukum dan membuang tambahan yang tidak berpengaruh pada hukum."
+      }
+    ],
+    "istilah": []
+  },
+  "asal": {
+    "pembuat": "claude-code",
+    "model": "claude-opus-5-5",
+    "plugin": "surau-redaksi@0.2.3",
+    "skill": "intisari-bab@1",
+    "operator": "agen",
+    "dibuat": "2026-11-28T03:51:57+07:00"
+  },
+  "periksa": {
+    "mandiri": [],
+    "independen": null,
+    "kode": null
+  }
+}

@@ -1,0 +1,158 @@
+{
+  "format": "surau-konten/1",
+  "edition_id": 10,
+  "section_id": 1000008,
+  "lang": "id",
+  "versi": 1,
+  "menggantikan": null,
+  "status": "draf",
+  "asal": {
+    "pembuat": "claude-code",
+    "model": "claude-opus-5-5",
+    "plugin": "surau-redaksi@0.2.3",
+    "skill": "intisari-bab@1",
+    "operator": "agen",
+    "dibuat": "2026-11-28T11:00:00+07:00"
+  },
+  "periksa": {
+    "mandiri": [
+      {
+        "ke": 1,
+        "nilai": "benar",
+        "catatan": "p697-p710: lima keadaan makmum mengeraskan suara, surah di dua rakaat pertama termasuk pendapat kurang dari satu ayat, makmum mendengar imam sesuai teks."
+      },
+      {
+        "ke": 2,
+        "nilai": "benar",
+        "catatan": "p717-p725: takbir perpindahan kecuali bangkit rukuk, jahr imam bila diperlukan, muballigh, batas rukuk, tasbih tiga sampai sebelas sesuai teks."
+      },
+      {
+        "ke": 3,
+        "nilai": "benar",
+        "catatan": "p733-p749: tiga tempat qunut, khilaf Ibnu al-Firkah, minimal doa dan pujian, jahr imam, amin makmum, makruh mengkhususkan diri, tidak mengusap wajah sesuai teks."
+      },
+      {
+        "ke": 4,
+        "nilai": "benar",
+        "catatan": "p755-p772: tujuh anggota, enam syarat, contoh lengan baju, sorban, ranjang, dan nukilan ar-Ramli vs Ibnu Hajar sesuai teks."
+      },
+      {
+        "ke": 5,
+        "nilai": "benar",
+        "catatan": "p786-p802: dua rukun pendek, ukuran panjang i'tidal dan duduk, pengecualian i'tidal terakhir, duduk istirahat (muktamad), thuma'ninah seukuran subhanallah sesuai teks."
+      },
+      {
+        "ke": 6,
+        "nilai": "benar",
+        "catatan": "p803-p838: syarat tasyahud, shalawat minimal, lafaz sayyidina lebih utama, tujuh duduk (enam iftirasy, satu tawarruk), dan kaidah sesuai teks."
+      },
+      {
+        "ke": 7,
+        "nilai": "benar",
+        "catatan": "p847-p863: salam pertama dan sebelas syarat, salam kedua bisa haram, lima macam penyertaan makmum, tertib, dan hukum rukun terlupa sesuai teks."
+      }
+    ],
+    "independen": null,
+    "kode": {
+      "aturan": "konten@1",
+      "lolos": true,
+      "sumber_sha256": "3e51a86f2b31cc9b9cdfb8f649a3e946a644aaa6dc875a89269fccc4967675f1",
+      "draf_sha256": "45c91c33b1012d954396f459468ced176815aa2debdf97630a67fd6cfbd16484",
+      "waktu": "2026-11-27T20:38:46.159Z"
+    }
+  },
+  "jenis": "intisari-bab",
+  "isi": {
+    "inti": "Menurut Syaikh Nawawi, sesudah al-Fatihah shalat berlanjut dengan surah, rukuk, i'tidal dan qunut, dua sujud dengan syaratnya, duduk, tasyahud, shalawat, salam, dan tertib, masing-masing dengan batas paling sedikit dan kesempurnaannya.",
+    "ringkasan": "Faidah ini dibuka dengan lima keadaan makmum mengeraskan suara di belakang imam, lalu penulis melanjutkan uraian rukun dan sunah shalat: membaca surah dan surah-surah yang dianjurkan, takbir perpindahan, rukuk dan tasbihnya, i'tidal dan qunut subuh, witir, dan nazilah. Ia menguraikan hakikat dan enam syarat sujud, duduk di antara dua sujud, duduk istirahat, dan thuma'ninah, kemudian tasyahud akhir, shalawat, doa, iftirasy dan tawarruk, isyarat telunjuk, salam beserta sebelas syaratnya, tertib rukun, dan hukum orang yang lupa atau ragu meninggalkan rukun.",
+    "gagasan": [
+      {
+        "judul": "Makmum mengeraskan suara hanya dalam lima keadaan, menurut penulis",
+        "isi": "Penulis menghitung lima keadaan makmum mengeraskan suara di belakang imam: saat beramin bersama imam, saat imam berdoa dalam qunut subuh, qunut witir separuh akhir Ramadan, qunut nazilah dalam shalat lima waktu, dan saat membetulkan bacaan imam; selain itu ia memelankan. Membaca surah sesudah al-Fatihah disunahkan pada dua rakaat pertama, yaitu satu ayat atau lebih dan yang sempurna tiga, bahkan menurut pendapat yang lebih kuat sunahnya tercapai dengan kurang dari satu ayat bila berfaedah. Makmum dalam shalat jahr tidak membaca surah tetapi mendengarkan imam, kecuali bila tidak mendengar. Ia juga menyebut surah yang dianjurkan untuk subuh, zuhur, magrib, dan shalat pada hari Jumat.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [100000697, 100000699, 100000701, 100000702, 100000704, 100000710],
+        "soal": {
+          "tanya": "Dalam berapa keadaan makmum mengeraskan suaranya di belakang imam menurut penulis?",
+          "jawab": "Dalam lima keadaan, termasuk amin bersama imam dan membetulkan bacaan imam."
+        }
+      },
+      {
+        "judul": "Imam mengeraskan takbir perpindahan hanya bila diperlukan, kata penulis",
+        "isi": "Menurut penulis, takbir disunahkan pada setiap turun dan bangkit, kecuali saat bangkit dari rukuk, ketika yang diucapkan sami'allahu liman hamidah, dan takbir dipanjangkan sampai tiba di gerakan berikutnya. Zikir perpindahan dibaca pelan, tetapi bila makmum hanya tahu perpindahan imam dari suaranya, imam disunahkan mengeraskannya dan selain imam dimakruhkan, kecuali muballigh yang memperdengarkan kepada makmum lain. Rukuk paling sedikit membungkuk sampai kedua telapak tangan dapat mencapai lutut. Tasbih rukuk sempurnanya tiga kali, dan bagi orang yang shalat sendiri atau imam jamaah terbatas yang rela diperpanjang sampai sebelas kali.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [100000717, 100000718, 100000719, 100000720, 100000723, 100000725],
+        "soal": {
+          "tanya": "Kapan imam disunahkan mengeraskan zikir perpindahan menurut penulis?",
+          "jawab": "Bila makmum hanya bisa mengetahui perpindahan imam melalui suaranya."
+        }
+      },
+      {
+        "judul": "Qunut disunahkan pada subuh, witir akhir Ramadan, dan nazilah, menurut penulis",
+        "isi": "Penulis menyebut qunut disunahkan pada i'tidal rakaat kedua subuh sesudah zikir i'tidal, berbeda dengan Ibnu al-Firkah, pada rakaat terakhir witir separuh akhir Ramadan, dan pada rakaat terakhir shalat fardu lainnya karena nazilah yang menimpa kaum muslimin. Qunut tercapai dengan apa pun yang memuat doa dan pujian, dan yang lebih utama qunut yang masyhur. Imam mengeraskannya walau dalam shalat sirr, makmum yang mendengar beramin untuk doanya dan membaca pujiannya pelan. Imam dimakruhkan mengkhususkan doa untuk dirinya. Mengangkat tangan disunahkan, dan yang lebih utama tidak mengusap wajah dengannya.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [100000733, 100000735, 100000739, 100000746, 100000747, 100000749],
+        "soal": {
+          "tanya": "Pada rakaat ke berapa qunut subuh dibaca menurut penulis?",
+          "jawab": "Pada i'tidal rakaat kedua shalat subuh, sesudah zikir i'tidal."
+        }
+      },
+      {
+        "judul": "Sujud punya enam syarat, termasuk tidak di atas benda yang terbawa, menurut penulis",
+        "isi": "Penulis menyebut hakikat sujud adalah meletakkan tujuh anggota, yaitu dahi, dua lutut, bagian dalam dua tangan, dan bagian dalam jari kedua kaki, cukup sebagian setiap anggota. Syaratnya enam: tidak bermaksud selain sujud saja, ketujuh anggota menetap bersamaan, tidak di atas benda yang terbawa dan ikut bergerak dengan gerakannya, bagian bawah badan lebih tinggi dari bagian atas, sebagian dahi terbuka bila mudah, dan menekan dahi. Sujud di atas sorban atau lengan baju panjang yang ikut bergerak tidak sah, sedangkan di atas ranjang yang ikut bergerak sah. Untuk benda bersambung yang tidak bergerak kecuali saat berdiri, ia menukil pendapat ar-Ramli yang berbeda dengan Ibnu Hajar.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [100000755, 100000756, 100000758, 100000760, 100000761, 100000772],
+        "soal": {
+          "tanya": "Mengapa sujud di atas ujung lengan baju yang panjang tidak sah menurut penulis?",
+          "jawab": "Karena lengan itu ikut bergerak dengan gerakannya sehingga terhitung benda yang ia bawa."
+        }
+      },
+      {
+        "judul": "I'tidal dan duduk antara dua sujud adalah rukun pendek, kata penulis",
+        "isi": "Menurut penulis, i'tidal dan duduk di antara dua sujud adalah dua rukun pendek yang tidak dimaksudkan untuk dirinya, melainkan pemisah, sehingga tidak boleh dipanjangkan. I'tidal terhitung panjang bila ditambah melebihi zikirnya seukuran al-Fatihah, kecuali i'tidal rakaat terakhir, karena ada riwayat memanjangkannya dengan qunut. Duduk antara dua sujud terhitung panjang bila melebihi zikirnya seukuran tasyahud akhir yang wajib. Duduk istirahat disunahkan seukuran duduk antara dua sujud, makruh dipanjangkan tetapi tidak membatalkan menurut pendapat muktamad. Thuma'ninah adalah diamnya anggota sesudah bergerak seukuran ucapan subhanallah.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [100000786, 100000787, 100000789, 100000795, 100000797, 100000802],
+        "soal": {
+          "tanya": "Kapan i'tidal terhitung dipanjangkan menurut penulis?",
+          "jawab": "Bila ditambah melebihi zikirnya seukuran bacaan al-Fatihah, kecuali i'tidal rakaat terakhir."
+        }
+      },
+      {
+        "judul": "Duduk yang diikuti salam memakai tawarruk, menurut kaidah penulis",
+        "isi": "Penulis menyebut tasyahud akhir wajib dengan lafaz paling sedikit, dengan syarat memperdengarkan diri, muwalah, menjaga huruf, kalimat, dan tasydid, tertib bila tanpanya makna rusak, berbahasa Arab bagi yang mampu, dan dibaca sambil duduk kecuali karena uzur. Shalawat paling sedikit Allahumma shalli 'ala Muhammad, shalawat untuk keluarga disunahkan pada tasyahud akhir, dan yang lebih utama memakai lafaz sayyidina. Ia menyimpulkan duduk dalam shalat ada tujuh: iftirasy pada enam dan tawarruk pada satu. Kaidahnya, setiap duduk yang diikuti gerakan sujud atau berdiri memakai iftirasy, dan setiap duduk yang diikuti salam memakai tawarruk.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [100000803, 100000816, 100000820, 100000824, 100000837, 100000838],
+        "soal": {
+          "tanya": "Kapan orang shalat duduk tawarruk menurut kaidah penulis?",
+          "jawab": "Pada duduk yang diikuti salam, seperti tasyahud akhir tanpa sujud sahwi."
+        }
+      },
+      {
+        "judul": "Rukun yang terlupa diganti oleh padanannya dari rakaat berikut, menurut penulis",
+        "isi": "Penulis menyebut salam pertama paling sedikit assalamu 'alaikum dengan sebelas syarat, sedangkan salam kedua sunah dan bisa haram bila sesudah salam pertama muncul pembatal seperti hadats. Penyertaan makmum terhadap imam ada yang haram dan membatalkan, makruh, sunah, wajib, dan mubah. Meninggalkan tertib rukun fi'li dengan sengaja membatalkan shalat. Orang yang lupa meninggalkan rukun, perbuatannya sesudah itu sia-sia; bila ia ingat sebelum sampai pada padanannya di rakaat lain, ia wajib segera melakukannya, dan bila tidak, padanan itu menggantikannya dan ia menambah sisa shalatnya serta sujud sahwi.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [100000847, 100000848, 100000850, 100000855, 100000862, 100000863],
+        "soal": {
+          "tanya": "Apa akibatnya bila seseorang mendahulukan sujud sebelum rukuk dengan sengaja menurut penulis?",
+          "jawab": "Shalatnya batal karena ia dianggap mempermainkan shalat."
+        }
+      }
+    ],
+    "kutipan": [
+      {
+        "gagasan": 6,
+        "passage_id": 100000838,
+        "char_start": 0,
+        "char_end": 117,
+        "terjemahan": "Kaidahnya, setiap duduk yang diikuti gerakan berupa sujud atau berdiri disunahkan iftirasy padanya, dan setiap duduk yang diikuti salam disunahkan tawarruk padanya."
+      }
+    ],
+    "istilah": []
+  }
+}

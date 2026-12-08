@@ -1,0 +1,165 @@
+{
+  "format": "surau-konten/1",
+  "edition_id": 10,
+  "section_id": 1000048,
+  "lang": "id",
+  "versi": 1,
+  "menggantikan": null,
+  "status": "draf",
+  "asal": {
+    "pembuat": "claude-code",
+    "model": "claude-opus-5-5",
+    "plugin": "surau-redaksi@0.2.3",
+    "skill": "intisari-bab@1",
+    "operator": "agen",
+    "dibuat": "2026-11-28T03:42:46+07:00"
+  },
+  "periksa": {
+    "mandiri": [
+      {
+        "ke": 1,
+        "nilai": "benar",
+        "catatan": "p2681-p2684: urutan hak atas harta, utang kepada Allah didahulukan, biaya jenazah istri pada suami, lima belas dan sepuluh ahli waris, dan radd selain suami istri sesuai teks."
+      },
+      {
+        "ke": 2,
+        "nilai": "benar",
+        "catatan": "p2685-p2690: enam bagian ditambah sepertiga sisa, dua pertiga untuk empat golongan, ashabah oleh saudara sederajat, dan saudari bersama anak perempuan menurut jumhur berbeda dengan Ibnu Abbas sesuai teks."
+      },
+      {
+        "ke": 3,
+        "nilai": "benar",
+        "catatan": "p2694-p2705: separuh, seperempat, seperdelapan, sepertiga ibu, sepertiga sisa dalam gharrawain dari enam dan empat, putusan Umar, dan pendapat Ibnu Abbas sesuai teks."
+      },
+      {
+        "ke": 4,
+        "nilai": "benar",
+        "catatan": "p2697-p2701: seperenam ayah, kakek, dan ibu, dua saudara menurut jumhur dan tiga menurut Ibnu Abbas, nenek yang mewarisi, dan perbedaan imam tentang nenek dari ayah sesuai teks."
+      },
+      {
+        "ke": 5,
+        "nilai": "benar",
+        "catatan": "p2707-p2723: dua macam hajb, enam yang tidak terhalang karena orang, tujuh macam nuqshan, serta al-qarib al-mubarak dan al-masyum dengan contohnya sesuai teks."
+      },
+      {
+        "ke": 6,
+        "nilai": "benar",
+        "catatan": "p2732-p2736: gugurnya ashabah kecuali musyarrakah dan akdariyyah, perbedaan Abu Hanifah dan Ahmad dengan asy-Syafi'i dan Malik, serta angka dua puluh tujuh, sembilan, enam, empat, dan delapan sesuai teks."
+      },
+      {
+        "ke": 7,
+        "nilai": "benar",
+        "catatan": "p2739-p2772: kakek mengambil yang lebih banyak, tujuh jihat menurut Syafi'iyah, alasan dua kebutuhan, empat golongan, penghalang waris, dan hikmah nabi tidak diwarisi sesuai teks."
+      }
+    ],
+    "independen": null,
+    "kode": {
+      "aturan": "konten@1",
+      "lolos": true,
+      "sumber_sha256": "b3a3e297679e6cf2804979474f7474efbef23b199088a695962dad0c1847bd6a",
+      "draf_sha256": "90f3f7947f12d5774cfc33cabd6b584bca9a54a0458a1f0be9b17d7601e7a615",
+      "waktu": "2026-11-27T20:44:11.659Z"
+    }
+  },
+  "jenis": "intisari-bab",
+  "isi": {
+    "inti": "Menurut Syaikh Nawawi, harta peninggalan didahulukan untuk hak yang terkait dengannya, pengurusan jenazah, utang, dan wasiat, lalu dibagi kepada ahli waris dengan bagian pasti, ashabah, dan kaidah hajb.",
+    "ringkasan": "Penulis membuka bab faraid dengan urutan hak atas harta peninggalan, daftar lima belas ahli waris laki-laki dan sepuluh perempuan, serta radd. Ia lalu menguraikan enam bagian pasti beserta pemiliknya, termasuk dua pertiga, setengah, seperempat, seperdelapan, sepertiga, seperenam, dan sepertiga sisa dalam masalah gharrawain. Sesudah itu ia menjelaskan macam-macam hajb, al-qarib al-mubarak dan al-masyum, urutan ashabah, masalah musyarrakah dan akdariyyah, keadaan kakek bersama saudara, alasan bagian laki-laki dua kali perempuan, serta sebab, syarat, dan penghalang waris.",
+    "gagasan": [
+      {
+        "judul": "Utang dan wasiat didahulukan sebelum harta dibagi kepada ahli waris, menurut penulis",
+        "isi": "Penulis menyebut harta peninggalan wajib lebih dulu dipakai untuk hak yang terkait dengan harta itu sendiri, seperti zakat, nazar, kafarat, haji, dan barang gadaian, dengan utang kepada Allah didahulukan atas utang kepada manusia. Lalu biaya pengurusan jenazah secara patut, kecuali istri yang biayanya ditanggung suami yang mampu, lalu utang dalam tanggungan, lalu wasiat dari sepertiga sisa sesudah utang, baru sisanya dibagi kepada ahli waris. Ahli waris laki-laki lima belas dan perempuan sepuluh. Bila ahli waris tidak menghabiskan harta, sisanya dikembalikan kepada pemilik bagian pasti selain suami istri.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [100002681, 100002682, 100002683, 100002684],
+        "soal": {
+          "tanya": "Siapa yang tidak ikut menerima pengembalian sisa harta atau radd, menurut penulis?",
+          "jawab": "Suami dan istri; sisa dikembalikan hanya kepada pemilik bagian pasti selain keduanya."
+        }
+      },
+      {
+        "judul": "Saudari bersama anak perempuan menjadi ashabah menurut jumhur, berbeda dengan Ibnu Abbas",
+        "isi": "Menurut penulis, bagian pasti ada enam: seperempat, sepertiga, dua kali masing-masing, dan separuh masing-masing, ditambah sepertiga sisa; tidak semuanya diambil dengan nash Al-Qur'an, sebagian dengan ijmak atau qiyas. Dua pertiga untuk dua orang atau lebih dari anak perempuan, cucu perempuan dari anak laki-laki, saudari sekandung, dan saudari seayah. Masing-masing dijadikan ashabah oleh saudara laki-laki yang sederajat, sehingga laki-laki mendapat dua kali bagian perempuan. Saudari sekandung atau seayah mengambil sisa bagian anak perempuan sebagai ashabah bersama orang lain; ini mazhab jumhur, berbeda dengan Ibnu Abbas, sebagaimana dikatakan al-Bili.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [100002685, 100002686, 100002689, 100002690],
+        "soal": {
+          "tanya": "Bagaimana kedudukan saudari sekandung bersama anak perempuan pewaris menurut jumhur yang disebut penulis?",
+          "jawab": "Ia menjadi ashabah bersama orang lain dan mengambil sisa bagian anak perempuan."
+        }
+      },
+      {
+        "judul": "Ibu mendapat sepertiga sisa dalam masalah gharrawain, menurut penulis",
+        "isi": "Penulis menyebut separuh untuk suami bila istri tidak punya keturunan yang mewarisi, dan seperempat bila ada; seperempat untuk istri bila suami tidak punya keturunan, dan seperdelapan bila ada. Sepertiga untuk ibu bila pewaris tidak punya keturunan yang mewarisi dan tidak punya dua saudara atau lebih. Bila bersama ibu ada ayah dan salah satu suami istri, ibu mendapat sepertiga sisa, agar ayah mendapat dua kali bagian ibu; masalah suami dan dua orang tua dari enam, dan istri dan dua orang tua dari empat. Keduanya disebut gharrawain atau 'umariyyatain karena Umar ra. memutuskannya demikian, sedangkan Ibnu Abbas memberi ibu sepertiga seluruh harta.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [100002694, 100002695, 100002696, 100002703, 100002704, 100002705],
+        "soal": {
+          "tanya": "Mengapa ibu diberi sepertiga sisa, bukan sepertiga penuh, dalam masalah gharrawain menurut penulis?",
+          "jawab": "Agar ayah mendapat dua kali bagian ibu, sesuai kaidah laki-laki dan perempuan sederajat."
+        }
+      },
+      {
+        "judul": "Dua saudara menurunkan bagian ibu ke seperenam menurut jumhur, bukan tiga",
+        "isi": "Menurut penulis, seperenam untuk ayah dan kakek bila pewaris punya keturunan yang mewarisi, dan untuk ibu bila ada keturunan atau dua saudara atau lebih, walau keduanya terhalang. Yang dimaksud saudara adalah jenisnya menurut jumhur, berbeda dengan Ibnu Abbas yang mensyaratkan tiga. Nenek yang mewarisi adalah yang bernasab lewat perempuan murni, laki-laki murni, atau perempuan lalu laki-laki; nenek lewat laki-laki lalu perempuan tidak mewarisi menurut empat imam. Tentang nenek dari pihak ayah bersama ayah, menurut Malik, Abu Hanifah, dan pendapat yang kuat dari asy-Syafi'i, seperenam seluruhnya bagi nenek dari ibu; menurut Ahmad, dibagi dua nenek.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [100002697, 100002698, 100002699, 100002700, 100002701],
+        "soal": {
+          "tanya": "Berapa saudara yang menghalangi ibu dari sepertiga ke seperenam menurut jumhur yang disebut penulis?",
+          "jawab": "Dua saudara atau lebih, sedangkan Ibnu Abbas mensyaratkan tiga."
+        }
+      },
+      {
+        "judul": "Kerabat yang membuat perempuan gugur disebut al-qarib al-masyum, menurut penulis",
+        "isi": "Penulis membagi hajb menjadi hajb hirman, yang mencegah waris sepenuhnya, dan hajb nuqshan, yang mencegah bagian lebih besar. Hajb hirman karena sifat, seperti perbudakan, pembunuhan, dan beda agama, bisa mengenai semua ahli waris, sedangkan karena orang tidak mengenai enam: anak laki-laki, anak perempuan, ayah, ibu, suami, dan istri. Hajb nuqshan ada tujuh macam. Ia menyebut al-qarib al-mubarak, kerabat yang tanpanya perempuan yang ia jadikan ashabah akan gugur, dan al-qarib al-masyum, kerabat yang tanpanya perempuan itu justru mewarisi, seperti cucu laki-laki yang membuat cucu perempuan gugur karena bagian pasti telah habis, padahal tanpa dia ia mendapat seperenam.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [100002707, 100002708, 100002714, 100002715, 100002722, 100002723],
+        "soal": {
+          "tanya": "Siapa enam ahli waris yang tidak pernah terkena hajb hirman karena orang, menurut penulis?",
+          "jawab": "Anak laki-laki, anak perempuan, ayah, ibu, suami, dan istri."
+        }
+      },
+      {
+        "judul": "Saudara sekandung ikut berbagi sepertiga dalam musyarrakah, menurut pendapat mu'tamad asy-Syafi'i",
+        "isi": "Menurut penulis, ashabah mengambil sisa bagian pasti atau seluruh harta, dan gugur bila bagian pasti menghabiskannya, kecuali dalam musyarrakah dan akdariyyah. Dalam musyarrakah, yaitu suami, ibu, dua anak ibu, dan saudara sekandung, qiyasnya saudara sekandung gugur, pendapat Abu Hanifah dan Ahmad; mazhab al-mu'tamad dari asy-Syafi'i, juga Malik, menjadikan mereka seperti anak ibu sehingga ikut membagi sepertiga sama rata. Dalam akdariyyah, yaitu suami, ibu, kakek, dan saudari, menurut asy-Syafi'i, Malik, dan jumhur saudari diberi separuh, masalahnya di-'aul ke sembilan, lalu kakek dan saudari berbagi, sehingga sah dari dua puluh tujuh: suami sembilan, ibu enam, saudari empat, kakek delapan.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [100002732, 100002733, 100002734, 100002736],
+        "soal": {
+          "tanya": "Berapa bagian kakek dalam masalah akdariyyah yang sah dari dua puluh tujuh, menurut penulis?",
+          "jawab": "Delapan bagian, sedangkan suami sembilan, ibu enam, dan saudari empat."
+        }
+      },
+      {
+        "judul": "Para nabi mewarisi tetapi tidak diwarisi agar tak diharapkan wafatnya, menurut penulis",
+        "isi": "Penulis menyebut kakek bersama saudara tanpa pemilik bagian pasti mengambil yang lebih banyak antara membagi rata dan sepertiga harta. Urutan ashabah dimulai anak laki-laki, ayah, kakek, saudara, paman, lalu yang memerdekakan; jihat ashabah menurut Syafi'iyah tujuh, termasuk baitul mal. Laki-laki mendapat dua kali perempuan karena ia punya dua kebutuhan, untuk dirinya dan keluarganya. Manusia dalam waris empat golongan: yang mewarisi dan diwarisi, budak yang tidak keduanya, orang yang sebagian merdeka yang diwarisi saja, dan para nabi yang mewarisi tetapi tidak diwarisi. Penghalang waris empat: perbudakan, pembunuhan, beda agama, dan daur hukmi.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [100002739, 100002757, 100002760, 100002769, 100002770, 100002772],
+        "soal": {
+          "tanya": "Apa hikmah para nabi tidak diwarisi menurut penulis?",
+          "jawab": "Dikhawatirkan ahli waris berharap mereka wafat, yang bisa membawa kepada kekufuran."
+        }
+      }
+    ],
+    "kutipan": [
+      {
+        "gagasan": 7,
+        "passage_id": 100002772,
+        "char_start": 0,
+        "char_end": 90,
+        "terjemahan": "Hikmah mereka tidak diwarisi adalah kekhawatiran ahli waris berharap mereka wafat, yang membawa kepada kekufuran."
+      },
+      {
+        "gagasan": 7,
+        "passage_id": 100002757,
+        "char_start": 588,
+        "char_end": 691,
+        "terjemahan": "Hal itu karena laki-laki punya dua kebutuhan, kebutuhan dirinya dan kebutuhan keluarganya, sedangkan perempuan punya satu kebutuhan, yaitu untuk dirinya."
+      }
+    ],
+    "istilah": []
+  }
+}

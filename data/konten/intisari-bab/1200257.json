@@ -1,0 +1,116 @@
+{
+  "format": "surau-konten/1",
+  "jenis": "intisari-bab",
+  "lang": "id",
+  "edition_id": 12,
+  "section_id": 1200257,
+  "versi": 1,
+  "menggantikan": null,
+  "status": "draf",
+  "isi": {
+    "inti": "Menurut al-Ghazali, qiyas syabah adalah menyamakan cabang dengan pokok lewat sifat yang diduga memuat maslahat hukum walau bukan illatnya, dan sah bagi mujtahid yang terdorong zhannya.",
+    "ringkasan": "Al-Ghazali menjelaskan bahwa syabah berada di antara thard dan munasib: sifatnya tidak sesuai dengan hukum, tetapi diduga menjadi wadah maslahat yang tersembunyi. Ia memberi enam contoh dari perbedaan fuqaha, lalu menetapkan bahwa syabah sah bagi mujtahid yang zhannya terdorong, sedangkan dalam munazharah ia mengusulkan cara para ashab terdahulu. Sesudahnya ia mengurutkan qiyas dari muatstsir sampai thard menurut 'ain dan jenis sifat serta hukum, menerangkan ciri tiap jenis, dan menyebut tiga hal yang dikira syabah padahal bukan.",
+    "gagasan": [
+      {
+        "judul": "Syabah adalah sifat yang diduga memuat maslahat hukum walau bukan illatnya, menurut al-Ghazali",
+        "isi": "Nama syabah dan thard sebenarnya berlaku pada setiap qiyas, tetapi al-Ghazali mengkhususkannya. Thard adalah sifat yang tidak punya keistimewaan selain selalu berlaku bersama hukum. Bila ditambah sesuatu tetapi belum sampai derajat munasib, itulah syabah: sifat yang tidak sesuai dengan hukum itu sendiri, tetapi diduga menjadi wadah maslahat tersembunyi yang menjadi rahasia hukum. Contoh thard adalah ucapan bahwa cuka tidak menghilangkan najis karena jembatan tidak dibangun di atas jenisnya; sifat itu sama sekali tidak menggambarkan maslahat. Penulis menyatakan tidak tahu apa maksud ahli ushul dengan syabah bila bukan ini.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [120002636, 120002637, 120002638, 120002639, 120002640, 120002641],
+        "soal": {
+          "tanya": "Apa beda syabah dan thard menurut al-Ghazali?",
+          "jawab": "Syabah diduga menjadi wadah maslahat hukum, sedangkan thard diketahui tidak menggambarkan maslahat sama sekali."
+        }
+      },
+      {
+        "judul": "Kebanyakan qiyas fuqaha kembali kepada syabah, menurut al-Ghazali",
+        "isi": "Menurut al-Ghazali, kebanyakan qiyas fuqaha kembali kepada syabah karena sulit menunjukkan pengaruh illat lewat nash, ijmak, atau maslahat. Contohnya pendapat Abu Hanifah bahwa mengusap kepala tidak diulang seperti mengusap khuf dan tayamum. Abu Zaid menganggapnya muatstsir, dan penulis menilainya keliru karena asy-Syafi'i tidak menerima bahwa hukum pokoknya berillat usapan; asy-Syafi'i sendiri menyamakannya dengan anggota wudhu lain. Contoh lain: nasi dan anggur kering diserupakan dengan kurma dan gandum sebagai makanan, ganti rugi kecil atas pidana dibebankan kepada 'aqilah, dan niat puasa wajib di malam hari.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [120002642, 120002643, 120002644, 120002645, 120002648, 120002650],
+        "soal": {
+          "tanya": "Mengapa al-Ghazali menilai Abu Zaid keliru menyebut usapan sebagai illat muatstsir?",
+          "jawab": "Asy-Syafi'i tidak menerima bahwa hukum pokoknya berillat usapan; bisa ta'abbudi atau karena makna lain."
+        }
+      },
+      {
+        "judul": "Syabah sah bagi mujtahid yang zhannya terdorong olehnya, menurut al-Ghazali",
+        "isi": "Menurut al-Ghazali, syabah menimbulkan zhan bagi sebagian mujtahid, dan siapa yang zhannya terdorong boleh berpegang padanya karena ia hanya dibebani zhan; tidak ada dalil pasti yang membatalkannya, berbeda dengan thard. Munazhir tidak bisa membuktikannya kepada lawan yang mengingkari, maka para ashab terdahulu tidak membuka tuntutan bukti dan cukup dengan sifat penghubung, lalu penentang diminta merusaknya dengan naqdh, pembeda, atau penentangan. Bila cara itu tidak disukai, cukup dengan sabr; lawan yang mengaku tahu illat lain tetapi enggan menyebutnya melakukan debat yang haram.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [120002652, 120002653, 120002654, 120002655, 120002658, 120002659],
+        "soal": {
+          "tanya": "Bagaimana para ashab terdahulu memperlakukan syabah dalam munazharah menurut al-Ghazali?",
+          "jawab": "Mereka tidak menuntut bukti illat dan meminta penentang merusaknya dengan naqdh, pembeda, atau penentangan."
+        }
+      },
+      {
+        "judul": "Menolak syabah sama sekali berarti juga menolak munasib, menurut al-Ghazali",
+        "isi": "Jalan ketiga adalah membatalkan syabah sama sekali dan hanya memakai muatstsir yang ditunjukkan nash, ijmak, atau sabr yang pasti. Menurut al-Ghazali, akibatnya munasib pun harus ditinggalkan, apalagi yang gharib, sebab lawan bisa berkata dugaan kesesuaian itu hanya karena belum melihat munasib yang lebih kuat, seperti orang yang mengira pemberian kepada fakir karena kefakirannya padahal ia anak si pemberi. Bila ucapan penganut munasib bahwa itu zhannya sesudah berusaha diterima, ucapan penganut syabah pun harus diterima. Ia sengaja tidak menukil rincian mazhab tentang syabah karena sedikit manfaatnya.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [120002660, 120002662],
+        "soal": {
+          "tanya": "Mengapa penolakan total atas syabah juga mengenai munasib menurut al-Ghazali?",
+          "jawab": "Keduanya bisa dibantah dengan kemungkinan ada makna lebih kuat yang belum terlihat, sehingga harus diterima atau ditolak bersama."
+        }
+      },
+      {
+        "judul": "Qiyas bertingkat dari muatstsir sampai thard menurut 'ain dan jenis, menurut al-Ghazali",
+        "isi": "Al-Ghazali mengurutkan qiyas: muatstsir, munasib, syabah, lalu thard yang patut diingkari setiap penganut qiyas. Yang tertinggi adalah sifat yang 'ain-nya berpengaruh pada 'ain hukum, yaitu yang semakna dengan pokok, seperti nabidz dengan khamar; ini bahkan bisa diakui pengingkar qiyas. Lalu 'ain sifat pada jenis hukum, seperti saudara sekandung dalam warisan diqiyaskan ke perwalian nikah; lalu jenis sifat pada 'ain hukum, yaitu mula'im; lalu jenis pada jenis, yaitu munasib gharib, karena syariat dikenal memperhatikan maslahat. Jenis pun bertingkat dekat dan jauh, dan setiap masalah punya rasa tersendiri bagi mujtahid.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [120002664, 120002665, 120002666, 120002667, 120002669, 120002670],
+        "soal": {
+          "tanya": "Qiyas tingkat mana yang menurut al-Ghazali bisa diakui pengingkar qiyas?",
+          "jawab": "Sifat yang 'ain-nya berpengaruh pada 'ain hukum, yaitu cabang yang semakna dengan pokok."
+        }
+      },
+      {
+        "judul": "Muatstsir tidak butuh sabr, munasib butuh, dan syabah butuh keterpaksaan, menurut al-Ghazali",
+        "isi": "Menurut al-Ghazali, muatstsir tidak butuh sabr karena muatstsir lain di pokok tidak menggugurkannya; haramnya menggauli istri bisa sekaligus karena haid, riddah, dan 'iddah. Munasib hanya tetap dengan kesaksian kesesuaian, sehingga gugur bila tampak munasib lain; mujtahid harus menafikan munasib lain yang lebih kuat, sedangkan munazhir cukup menunjukkan kesesuaian. Syabah butuh semacam keterpaksaan mencari manath; penulis menilai tidak jauh pendapat yang menolaknya tanpa keterpaksaan itu, sebab bila hukum bisa dibatasi pada tempatnya, tidak perlu tanda lain. Ringkasnya, menurut penulis kebersamaan hukum dengan sifat saja tidak menggerakkan zhan.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [120002675, 120002676, 120002677, 120002678, 120002679, 120002683],
+        "soal": {
+          "tanya": "Mengapa muatstsir tidak membutuhkan sabr menurut al-Ghazali?",
+          "jawab": "Muatstsir lain di pokok tidak menggugurkannya; hukum bisa diberi illat dengan semuanya sekaligus."
+        }
+      },
+      {
+        "judul": "Tiga perkara yang dikira syabah sebenarnya bukan syabah yang diperselisihkan, menurut al-Ghazali",
+        "isi": "Pertama, mencari yang serupa dalam denda hewan buruan; sebagian ahli ushul menafsirkan syabah dengan ini dan menurut al-Ghazali keliru, karena manathnya, yaitu yang semisal, pasti dari nash. Kedua, dua manath yang bertentangan dalam satu perkara, seperti budak yang berupa jiwa dan juga harta, sehingga salah satunya harus diunggulkan. Ketiga, perkara yang tersusun dari dua manath, seperti li'an yang memuat sumpah dan kesaksian, zhihar, zakat fitrah, dan kafarat; di sini dihukum dengan yang lebih dominan. Yang termasuk syabah hanyalah cabang yang menyerupai satu pokok dalam sifat yang bukan manath lebih banyak daripada pokok lain.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [120002686, 120002687, 120002688, 120002689, 120002690, 120002692],
+        "soal": {
+          "tanya": "Mengapa denda hewan buruan bukan contoh syabah yang diperselisihkan menurut al-Ghazali?",
+          "jawab": "Karena manathnya, yaitu yang semisal, sudah pasti dari nash; yang tersisa hanya penerapannya."
+        }
+      }
+    ],
+    "kutipan": [
+      {
+        "gagasan": 1,
+        "passage_id": 120002641,
+        "char_start": 397,
+        "char_end": 618,
+        "terjemahan": "Jadi, makna tasybih adalah menghimpun cabang dan pokok dengan suatu sifat sambil mengakui bahwa sifat itu bukan illat hukum, berbeda dengan qiyas illat yang menghimpun dengan apa yang menjadi illat hukum."
+      }
+    ],
+    "istilah": []
+  },
+  "asal": {
+    "pembuat": "claude-code",
+    "model": "claude-opus-5-5",
+    "plugin": "surau-redaksi@0.2.3",
+    "skill": "intisari-bab@1",
+    "operator": "agen",
+    "dibuat": "2026-11-28T03:54:24+07:00"
+  },
+  "periksa": {
+    "mandiri": [],
+    "independen": null,
+    "kode": null
+  }
+}

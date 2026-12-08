@@ -1,0 +1,165 @@
+{
+  "format": "surau-konten/1",
+  "jenis": "intisari-bab",
+  "lang": "id",
+  "edition_id": 12,
+  "section_id": 1200068,
+  "versi": 1,
+  "menggantikan": null,
+  "status": "draf",
+  "isi": {
+    "inti": "Menurut al-Ghazali, nasakh adalah pengangkatan hukum, sehingga perintah boleh dinasakh sebelum sempat dilaksanakan, tanpa pengganti, atau dengan yang lebih berat, dan nasakh belum berlaku bagi orang yang belum menerima kabarnya.",
+    "ringkasan": "Fasal ini memuat enam masalah cabang hakikat nasakh. Al-Ghazali membolehkan nasakh perintah sebelum mukallaf sempat melaksanakannya, berbeda dengan Mu'tazilah, menjawab dua keberatan mereka, dan membantah lima takwil kaum Qadariyah atas kisah penyembelihan putra Nabi Ibrahim as. Ia lalu menjelaskan kapan pengurangan bagian, syarat, atau sunah ibadah tergolong nasakh, merinci tiga tingkat tambahan atas nas, menolak syarat adanya pengganti dan larangan nasakh dengan yang lebih berat, lalu membedakan hakikat nasakh dari akibatnya bagi orang yang belum mendengar kabarnya.",
+    "gagasan": [
+      {
+        "judul": "Perintah boleh dinasakh sebelum sempat dilaksanakan, menurut al-Ghazali, berbeda dengan Mu'tazilah",
+        "isi": "Menurut al-Ghazali, perintah boleh dinasakh sebelum mukallaf mampu melaksanakannya, misalnya perintah berhaji tahun ini yang dicabut sebelum hari Arafah. Alasannya, nasakh adalah pengangkatan hukum perintah, bukan penjelasan bahwa sebagian waktu tidak dimaksud oleh lafaznya, dan setiap perintah mengandung syarat selama belum dinasakh. Perintah bersyarat sudah ada sebelum kesempatan tiba. Mu'tazilah mengingkari perintah bersyarat, padahal orang yang berniat salat fardu lalu wafat di tengahnya tetap dinilai diperintah.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [120000703, 120000704, 120000705, 120000706],
+        "soal": {
+          "tanya": "Mengapa perintah berhaji boleh dicabut sebelum hari Arafah, menurut al-Ghazali?",
+          "jawab": "Karena nasakh mengangkat hukum perintah, dan setiap perintah bersyarat selama belum dinasakh."
+        }
+      },
+      {
+        "judul": "Keberatan Mu'tazilah bahwa satu perbuatan tak mungkin diperintah sekaligus dilarang dijawab penulis",
+        "isi": "Mu'tazilah berkeberatan bahwa satu perbuatan pada satu waktu tidak mungkin diperintah sekaligus dilarang. Penulis menilai lemah beberapa rumusan perbedaan sisi yang diajukan sebagian kaum, lalu menawarkan rumusan yang lebih dekat: perintah berlaku selama hukumnya belum dicabut. Cara lain, kebaikan perbuatan tidak melekat pada zatnya, sehingga tidak ada pertentangan; perintah itu menguji tekad hamba yang tidak tahu akhirnya. Ia heran Mu'tazilah membolehkan janji bersyarat dari Zat yang tahu akibat, tetapi menolak perintah bersyarat. Tentang kalam yang satu, ujian baru terwujud bila mukallaf mendengar perintah dan larangannya pada dua waktu.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [120000712, 120000713, 120000714, 120000715, 120000718, 120000720],
+        "soal": {
+          "tanya": "Mengapa penulis heran terhadap penolakan Mu'tazilah atas perintah bersyarat?",
+          "jawab": "Mereka membolehkan janji pahala dan ancaman bersyarat dari Zat yang mengetahui akibat, tetapi menolak syarat dalam perintah."
+        }
+      },
+      {
+        "judul": "Lima takwil kaum Qadariyah atas kisah penyembelihan putra Ibrahim as. dibantah al-Ghazali",
+        "isi": "Al-Ghazali menjadikan kisah Nabi Ibrahim as. yang perintah menyembelih putranya dinasakh sebelum dilakukan sebagai dalil pasti dari wahyu. Kaum Qadariyah menawarkan lima jalan keluar: itu hanya mimpi, yang diperintahkan hanya tekad, lehernya berubah menjadi tembaga atau besi, yang diperintahkan hanya membaringkan, atau penyembelihan terjadi lalu lukanya menyatu. Penulis membantah semuanya: mimpi para nabi bagian dari kenabian, tekad mengikuti kewajiban yang ditekadkan, membaringkan tidak disebut menyembelih dan tidak butuh tebusan, dan luka yang menyatu tidak pernah dinukil.",
+        "sikap": "refuted",
+        "jenis": "idea",
+        "dasar": [120000722, 120000723, 120000728, 120000729, 120000732, 120000736],
+        "soal": {
+          "tanya": "Apa bantahan penulis terhadap takwil bahwa perintah kepada Ibrahim as. hanya mimpi?",
+          "jawab": "Mimpi para nabi adalah bagian dari kenabian, dan mereka mengenali perintah Allah lewat mimpi itu."
+        }
+      },
+      {
+        "judul": "Mengurangi rakaat ibadah menasakh ibadah asalnya, tetapi menghapus sunahnya tidak, menurut penulis",
+        "isi": "Sebagian orang menganggap nasakh sebagian ibadah atau syaratnya sebagai nasakh ibadah asal, sebagian lain membedakannya. Menurut penulis, bila empat rakaat diwajibkan lalu dicukupkan dua, ibadah asal dinasakh, karena dua rakaat adalah ibadah lain, bukan bagian dari empat. Gugurnya syarat bersuci hanya menasakh kewajiban bersuci, sedangkan sahnya salat tanpa wudu sekadar mengubah hukum asal akal. Menghapus sunah seperti berdiri di kanan imam tidak menyentuh ibadahnya. Soal syarat masih perlu dikaji, tetapi menurutnya lebih tepat disamakan dengan pengurangan kadar ibadah.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [120000739, 120000740, 120000741, 120000744, 120000745],
+        "soal": {
+          "tanya": "Mengapa pengurangan empat rakaat menjadi dua dianggap menasakh ibadah asal, menurut penulis?",
+          "jawab": "Karena dua rakaat adalah ibadah lain, bukan bagian dari empat rakaat, dan kewajiban empat rakaat terangkat seluruhnya."
+        }
+      },
+      {
+        "judul": "Tambahan atas nas dirinci menjadi tiga tingkat, menurut pilihan al-Ghazali",
+        "isi": "Al-Ghazali memilih rincian menurut hubungan tambahan dengan yang ditambahi. Tambahan yang terpisah, seperti zakat sesudah salat, bukan nasakh. Tambahan yang menyatu, seperti dua rakaat ditambahkan pada Subuh, adalah nasakh karena sahnya dua rakaat terangkat. Tingkat tengah seperti tambahan dua puluh cambukan atas delapan puluh pada hukuman qadzaf; Abu Hanifah menyebutnya nasakh, tetapi menurut penulis lebih mirip tambahan terpisah, sehingga pengasingan boleh ditetapkan dengan khabar ahad. Syarat bersuci untuk tawaf lewat khabar ahad bisa dipahami sebagai penjelasan dan pengkhususan, kecuali bila keumuman nasnya sudah pasti dimaksud.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [120000748, 120000749, 120000750, 120000752, 120000753, 120000758],
+        "soal": {
+          "tanya": "Apa pendapat penulis tentang tambahan dua puluh cambukan atas delapan puluh pada hukuman qadzaf?",
+          "jawab": "Bukan nasakh seperti kata Abu Hanifah, tetapi lebih mirip tambahan yang terpisah."
+        }
+      },
+      {
+        "judul": "Nasakh tidak mensyaratkan pengganti dan boleh dengan yang lebih berat, berbeda dengan sebagian kaum",
+        "isi": "Sebagian kaum melarang nasakh tanpa pengganti, dan sebagian melarang nasakh dengan hukum yang lebih berat. Al-Ghazali menjawab bahwa keduanya tidak mustahil menurut akal, dan larangan dari sisi wahyu hanyalah klaim. Larangan menyimpan daging kurban dan sedekah sebelum bermunajat dinasakh tanpa pengganti. Yang lebih baik, menurutnya, adalah yang lebih besar pahalanya dan lebih maslahat kelak walau lebih berat sekarang. Contoh nasakh yang lebih berat: perintah menahan diri dari perang diganti perintah berperang, pilihan antara puasa dan fidyah diganti kewajiban puasa, dan khamar diharamkan sesudah dibolehkan.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [120000765, 120000768, 120000770, 120000771, 120000772],
+        "soal": {
+          "tanya": "Apa contoh nasakh tanpa pengganti yang disebut al-Ghazali?",
+          "jawab": "Nasakh larangan menyimpan daging kurban dan nasakh sedekah sebelum bermunajat kepada Rasul."
+        }
+      },
+      {
+        "judul": "Hakikat nasakh belum berlaku bagi orang yang belum mendengar kabarnya, menurut pilihan penulis",
+        "isi": "Ada yang berpendapat nasakh berlaku bagi orang yang belum mengetahuinya, ada pula yang menolak. Penulis memilih membedakan hakikat nasakh, yaitu terangkatnya hukum lama, dari akibatnya, yaitu kewajiban qada. Hakikatnya belum berlaku: orang di Yaman yang belum tahu perubahan kiblat tetap wajib menghadap Baitul Maqdis dan berdosa bila menghadap Kakbah. Kewajiban qada diketahui dari nas atau qiyas, seperti perempuan haid yang mengqada puasa. Ia menolak anggapan orang itu keliru, sebab keliru hanya untuk yang mencari lalu tidak mendapat atau yang lalai.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [120000775, 120000776, 120000777, 120000778],
+        "soal": {
+          "tanya": "Mengapa orang di Yaman yang belum mendengar perubahan kiblat tidak dianggap keliru, menurut penulis?",
+          "jawab": "Keliru hanya untuk orang yang mencari lalu tidak mendapat atau yang lalai mencari, dan keduanya tidak terjadi padanya."
+        }
+      }
+    ],
+    "kutipan": [
+      {
+        "gagasan": 1,
+        "passage_id": 120000704,
+        "char_start": 311,
+        "char_end": 480,
+        "terjemahan": "Karena nasakh menurut kami adalah pengangkatan perintah, yakni hukum perintah dan kandungannya, bukan penjelasan bahwa yang dinasakh keluar dari lafaz perintah, berbeda dengan pengkhususan."
+      },
+      {
+        "gagasan": 7,
+        "passage_id": 120000775,
+        "char_start": 140,
+        "char_end": 307,
+        "terjemahan": "Pendapat pilihan: nasakh punya hakikat, yaitu terangkatnya hukum sebelumnya, dan punya akibat, yaitu wajibnya qada dan tidak sahnya amal yang telah lalu."
+      }
+    ],
+    "istilah": []
+  },
+  "asal": {
+    "pembuat": "claude-code",
+    "model": "claude-opus-5-5",
+    "plugin": "surau-redaksi@0.2.3",
+    "skill": "intisari-bab@1",
+    "operator": "agen",
+    "dibuat": "2026-11-28T11:40:00+07:00"
+  },
+  "periksa": {
+    "mandiri": [
+      {
+        "ke": 1,
+        "nilai": "benar",
+        "catatan": "p703-p706: boleh sebelum tamakkun berbeda dengan Mu'tazilah, nasakh mengangkat hukum, perintah bersyarat, contoh orang wafat di tengah salat sesuai teks."
+      },
+      {
+        "ke": 2,
+        "nilai": "benar",
+        "catatan": "p712-p720: rumusan sebagian kaum dinilai lemah, rumusan terdekat, cara kedua tanpa pertentangan, heran atas janji bersyarat, dan syarat dua waktu sesuai teks."
+      },
+      {
+        "ke": 3,
+        "nilai": "benar",
+        "catatan": "p722-p736: lima takwil Qadariyah dan bantahan penulis atas tiap takwil setia, tanpa isi ayat; sikap refuted tepat."
+      },
+      {
+        "ke": 4,
+        "nilai": "benar",
+        "catatan": "p739-p745: dua pendapat orang lain, rincian penulis (bagian = nasakh asal, sunah tidak, syarat masih dikaji tetapi lebih tepat disamakan) sesuai teks."
+      },
+      {
+        "ke": 5,
+        "nilai": "benar",
+        "catatan": "p748-p758: tiga tingkat, bantahan atas Abu Hanifah, faedah pengasingan dengan khabar ahad; soal tawaf dirapikan menjadi kemungkinan bersyarat seperti teks."
+      },
+      {
+        "ke": 6,
+        "nilai": "benar",
+        "catatan": "p765-p772: tanpa pengganti dan dengan yang lebih berat tidak mustahil, contoh daging kurban, sedekah munajat, perang, puasa, khamar sesuai teks."
+      },
+      {
+        "ke": 7,
+        "nilai": "benar",
+        "catatan": "p775-p778: pembedaan hakikat dan akibat, contoh kiblat di Yaman dan haid, serta penolakan sebutan keliru sesuai teks; kutipan tepat."
+      }
+    ],
+    "independen": null,
+    "kode": {
+      "aturan": "konten@1",
+      "lolos": true,
+      "sumber_sha256": "4ee92e3e87f5e314d1a2b990b9673b0ebdbe4be575c33790dd90998919f09b0d",
+      "draf_sha256": "480863f261e7aa981a6f8cb70b2a339b07c2441c0566eb17da1607eca835a805",
+      "waktu": "2026-11-27T20:34:52.895Z"
+    }
+  }
+}

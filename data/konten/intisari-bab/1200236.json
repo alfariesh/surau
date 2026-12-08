@@ -1,0 +1,116 @@
+{
+  "format": "surau-konten/1",
+  "jenis": "intisari-bab",
+  "lang": "id",
+  "edition_id": 12,
+  "section_id": 1200236,
+  "versi": 1,
+  "menggantikan": null,
+  "status": "draf",
+  "isi": {
+    "inti": "Al-Ghazali memilih pendapat al-Qadhi dan Ibnu Suraij bahwa pengkhususan sifat dengan sebutan tidak menunjukkan peniadaan hukum dari yang lain, lalu membantah sembilan dalil penganut mafhum.",
+    "ringkasan": "Mafhum adalah berdalil dengan pengkhususan sesuatu dengan sebutan untuk meniadakan hukum dari selainnya. Asy-Syafi'i, Malik, kebanyakan pengikut keduanya, dan al-Asy'ari menerimanya; sekelompok ahli kalam termasuk al-Qadhi dan fuqaha seperti Ibnu Suraij menolaknya, dan inilah yang dipilih al-Ghazali. Ia mengajukan lima jalan dalil: bahasa butuh nukilan mutawatir, baiknya pertanyaan susulan, pemakaian yang berbeda-beda, laqab, dan ucapan orang Arab yang tidak saling membatalkan. Ia lalu menjawab sembilan dalil lawan, dan menegaskan bahwa perbedaan yang terasa lahir dari hukum asal, bukan dari pengkhususan.",
+    "gagasan": [
+      {
+        "judul": "Pengkhususan sifat tidak menunjukkan peniadaan hukum, menurut pendapat yang dipilih al-Ghazali",
+        "isi": "Mafhum, atau dalil al-khitab, adalah anggapan bahwa menggantungkan hukum pada salah satu sifat sesuatu meniadakan hukum dari yang berbeda sifatnya, seperti zakat kambing yang digembalakan. Asy-Syafi'i, Malik, kebanyakan pengikut keduanya, dan al-Asy'ari menerimanya. Sekelompok ahli kalam termasuk al-Qadhi dan sejumlah fuqaha termasuk Ibnu Suraij menolaknya, dan menurut al-Ghazali inilah yang lebih tepat. Alasan pertamanya: peniadaan hukum dari yang tidak disebut hanya bisa diketahui dari nukilan ahli bahasa yang mutawatir atau setara dengannya, nukilan perorangan tidak cukup, dan yang menafikan tidak butuh hujah karena hujah dituntut dari yang mengklaim.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [120002213, 120002214, 120002215],
+        "soal": {
+          "tanya": "Mengapa penolak mafhum tidak dituntut membawa nukilan mutawatir, menurut al-Ghazali?",
+          "jawab": "Karena tidak perlu hujah atas apa yang tidak ditetapkan ahli bahasa; hujah dituntut dari yang mengklaim penetapan."
+        }
+      },
+      {
+        "judul": "Bahasa Arab membedakan penyebutan sifat dari penafian yang lain, menurut dalil-dalil al-Ghazali",
+        "isi": "Al-Ghazali menambah empat jalan. Orang yang disuruh memukul Zaid bila ia memukul dengan sengaja wajar bertanya bagaimana bila tidak sengaja, padahal pertanyaan tidak wajar pada yang diucapkan. Orang Arab kadang menggantungkan hukum pada sifat sementara yang tidak disebut sama hukumnya, kadang berbeda, sehingga peniadaan harus ditangguhkan sampai ada qarinah. Berita tentang yang bersifat tidak menafikan yang lain; bila dianggap menafikan, laqab pun begitu, sehingga ucapan Zaid alim menjadi kufur karena menafikan ilmu dari Allah. Orang yang berkata telah menikahi janda lalu menambahkan bahwa ia juga menikahi gadis tidak dianggap mendustakan diri.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [120002216, 120002217, 120002218, 120002220, 120002221, 120002222],
+        "soal": {
+          "tanya": "Mengapa ucapan Zaid alim menjadi contoh bantahan terhadap mafhum, menurut al-Ghazali?",
+          "jawab": "Bila mafhum berlaku, ucapan itu menafikan ilmu dari Allah, malaikat, dan para rasul, dan itu mustahil."
+        }
+      },
+      {
+        "judul": "Pendapat asy-Syafi'i, Abu Ubaidah, dan sebagian sahabat tentang mafhum tidak mengikat, menurut al-Ghazali",
+        "isi": "Penganut mafhum berdalil bahwa asy-Syafi'i dan Abu Ubaidah, keduanya ahli bahasa, menerima dalil al-khitab. Al-Ghazali menjawab: bila itu hasil ijtihad, keduanya tidak wajib diikuti, dan mereka sendiri berdalil dengan faedah pengkhususan; bila itu nukilan, bahasa tidak tetap dengan nukilan perorangan dan bertentangan dengan ucapan yang mengingkarinya. Dalil bilangan tujuh puluh kali dalam permohonan ampun ia jawab antara lain bahwa kebolehan ampunan sudah tetap oleh akal, bukan mafhum. Nasakh air karena air menurutnya hanya dari sebagian sahabat, dan mungkin yang dinasakh keumumannya, bukan mafhumnya.",
+        "sikap": "refuted",
+        "jenis": "idea",
+        "dasar": [120002224, 120002225, 120002230, 120002231, 120002233, 120002234],
+        "soal": {
+          "tanya": "Bagaimana al-Ghazali menjelaskan nasakh air karena air tanpa mengakui mafhum?",
+          "jawab": "Mungkin yang dinasakh adalah keumuman lafaznya, bukan mafhum atau dalil al-khitabnya."
+        }
+      },
+      {
+        "judul": "Keheranan Umar dan pemahaman Ibnu Abbas tidak membuktikan mafhum, menurut al-Ghazali",
+        "isi": "Penganut mafhum menyebut keheranan Ya'la bin Umayyah dan Umar ra. tentang qashar salat ketika aman. Al-Ghazali menjawab bahwa asal salat adalah sempurna lalu satu keadaan dikecualikan, sehingga di luar keadaan itu kesempurnaan wajib karena hukum asal, bukan karena pengkhususan. Mereka juga menyebut pemahaman Ibnu Abbas ra. atas riba nasi'ah dan beberapa ayat waris. Ia menjawab bahwa itu paling jauh mazhab Ibnu Abbas, para sahabat menyelisihinya, mungkin ia berdalil dengan dalil lain atau kebolehan asal jual beli, dan ada riwayat lafaz penafian dan penetapan yang tegas.",
+        "sikap": "refuted",
+        "jenis": "idea",
+        "dasar": [120002237, 120002238, 120002239, 120002240, 120002242, 120002243],
+        "soal": {
+          "tanya": "Mengapa pemahaman Ibnu Abbas tentang riba nasi'ah tidak menjadi hujah mafhum, menurut al-Ghazali?",
+          "jawab": "Paling jauh itu mazhabnya, para sahabat menyelisihinya, dan mungkin ia berdalil dengan dalil lain."
+        }
+      },
+      {
+        "judul": "Perbedaan yang terasa dari perintah membeli budak hitam lahir dari hukum asal, menurut al-Ghazali",
+        "isi": "Penganut mafhum berkata orang yang disuruh membeli budak hitam paham bahwa budak putih tidak termasuk. Al-Ghazali menilai ini batil: asalnya pembelian dan pemukulan terlarang kecuali yang diizinkan, dan izinnya terbatas, sehingga sisanya tetap terlarang. Sisi penetapan lahir dari izin dan sisi penafian dari hukum asal; perbedaan terasa ketika ada pengkhususan, bukan karenanya. Menurutnya inilah tempat tergelincirnya kaki yang halus, dan karenanya kebanyakan orang keliru. Laqab tidak punya mafhum, sebab bila ada, pintu qiyas tertutup, dan contoh talak yang digantungkan pada masuk rumah pun kembali kepada asal tiadanya talak.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [120002244, 120002245],
+        "soal": {
+          "tanya": "Dari mana sisi penafian dalam perintah membeli budak hitam berasal, menurut al-Ghazali?",
+          "jawab": "Dari hukum asal bahwa pembelian terlarang kecuali yang diizinkan, bukan dari pengkhususan sebutan."
+        }
+      },
+      {
+        "judul": "Klaim bahwa pengkhususan pasti berfaedah membatasi hukum dibantah al-Ghazali",
+        "isi": "Dalil yang paling diandalkan penganut mafhum: pengkhususan harus berfaedah, dan bila hukum sama, tidak ada faedah selain membatasi hukum. Al-Ghazali menjawab bahwa ini membalik urutan, karena makna lafaz harus diketahui dulu baru faedahnya. Faedah memang harus ada, tetapi tidak terbatas pada pembatasan hukum, dan tidak tahu faedah lain bukan berarti tahu faedah itu tiada. Pengkhususan laqab, seperti enam barang riba, juga tidak mereka beri mafhum. Ia menyebut faedah lain: memberi ruang ijtihad bagi para mujtahid, menjaga yang disebut dari jangkauan ijtihad, dan sebab yang tidak diketahui seperti pertanyaan atau peristiwa.",
+        "sikap": "refuted",
+        "jenis": "idea",
+        "dasar": [120002246, 120002248, 120002251, 120002252, 120002254, 120002256],
+        "soal": {
+          "tanya": "Apa faedah lain pengkhususan sebutan yang disebut al-Ghazali selain membatasi hukum?",
+          "jawab": "Memberi ruang ijtihad, menjaga yang disebut dari ijtihad, atau sebab seperti pertanyaan dan peristiwa tertentu."
+        }
+      },
+      {
+        "judul": "Menggantungkan hukum pada illat tidak berarti hukum hilang bila illatnya tiada, menurut al-Ghazali",
+        "isi": "Penganut mafhum menyamakan penggantungan pada sifat dengan penggantungan pada illat yang menetapkan dan meniadakan hukum. Al-Ghazali menjawab bahwa illat hanya menetapkan hukum ketika ada, sedangkan ketika tiada hukum kembali kepada asalnya, apalagi satu hukum boleh punya dua illat: bila wajib bunuh karena murtad meniadakan bunuh tanpa murtad, kewajiban qishash menjadi nasakh. Perluasan illat ke tempat lain pun hanya diketahui dari perintah qiyas. Pengkhususan lain dalam al-Qur'an dan sunah ia jawab dengan hukum asal, dalil lain, atau qarinah, dan banyak pengkhususan yang justru tidak berpengaruh.",
+        "sikap": "refuted",
+        "jenis": "idea",
+        "dasar": [120002257, 120002258, 120002259],
+        "soal": {
+          "tanya": "Apa akibat bila illat dianggap meniadakan hukum ketika tiada, menurut al-Ghazali?",
+          "jawab": "Kewajiban qishash akan menjadi nasakh atas peniadaan bunuh yang dipahami dari illat murtad."
+        }
+      }
+    ],
+    "kutipan": [
+      {
+        "gagasan": 6,
+        "passage_id": 120002251,
+        "char_start": 653,
+        "char_end": 811,
+        "terjemahan": "Seakan-akan kalian menjadikan ketidaktahuan akan faedah sebagai pengetahuan bahwa faedah itu tidak ada, dan ini keliru; sandaran dalil ini adalah ketidaktahuan akan faedah yang lain."
+      }
+    ],
+    "istilah": []
+  },
+  "asal": {
+    "pembuat": "claude-code",
+    "model": "claude-opus-5-5",
+    "plugin": "surau-redaksi@0.2.3",
+    "skill": "intisari-bab@1",
+    "operator": "agen",
+    "dibuat": "2026-11-28T03:55:13+07:00"
+  },
+  "periksa": {
+    "mandiri": [],
+    "independen": null,
+    "kode": null
+  }
+}

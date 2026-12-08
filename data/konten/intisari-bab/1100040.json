@@ -1,0 +1,150 @@
+{
+  "format": "surau-konten/1",
+  "jenis": "intisari-bab",
+  "lang": "id",
+  "edition_id": 11,
+  "section_id": 1100040,
+  "versi": 1,
+  "menggantikan": null,
+  "status": "draf",
+  "isi": {
+    "inti": "Ash-Shafuri menghimpun riwayat, perumpamaan, dan kisah para nabi yang menggambarkan dunia sebagai sesuatu yang sedikit dan cepat hilang, serta memuji orang fakir yang sabar dan orang yang zuhud.",
+    "ringkasan": "Ash-Shafuri membuka bab dengan ayat tentang kecilnya kesenangan dunia dan penjelasan an-Nasafi tentang tahap-tahap umur, lalu riwayat bahwa orang fakir yang sabar disebut pilihan Allah. Ia menukil banyak kisah: pelayan Nabi Musa as. yang mencari dunia dengan agama, penduduk desa yang binasa karena cinta dunia, semut dan landak di masa Nabi Sulaiman as., serta kisah balasan kebaikan orang kafir di dunia. Ia menukil perumpamaan Nabi Isa as. tentang pencari dunia, dialog panjang Nabi Sulaiman as. dengan seekor semut, lalu menutup dengan kisah Khidir, Ali ra., dan faedah tongkat.",
+    "gagasan": [
+      {
+        "judul": "Orang fakir yang sabar disebut pilihan Allah, menurut riwayat yang dinukil penulis",
+        "isi": "Ash-Shafuri menukil penjelasan an-Nasafi yang membagi umur manusia sampai empat puluh tahun menjadi beberapa tahap delapan tahunan; bila sampai empat puluh ia diberi taufik, ia menghadap akhirat, dan bila tidak, ia merugi. Ia menukil riwayat bahwa pada hari kiamat Allah menyebut orang-orang fakir yang sabar, jujur, dan rida dengan takdir sebagai pilihan-Nya, lalu mereka masuk surga sementara orang kaya masih dihisab. Ia juga menukil sabda bahwa mencari dunia yang halal untuk menjaga diri dari meminta membuat wajah bercahaya, sedangkan mencarinya untuk bermegah membuat Allah murka.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [110000499],
+        "soal": {
+          "tanya": "Siapa yang disebut pilihan Allah pada hari kiamat menurut riwayat yang dinukil penulis?",
+          "jawab": "Orang-orang fakir yang sabar, jujur, dan rida dengan takdir Allah."
+        }
+      },
+      {
+        "judul": "Mencari dunia dengan agama dan mencintai dunia membinasakan, menurut kisah yang dinukil penulis",
+        "isi": "Penulis menukil kisah lelaki yang biasa berkata menyampaikan cerita dari Nabi Musa as., lalu diubah menjadi babi karena ia memakan dunia dengan agama. Ia menukil kisah Nabi Isa as. yang mendapati penduduk sebuah desa mati di jalan karena mencintai dunia seperti anak kecil mencintai ibunya. Ia juga menukil kisah semut yang datang menyampaikan belasungkawa, bukan ucapan selamat, saat Nabi Sulaiman as. menjadi raja, dan kisah landak yang menasihati beliau agar tidak meminum minuman keabadian karena mati dalam kemuliaan lebih baik daripada kekal di penjara dunia.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [110000499, 110000500],
+        "soal": {
+          "tanya": "Mengapa penduduk desa itu binasa dalam kisah Nabi Isa as. yang dinukil penulis?",
+          "jawab": "Karena mereka mencintai dunia seperti anak kecil mencintai ibunya."
+        }
+      },
+      {
+        "judul": "Seluruh dunia itu sedikit dibanding akhirat, menurut kisah para nabi yang dinukil penulis",
+        "isi": "Ash-Shafuri menukil kisah petani yang berkata kepada Nabi Sulaiman as. bahwa mereka sama: Sulaiman tidak lagi merasakan nikmat kemarin dan ia tidak lagi merasakan lelahnya, keduanya akan mati, dan masing-masing dihisab menurut apa yang diberikan kepadanya. Ia menukil kisah ahli ibadah yang dimintakan rezeki banyak oleh Nabi Musa as. lalu dimakan binatang buas, dan Allah disebut menjelaskan bahwa semua yang ada di dunia itu sedikit. Ia juga menukil kisah nelayan mukmin yang tidak mendapat ikan, lalu diperlihatkan balasan di surga hingga ia rela dengan kekurangannya.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [110000500, 110000501, 110000502],
+        "soal": {
+          "tanya": "Apa jawaban yang disebut dalam kisah ketika Nabi Musa as. heran ahli ibadah yang dimintakan rezeki banyak itu dimakan binatang buas?",
+          "jawab": "Ia memang dimintakan yang banyak, sedangkan semua yang ada di dunia itu sedikit."
+        }
+      },
+      {
+        "judul": "Kebaikan orang kafir dibalas di dunia, menurut kisah dua malaikat yang dinukil penulis",
+        "isi": "Penulis menukil dari Abu al-Laits kisah dua malaikat: satu diutus menggiring ikan bagi seorang Yahudi menjelang wafat agar sisa satu kebaikannya terbalas di dunia, dan yang lain diutus menumpahkan minyak seorang saleh menjelang wafat agar kesedihannya menebus satu dosanya yang tersisa. Ia menukil penjelasan Muhammad bin Ka'b yang sejalan dengan kisah itu. Ia juga menukil kisah as-Sari as-Saqathi yang memecahkan kendi air dingin sesudah bermimpi bidadari yang disebut milik orang yang tidak minum air didinginkan.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [110000502],
+        "soal": {
+          "tanya": "Mengapa minyak orang saleh itu ditumpahkan dalam kisah dua malaikat yang dinukil penulis?",
+          "jawab": "Agar kesedihannya menebus satu dosa yang tersisa sehingga ia wafat tanpa dosa."
+        }
+      },
+      {
+        "judul": "Pencari dunia bagai orang tergantung di sumur, menurut perumpamaan Nabi Isa as. yang dinukil",
+        "isi": "Ash-Shafuri menukil perumpamaan Nabi Isa as. tentang lelaki yang dikejar singa lalu jatuh ke sumur dan bergantung pada pohon yang akarnya digerogoti tikus hitam dan putih, sementara ular menunggu di bawah dan ia sibuk memetik buah. Singa ialah malaikat maut, pohon ialah ajal, dua tikus ialah malam dan siang, sumur ialah kubur, ular ialah neraka, dan buah ialah remah dunia. Ia menukil pula kezuhudan Nabi Isa as., kisah Iblis yang menjual dunia dengan bagian surga, serta sifat-sifat dunia menurut sebagian ahli hikmah, yang ia tambah sendiri dengan menyebut dunia sebagai ladang.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [110000502, 110000504],
+        "soal": {
+          "tanya": "Apa yang dilambangkan oleh dua tikus dalam perumpamaan Nabi Isa as. yang dinukil penulis?",
+          "jawab": "Malam dan siang yang terus memotong ajal manusia."
+        }
+      },
+      {
+        "judul": "Kerajaan Sulaiman disebut fana dalam nasihat seekor semut, menurut kisah yang dinukil penulis",
+        "isi": "Penulis menukil dialog panjang Nabi Sulaiman as. dengan seekor semut. Semut itu menyebut dunia sebagai rumah musibah, makan satu atau dua butir karena sedang dalam perjalanan, dan menafsirkan cincin dan permadani angin sebagai peringatan bahwa dunia sedikit dan umur berlalu cepat. Ia juga menyebut nama Dawud karena mengobati hatinya dan Sulaiman karena hatinya selamat, hingga Sulaiman memohon agar kerajaannya dicabut. Penulis lalu berkomentar bahwa bila permohonan Sulaiman itu tidak dikabulkan, iman yang dijaga seorang mukmin seumur hidup lebih tidak akan dicabut.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [110000504, 110000505, 110000506],
+        "soal": {
+          "tanya": "Mengapa semut itu hanya makan satu atau dua butir menurut kisah yang dinukil penulis?",
+          "jawab": "Karena mereka sedang dalam perjalanan, dan musafir makin ringan bebannya makin ringan punggungnya."
+        }
+      },
+      {
+        "judul": "Dunia diceraikan oleh Ali ra., menurut kisah dan nasihat yang dinukil penulis",
+        "isi": "Ash-Shafuri menukil dari Wahb bin Munabbih kisah Khidir yang menyerahkan dirinya kepada peminta lalu dijual sebagai budak, dan diperingatkan bahwa ia diuji karena sempat menjadikan dunia tempat tinggal. Ia menukil riwayat dunia yang menjelma perempuan berhias di hadapan Ali ra., lalu Ali menyebutnya perempuan yang telah ia talak dan meninggalkannya, beserta syair tentang dunia. Ia menukil ucapan asy-Syafi'i bahwa orang yang zuhud hari ini akan tenang matanya esok, serta faedah bahwa bertumpu pada tongkat termasuk kebiasaan para nabi.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [110000507, 110000510, 110000513, 110000514],
+        "soal": {
+          "tanya": "Apa sebutan Ali ra. untuk dunia yang menjelma perempuan dalam kisah yang dinukil penulis?",
+          "jawab": "Ali ra. menyebutnya perempuan yang telah ia talak, sehingga berbicara dengannya terlarang."
+        }
+      }
+    ],
+    "kutipan": [],
+    "istilah": []
+  },
+  "asal": {
+    "pembuat": "claude-code",
+    "model": "claude-opus-5-5",
+    "plugin": "surau-redaksi@0.2.3",
+    "skill": "intisari-bab@1",
+    "operator": "agen",
+    "dibuat": "2026-11-28T15:20:00+07:00"
+  },
+  "periksa": {
+    "mandiri": [
+      {
+        "ke": 1,
+        "nilai": "benar",
+        "catatan": "p499: tahap delapan tahunan sampai empat puluh menurut an-Nasafi, fakir yang sabar sebagai pilihan Allah, dan dua cara mencari dunia sesuai teks."
+      },
+      {
+        "ke": 2,
+        "nilai": "benar",
+        "catatan": "p499-p500: pelayan Musa yang diubah karena memakan dunia dengan agama, desa yang mencintai dunia seperti anak mencintai ibu, semut berbelasungkawa, dan landak sesuai teks."
+      },
+      {
+        "ke": 3,
+        "nilai": "benar",
+        "catatan": "p500-p502: tiga kalimat petani, ahli ibadah dimakan binatang buas karena semua dunia sedikit, dan nelayan mukmin sesuai teks."
+      },
+      {
+        "ke": 4,
+        "nilai": "benar",
+        "catatan": "p502: dua malaikat (ikan untuk Yahudi, minyak ditumpahkan untuk orang saleh), Muhammad bin Ka'b tanpa isi ayat, dan kendi as-Sari sesuai teks."
+      },
+      {
+        "ke": 5,
+        "nilai": "benar",
+        "catatan": "p502, p504: perumpamaan sumur dan maknanya, Iblis menjual dunia, dan sifat dunia; tambahan penulis kini ditulis netral sebagai ladang karena kata sasarannya ambigu."
+      },
+      {
+        "ke": 6,
+        "nilai": "benar",
+        "catatan": "p504-p506: dialog semut (dunia rumah musibah, satu dua butir, cincin dan permadani), nama Dawud dan Sulaiman, permohonan Sulaiman, dan komentar penulis sesuai teks; rincian bahasa burung yang keliru dihapus."
+      },
+      {
+        "ke": 7,
+        "nilai": "benar",
+        "catatan": "p507, p510, p513-p514: Khidir dijual sebagai budak dan sebabnya, dunia yang ditalak Ali, ucapan asy-Syafi'i, dan tongkat sesuai teks."
+      }
+    ],
+    "independen": null,
+    "kode": {
+      "aturan": "konten@1",
+      "lolos": true,
+      "sumber_sha256": "a014239a82e4c8262d0e422fa2a35f1854211e1802d601c0d75c83330c81282d",
+      "draf_sha256": "be10a528e3883c2cc5d806e60e9fe4e50d5018ff8c38c2b96d7d536fc930d609",
+      "waktu": "2026-11-27T20:51:10.987Z"
+    }
+  }
+}

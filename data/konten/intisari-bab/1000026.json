@@ -1,0 +1,110 @@
+{
+  "format": "surau-konten/1",
+  "edition_id": 10,
+  "section_id": 1000026,
+  "lang": "id",
+  "versi": 1,
+  "menggantikan": null,
+  "status": "draf",
+  "asal": {
+    "pembuat": "claude-code",
+    "model": "claude-opus-5-5",
+    "plugin": "surau-redaksi@0.2.3",
+    "skill": "intisari-bab@1",
+    "operator": "agen",
+    "dibuat": "2026-11-28T10:30:00+07:00"
+  },
+  "periksa": {
+    "mandiri": [
+      {
+        "ke": 1,
+        "nilai": "benar",
+        "catatan": "p242-p247: dua definisi dengan atribusi, tiga rukun, syarat lafaz, niat saja tidak mengikat, nazar untuk lawan bicara vs menyebut nama, syarat orang dan yang dinazarkan sesuai."
+      },
+      {
+        "ke": 2,
+        "nilai": "benar",
+        "catatan": "p248-p249: nazar peminjam sebagai imbalan keuntungan tidak sah, sebagai syukur sah, disyaratkan dalam akad riba, mutlak sah, Bani Hasyim dan dzimmi tidak sah sesuai."
+      },
+      {
+        "ke": 3,
+        "nilai": "benar",
+        "catatan": "p250-p252: dua jenis nazar tabarrur, wajib seketika longgar menurut rajih sesuai nash asy-Syafi'i, pendapat Tsa'lab dinukil, yang digantungkan wajib saat syarat terjadi; ayat tidak dikutip."
+      },
+      {
+        "ke": 4,
+        "nilai": "benar",
+        "catatan": "p253-p256: nazar lajaj, pilihan nazar atau kafarat sumpah beserta isinya, alasan kemiripan, bukan ibadah wajib kafarat tanpa khilaf, penerima cukup tidak menolak, makruh sesuai."
+      }
+    ],
+    "independen": null,
+    "kode": {
+      "aturan": "konten@1",
+      "lolos": true,
+      "sumber_sha256": "42d5947bc81e756215d8c26dec2339b8c0a52b6de4282a67d4c0d9f2693e1cf4",
+      "draf_sha256": "1b49e59928fac346546049d87fe14d246249158a56424a4581cd5252873e27a2",
+      "waktu": "2026-11-27T20:40:40.899Z"
+    }
+  },
+  "jenis": "intisari-bab",
+  "isi": {
+    "inti": "Menurut Syaikh Nawawi, nazar adalah komitmen mukallaf atas ibadah yang tidak wajib secara pribadi, terbagi nazar tabarrur yang wajib dipenuhi dan nazar lajaj yang memberi pilihan dengan kafarat sumpah.",
+    "ringkasan": "Syaikh Nawawi membuka dengan dua definisi nazar, lalu tiga rukunnya: lafaz, orang yang bernazar, dan yang dinazarkan, beserta syarat masing-masing. Ia membahas panjang nazar peminjam kepada pemberi pinjaman, kapan sah dan kapan menjadi jalan riba. Sesudah itu ia membagi nazar menjadi nazar tabarrur, yang langsung atau digantungkan pada nikmat, dan nazar lajaj yang diucapkan untuk menahan atau mendorong diri. Ia menutup dengan syarat penerima nazar dan hukum makruh nazar lajaj.",
+    "gagasan": [
+      {
+        "judul": "Nazar hanya sah pada ibadah yang belum ditentukan, menurut penulis",
+        "isi": "Penulis menukil definisi ar-Ruyani dan al-Mawardi bahwa nazar adalah janji kebaikan secara khusus, dan definisi ulama lain: komitmen mukallaf atas ibadah yang tidak wajib secara pribadi menurut asal syariat. Rukunnya tiga: lafaz, orang yang bernazar, dan yang dinazarkan. Lafaz harus menunjukkan komitmen, termasuk tulisan dengan niat dan isyarat orang bisu; niat saja tidak mengikat. Ucapan bernazar untuk lawan bicara sudah tegas walau tanpa menyebut Allah, tetapi bernazar untuk seseorang dengan menyebut namanya tidak sah. Orang yang bernazar harus Muslim, atas pilihannya, dan sah tindakannya. Yang dinazarkan harus ibadah sunah atau fardu kifayah, bukan yang haram, makruh, mubah, atau wajib tertentu.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [100002242, 100002243, 100002245, 100002246, 100002247],
+        "soal": {
+          "tanya": "Apakah nazar sah hanya dengan niat tanpa diucapkan menurut penulis?",
+          "jawab": "Tidak; nazar tidak mengikat dengan niat saja, walau yang ia niatkan menjadi lebih ditekankan."
+        }
+      },
+      {
+        "judul": "Nazar peminjam kepada pemberi pinjaman bisa sah atau menjadi jalan riba, menurut penulis",
+        "isi": "Menurut penulis, bila peminjam bernazar memberi sesuatu setiap hari kepada pemberi pinjaman selama utangnya ada sebagai imbalan keuntungan yang ia dapat, nazarnya tidak sah karena menjadi jalan ke riba nasi'ah. Bila nazar itu sebagai syukur atas nikmat keuntungan atau tertolaknya tagihan, nazarnya sah sebagai balasan kebaikan, karena peminjam disunahkan mengembalikan lebih. Bila nazar disyaratkan dalam akad pinjaman, itu riba; bila diucapkan mutlak, sah. Nazar kepada keturunan Bani Hasyim dan al-Muthalib tidak sah, dan nazar orang dzimmi yang meminjam dari Muslim tidak sah karena syarat orang bernazar adalah Islam.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [100002248, 100002249],
+        "soal": {
+          "tanya": "Kapan nazar peminjam kepada pemberi pinjaman menjadi riba menurut penulis?",
+          "jawab": "Bila nazar itu disyaratkan dalam akad pinjaman."
+        }
+      },
+      {
+        "judul": "Nazar tabarrur langsung wajib dipenuhi menurut pendapat yang rajih",
+        "isi": "Penulis membagi nazar menjadi dua. Yang pertama nazar tabarrur, untuk mencari kebaikan dan mendekat kepada Allah Swt. Ia ada yang langsung tanpa syarat, seperti menyatakan wajib atas dirinya puasa atau sedekah, dan ada yang digantungkan pada datangnya nikmat atau tertolaknya musibah, disebut juga nazar mujazah, seperti bila Allah menyembuhkannya. Yang langsung wajib dipenuhi seketika dengan waktu yang longgar menurut pendapat yang rajih sebagaimana nash Imam asy-Syafi'i; ia menukil Tsa'lab yang berpendapat nazar langsung tidak sah karena tidak ada imbalannya. Yang digantungkan wajib dipenuhi ketika syaratnya terjadi.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [100002250, 100002251, 100002252],
+        "soal": {
+          "tanya": "Apa alasan Tsa'lab menolak sahnya nazar langsung sebagaimana dinukil penulis?",
+          "jawab": "Karena tidak ada imbalannya, dan nazar menurut orang Arab adalah janji dengan syarat."
+        }
+      },
+      {
+        "judul": "Orang yang bernazar lajaj memilih antara memenuhi nazar atau kafarat sumpah, menurut penulis",
+        "isi": "Yang kedua, menurut penulis, nazar lajaj, yaitu menahan atau mendorong diri dengan menggantungkan komitmen ibadah, seperti bila ia berbicara dengan seseorang maka wajib atasnya puasa sebulan. Saat syaratnya terjadi, ia memilih antara memenuhi yang ia nazarkan atau kafarat sumpah: membebaskan budak, memberi pakaian, atau memberi makan sepuluh orang miskin, dan bila tidak mampu, puasa tiga hari. Alasannya, nazar ini mirip nazar karena berisi ibadah dan mirip sumpah karena tujuannya tujuan sumpah. Bila yang dinazarkan bukan ibadah, wajib kafarat sumpah tanpa khilaf. Penerima nazar tidak disyaratkan menerima, cukup tidak menolak, dan nazar lajaj makruh.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [100002253, 100002254, 100002256],
+        "soal": {
+          "tanya": "Mengapa orang yang bernazar lajaj diberi pilihan menurut penulis?",
+          "jawab": "Karena nazar lajaj mirip nazar dari sisi ibadahnya dan mirip sumpah dari sisi tujuannya."
+        }
+      }
+    ],
+    "kutipan": [
+      {
+        "gagasan": 4,
+        "passage_id": 100002253,
+        "char_start": 777,
+        "char_end": 980,
+        "terjemahan": "Hal itu karena nazar lajaj menyerupai nazar dari sisi bahwa ia mewajibkan ibadah, dan menyerupai sumpah dari sisi bahwa tujuannya adalah tujuan sumpah, sehingga tidak ada jalan untuk menggabungkan konsekuensi keduanya dan tidak pula meniadakan keduanya, maka wajiblah memilih."
+      }
+    ],
+    "istilah": []
+  }
+}

@@ -1,0 +1,165 @@
+{
+  "format": "surau-konten/1",
+  "jenis": "intisari-bab",
+  "lang": "id",
+  "edition_id": 12,
+  "section_id": 1200119,
+  "versi": 1,
+  "menggantikan": null,
+  "status": "draf",
+  "isi": {
+    "inti": "Menurut al-Ghazali, ijmak umat Muhammad saw. mungkin terjadi dan diketahui, dan hujahnya paling kuat ditetapkan dengan riwayat-riwayat semakna tentang terjaganya umat dari kekeliruan, bukan dengan ayat atau kebiasaan semata.",
+    "ringkasan": "Al-Ghazali menjelaskan makna ijmak, menolak definisi an-Nazzam, lalu menunjukkan bahwa ijmak mungkin terjadi dan dapat diketahui. Untuk hujahnya ia menimbang tiga jalan. Ayat-ayat yang dipakai ia nilai tidak tegas, termasuk ayat yang dipegang asy-Syafi'i. Jalan terkuat adalah riwayat-riwayat semakna tentang terjaganya umat dari kekeliruan, yang ia bela dari keberatan, takwil, dan riwayat tandingan para pengingkar. Jalan ketiga, bahwa kepastian orang banyak pasti bersandar dalil pasti, ia nilai lemah.",
+    "gagasan": [
+      {
+        "judul": "Ijmak adalah kesepakatan umat Muhammad saw. atas perkara agama, menurut al-Ghazali",
+        "isi": "Al-Ghazali menjelaskan bahwa orang yang hendak membuktikan ijmak sebagai hujah harus menjelaskan maknanya, kemungkinannya, kemungkinan mengetahuinya, dan dalilnya. Ijmak yang dimaksud adalah kesepakatan khusus umat Muhammad saw. atas suatu perkara agama; secara bahasa kata itu berarti sepakat dan bertekad, lalu kebiasaan mengkhususkannya. An-Nazzam menyebut ijmak sebagai setiap pendapat yang hujahnya tegak walau dari satu orang. Menurut al-Ghazali, hal itu menyalahi bahasa dan kebiasaan, dan dilakukan karena an-Nazzam tidak menganggap ijmak sebagai hujah, padahal larangan menyelisihinya sampai kepadanya.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [120001176],
+        "soal": {
+          "tanya": "Mengapa an-Nazzam mendefinisikan ijmak sebagai setiap pendapat yang hujahnya tegak, menurut al-Ghazali?",
+          "jawab": "Ia tidak menganggap ijmak hujah, sementara larangan menyelisihi ijmak sampai kepadanya."
+        }
+      },
+      {
+        "judul": "Ijmak mungkin terjadi dan dapat diketahui, menurut al-Ghazali, walau umat banyak dan tersebar",
+        "isi": "Menurut al-Ghazali, bukti ijmak mungkin terjadi adalah adanya, seperti kesepakatan bahwa shalat lima waktu dan puasa Ramadhan wajib. Keberatan bahwa umat yang banyak mustahil sepakat, seperti mustahil sepakat makan kismis pada satu hari, ia jawab: tidak ada pendorong khusus untuk kismis, sedangkan semua punya pendorong mengakui kebenaran. Ijmak juga dapat diketahui dengan berjumpa langsung atau lewat kabar mutawatir tentang mazhab mereka, seperti diketahuinya mazhab seluruh pengikut asy-Syafi'i. Orang yang ditawan wajib ditanya, dan rujuknya seseorang sesudah ijmak terbentuk tidak berpengaruh.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [120001177, 120001178, 120001179],
+        "soal": {
+          "tanya": "Mengapa umat yang banyak dapat sepakat atas kebenaran tetapi tidak atas makan kismis, menurut al-Ghazali?",
+          "jawab": "Semua punya pendorong untuk mengakui kebenaran, sedangkan tidak ada pendorong khusus untuk makan kismis."
+        }
+      },
+      {
+        "judul": "Ayat-ayat yang dijadikan dalil ijmak bukan nash, menurut al-Ghazali",
+        "isi": "Al-Ghazali menyatakan hujahnya ijmak hanya bisa diketahui dari Al-Qur'an, sunah mutawatir, atau akal, bukan dari ijmak sendiri. Ayat-ayat yang dipakai sebagai dalil ia nilai hanya zahir yang tidak tegas, bahkan tidak menunjukkan maksud sebagaimana zahir. Ayat yang paling kuat, yang dipegang asy-Syafi'i, menurutnya juga bukan nash tentang ijmak: lahirnya berkaitan dengan membela dan menaati Rasul saw., atau setidaknya mungkin bermakna demikian, sehingga seandainya Rasul saw. menafsirkannya begitu pun tafsiran itu diterima.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [120001180, 120001182, 120001183, 120001184],
+        "soal": {
+          "tanya": "Dari mana hujahnya ijmak dapat diketahui, menurut al-Ghazali?",
+          "jawab": "Dari Al-Qur'an, sunah mutawatir, atau akal; tidak mungkin dari ijmak itu sendiri."
+        }
+      },
+      {
+        "judul": "Banyak riwayat semakna tentang terjaganya umat dari kekeliruan adalah jalan terkuat, menurut al-Ghazali",
+        "isi": "Jalan kedua yang paling kuat, menurut al-Ghazali, adalah sabda-sabda Nabi saw. dengan lafaz berbeda tetapi semakna tentang terjaganya umat ini dari kekeliruan, yang masyhur dari banyak sahabat dan tidak ditolak siapa pun. Lafaznya lebih tegas daripada ayat, walau penukilannya tidak sepasti Al-Qur'an. Ia menjelaskan dua cara menetapkan hujahnya: ilmu daruri dari kumpulan riwayat, seperti diketahuinya keberanian Ali dan kedermawanan Hatim; atau ilmu istidlal, karena mustahil menurut kebiasaan umat berabad-abad menerima riwayat yang dipakai untuk menetapkan pokok yang pasti tanpa sandaran pasti, sampai datang an-Nazzam.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [120001185, 120001186, 120001188, 120001189, 120001190],
+        "soal": {
+          "tanya": "Apa contoh ilmu daruri yang lahir dari kumpulan kabar yang satu per satunya tidak pasti, menurut al-Ghazali?",
+          "jawab": "Diketahuinya keberanian Ali, kedermawanan Hatim, dan kefakihan asy-Syafi'i."
+        }
+      },
+      {
+        "judul": "Keberatan para pengingkar atas riwayat-riwayat itu tertolak oleh kebiasaan, menurut penulis",
+        "isi": "Penulis menjawab empat keberatan pengingkar. Bila ada yang menolak riwayat itu tentu masyhur, sebab khilaf sahabat tentang diyat janin pun tidak hilang. Tuduhan berputar ia jawab: kebenaran riwayat diketahui dari kebiasaan, yaitu tidak adanya penolakan sepanjang zaman, bukan dari ijmak. Sahabat memang berhujah dengan riwayat itu, dan mereka tidak menjelaskan jalan kebenarannya karena qarinahnya tidak bisa diceritakan. Keberatan bahwa benar tidak sama dengan wajib diikuti ia jawab: umat sepakat ijmak wajib diikuti, dan pujian atas umat tidak bermakna tanpa kewajiban itu.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [120001193, 120001195, 120001196, 120001197, 120001217, 120001219],
+        "soal": {
+          "tanya": "Dari mana kebenaran riwayat tentang terjaganya umat diketahui, menurut jawaban penulis?",
+          "jawab": "Dari kebiasaan, yaitu tidak adanya penolakan sepanjang zaman, bukan dari ijmak."
+        }
+      },
+      {
+        "judul": "Kesesatan dalam riwayat itu hanya berarti kekafiran, kata para pengingkar, dan al-Ghazali menolaknya",
+        "isi": "Para pengingkar menakwil riwayat itu: kesesatan yang dimaksud hanya kekafiran, atau hanya sebagian kekeliruan, atau umat berarti semua mukmin sampai kiamat. Al-Ghazali menolak: secara bahasa kesesatan bermakna kekeliruan, dan terjaga dari kekafiran saja tidak menjadi keistimewaan, sebab banyak orang terjaga darinya sampai wafat. Pembatasan pada sebagian kekeliruan tanpa dalil adalah sewenang-wenang, dan yang dimaksud umat adalah orang yang ada di setiap zaman, karena yang mati dan belum lahir tidak mungkin sepakat atau berselisih. Riwayat tentang banyaknya keburukan di akhir zaman menurutnya tidak menafikan tetapnya segolongan yang berpegang pada kebenaran.",
+        "sikap": "refuted",
+        "jenis": "idea",
+        "dasar": [120001198, 120001199, 120001200, 120001201, 120001202, 120001208],
+        "soal": {
+          "tanya": "Mengapa al-Ghazali menolak bahwa umat berarti seluruh mukmin sampai hari kiamat?",
+          "jawab": "Yang mati dan belum lahir tidak mungkin sepakat atau berselisih, padahal umat diperintah mengikuti jamaah di dunia."
+        }
+      },
+      {
+        "judul": "Kepastian orang banyak pasti bersandar dalil pasti, tetapi jalan ini lemah menurut al-Ghazali",
+        "isi": "Jalan ketiga adalah jalan maknawi: bila sahabat sebanyak bilangan mutawatir memastikan suatu putusan, kebiasaan mustahil membiarkan mereka memastikan tanpa sandaran pasti, begitu pula tabiin yang keras mengingkari penyelisih. Al-Ghazali menilai jalan ini lemah: sumber kekeliruan bisa dusta yang disengaja, yang memang mustahil bagi bilangan mutawatir, atau menyangka yang tidak pasti sebagai pasti, yang mungkin terjadi, seperti orang Yahudi memastikan batalnya kenabian Isa as. dan Muhammad saw. Menurutnya kebiasaan hanya mencegah orang banyak keliru dalam perkara inderawi, bukan perkara nalar.",
+        "sikap": "refuted",
+        "jenis": "idea",
+        "dasar": [120001210, 120001211, 120001213, 120001214, 120001215],
+        "soal": {
+          "tanya": "Mengapa al-Ghazali menilai jalan maknawi untuk membuktikan ijmak lemah?",
+          "jawab": "Orang sebanyak bilangan mutawatir bisa menyangka yang tidak pasti sebagai pasti, seperti orang Yahudi."
+        }
+      }
+    ],
+    "kutipan": [
+      {
+        "gagasan": 3,
+        "passage_id": 120001180,
+        "char_start": 119,
+        "char_end": 266,
+        "terjemahan": "Keberadaannya sebagai hujah hanya diketahui dengan Al-Qur'an, sunah mutawatir, atau akal; adapun ijmak, tidak mungkin ijmak ditetapkan dengannya."
+      },
+      {
+        "gagasan": 7,
+        "passage_id": 120001213,
+        "char_start": 0,
+        "char_end": 228,
+        "terjemahan": "Jalan ini lemah menurut kami, karena sumber kekeliruan adakalanya dusta yang disengaja dan adakalanya mereka menyangka yang tidak pasti sebagai pasti; yang pertama tidak mungkin bagi bilangan mutawatir, sedangkan yang kedua mungkin."
+      }
+    ],
+    "istilah": []
+  },
+  "asal": {
+    "pembuat": "claude-code",
+    "model": "claude-opus-5-5",
+    "plugin": "surau-redaksi@0.2.3",
+    "skill": "intisari-bab@1",
+    "operator": "agen",
+    "dibuat": "2026-11-28T04:15:00+07:00"
+  },
+  "periksa": {
+    "mandiri": [
+      {
+        "ke": 1,
+        "nilai": "benar",
+        "catatan": "p1176: empat hal yang perlu dijelaskan, makna istilah dan bahasa, serta definisi an-Nazzam dan alasannya sesuai teks."
+      },
+      {
+        "ke": 2,
+        "nilai": "benar",
+        "catatan": "p1177-p1179: contoh shalat lima waktu, perumpamaan kismis, cara mengetahui lewat jumpa dan mutawatir, tawanan, dan rujuk sesudah ijmak sesuai teks."
+      },
+      {
+        "ke": 3,
+        "nilai": "benar",
+        "catatan": "p1180-p1184: sumber hujah ijmak, penilaian ayat sebagai zahir tak tegas, dan tafsiran penulis atas ayat yang dipegang asy-Syafi'i setia; isi ayat tidak dikutip."
+      },
+      {
+        "ke": 4,
+        "nilai": "benar",
+        "catatan": "p1185-p1190: jalan sunah terkuat, lafaz lebih tegas tetapi tidak sepasti Al-Qur'an penukilannya, dan dua cara (daruri, istidlal) sesuai teks; tanpa status hadits."
+      },
+      {
+        "ke": 5,
+        "nilai": "benar",
+        "catatan": "p1193-p1219: jawaban atas keberatan (khilaf tak hilang, tuduhan berputar, sandaran lain, tidak menjelaskan jalan) dan soal benar versus wajib diikuti sesuai teks."
+      },
+      {
+        "ke": 6,
+        "nilai": "benar",
+        "catatan": "p1198-p1208: tiga takwil pengingkar dan bantahan penulis (makna kesesatan, sewenang-wenang, umat yang ada di setiap zaman, riwayat akhir zaman) setia; sikap refuted tepat."
+      },
+      {
+        "ke": 7,
+        "nilai": "benar",
+        "catatan": "p1210-p1215: isi jalan maknawi dan penilaian lemah penulis dengan contoh Yahudi serta beda perkara inderawi dan nalar sesuai teks; kutipan tepat."
+      }
+    ],
+    "independen": null,
+    "kode": {
+      "aturan": "konten@1",
+      "lolos": true,
+      "sumber_sha256": "fc35e69ef88b280d5405d8146328852f8a7e7c1b0e0a8f9211fdcf431fc4217c",
+      "draf_sha256": "c1e65e844296c95a2f5cf543d9511e050b30a25c67ccc56077c0a27f03c966e5",
+      "waktu": "2026-11-27T20:41:41.419Z"
+    }
+  }
+}

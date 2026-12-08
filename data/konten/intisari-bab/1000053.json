@@ -1,0 +1,158 @@
+{
+  "format": "surau-konten/1",
+  "edition_id": 10,
+  "section_id": 1000053,
+  "lang": "id",
+  "versi": 1,
+  "menggantikan": null,
+  "status": "draf",
+  "asal": {
+    "pembuat": "claude-code",
+    "model": "claude-opus-5-5",
+    "plugin": "surau-redaksi@0.2.3",
+    "skill": "intisari-bab@1",
+    "operator": "agen",
+    "dibuat": "2026-11-28T16:00:00+07:00"
+  },
+  "periksa": {
+    "mandiri": [
+      {
+        "ke": 1,
+        "nilai": "benar",
+        "catatan": "p853-p855: lima ratus, dua ratus, di antaranya disamakan terbatas, istri bercampur tidak boleh walau ijtihad sesuai."
+      },
+      {
+        "ke": 2,
+        "nilai": "benar",
+        "catatan": "p855-p856: halal disertai makruh, sunah bila berharap Islam, lebih utama dari muslimah pezina sesuai."
+      },
+      {
+        "ke": 3,
+        "nilai": "benar",
+        "catatan": "p857: syarat suami, larangan mengumpulkan, dua saudari satu akad batal, empat dan dua, saudari saat idah bain sesuai."
+      },
+      {
+        "ke": 4,
+        "nilai": "benar",
+        "catatan": "p858-p863: syarat saksi, saksi mastur menurut an-Nawawi dan az-Ziyadi, batal hanya untuk hak suami istri sesuai."
+      },
+      {
+        "ke": 5,
+        "nilai": "benar",
+        "catatan": "p864-p868: tidak fasik bukan adil, tobat wali dengan tekad, saksi setahun, perpindahan ke wali lebih jauh sesuai."
+      },
+      {
+        "ke": 6,
+        "nilai": "benar",
+        "catatan": "p868-p874: syarat ayah dan kakek menikahkan tanpa izin, janda kecil menunggu balig, urutan ashabah, diam gadis sesuai."
+      },
+      {
+        "ke": 7,
+        "nilai": "benar",
+        "catatan": "p875-p884: sebab perwalian kadi, keengganan tiga kali, nukilan asy-Syarqawi, wakil menjaga maslahat sesuai."
+      }
+    ],
+    "independen": null,
+    "kode": {
+      "aturan": "konten@1",
+      "lolos": true,
+      "sumber_sha256": "16e0da6f31991ec32efe93118f96ac48b63606ca8bdc705a9118a9865f2279e8",
+      "draf_sha256": "4b3707efad966b15bf03017485ec55239c62f14cf5c69cfd26f7717dcda70fe6",
+      "waktu": "2026-11-27T20:47:49.645Z"
+    }
+  },
+  "jenis": "intisari-bab",
+  "isi": {
+    "inti": "Menurut Syaikh Nawawi, nikah menuntut syarat pada calon istri, suami, dua saksi, dan wali, dengan urutan wali dari ayah, kakek, ashabah, mu'tiq, sampai kadi dan muhakkam.",
+    "ringkasan": "Penulis membuka dengan mahram yang bercampur dengan perempuan lain dalam jumlah terbatas atau tidak terbatas, lalu syarat menikahi perempuan ahli kitab. Ia merinci syarat suami, larangan mengumpulkan dua perempuan bersaudara, batas empat istri, dan syarat dua saksi termasuk saksi yang adilnya hanya tampak lahir. Sesudah itu ia membahas cara batalnya nikah terbukti, syarat wali dan berpindahnya perwalian, hak ayah dan kakek menikahkan gadis tanpa izin dengan syarat-syaratnya, izin janda, urutan ashabah, diamnya gadis, perwalian kadi beserta sebab-sebabnya, muhakkam yang adil, dan perwakilan dalam akad.",
+    "gagasan": [
+      {
+        "judul": "Mahram yang bercampur dengan perempuan tak terbatas tidak menghalangi nikah, menurut penulis",
+        "isi": "Menurut penulis, bila seorang mahram bercampur dengan perempuan yang tidak terbatas jumlahnya, seseorang boleh menikahi siapa pun di antara mereka walaupun mudah mendapatkan yang pasti halal, sebagai keringanan dari Allah Swt.; bila jumlahnya terbatas, ia tidak menikahi seorang pun. Yang sulit dihitung sekilas pandang termasuk tidak terbatas, dan yang mudah termasuk terbatas: lima ratus adalah awal tidak terbatas, dua ratus ke bawah terbatas, dan di antaranya diragukan sehingga disamakan dengan terbatas. Bila istrinya bercampur dengan perempuan lain, ia tidak boleh menggauli seorang pun dari mereka walaupun dengan ijtihad.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [100002853, 100002854, 100002855],
+        "soal": {
+          "tanya": "Berapa jumlah perempuan yang menjadi awal tidak terbatas menurut penulis?",
+          "jawab": "Lima ratus, sedangkan dua ratus ke bawah terbatas dan di antaranya disamakan dengan terbatas."
+        }
+      },
+      {
+        "judul": "Nikah dengan kitabiyah halal tetapi makruh, kecuali dalam keadaan tertentu, menurut penulis",
+        "isi": "Penulis menyebut muslim tidak halal menikahi perempuan kafir kecuali kitabiyah murni, dzimmi maupun harbi, dan nikahnya halal disertai makruh. Kitabiyah adalah perempuan Yahudi atau Nasrani yang berpegang pada Taurat atau Injil. Makruhnya bila ia tidak takut berzina dan tidak berharap perempuan itu masuk Islam; bila berharap, nikah itu sunah. Makruh juga bila ia mendapati muslimah yang layak; bila tidak, tidak makruh, bahkan kitabiyah lebih utama daripada muslimah pezina. Ia lalu membedakan syarat halalnya kitabiyah keturunan Israil dan bukan Israil, yang berkaitan dengan kapan leluhurnya masuk agama itu dibanding datangnya kerasulan yang menasakhnya.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [100002855, 100002856],
+        "soal": {
+          "tanya": "Kapan menikahi kitabiyah menjadi sunah menurut penulis?",
+          "jawab": "Bila ia berharap perempuan itu masuk Islam."
+        }
+      },
+      {
+        "judul": "Dua perempuan yang haram dinikahi bila salah satunya laki-laki tidak boleh dikumpulkan, menurut penulis",
+        "isi": "Menurut penulis, suami disyaratkan halal, atas pilihannya sendiri, mengetahui halalnya perempuan itu, dan tertentu, sehingga nikah orang ihram, orang yang dipaksa tanpa hak, dan orang yang ragu akan halalnya perempuan tidak sah. Haram mengumpulkan dua perempuan yang bila salah satunya dianggap laki-laki keduanya haram menikah, seperti perempuan dengan saudarinya atau bibinya; dua bersaudari dalam satu akad batal keduanya, dan dalam dua akad yang kedua batal. Laki-laki merdeka hanya boleh empat istri dan selainnya dua. Saudari istri halal dinikahi saat istri dalam idah talak bain, tetapi tidak saat idah talak raj'i.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [100002857],
+        "soal": {
+          "tanya": "Apa akibat menikahi dua perempuan bersaudari dalam satu akad menurut penulis?",
+          "jawab": "Nikah keduanya sama-sama batal."
+        }
+      },
+      {
+        "judul": "Saksi nikah yang adilnya hanya tampak lahir sudah cukup, menurut pendapat yang dipegang penulis",
+        "isi": "Penulis menyebut dua saksi disyaratkan layak bersaksi: merdeka penuh, laki-laki, manusia, adil, mendengar, melihat, berbicara, tidak dicekal karena safih, tidak berprofesi rendah, tidak pelupa, mengerti bahasa kedua pihak, dan tidak sedang menjadi wali yang berakad. Nikah sah dengan saksi yang tidak dikenal kefasikannya, sebagaimana dipegang an-Nawawi dan az-Ziyadi, karena menuntut orang awam mengenal adil batin memberatkan, tetapi tidak sah dengan saksi yang keislaman, kemerdekaan, atau kedewasaannya tidak diketahui. Batalnya nikah terbukti dengan bukti atau pengakuan suami istri, tetapi hanya untuk hak keduanya, bukan hak Allah Swt. seperti tahlil sesudah talak tiga.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [100002858, 100002859, 100002861, 100002862, 100002863],
+        "soal": {
+          "tanya": "Mengapa nikah sah dengan saksi yang adilnya hanya tampak lahir menurut penulis?",
+          "jawab": "Karena nikah berlangsung di kalangan orang awam, dan menuntut adil batin akan memberatkan mereka."
+        }
+      },
+      {
+        "judul": "Wali disyaratkan tidak fasik, bukan adil, menurut penulis",
+        "isi": "Menurut penulis, wali disyaratkan tidak fasik saat akad, merdeka penuh, mukalaf, dan rasyid, sehingga orang fasik tidak menjadi wali kecuali imam tertinggi. Orang fasik yang bertobat dengan benar langsung boleh menikahkan, karena syaratnya tidak fasik, bukan adil, dan di antara keduanya ada perantara; tobat wali cukup dengan tekad kuat mengembalikan hak orang dan mengqadha shalat, berbeda dengan saksi yang harus menunggu setahun. Budak, anak kecil, orang gila, orang pikun, dan safih tidak menjadi wali, dan perwalian berpindah kepada wali yang lebih jauh, bukan kepada hakim; bila gilanya sangat singkat seperti sehari dalam setahun, ia ditunggu.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [100002864, 100002865, 100002866, 100002868],
+        "soal": {
+          "tanya": "Mengapa orang fasik yang bertobat langsung boleh menjadi wali menurut penulis?",
+          "jawab": "Karena syarat wali adalah tidak fasik, bukan adil, dan di antara keduanya ada perantara."
+        }
+      },
+      {
+        "judul": "Ayah dan kakek boleh menikahkan gadis tanpa izinnya dengan beberapa syarat, menurut penulis",
+        "isi": "Penulis menyebut wali pertama adalah ayah lalu kakek, yang boleh menikahkan gadis, atau janda yang tidak pernah digauli, tanpa izinnya, dengan syarat sah calon suami sekufu, mampu membayar mahar mitsil secara tunai, dan tidak ada permusuhan antara perempuan itu dengan calon suami maupun permusuhan nyata dengan ayahnya; disunahkan meminta izin gadis yang mukalaf. Janda yang pernah digauli tidak dinikahkan kecuali dengan izin lisan saat dewasa, sehingga janda kecil yang berakal tidak dinikahkan sampai balig. Sesudah kakek, walinya ashabah menurut urutan waris, lalu mu'tiq dan ashabahnya, dan diamnya gadis yang dimintai izin cukup sebagai izin.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [100002868, 100002869, 100002870, 100002871, 100002872, 100002874],
+        "soal": {
+          "tanya": "Kapan janda kecil yang berakal boleh dinikahkan menurut penulis?",
+          "jawab": "Sesudah ia balig, karena izinnya wajib dan tidak mungkin saat ia masih kecil."
+        }
+      },
+      {
+        "judul": "Kadi menjadi wali bila wali tidak ada, jauh, atau enggan, menurut penulis",
+        "isi": "Menurut penulis, sesudah para wali itu tidak ada, kadi menikahkan perempuan yang berada di wilayahnya, bila walinya tidak ada sama sekali, gaib sejauh dua marhalah tanpa wakil, sulit dicapai karena takut, hilang kabarnya, atau enggan menikahkan dengan laki-laki sekufu yang dipilih perempuan itu; bila keengganan itu terulang tiga kali dan ia menjadi fasik, perwalian pindah ke wali yang lebih jauh. Ia menukil asy-Syarqawi bahwa bila hakim tidak ada, kedua calon boleh mengangkat orang merdeka yang adil untuk mengakadkan mereka. Wali mujbir boleh mewakilkan tanpa izin perempuan itu, dan wakil wajib menjaga maslahat sehingga tidak menikahkan dengan yang tidak sekufu.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [100002875, 100002876, 100002877, 100002878, 100002879, 100002884],
+        "soal": {
+          "tanya": "Apa yang menurut asy-Syarqawi boleh dilakukan kedua calon bila hakim tidak ada?",
+          "jawab": "Keduanya boleh mengangkat orang merdeka yang adil untuk mengakadkan nikah mereka."
+        }
+      }
+    ],
+    "kutipan": [
+      {
+        "gagasan": 5,
+        "passage_id": 100002864,
+        "char_start": 776,
+        "char_end": 927,
+        "terjemahan": "Bila orang fasik bertobat dengan tobat yang benar, ia langsung boleh menikahkan, karena syaratnya adalah tidak fasik, bukan adil, dan di antara keduanya ada perantara; karena itu orang yang tidak dikenal keadaannya tetapi tampak adil boleh menikahkan."
+      }
+    ],
+    "istilah": []
+  }
+}

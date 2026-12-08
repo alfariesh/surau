@@ -1,0 +1,94 @@
+{
+  "format": "surau-konten/1",
+  "jenis": "intisari-bab",
+  "lang": "id",
+  "edition_id": 12,
+  "section_id": 1200126,
+  "versi": 1,
+  "menggantikan": null,
+  "status": "draf",
+  "isi": {
+    "inti": "Menurut al-Ghazali, ahli ijma' tidak harus mencapai jumlah mutawatir bagi yang berdalil dengan nash, karena iman mereka diketahui dari sabda Nabi saw. dan yang dituntut hanya iman lahir.",
+    "ringkasan": "Al-Ghazali menjelaskan bahwa orang yang mendasarkan ijma' pada akal dan kebiasaan mustahilnya salah harus mensyaratkan jumlah mutawatir, sedangkan yang berdalil dengan nash berselisih. Ia membantah alasan pensyaratan itu, lalu menjawab keberatan bahwa berkurangnya jumlah kaum muslim akan memutus taklif. Ia membahas bila ahli hall wal 'aqd tinggal satu orang, dan menutup bahwa semua ini hanya berlaku bagi yang menerima ijma' sesudah sahabat.",
+    "gagasan": [
+      {
+        "judul": "Iman ahli ijma' diketahui dari sabda Nabi saw., jadi syarat mutawatir gugur, menurut al-Ghazali",
+        "isi": "Al-Ghazali menyebut bahwa yang mengambil ijma' dari akal dan kebiasaan mustahilnya salah harus mensyaratkan jumlah mutawatir. Di antara yang mengambilnya dari nash, sebagian mensyaratkannya karena bila jumlahnya kurang, iman mereka tidak diketahui dari ucapan mereka. Menurutnya alasan ini rusak dari dua segi: iman mereka diketahui dari sabda tentang segolongan umat yang tetap di atas kebenaran, dan yang dituntut hanya iman lahir karena batin tidak bisa diketahui. Karena diperintah mengikuti mereka, boleh disimpulkan mereka benar, sebab Allah Swt. tidak memerintah mengikuti pendusta.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [120001266, 120001267],
+        "soal": {
+          "tanya": "Dari dua segi apa al-Ghazali membantah syarat jumlah mutawatir bagi ahli ijma'?",
+          "jawab": "Iman mereka diketahui dari sabda Nabi saw., dan yang dituntut hanya iman lahir, bukan batin."
+        }
+      },
+      {
+        "judul": "Berkurangnya jumlah ahli ijma' tidak memutus taklif, jawab penulis atas keberatan lawan",
+        "isi": "Keberatan lawan: berkurangnya kaum muslim di bawah jumlah mutawatir akan menghapus tanda kenabian dan memutus taklif, padahal ulama salaf sepakat taklif berlangsung sampai kiamat. Penulis menjawab dengan dua kemungkinan. Bisa dikatakan itu memang mustahil, dan maksud masalahnya adalah berkurangnya ahli hall wal 'aqd sementara tanda syariat terjaga oleh kabar orang awam. Bisa pula itu terjadi dan Allah Swt. menjaga tandanya lewat kabar muslim dan kafir, lewat menyalahi kebiasaan, atau lewat ucapan sedikit orang yang disertai qarinah.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [120001267, 120001268, 120001269],
+        "soal": {
+          "tanya": "Lewat cara apa saja syariat tetap terjaga bila ahli ijma' sedikit, menurut penulis?",
+          "jawab": "Lewat kabar orang awam, kabar muslim dan kafir, menyalahi kebiasaan, atau ucapan sedikit orang dengan qarinah."
+        }
+      },
+      {
+        "judul": "Ijma' butuh sedikitnya dua atau tiga orang bila orang awam tidak diperhitungkan, menurut al-Ghazali",
+        "isi": "Bila ahli hall wal 'aqd tinggal satu orang, al-Ghazali merinci: jika persetujuan orang awam diperhitungkan, ucapannya yang diikuti orang awam tanpa penyelisihan adalah ijma' umat dan menjadi hujjah. Jika orang awam tidak diperhitungkan, nama ijma' tidak terwujud, karena butuh jumlah, paling sedikit dua atau tiga orang. Semua ini hanya berlaku bagi yang menerima ijma' sesudah sahabat; yang hanya menerima ijma' sahabat tidak terkena, karena jumlah sahabat melebihi jumlah mutawatir.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [120001270, 120001271],
+        "soal": {
+          "tanya": "Mengapa yang hanya menerima ijma' sahabat tidak terkena masalah ini, menurut al-Ghazali?",
+          "jawab": "Karena jumlah sahabat sudah melebihi jumlah mutawatir."
+        }
+      }
+    ],
+    "kutipan": [
+      {
+        "gagasan": 1,
+        "passage_id": 120001267,
+        "char_start": 0,
+        "char_end": 216,
+        "terjemahan": "Bila sudah jelas bahwa kita diperintah mengikuti mereka, boleh disimpulkan bahwa mereka benar, sebab Allah Ta'ala tidak memerintah kita mengikuti, memuliakan, dan meneladani pendusta."
+      }
+    ],
+    "istilah": []
+  },
+  "asal": {
+    "pembuat": "claude-code",
+    "model": "claude-opus-5-5",
+    "plugin": "surau-redaksi@0.2.3",
+    "skill": "intisari-bab@1",
+    "operator": "agen",
+    "dibuat": "2026-11-28T03:34:49+07:00"
+  },
+  "periksa": {
+    "mandiri": [
+      {
+        "ke": 1,
+        "nilai": "benar",
+        "catatan": "p1266-p1267: dua segi kerusakan dan penyimpulan kejujuran mereka (dengan kata boleh disimpulkan, sesuai teks) setia."
+      },
+      {
+        "ke": 2,
+        "nilai": "benar",
+        "catatan": "p1267-p1269: keberatan putusnya taklif dan dua kemungkinan jawaban penulis beserta cara penjagaan syariat sesuai."
+      },
+      {
+        "ke": 3,
+        "nilai": "benar",
+        "catatan": "p1270-p1271: rincian bila tinggal satu orang, minimal dua atau tiga, dan batasan bagi yang hanya menerima ijma' sahabat sesuai."
+      }
+    ],
+    "independen": null,
+    "kode": {
+      "aturan": "konten@1",
+      "lolos": true,
+      "sumber_sha256": "d6505b10555a8109846067f3c6a1bf9a48e83a55a89705f8b6a33328192e23f7",
+      "draf_sha256": "fd382c4ef98e5cddbcd0a2caa402eb189cc324f4c102614b81b38414aceba1fc",
+      "waktu": "2026-11-27T20:45:02.182Z"
+    }
+  }
+}

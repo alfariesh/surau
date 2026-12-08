@@ -1,0 +1,78 @@
+{
+  "format": "surau-konten/1",
+  "jenis": "intisari-bab",
+  "lang": "id",
+  "edition_id": 12,
+  "section_id": 1200083,
+  "versi": 1,
+  "menggantikan": null,
+  "status": "draf",
+  "isi": {
+    "inti": "Menurut al-Ghazali, bila dua nas bertentangan, yang belakangan menjadi penasakh, dan urutannya hanya diketahui lewat penukilan, bukan lewat akal atau qiyas.",
+    "ringkasan": "Penutup kitab nasakh ini menjelaskan cara mengetahui penasakh yang datang belakangan. Al-Ghazali menyebut tiga cara yang sah: lafaz nas sendiri menunjukkan urutannya, umat berijmak tentang mana yang dinasakh, atau perawi menyebut waktunya. Ia lalu menyebut enam hal yang tidak cukup untuk menetapkan urutan, seperti ucapan sahabat bahwa suatu hukum telah dinasakh, urutan dalam mushaf, usia muda perawi, dan kesesuaian riwayat dengan hukum asal.",
+    "gagasan": [
+      {
+        "judul": "Urutan nas penasakh hanya diketahui lewat penukilan, menurut al-Ghazali",
+        "isi": "Menurut al-Ghazali, bila dua nas bertentangan, yang menasakh adalah yang belakangan, dan urutan itu tidak diketahui dengan akal atau qiyas, tetapi hanya dengan penukilan. Ada tiga caranya: lafaznya sendiri menunjukkan, seperti sabda tentang larangan menyimpan daging kurban dan ziarah kubur yang dulu dilarang lalu dibolehkan; umat berijmak bahwa satu hukum dinasakh oleh yang lain; atau perawi menyebut waktunya, seperti tahun Khandaq atau tahun Fathu Makkah, dengan yang dinasakh diketahui lebih dulu.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [120000842, 120000843, 120000844, 120000845],
+        "soal": {
+          "tanya": "Apa saja tiga cara mengetahui nas yang datang belakangan menurut al-Ghazali?",
+          "jawab": "Petunjuk dalam lafaz nas, ijmak umat, dan perawi yang menyebut waktu mendengarnya."
+        }
+      },
+      {
+        "judul": "Urutan dalam mushaf dan usia perawi tidak menetapkan waktu nasakh, menurut penulis",
+        "isi": "Penulis menyebut enam hal yang tidak menetapkan urutan: ucapan sahabat bahwa suatu hukum dulu berlaku lalu dinasakh, karena mungkin dari ijtihadnya; letak ayat sesudah ayat lain di mushaf, karena susunannya tidak mengikuti urutan turun; perawi dari sahabat muda; perawi yang masuk Islam pada tahun Fathu Makkah tanpa menyebut waktu mendengar; perawi yang persahabatannya terputus; dan riwayat yang sesuai dengan akal dan hukum asal, karena bisa jadi hukum itu diwajibkan dulu lalu dinasakh.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [120000846, 120000847, 120000848, 120000849, 120000850, 120000851],
+        "soal": {
+          "tanya": "Mengapa letak ayat dalam mushaf tidak menunjukkan ayat mana yang turun belakangan, menurut penulis?",
+          "jawab": "Karena surat dan ayat tidak disusun menurut urutan turunnya; yang turun belakangan bisa diletakkan lebih dulu."
+        }
+      }
+    ],
+    "kutipan": [
+      {
+        "gagasan": 1,
+        "passage_id": 120000842,
+        "char_start": 16,
+        "char_end": 173,
+        "terjemahan": "Bila dua nas bertentangan, yang menasakh adalah yang belakangan, dan keterlambatannya tidak diketahui dengan dalil akal atau qiyas syariat, tetapi hanya dengan penukilan."
+      }
+    ],
+    "istilah": []
+  },
+  "asal": {
+    "pembuat": "claude-code",
+    "model": "claude-opus-5-5",
+    "plugin": "surau-redaksi@0.2.3",
+    "skill": "intisari-bab@1",
+    "operator": "agen",
+    "dibuat": "2026-11-28T12:10:00+07:00"
+  },
+  "periksa": {
+    "mandiri": [
+      {
+        "ke": 1,
+        "nilai": "benar",
+        "catatan": "p842-p845: penasakh yang belakangan, hanya lewat penukilan, tiga cara beserta contoh sesuai teks; kutipan tepat."
+      },
+      {
+        "ke": 2,
+        "nilai": "benar",
+        "catatan": "p846-p851: enam hal yang tidak menetapkan urutan beserta alasannya sesuai teks, tanpa status hadits."
+      }
+    ],
+    "independen": null,
+    "kode": {
+      "aturan": "konten@1",
+      "lolos": true,
+      "sumber_sha256": "b2d836c2e496821ae0dc67d4ba6588a36413ce56f11d047c5b0c7e1b7462c03e",
+      "draf_sha256": "28df8f862afabd556b9d46436e075cd14963f821fadf5b92309e08f29659dc11",
+      "waktu": "2026-11-27T20:38:20.761Z"
+    }
+  }
+}

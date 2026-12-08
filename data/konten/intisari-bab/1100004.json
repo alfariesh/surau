@@ -1,0 +1,150 @@
+{
+  "format": "surau-konten/1",
+  "jenis": "intisari-bab",
+  "lang": "id",
+  "edition_id": 11,
+  "section_id": 1100004,
+  "versi": 1,
+  "menggantikan": null,
+  "status": "draf",
+  "isi": {
+    "inti": "Menurut ash-Shafuri, sahnya iman disyaratkan akidah yang benar, yaitu menyucikan Allah dari arah, tempat, anggota tubuh, dan gerak, sehingga dalil yang lahirnya menetapkan hal itu wajib ditakwilkan.",
+    "ringkasan": "Ash-Shafuri membuka kitab akidah dengan sifat-sifat Allah dan penyucian-Nya dari arah dan tempat, lalu menukil ucapan para imam dan sufi tentang istiwa. Ia menjawab ayat-ayat yang lahirnya menunjuk ketinggian tempat dengan takwil keagungan dan kekuasaan, beserta dalil akal. Sesudahnya ia menjawab hadits turun ke langit dunia, hadits budak perempuan, hadits tangan dan kaki, serta menyimpulkan bahwa ahli kebenaran menakwilkannya dengan hati atau lisan. Ia menutup dengan makna turunnya Al-Qur'an, jawaban Ali ra. kepada seorang Yahudi, dan pembahasan para sahabat tentang perkara ini.",
+    "gagasan": [
+      {
+        "judul": "Sahnya iman disyaratkan akidah yang menyucikan Allah dari arah, menurut ash-Shafuri",
+        "isi": "Ash-Shafuri menyatakan bahwa sahnya iman disyaratkan sahnya akidah, yaitu mengetahui bahwa Allah Maha Hidup, Maha Mengetahui, Maha Kuasa, mendengar tanpa telinga, melihat tanpa biji mata dan pelupuk, berbicara tanpa bibir dan lidah, serta mengatur seluruh makhluk; apa yang Ia kehendaki terjadi dan yang tidak Ia kehendaki tidak terjadi. Allah disucikan dari atas yang mengangkat-Nya, bawah yang menurunkan-Nya, Arsy yang memikul-Nya, langit yang meliputi-Nya, arah yang membatasi-Nya, dan tempat yang menampung-Nya.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [110000015],
+        "soal": {
+          "tanya": "Apa yang disyaratkan bagi sahnya iman menurut ash-Shafuri di awal kitab akidah?",
+          "jawab": "Sahnya akidah, termasuk menyucikan Allah dari arah dan tempat."
+        }
+      },
+      {
+        "judul": "Istiwa diketahui sedangkan caranya tidak diketahui, menurut para imam yang dinukil penulis",
+        "isi": "Penulis menukil Abu Hanifah bahwa orang yang membatasi Allah pada arah atas atau bawah telah kafir; Malik bahwa istiwa diketahui, caranya tidak diketahui, dan bertanya tentangnya bid'ah; asy-Syafi'i yang beriman tanpa penyerupaan; dan Ahmad bahwa istiwa sebagaimana firman-Nya, bukan seperti yang terlintas di benak. Ia menukil pula Dzu an-Nun, al-Junaid, Abu Muhammad al-Juwaini yang menyebut Arsy lebih hina dari zarah dibanding Allah, Abu Manshur al-Baghdadi bahwa kebanyakan ulama memaknai istiwa sebagai menundukkan, dan Ja'far ash-Shadiq yang menolak Allah berada di, dari, atau di atas sesuatu.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [110000015],
+        "soal": {
+          "tanya": "Apa kata Imam Malik tentang istiwa dalam ucapan yang dinukil penulis?",
+          "jawab": "Istiwa diketahui, caranya tidak diketahui, dan bertanya tentangnya adalah bid'ah."
+        }
+      },
+      {
+        "judul": "Ketinggian Allah adalah keagungan, bukan tempat, menurut jawaban penulis",
+        "isi": "Ash-Shafuri menjawab ayat-ayat yang lahirnya menyebut Allah di ketinggian dengan takwil ketinggian keagungan dan kedudukan, seperti ucapan bahwa sultan lebih tinggi daripada amir walau keduanya di satu hamparan, dan menukil takwil al-Kasysyaf tentang kerajaan-Nya. Ia menambah dalil akal: bila Allah berada di langit, Ia menjadi pemilik diri-Nya sendiri, tersusun dari bagian, atau, bila Ia mampu mencipta alam di atasnya, berada di bawah alam, dan bila tidak mampu, lemah; semua itu mustahil. Karena itu ayat semacam ini tidak bisa diberlakukan pada lahirnya dan wajib ditakwilkan, misalnya bahwa Allah mengatur langit dan bumi.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [110000015, 110000016, 110000017],
+        "soal": {
+          "tanya": "Perumpamaan apa yang dipakai ash-Shafuri untuk menjelaskan ketinggian Allah sebagai ketinggian kedudukan?",
+          "jawab": "Sultan lebih tinggi daripada amir walaupun keduanya duduk di satu hamparan."
+        }
+      },
+      {
+        "judul": "Hadits turun ke langit dunia bermakna perintah kepada penyeru, menurut al-Qurthubi yang dinukil penulis",
+        "isi": "Penulis menukil al-Qurthubi bahwa hadits turunnya Allah setiap malam ke langit dunia ditafsirkan oleh riwayat lain: Allah menunda sampai lewat separuh malam lalu memerintahkan seorang penyeru memanggil orang yang berdoa, memohon ampun, dan meminta. Penyandaran seruan kepada Allah adalah bentuk pengagungan, seperti ucapan bahwa sultan menyeru padahal yang menyeru adalah utusannya. Ia juga menukil Imam al-Haramain yang menolak arah bagi Allah dengan alasan seruan Nabi saw. di atas tujuh langit dan seruan Yunus as. dalam doanya didengar Allah sama.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [110000017],
+        "soal": {
+          "tanya": "Dengan alasan apa Imam al-Haramain menolak arah bagi Allah dalam riwayat yang dinukil penulis?",
+          "jawab": "Seruan Nabi saw. di atas tujuh langit dan seruan Yunus as. didengar Allah sama."
+        }
+      },
+      {
+        "judul": "Tangan dan kaki dalam hadits tidak bermakna anggota tubuh, menurut jawaban penulis",
+        "isi": "Ash-Shafuri menjelaskan bahwa budak perempuan yang ditanya Nabi saw. di mana Allah berasal dari kaum penyembah batu, sehingga pengakuannya akan adanya Allah menjadikannya mukmin. Ia menyatakan bahwa tangan Allah bukan anggota tubuh, sebab dalam bahasa Arab tangan bermakna kekuatan, kekuasaan, nikmat, dan ikatan. Kata telapak kaki yang diletakkan di neraka ia tafsirkan dengan ucapan al-Hasan al-Bashri: orang-orang jahat yang Allah dahulukan untuk neraka. Ia menyimpulkan bahwa dengan akal dan nukilan dari Al-Qur'an dan sunah, Allah disucikan dari anggota tubuh, arah, gerak, dan diam.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [110000018],
+        "soal": {
+          "tanya": "Makna apa saja yang disebut ash-Shafuri bagi kata tangan dalam bahasa Arab?",
+          "jawab": "Kekuatan, kekuasaan, nikmat, dan ikatan, bukan anggota tubuh."
+        }
+      },
+      {
+        "judul": "Ahli kebenaran menakwilkan dengan hati atau dengan lisan, menurut penulis",
+        "isi": "Ash-Shafuri berkata bahwa ucapan tiga kali pada akhir riwayat yang ia nukil tentang mendekat sejengkal dan sehasta menunjukkan Allah suci dari gerak. Menurutnya, semua ayat dan hadits yang lahirnya menetapkan anggota tubuh dan tempat ditakwilkan oleh ahli kebenaran, ada yang dengan hati, yaitu ahli as-salamah, dan ada yang dengan lisan, yaitu ahli takwil. Contohnya Hajar Aswad yang disebut tangan kanan Allah: akal bersaksi Allah tidak bertempat, dan indra bersaksi batu itu bukan tangan Allah secara hakiki, melainkan keberkahan. Ia menukil Ibnu Abbas yang menyuruh mencari makna kata Al-Qur'an yang samar dalam syair Arab.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [110000019, 110000020],
+        "soal": {
+          "tanya": "Siapa dua golongan ahli kebenaran yang menakwilkan dalil tentang anggota tubuh menurut ash-Shafuri?",
+          "jawab": "Ahli as-salamah yang menakwilkan dengan hati dan ahli takwil yang menakwilkan dengan lisan."
+        }
+      },
+      {
+        "judul": "Turunnya Al-Qur'an bukan perpindahan dari atas ke bawah, menurut penulis",
+        "isi": "Ash-Shafuri menjelaskan bahwa Al-Qur'an diturunkan dari Lauh Mahfuzh kepada Nabi saw. lewat Jibril, yang mendengarnya dari Allah tanpa arah tertentu lalu mengungkapkannya dalam bahasa Arab; makna turun bukan berpindahnya kalam Allah dari tempat tinggi ke rendah, sebagaimana ia berdalil dengan ayat tentang diturunkannya binatang ternak dan besi yang asalnya dari bumi. Ia menukil sabda bahwa Allah ada dan tidak ada sesuatu bersama-Nya, serta jawaban Ali ra. kepada seorang Yahudi bahwa Yang menciptakan tempat tidak ditanya dengan di mana. Menurutnya, Ibnu Abbas dan Ali ra. juga membicarakan perkara ini.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [110000022],
+        "soal": {
+          "tanya": "Bagaimana jawaban Ali ra. kepada seorang Yahudi yang bertanya di mana Allah, menurut nukilan penulis?",
+          "jawab": "Yang menciptakan tempat tidak ditanya dengan pertanyaan di mana."
+        }
+      }
+    ],
+    "kutipan": [],
+    "istilah": []
+  },
+  "asal": {
+    "pembuat": "claude-code",
+    "model": "claude-opus-5-5",
+    "plugin": "surau-redaksi@0.2.3",
+    "skill": "intisari-bab@1",
+    "operator": "agen",
+    "dibuat": "2026-11-28T03:31:40+07:00"
+  },
+  "periksa": {
+    "mandiri": [
+      {
+        "ke": 1,
+        "nilai": "benar",
+        "catatan": "p110000015 awal: syarat akidah bagi sahnya iman, sifat hidup, ilmu, kuasa, mendengar tanpa telinga, melihat tanpa biji mata, berbicara tanpa lidah, kehendak, dan penyucian dari atas, bawah, Arsy, langit, arah, dan tempat sesuai teks; pendapat penulis."
+      },
+      {
+        "ke": 2,
+        "nilai": "benar",
+        "catatan": "p110000015: ucapan Abu Hanifah, Malik, asy-Syafi'i, Ahmad, Dzu an-Nun, al-Junaid, al-Juwaini (Arsy lebih hina dari zarah), Abu Manshur (kebanyakan memaknai menundukkan), dan Ja'far ash-Shadiq sesuai teks; sikap dinukil."
+      },
+      {
+        "ke": 3,
+        "nilai": "benar",
+        "catatan": "p110000015-p110000017: takwil ketinggian keagungan dengan contoh sultan dan amir, takwil al-Kasysyaf, tiga dalil akal (memiliki diri, tersusun, di bawah alam atau lemah) yang dilengkapi, lalu wajib takwil (mengatur) sesuai teks; ayat tidak diparafrasekan isinya."
+      },
+      {
+        "ke": 4,
+        "nilai": "benar",
+        "catatan": "p110000017: penjelasan al-Qurthubi (menunda sampai separuh malam, memerintah penyeru, penyandaran sebagai pengagungan) dan Imam al-Haramain soal Nabi saw. dan Yunus as. sesuai teks; label sahih di teks tidak disalin, dan frasa di dalam laut diganti dalam doanya karena tidak tertulis."
+      },
+      {
+        "ke": 5,
+        "nilai": "benar",
+        "catatan": "p110000018: jawaban soal budak perempuan dari kaum penyembah batu, empat makna tangan, tafsir al-Hasan al-Bashri atas telapak kaki, dan kesimpulan penyucian dari anggota tubuh, arah, gerak, dan diam sesuai teks; status di teks tidak disalin."
+      },
+      {
+        "ke": 6,
+        "nilai": "benar",
+        "catatan": "p110000019-p110000020: ucapan penulis (qala mu'allifuhu) tentang kata tiga kali, takwil ahli as-salamah dan ahli takwil, Hajar Aswad sebagai keberkahan, dan anjuran Ibnu Abbas mencari makna dalam syair sesuai teks."
+      },
+      {
+        "ke": 7,
+        "nilai": "benar",
+        "catatan": "p110000022: makna turunnya Al-Qur'an lewat Jibril, bukan perpindahan tempat, dalil ternak dan besi disebut sebagai ayat tentangnya, sabda Allah ada tanpa sesuatu bersama-Nya, jawaban Ali ra. kepada Yahudi, dan pembahasan Ibnu Abbas dan Ali sesuai teks."
+      }
+    ],
+    "independen": null,
+    "kode": {
+      "aturan": "konten@1",
+      "lolos": true,
+      "sumber_sha256": "df106461ccd261bb7695c4a448b9c8bff465e23f2c306519c939317a58b9faa8",
+      "draf_sha256": "697c68c55d23c4a187b4892aaed0a09e612a9a38d83b93a2228bc6f3014eced2",
+      "waktu": "2026-11-27T20:39:08.409Z"
+    }
+  }
+}

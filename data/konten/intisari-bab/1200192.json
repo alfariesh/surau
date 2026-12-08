@@ -1,0 +1,133 @@
+{
+  "format": "surau-konten/1",
+  "jenis": "intisari-bab",
+  "lang": "id",
+  "edition_id": 12,
+  "section_id": 1200192,
+  "versi": 1,
+  "menggantikan": null,
+  "status": "draf",
+  "isi": {
+    "inti": "Menurut al-Ghazali, larangan atas jual beli, nikah, dan tindakan hukum lainnya tidak menunjukkan rusaknya akad maupun sahnya; rusaknya hanya diketahui dari hilangnya syarat atau rukun.",
+    "ringkasan": "Al-Ghazali menyatakan bahwa hukum larangan umumnya terang dari pembahasan perintah, lalu membahas masalah yang perlu tersendiri. Mayoritas ulama berpendapat larangan menunjukkan rusaknya tindakan, sebagian membedakan larangan karena zatnya dan karena hal lain, sedangkan pilihan al-Ghazali: larangan tidak menunjukkan kerusakan. Ia membantah empat syubhat pendukung kerusakan, lalu menolak pendapat yang dinukil dari Abu Hanifah dan Muhammad bin al-Hasan bahwa larangan menunjukkan sahnya. Penutupnya: larangan meniadakan sifat ibadah sebagai qurbah, dan rusaknya akad atau ibadah diketahui dari hilangnya syarat dan rukunnya.",
+    "gagasan": [
+      {
+        "judul": "Larangan atas akad tidak menuntut rusaknya akad itu, menurut pilihan al-Ghazali",
+        "isi": "Mayoritas ulama berpendapat larangan atas jual beli, nikah, dan tindakan hukum menunjukkan rusaknya, dan sebagian kaum membedakan larangan karena zatnya dan karena hal lain. Al-Ghazali memilih bahwa larangan tidak menuntut kerusakan, yaitu tidak membuat hukum gugur dari tindakan itu. Pembuat syariat bisa saja mengharamkan talak saat haid namun menjadikannya tetap jatuh, sebab syarat keharaman hanyalah terkenanya ancaman hukuman akhirat. Secara bahasa larangan tidak menunjuk hukum syar'i, dan secara syariat belum terbukti ada dalil yang menetapkannya.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [120001878, 120001880, 120001881, 120001882],
+        "soal": {
+          "tanya": "Apa yang menurut al-Ghazali menjadi syarat keharaman suatu perbuatan?",
+          "jawab": "Hanya terkenanya pelaku pada ancaman hukuman akhirat, bukan gugurnya hasil dan hukum perbuatan itu."
+        }
+      },
+      {
+        "judul": "Empat syubhat pendukung rusaknya akad yang dilarang dibantah al-Ghazali",
+        "isi": "Al-Ghazali menjawab empat syubhat. Pertama, yang dilarang itu buruk sehingga tidak mungkin disyariatkan; ia menjawab tidak mustahil perbuatan haram dijadikan tanda bagi kepemilikan atau sahnya. Kedua, larangan dalam jual beli dan nikah hanya untuk menjelaskan tidak berlakunya; ia menilainya klaim tanpa dalil. Ketiga, sabda tentang amal yang tertolak; ia memaknai tertolak sebagai tidak diterima sebagai ketaatan. Keempat, klaim ijmak salaf berdalil dengan larangan atas kerusakan; menurutnya itu hanya dari sebagian umat, dan bisa dipakai untuk keharaman, bukan kerusakan.",
+        "sikap": "refuted",
+        "jenis": "idea",
+        "dasar": [120001883, 120001884, 120001885, 120001886, 120001887, 120001888],
+        "soal": {
+          "tanya": "Bagaimana al-Ghazali memaknai kata tertolak dalam sabda tentang amal yang tidak sesuai perintah Nabi saw.?",
+          "jawab": "Tidak diterima sebagai ketaatan dan qurbah, bukan berarti tidak menjadi sebab bagi hukum."
+        }
+      },
+      {
+        "judul": "Larangan tidak menunjukkan sahnya perbuatan, bantah penulis atas nukilan dari Abu Hanifah",
+        "isi": "Abu Zaid menukil dari Muhammad bin al-Hasan dan Abu Hanifah bahwa larangan menunjukkan sahnya, misalnya larangan puasa hari raya kurban menunjukkan puasa itu terjadi, karena yang mustahil tidak dilarang. Penulis menilai pendapat ini rusak: perintah semata tidak menunjukkan cukupnya dan sahnya perbuatan, apalagi larangan. Perintah dan larangan hanya menuntut berbuat atau meninggalkan, sedangkan sah atau tidaknya butuh dalil lain. Bahkan berdalil dengan larangan atas rusaknya lebih dekat daripada atas sahnya.",
+        "sikap": "refuted",
+        "jenis": "idea",
+        "dasar": [120001889, 120001890, 120001891],
+        "soal": {
+          "tanya": "Mengapa al-Ghazali menolak bahwa larangan menunjukkan sahnya perbuatan yang dilarang?",
+          "jawab": "Perintah saja tidak menunjukkan sahnya perbuatan, maka larangan lebih tidak menunjukkannya; sah atau tidak butuh dalil lain."
+        }
+      },
+      {
+        "judul": "Pelaku puasa hari raya kurban melanggar larangan walau puasanya tidak sah, jawab al-Ghazali",
+        "isi": "Ada keberatan: yang mustahil tidak dilarang, dan nama puasa dalam syariat berarti puasa syar'i, maka puasa hari raya kurban yang dilarang mestinya sah. Al-Ghazali menjawab bahwa asal nama adalah makna bahasanya, kecuali bila kebiasaan pemakaian syariat memalingkannya. Kebiasaan itu terbukti pada perintah, tetapi tidak pada larangan. Maka orang yang berpuasa hari itu melanggar larangan walau puasanya tidak terjadi. Pendapat lawan juga memalingkan larangan dari zat perbuatan kepada hal lain tanpa keperluan.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [120001891, 120001892],
+        "soal": {
+          "tanya": "Mengapa nama puasa dalam larangan tidak harus dimaknai puasa syar'i menurut al-Ghazali?",
+          "jawab": "Kebiasaan syariat memakai makna syar'i hanya terbukti pada perintah, tidak pada larangan, sehingga kembali ke makna bahasa."
+        }
+      },
+      {
+        "judul": "Rusaknya akad dan ibadah diketahui dari hilangnya syarat, bukan dari larangan, menurut penulis",
+        "isi": "Penulis menjelaskan bahwa larangan bertentangan dengan keadaan ibadah sebagai qurbah dan ketaatan, sehingga puasa hari raya kurban tidak terjadi sebagai qurbah dan tidak wajib karena nazar. Rusaknya akad atau ibadah diketahui dari hilangnya syarat atau rukun, lewat ijmak, nash, bentuk penafian, atau kias. Karena itu nikah dengan mahar khamar tidak rusak, sebab mahar bukan syarat nikah. Ia juga menolak pembedaan larangan karena zatnya dan karena hal lain, sebab talak saat haid dan shalat di rumah rampasan tidak bisa dibedakan dengan cara itu.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [120001893, 120001894, 120001895],
+        "soal": {
+          "tanya": "Dari mana rusaknya akad atau ibadah diketahui menurut penulis?",
+          "jawab": "Dari hilangnya syarat atau rukunnya, yang dikenal lewat ijmak, nash, bentuk penafian, atau kias."
+        }
+      }
+    ],
+    "kutipan": [
+      {
+        "gagasan": 1,
+        "passage_id": 120001880,
+        "char_start": 1501,
+        "char_end": 1621,
+        "terjemahan": "Sebab syarat keharaman hanyalah terkenanya ancaman hukuman akhirat, bukan gugurnya hasil dan hukum perbuatan itu."
+      },
+      {
+        "gagasan": 5,
+        "passage_id": 120001893,
+        "char_start": 981,
+        "char_end": 1105,
+        "terjemahan": "Larangan tidak menunjukkan kerusakan; rusaknya akad dan ibadah hanya diketahui dengan hilangnya syarat dan rukunnya."
+      }
+    ],
+    "istilah": []
+  },
+  "asal": {
+    "pembuat": "claude-code",
+    "model": "claude-opus-5-5",
+    "plugin": "surau-redaksi@0.2.3",
+    "skill": "intisari-bab@1",
+    "operator": "agen",
+    "dibuat": "2026-11-28T11:45:00+07:00"
+  },
+  "periksa": {
+    "mandiri": [
+      {
+        "ke": 1,
+        "nilai": "benar",
+        "catatan": "p1878-p1882: tiga pendapat (mayoritas, sebagian kaum, pilihan penulis), contoh talak haid, syarat keharaman hanya hukuman akhirat, dan analisis bahasa/syariat sesuai teks."
+      },
+      {
+        "ke": 2,
+        "nilai": "benar",
+        "catatan": "p1883-p1888: empat syubhat dan jawaban qulna masing-masing setia; jawaban keempat (sebagian umat, berlaku untuk keharaman bukan kerusakan) dipertahankan; isi ayat tidak disebut."
+      },
+      {
+        "ke": 3,
+        "nilai": "benar",
+        "catatan": "p1889-p1891: nukilan Abu Zaid dari Muhammad bin al-Hasan dan Abu Hanifah, contoh puasa hari kurban, bantahan penulis dan kalimat lebih dekat kepada rusak sesuai teks."
+      },
+      {
+        "ke": 4,
+        "nilai": "benar",
+        "catatan": "p1891-p1892: keberatan (fa in qila) dan jawaban qulna tentang makna bahasa dan kebiasaan syariat pada perintah, bukan larangan; pelanggar tetap melanggar walau tidak sah."
+      },
+      {
+        "ke": 5,
+        "nilai": "benar",
+        "catatan": "p1893-p1895: larangan menafikan qurbah, tidak wajib dengan nazar, kerusakan dari syarat/rukun lewat empat jalan, contoh mahar khamar, dan penolakan pembedaan zat/lainnya sesuai teks."
+      }
+    ],
+    "independen": null,
+    "kode": {
+      "aturan": "konten@1",
+      "lolos": true,
+      "sumber_sha256": "08cc62bf378b21c016e7352984f7798f5acbc60b8f266da0dd9a3fe3ac5abbdf",
+      "draf_sha256": "f3c6a9ddcff85c8f0db86547ee09e757104d79b87570bcaacb26da1509cccca1",
+      "waktu": "2026-11-27T20:41:42.688Z"
+    }
+  }
+}

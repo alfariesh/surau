@@ -1,0 +1,86 @@
+{
+  "format": "surau-konten/1",
+  "jenis": "intisari-bab",
+  "lang": "id",
+  "edition_id": 11,
+  "section_id": 1100039,
+  "versi": 1,
+  "menggantikan": null,
+  "status": "draf",
+  "isi": {
+    "inti": "Ash-Shafuri menukil penjelasan ulama tentang macam-macam tetangga dan hak-haknya, keutamaan bersabar atas gangguan tetangga, serta keutamaan sedekah kepada kerabat dan sedekah tersembunyi.",
+    "ringkasan": "Ash-Shafuri membuka pasal dengan ayat tentang tetangga dan menukil pembagian tetangga beserta hak masing-masing, juga makna batin yang disebut Sahl bin Abdullah. Ia menukil kisah al-Hasan bin Ali ra. dengan tetangga Yahudinya, ucapan al-Hasan al-Bashri, dan sabda tentang hak tetangga. Sesudah beberapa kisah, ia beralih ke keutamaan sedekah kepada kerabat, sedekah tersembunyi, celaan meminta tanpa kebutuhan, perkara yang disebut mewariskan kefakiran, dan kisah Sa'id bin al-'Ash.",
+    "gagasan": [
+      {
+        "judul": "Tetangga berbeda haknya menurut kedekatan dan agamanya, menurut penjelasan yang dinukil penulis",
+        "isi": "Ash-Shafuri menukil penjelasan Ibnu Abbas ra. dan ulama lain tentang macam-macam tetangga dalam ayat yang ia sebut. Menurut penjelasan itu, tetangga muslim yang juga kerabat punya tiga hak, yaitu hak bertetangga, hak kerabat, dan hak Islam; tetangga muslim punya hak bertetangga dan hak Islam; sedangkan tetangga Yahudi hanya punya hak bertetangga. Ia juga menukil makna batin dari Sahl bin Abdullah yang mengaitkan tetangga dan teman dalam ayat itu dengan hati, jiwa, akal, dan anggota badan.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [110000494],
+        "soal": {
+          "tanya": "Berapa hak yang dimiliki tetangga muslim yang juga kerabat menurut penjelasan yang dinukil penulis?",
+          "jawab": "Tiga hak, yaitu hak bertetangga, hak kerabat, dan hak Islam."
+        }
+      },
+      {
+        "judul": "Bertetangga yang baik ialah sabar atas gangguan tetangga, menurut al-Hasan al-Bashri yang dinukil penulis",
+        "isi": "Penulis menukil kisah al-Hasan bin Ali ra. yang rumahnya terkena kotoran dari dinding tetangga Yahudinya yang bocor; ketika tetangga itu datang meminta maaf, al-Hasan menyebut perintah kakeknya untuk memuliakan tetangga, lalu tetangga itu masuk Islam. Ia menukil al-Hasan al-Bashri bahwa bertetangga yang baik bukan sekadar tidak menyakiti, tetapi bersabar atas gangguan tetangga, serta sabda tentang hak tetangga: ditolong, diberi pinjaman, dijenguk, diantar jenazahnya, dan tidak dihalangi angin dengan bangunan tanpa izinnya.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [110000495],
+        "soal": {
+          "tanya": "Apa hakikat bertetangga yang baik menurut ucapan al-Hasan al-Bashri yang dinukil penulis?",
+          "jawab": "Bersabar atas gangguan tetangga, bukan hanya tidak menyakitinya."
+        }
+      },
+      {
+        "judul": "Sedekah kepada kerabat dan sedekah tersembunyi diutamakan, menurut riwayat yang dinukil penulis",
+        "isi": "Ash-Shafuri menukil sabda bahwa Allah tidak menerima sedekah seseorang yang memberikannya kepada orang lain padahal kerabatnya membutuhkan, serta bahwa sedekah tersembunyi lebih utama karena memadamkan murka Tuhan. Ia menukil celaan meminta tanpa kefakiran dan ucapan dalam al-Ihya bahwa meminta itu haram kecuali karena terpaksa, lalu daftar perkara yang disebut mewariskan kefakiran dan ancaman bagi penimbun makanan empat puluh hari. Ia menutup dengan kisah Sa'id bin al-'Ash yang berwasiat melunasi utang delapan puluh ribu dinar yang ia pakai untuk menolong orang pemalu sebelum orang itu meminta.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [110000495, 110000496, 110000497],
+        "soal": {
+          "tanya": "Untuk apa Sa'id bin al-'Ash memakai utang delapan puluh ribu dinarnya menurut kisah yang dinukil penulis?",
+          "jawab": "Untuk memenuhi hajat orang yang datang dengan wajah malu sebelum ia memintanya."
+        }
+      }
+    ],
+    "kutipan": [],
+    "istilah": []
+  },
+  "asal": {
+    "pembuat": "claude-code",
+    "model": "claude-opus-5-5",
+    "plugin": "surau-redaksi@0.2.3",
+    "skill": "intisari-bab@1",
+    "operator": "agen",
+    "dibuat": "2026-11-28T15:20:00+07:00"
+  },
+  "periksa": {
+    "mandiri": [
+      {
+        "ke": 1,
+        "nilai": "benar",
+        "catatan": "p494: pembagian hak tetangga (tiga, dua, satu hak) dan makna batin Sahl sesuai teks; label tetangga di teks sedikit tidak runtut, draf mengikuti rincian haknya yang jelas."
+      },
+      {
+        "ke": 2,
+        "nilai": "benar",
+        "catatan": "p495: kisah al-Hasan bin Ali dan tetangga Yahudi, ucapan al-Hasan al-Bashri (bukan sekadar tidak menyakiti, tetapi sabar), dan daftar hak tetangga sesuai teks."
+      },
+      {
+        "ke": 3,
+        "nilai": "benar",
+        "catatan": "p495-p497: sedekah kepada kerabat, sedekah tersembunyi, meminta haram kecuali darurat menurut al-Ihya, perkara yang mewariskan kefakiran, empat puluh hari penimbunan, dan delapan puluh ribu dinar Sa'id sesuai teks."
+      }
+    ],
+    "independen": null,
+    "kode": {
+      "aturan": "konten@1",
+      "lolos": true,
+      "sumber_sha256": "2fb8364c4e79e4d121889dde124613be7332e6246f28f61c3db338f522f50285",
+      "draf_sha256": "d6b6134869cfd93fd32b989fadda8828b2bb4af1d26c07a6c523e16e7eecb3dc",
+      "waktu": "2026-11-27T20:51:10.986Z"
+    }
+  }
+}

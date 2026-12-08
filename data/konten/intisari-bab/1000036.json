@@ -1,0 +1,165 @@
+{
+  "format": "surau-konten/1",
+  "edition_id": 10,
+  "section_id": 1000036,
+  "lang": "id",
+  "versi": 1,
+  "menggantikan": null,
+  "status": "draf",
+  "asal": {
+    "pembuat": "claude-code",
+    "model": "claude-opus-5-5",
+    "plugin": "surau-redaksi@0.2.3",
+    "skill": "intisari-bab@1",
+    "operator": "agen",
+    "dibuat": "2026-11-28T03:31:23+07:00"
+  },
+  "periksa": {
+    "mandiri": [
+      {
+        "ke": 1,
+        "nilai": "benar",
+        "catatan": "p2418-p2422, p2429: definisi, empat rukun, kabul tanpa upah, dan kabul segera berupah menurut asy-Syabramallisi berbeda dengan Ibnu Hajar sesuai teks."
+      },
+      {
+        "ke": 2,
+        "nilai": "benar",
+        "catatan": "p2423-p2428: syarat kuasa saat mewakilkan, larangan ikrar, sumpah, nazar, penggantungan, ibadah, dan daftar pengecualiannya sesuai teks."
+      },
+      {
+        "ke": 3,
+        "nilai": "benar",
+        "catatan": "p2431-p2435: harga sepadan tunai, empat lafaz izin dan akibatnya, larangan menjual kepada diri dan anak kecil, dan barang cacat sesuai teks."
+      },
+      {
+        "ke": 4,
+        "nilai": "benar",
+        "catatan": "p2437-p2438: larangan mewakilkan yang mudah dikerjakan, penilaian lemah atas al-Juri lewat az-Ziyadi, dan al-mu'tamad tentang wakil tidak amanah sesuai teks."
+      },
+      {
+        "ke": 5,
+        "nilai": "benar",
+        "catatan": "p2440-p2443: amanah dengan sumpah, tanggungan saat melampaui batas tanpa berhenti, sebab berhenti, dan perlunya bukti pemberhentian sesuai teks."
+      },
+      {
+        "ke": 6,
+        "nilai": "benar",
+        "catatan": "p2445-p2455: lima rukun, syarat modal dan kerja, satu per dua ratus empat puluh, dan upah sepadan pada qiradh fasid sesuai teks."
+      },
+      {
+        "ke": 7,
+        "nilai": "benar",
+        "catatan": "p2458-p2467: dua jenis syirkah, tiga yang batal, nukilan Abu Hanifah dan Malik, dan lima syarat syirkah 'inan sesuai teks."
+      }
+    ],
+    "independen": null,
+    "kode": {
+      "aturan": "konten@1",
+      "lolos": true,
+      "sumber_sha256": "ce87221795f6c20ced837548dbd1a014c3b5d2d4faf08e2add6160679da5dfba",
+      "draf_sha256": "da5edd33c477e9f1935e88ef985fc671a5f394397404a81a6e04abc46da75143",
+      "waktu": "2026-11-27T20:44:11.645Z"
+    }
+  },
+  "jenis": "intisari-bab",
+  "isi": {
+    "inti": "Menurut Syaikh Nawawi, wakil dan pekerja qiradh adalah orang kepercayaan yang bertindak dalam batas izin pemilik, sedangkan dari ragam syirkah hanya syirkah 'inan yang sah dengan lima syarat.",
+    "ringkasan": "Penulis mendefinisikan wakalah dan qiradh, menyebut empat rukun wakalah, dan kapan kabul harus diucapkan. Ia menjelaskan perkara yang boleh diwakilkan dan yang tidak, seperti ikrar, sumpah, dan ibadah dengan pengecualiannya, lalu cara wakil menjual dan membeli, larangan menjual kepada diri sendiri, dan batas wakil mewakilkan lagi. Sesudah itu ia membahas wakil sebagai orang kepercayaan, sebab-sebab ia diberhentikan, dan perselisihan tentang waktu pemberhentian. Bagian qiradh menguraikan lima rukun dan syaratnya, upah pekerja pada qiradh fasid, dan siapa yang dibenarkan saat berselisih. Penutupnya macam-macam syirkah.",
+    "gagasan": [
+      {
+        "judul": "Kabul wakalah berupah harus diucapkan segera, menurut penulis",
+        "isi": "Penulis mendefinisikan wakalah sebagai penyerahan urusan seseorang kepada orang lain dalam pekerjaan tertentu dengan cara tertentu semasa hidup, dan menerimanya dianjurkan. Rukunnya empat: yang mewakilkan, wakil, perkara yang diwakilkan, dan sighat. Pada wakalah tanpa upah, kabul tidak harus diucapkan; cukup lafaz dari satu pihak dan perbuatan dari pihak lain, kecuali dalam kasus barang yang dikuasai orang lain. Pada wakalah dengan upah, kabul wajib segera dengan lafaz bila pekerjaannya tertentu, karena ia menjadi ijarah, sebagaimana diterangkan asy-Syabramallisi, berbeda dengan Ibnu Hajar.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [100002418, 100002420, 100002422, 100002429],
+        "soal": {
+          "tanya": "Kapan kabul wakalah wajib diucapkan dengan segera, menurut penulis?",
+          "jawab": "Pada wakalah dengan upah yang pekerjaannya tertentu, karena ia menjadi ijarah."
+        }
+      },
+      {
+        "judul": "Ikrar, sumpah, dan ibadah tidak bisa diwakilkan kecuali yang dikecualikan, menurut penulis",
+        "isi": "Menurut penulis, wakalah sah pada setiap akad dan pembatalan yang dikuasai orang yang mewakilkan saat mewakilkan, sehingga mewakilkan penjualan budak yang baru akan dimiliki batal. Wakalah tidak sah dalam ikrar, karena ia pemberitaan tentang hak seperti kesaksian, dan tidak dalam sumpah seperti li'an, ila', dan zhihar, juga nazar serta penggantungan talak dan pembebasan budak. Ibadah pun tidak bisa diwakilkan, karena tujuannya menguji diri mukalaf, kecuali haji, umrah, penyembelihan kurban, akikah, hadyu, pembagian zakat, nazar, sedekah, dan kafarat, puasa kafarat, dan dua rakaat thawaf yang mengikuti thawaf orang upahan.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [100002423, 100002426, 100002427, 100002428],
+        "soal": {
+          "tanya": "Mengapa ibadah pada dasarnya tidak bisa diwakilkan, menurut penulis?",
+          "jawab": "Karena tujuan ibadah adalah menguji diri mukalaf itu sendiri."
+        }
+      },
+      {
+        "judul": "Lafaz izin pemilik menentukan cara wakil menjual, menurut penulis",
+        "isi": "Penulis menyebut wakil yang diberi izin mutlak menjual dengan harga sepadan atau lebih, tunai, dengan mata uang negeri tempat jual beli; menyalahinya membuat tindakannya rusak dan ia menanggung nilai barang. Bila pemilik berkata juallah dengan apa saja, wakil boleh memakai selain mata uang negeri tetapi tidak tempo dan tidak rugi; bila berkata bagaimana saja, boleh tempo saja; bila berkata berapa saja, boleh rugi saja, asal tidak berlebihan. Wakil tidak boleh menjual kepada dirinya atau anaknya yang kecil walau diizinkan, dan pada izin membeli mutlak ia tidak membeli barang cacat.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [100002431, 100002432, 100002433, 100002435],
+        "soal": {
+          "tanya": "Apa yang boleh dilakukan wakil bila pemilik berkata juallah bagaimana saja, menurut penulis?",
+          "jawab": "Ia boleh menjual dengan tempo saja, tidak dengan kerugian besar dan tidak dengan selain mata uang negeri."
+        }
+      },
+      {
+        "judul": "Wakil tidak boleh mewakilkan kepada orang yang tidak amanah, menurut pendapat yang dipegang penulis",
+        "isi": "Menurut penulis, wakil tidak boleh mewakilkan lagi tanpa izin dalam perkara yang mudah ia kerjakan sendiri; pendapat al-Qadhi al-Juri yang membolehkan mewakilkan kepada keluarga yang amanah disebutnya lemah, mengikuti az-Ziyadi. Bila pekerjaan itu tidak mampu atau tidak layak ia kerjakan, ia boleh mewakilkan atas nama pemilik. Wakil kedua harus amanah dan cakap, kecuali pemilik sendiri menunjuk orang yang tidak amanah. Al-mu'tamad menurutnya, tidak boleh mewakilkan kepada yang tidak amanah walau pemilik berkata wakilkan siapa saja, berbeda dengan perempuan yang mengizinkan walinya menikahkannya dengan siapa saja, karena di sana yang dicari hanya sifat kesempurnaan berupa kafa'ah.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [100002437, 100002438],
+        "soal": {
+          "tanya": "Bagaimana penulis menilai pendapat al-Qadhi al-Juri tentang mewakilkan kepada keluarga yang amanah?",
+          "jawab": "Ia menyebutnya pendapat lemah, mengikuti az-Ziyadi."
+        }
+      },
+      {
+        "judul": "Wakil adalah orang kepercayaan yang berhenti dengan pemberhentian walau tanpa tahu, menurut penulis",
+        "isi": "Penulis menyebut wakil adalah orang kepercayaan walau diberi upah, sehingga ucapannya tentang rusaknya harta dan pengembaliannya diterima dengan sumpah. Bila melampaui batas, ia menanggung seperti peng-ghasab, tetapi tidak otomatis berhenti menjadi wakil. Ia berhenti dengan pemberhentian dari salah satu pihak walau tidak mengetahuinya, dengan pengingkaran wakalah tanpa uzur, dengan wafat atau gila salah satunya, dan dengan hilangnya milik pemilik atas barang itu. Karena itu sebaiknya pemberhentian dipersaksikan, sebab pemilik tidak dibenarkan mengaku telah memberhentikan sesudah wakil bertindak kecuali dengan bukti.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [100002440, 100002441, 100002442, 100002443],
+        "soal": {
+          "tanya": "Apakah wakil yang melampaui batas langsung berhenti menjadi wakil, menurut penulis?",
+          "jawab": "Tidak, ia menanggung kerugian tetapi wakalahnya tidak berakhir kecuali ia merusak barang yang diwakilkan."
+        }
+      },
+      {
+        "judul": "Laba qiradh harus ditetapkan sebagai bagian, menurut penulis",
+        "isi": "Menurut penulis, qiradh adalah perwakilan khusus dengan lima rukun: dua pihak, sighat, modal, kerja, dan laba. Modal harus uang emas atau perak murni yang dicetak, diketahui kadarnya, dan ditentukan di majelis akad. Kerjanya berdagang, dan qiradh batal bila digantungkan atau dibatasi waktu, kecuali yang dibatasi hanya pembelian. Laba harus untuk keduanya dan diketahui sebagai bagian seperti separuh atau sepertiga; seperempat seperenam sepersepuluh pun sah, yaitu satu dari dua ratus empat puluh bagian. Pada qiradh fasid, seluruh laba milik pemilik modal, dan pekerja berhak upah sepadan.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [100002445, 100002446, 100002451, 100002453, 100002454, 100002455],
+        "soal": {
+          "tanya": "Apa hak pekerja bila akad qiradh fasid, menurut penulis?",
+          "jawab": "Ia berhak upah sepadan, sedangkan seluruh laba milik pemilik modal."
+        }
+      },
+      {
+        "judul": "Hanya syirkah 'inan yang sah di kalangan mazhab penulis",
+        "isi": "Penulis membagi syirkah menjadi kepemilikan bersama tanpa akad, seperti warisan, dan syirkah akad yang empat macam. Syirkah abdan, mufawadhah, dan wujuh menurutnya batal dalam mazhabnya; ia menukil bahwa syirkah abdan sah menurut Abu Hanifah secara mutlak dan menurut Malik bila pekerjaannya sama. Syirkah 'inan sah dengan lima syarat: modal uang emas atau perak atau barang mitsli lain, sejenis, dicampur sampai tidak terbedakan sebelum akad, saling mengizinkan bertindak seperti wakil, dan laba dibagi sesuai kadar kedua harta walau kerja keduanya berbeda.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [100002458, 100002460, 100002461, 100002463, 100002465, 100002467],
+        "soal": {
+          "tanya": "Bagaimana laba syirkah 'inan dibagi menurut penulis?",
+          "jawab": "Sesuai kadar harta masing-masing, walau kerja keduanya sama atau berbeda."
+        }
+      }
+    ],
+    "kutipan": [
+      {
+        "gagasan": 1,
+        "passage_id": 100002418,
+        "char_start": 42,
+        "char_end": 123,
+        "terjemahan": "Penyerahan urusan seseorang kepada orang lain dalam pekerjaan tertentu dengan cara tertentu semasa hidup."
+      },
+      {
+        "gagasan": 4,
+        "passage_id": 100002438,
+        "char_start": 348,
+        "char_end": 440,
+        "terjemahan": "Yang dipegang adalah tidak boleh mewakilkan kepada orang yang tidak amanah, walaupun pemilik berkata kepada wakil: wakilkanlah siapa saja yang engkau kehendaki."
+      }
+    ],
+    "istilah": []
+  }
+}

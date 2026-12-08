@@ -1,0 +1,150 @@
+{
+  "format": "surau-konten/1",
+  "edition_id": 10,
+  "section_id": 1000010,
+  "lang": "id",
+  "versi": 1,
+  "menggantikan": null,
+  "status": "draf",
+  "asal": {
+    "pembuat": "claude-code",
+    "model": "claude-opus-5-5",
+    "plugin": "surau-redaksi@0.2.3",
+    "skill": "intisari-bab@1",
+    "operator": "agen",
+    "dibuat": "2026-11-28T11:00:00+07:00"
+  },
+  "periksa": {
+    "mandiri": [
+      {
+        "ke": 1,
+        "nilai": "benar",
+        "catatan": "p906-p908: tujuan menambal dan menghinakan setan, sunah dan wajib karena mengikuti imam, dua sujud walau lupa banyak, tempat sebelum salam, niat dengan hati sesuai teks."
+      },
+      {
+        "ke": 2,
+        "nilai": "benar",
+        "catatan": "p909-p916: delapan ab'adh dan dua belas bila duduk/berdiri dihitung, qunut nazilah dikecualikan dengan alasannya, lafaz tasyahud awal yang dihitung sesuai teks."
+      },
+      {
+        "ke": 3,
+        "nilai": "benar",
+        "catatan": "p918-p927: ragu ab'adh, kembali sesudah masuk fardu dengan rincian sengaja/lupa/tidak tahu, makmum sengaja memilih dan lupa wajib kembali sesuai teks."
+      },
+      {
+        "ke": 4,
+        "nilai": "benar",
+        "catatan": "p933-p942: memindah bacaan dengan rincian rukun, ab'adh, hai'at, lupa yang membatalkan bila disengaja, dan dua kelompok yang tidak disujudi sesuai teks."
+      },
+      {
+        "ke": 5,
+        "nilai": "benar",
+        "catatan": "p943: berpegang pada yang lebih sedikit, contoh rakaat ketiga, rujukan mutawatir, perbedaan muktamad dan Muhammad ar-Ramli sesuai teks."
+      },
+      {
+        "ke": 6,
+        "nilai": "benar",
+        "catatan": "p944-p948: sahwi imam menimpa makmum, kewajiban mengikuti, perbedaan Ibnu Hajar dan ar-Ramli, masbuq, dan sahwi makmum ditanggung imam sesuai teks; sikap reported karena tesisnya khilaf."
+      },
+      {
+        "ke": 7,
+        "nilai": "benar",
+        "catatan": "p951-p955: ragu sesudah salam tidak berpengaruh kecuali niat dan takbir (muktamad), ragu salam, syarat seperti rukun, larangan memulai shalat lain sesuai teks."
+      }
+    ],
+    "independen": null,
+    "kode": {
+      "aturan": "konten@1",
+      "lolos": true,
+      "sumber_sha256": "608b714739382aac689539db93f14f0a6ecf39cbecc1f21161ff8df0663a4bfb",
+      "draf_sha256": "ca2f9493d05fc29a9fbd16e4b44ebc35b4712c5fa80ea88f2732bf561a256f44",
+      "waktu": "2026-11-27T20:38:46.513Z"
+    }
+  },
+  "jenis": "intisari-bab",
+  "isi": {
+    "inti": "Menurut Syaikh Nawawi, sujud sahwi berupa dua sujud sunah sebelum salam untuk menambal kekurangan shalat, dan sebabnya lima, mulai dari meninggalkan ab'adh sampai ragu dalam jumlah rakaat.",
+    "ringkasan": "Penulis membuka fasal sujud sahwi dengan tujuannya, hukumnya, jumlahnya, tempatnya, dan caranya. Ia lalu menguraikan lima sebabnya: meninggalkan salah satu ab'adh beserta rinciannya, ragu meninggalkan ab'adh, memindahkan bacaan dari tempatnya, lupa melakukan sesuatu yang membatalkan bila disengaja, dan ragu yang mengandung kemungkinan tambahan. Di sela-selanya ia membahas hukum kembali kepada tasyahud awal atau qunut yang terlewat bagi imam, orang yang shalat sendiri, dan makmum. Sesudah itu ia menjelaskan sahwi imam yang menimpa makmum, sahwi makmum yang ditanggung imam, dan ragu sesudah salam.",
+    "gagasan": [
+      {
+        "judul": "Dua sujud sahwi menambal semua kekurangan, menurut penulis",
+        "isi": "Penulis menyebut sujud sahwi disyariatkan untuk menambal kekurangan dalam shalat selain shalat jenazah, dan untuk menghinakan setan; bila sebabnya terjadi karena lupa, tujuan utamanya menambal kekurangan. Hukumnya sunah, dan menjadi wajib karena mengikuti imam. Jumlahnya dua sujud walau lupanya banyak, karena keduanya menambal yang terjadi sebelum, di dalam, dan sesudahnya. Tempatnya sesudah tasyahud dan sesaat sebelum salam. Caranya seperti sujud shalat, dan selain makmum wajib berniat sujud sahwi dengan hati; bila ia melafazkan niat itu atau sujud tanpa niat, shalatnya batal.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [100000906, 100000907, 100000908],
+        "soal": {
+          "tanya": "Kapan sujud sahwi menjadi wajib menurut penulis?",
+          "jawab": "Ketika dilakukan karena mengikuti imam yang sujud sahwi."
+        }
+      },
+      {
+        "judul": "Ab'adh shalat berjumlah delapan, atau dua belas menurut perhitungan lain penulis",
+        "isi": "Menurut penulis, sebab pertama sujud sahwi adalah meninggalkan salah satu ab'adh, baik sengaja maupun lupa. Ab'adh ada delapan: tasyahud awal, duduknya, qunut ratib yaitu qunut subuh dan witir separuh kedua Ramadan, bukan qunut nazilah, berdiri untuknya, shalawat kepada Nabi saw. sesudah tasyahud awal dan qunut, serta shalawat kepada keluarga beliau sesudah tasyahud akhir dan qunut. Bila duduk dan berdiri untuk shalawat dihitung, jumlahnya dua belas. Yang dihitung dari tasyahud awal hanya lafaz wajib tasyahud akhir. Dinamai ab'adh karena kedudukannya dikuatkan dengan penambal, menyerupai bagian sungguhan.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [100000909, 100000910, 100000911, 100000912, 100000915, 100000916],
+        "soal": {
+          "tanya": "Mengapa qunut nazilah tidak termasuk ab'adh menurut penulis?",
+          "jawab": "Karena ia sunah yang muncul karena suatu sebab dan hilang bersama hilangnya sebab itu."
+        }
+      },
+      {
+        "judul": "Makmum yang lupa tasyahud awal wajib kembali, kata penulis",
+        "isi": "Penulis menyebut orang yang ragu meninggalkan ab'adh tertentu sujud sahwi karena asalnya belum dikerjakan. Imam atau orang yang shalat sendiri yang lupa tasyahud awal atau qunut lalu sudah masuk ke fardu berikutnya tidak kembali; bila kembali dengan sengaja dan tahu haramnya, shalatnya batal, tetapi tidak bila lupa atau tidak tahu, dan ia disunahkan sujud sahwi. Makmum yang meninggalkannya dengan sengaja boleh memilih kembali atau menunggu, dan kembali disunahkan. Bila ia meninggalkannya karena lupa, ia wajib kembali, dan bila tidak kembali tanpa niat mufaraqah, shalatnya batal.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [100000918, 100000919, 100000921, 100000923, 100000925, 100000926],
+        "soal": {
+          "tanya": "Apa kewajiban makmum yang lupa duduk tasyahud awal padahal imamnya duduk menurut penulis?",
+          "jawab": "Ia wajib kembali duduk; bila tidak dan tidak berniat mufaraqah, shalatnya batal."
+        }
+      },
+      {
+        "judul": "Lupa yang membatalkan bila disengaja menuntut sujud sahwi, menurut penulis",
+        "isi": "Penulis menyebut sebab ketiga adalah memindahkan bacaan dari tempatnya tanpa membatalkan, seperti mengulang al-Fatihah di rukuk; rukun selalu disujudi bila dipindah, tasyahud awal juga, qunut bila dipindah dengan niat qunut, sedangkan hai'at tidak kecuali surah yang dibaca bukan saat berdiri. Sebab keempat adalah lupa melakukan sesuatu yang membatalkan bila disengaja tetapi tidak bila lupa, seperti memanjangkan rukun pendek atau sedikit bicara. Perbuatan yang tidak membatalkan baik disengaja maupun lupa, seperti menoleh dan dua langkah, tidak disujudi, begitu pula yang membatalkan dalam dua keadaan, seperti banyak bicara dan makan.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [100000933, 100000935, 100000936, 100000937, 100000940, 100000942],
+        "soal": {
+          "tanya": "Mengapa banyak bicara karena lupa tidak disujudi sahwi menurut penulis?",
+          "jawab": "Karena perbuatan itu membatalkan shalat, sehingga ia tidak lagi berada dalam shalat."
+        }
+      },
+      {
+        "judul": "Ragu jumlah rakaat dibangun di atas yang paling sedikit, menurut penulis",
+        "isi": "Menurut penulis, sebab kelima adalah ragu yang mengandung kemungkinan tambahan. Orang yang ragu apakah sudah tiga atau empat rakaat berpegang pada yang yakin, yaitu yang lebih sedikit, menambah sisanya, dan sujud sahwi. Bila ia ragu di rakaat ketiga lalu ingat di dalamnya bahwa itu memang ketiga, ia tidak sujud karena yang ia kerjakan tidak mengandung tambahan. Ia tidak merujuk ucapan atau perbuatan orang lain kecuali bila mereka mencapai jumlah mutawatir; menurut pendapat muktamad ucapan dan perbuatan mereka diikuti, sedangkan menurut Muhammad ar-Ramli hanya ucapannya.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [100000943],
+        "soal": {
+          "tanya": "Kapan orang yang ragu jumlah rakaat boleh merujuk ucapan orang lain menurut penulis?",
+          "jawab": "Hanya bila orang-orang itu mencapai jumlah mutawatir."
+        }
+      },
+      {
+        "judul": "Ibnu Hajar dan ar-Ramli, dalam nukilan penulis, berbeda soal makmum yang belum selesai tasyahud",
+        "isi": "Penulis menyebut makmum terkena sahwi imamnya, walau terjadi sebelum ia bermakmum, dan wajib mengikuti sujud sahwi imam walau tidak tahu kekurangannya. Bila imam sujud sebelum makmum muwafiq menyelesaikan tasyahud, menurut Ibnu Hajar makmum wajib sujud bersama imam lalu menyempurnakan tasyahudnya, sedangkan menurut ar-Ramli ia wajib menyempurnakan tasyahud dulu lalu sujud walau imam sudah salam. Makmum masbuq wajib sujud bersama imam walau sebelum tasyahudnya selesai. Bila imam tidak sujud, makmum sujud sendiri sesudah imam salam. Sahwi makmum sendiri selama bermakmum kepada imam yang suci ditanggung imam.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [100000944, 100000945, 100000946, 100000947, 100000948],
+        "soal": {
+          "tanya": "Siapa yang menanggung lupa makmum yang terjadi selama ia bermakmum menurut penulis?",
+          "jawab": "Imamnya yang suci dari hadats dan najis menanggung lupa itu."
+        }
+      },
+      {
+        "judul": "Ragu sesudah salam tidak berpengaruh kecuali pada niat dan takbir, menurut pendapat muktamad",
+        "isi": "Penulis menyebut keraguan sesudah salam tentang meninggalkan rukun selain niat dan takbiratul ihram tidak berpengaruh, karena lahirnya shalat sudah selesai dengan sah dan bila tidak, akan menyulitkan orang, terutama yang was-was. Ragu tentang salam itu sendiri wajib ditambal selama belum ada pembatal. Ragu tentang niat atau takbiratul ihram berpengaruh menurut pendapat muktamad walau sesudah lama, kecuali ia ingat telah melakukannya. Syarat shalat menurut pendapat muktamad sama dengan rukun, sehingga ragu sesudah salam apakah ia berwudu tidak merusak shalat, tetapi ia tidak boleh memulai shalat lain dengan wudu itu selama masih ragu.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [100000951, 100000953, 100000955],
+        "soal": {
+          "tanya": "Mengapa ragu meninggalkan rukun sesudah salam tidak berpengaruh menurut penulis?",
+          "jawab": "Karena lahirnya shalat telah selesai dengan sah, dan sebaliknya akan menyulitkan orang yang was-was."
+        }
+      }
+    ],
+    "kutipan": [],
+    "istilah": []
+  }
+}

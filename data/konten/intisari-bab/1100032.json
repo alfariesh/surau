@@ -1,0 +1,150 @@
+{
+  "format": "surau-konten/1",
+  "jenis": "intisari-bab",
+  "lang": "id",
+  "edition_id": 11,
+  "section_id": 1100032,
+  "versi": 1,
+  "menggantikan": null,
+  "status": "draf",
+  "isi": {
+    "inti": "Ash-Shafuri menguraikan lima rukun haji beserta larangan ihram dan fidyahnya, lalu berpendapat bahwa ziarah ke kubur Nabi saw. dianjurkan kapan saja dan menukil kisah serta keterangan tentang nama Muhammad.",
+    "ringkasan": "Penulis menguraikan rukun pertama, ihram, dengan niat, sunah, larangan, dan fidyahnya, termasuk denda jimak. Lalu ia menjelaskan wukuf di Arafah dan masalah keliru hari atau tempat, thawaf ifadhah dengan syaratnya, sa'i antara Shafa dan Marwah, serta mencukur atau memendekkan rambut. Sesudahnya ia menukil anjuran minum Zamzam, menyatakan bahwa ziarah kubur Nabi saw. dianjurkan setiap waktu, menukil kisah Ahmad ar-Rifa'i di makam Nabi saw., keutamaan Raudhah dan shalat di tiga masjid, lalu keterangan tentang orang pertama yang bernama Muhammad dan Ahmad.",
+    "gagasan": [
+      {
+        "judul": "Ihram yang dilanggar menuntut fidyah tiga pilihan, menurut uraian penulis",
+        "isi": "Ash-Shafuri menyebut rukun pertama haji adalah ihram dari miqat dengan niat masuk haji, umrah, keduanya, atau ihram mutlak, dan menentukan lebih utama. Anak kecil yang baligh atau budak yang dimerdekakan saat waktu wukuf tetap sah untuk haji Islam, seperti orang yang mendapati rukuk mendapati rakaat. Ia menyebut sunah ihram, talbiyah, dan larangannya, seperti menutup kepala bagi lelaki dan pakaian berjahit. Pelanggaran mewajibkan fidyah: puasa tiga hari, menyembelih kambing di Tanah Haram, atau tiga sha' untuk enam orang miskin, masing-masing setengah sha'.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [110000413, 110000414],
+        "soal": {
+          "tanya": "Apa tiga pilihan fidyah bagi pelanggar larangan ihram menurut uraian ash-Shafuri?",
+          "jawab": "Puasa tiga hari, menyembelih kambing di Tanah Haram, atau tiga sha' untuk enam orang miskin."
+        }
+      },
+      {
+        "judul": "Denda jimak saat ihram bertingkat dari unta sampai puasa, menurut uraian penulis",
+        "isi": "Ash-Shafuri menyebut bahwa pendahuluan jimak seperti sentuhan dan ciuman dengan syahwat mewajibkan fidyah yang sudah disebut. Untuk jimak, masing-masing suami dan istri yang tahu dan sengaja wajib menyembelih seekor unta. Bila tidak mampu, seekor sapi; bila tidak mampu, tujuh kambing; bila tidak mampu, harga unta dinilai dengan dirham lalu dibelikan makanan untuk fakir miskin Tanah Haram; dan bila tetap tidak mampu, berpuasa sehari untuk setiap mud. Liwath dan menyetubuhi hewan disamakan dengan jimak dalam kafaratnya.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [110000414],
+        "soal": {
+          "tanya": "Apa yang dilakukan orang yang tidak mampu menyembelih unta sebagai denda jimak menurut uraian penulis?",
+          "jawab": "Ia menyembelih sapi, lalu tujuh kambing, lalu memberi makanan seharga unta, lalu berpuasa sehari setiap mud."
+        }
+      },
+      {
+        "judul": "Keliru hari wukuf dimaafkan tetapi keliru tempat tidak, menurut uraian penulis",
+        "isi": "Ash-Shafuri menjelaskan rukun kedua, wukuf di Arafah, cukup hadir sesaat antara tergelincir matahari hari Arafah sampai terbit fajar hari nahar, walau hanya lewat mencari hewan, asalkan ia layak beribadah, tidak pingsan dan tidak mabuk. Ia tidak disyaratkan tahu bahwa tempat itu Arafah, dan yang tertidur sampai waktunya habis tetap sah. Rombongan yang keliru wukuf pada hari kesepuluh sah kecuali jumlahnya sedikit di luar kebiasaan, sedangkan yang keliru tempat wajib mengqadha, karena kekeliruan tempat bisa dihindari.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [110000414],
+        "soal": {
+          "tanya": "Mengapa rombongan yang keliru tempat wukuf wajib mengqadha hajinya menurut uraian ash-Shafuri?",
+          "jawab": "Karena kekeliruan tempat bisa dihindari, berbeda dengan kekeliruan waktu."
+        }
+      },
+      {
+        "judul": "Thawaf ifadhah dimulai dari Hajar Aswad dengan Ka'bah di kiri, menurut uraian penulis",
+        "isi": "Rukun ketiga menurut ash-Shafuri adalah thawaf ifadhah dengan syarat suci dari hadats dan najis, menutup aurat, memulai dari Hajar Aswad, menjadikan Ka'bah di sebelah kiri agar hati sejajar dengannya, dan tujuh putaran. Sunahnya berjalan kaki, mengusap dan mencium Hajar Aswad, dan berdoa di tempat-tempat tertentu. Rukun keempat sa'i dari Shafa ke Marwah, dan rukun kelima mencukur bagi lelaki, sedangkan perempuan memendekkan rambutnya seukuran ruas jari; paling sedikit tiga helai rambut.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [110000414, 110000415, 110000416],
+        "soal": {
+          "tanya": "Mengapa Ka'bah dijadikan di sebelah kiri saat thawaf menurut uraian ash-Shafuri?",
+          "jawab": "Supaya hati orang yang thawaf sejajar dengan Ka'bah."
+        }
+      },
+      {
+        "judul": "Ziarah kubur Nabi saw. dianjurkan kapan saja, menurut penulis yang menyelisihi al-Minhaj",
+        "isi": "Penulis menukil dari al-Minhaj anjuran minum Zamzam, dari al-Mawardi membasuh wajah dan dada dengannya, dan dari az-Za'farani anjuran minum sampai kenyang. Lalu ia menyatakan bahwa ziarah kubur Nabi saw. dianjurkan pada setiap waktu, menyelisihi al-Minhaj yang membatasinya sesudah selesai haji. Ia menukil riwayat-riwayat tentang syafaat bagi peziarah, dan Ishaq bin Sinan yang berziarah tujuh belas kali dan setiap kali mendengar salamnya dijawab.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [110000416],
+        "soal": {
+          "tanya": "Dalam hal apa ash-Shafuri menyelisihi al-Minhaj tentang ziarah kubur Nabi saw.?",
+          "jawab": "Ia menganjurkan ziarah pada setiap waktu, sedangkan al-Minhaj membatasinya sesudah selesai haji."
+        }
+      },
+      {
+        "judul": "Kisah tangan Nabi yang dicium ar-Rifa'i tidak boleh diingkari, menurut penulis",
+        "isi": "Penulis menyebut kisah Ahmad ar-Rifa'i yang setiap tahun menitipkan salam lewat jamaah haji, lalu ketika berhaji melantunkan dua bait syair di depan makam Nabi saw., kemudian tampak tangan beliau dan ia menciumnya. Ash-Shafuri berkata tidak ada pengingkaran atas kisah itu, karena mengingkarinya membawa kepada akhir hidup yang buruk dan karamah wali adalah benar. Ia menukil anjuran shalat di Raudhah, perbandingan pahala shalat di tiga masjid, dan pendapat sebagian ulama bahwa berjalan ke kubur Nabi saw. lebih utama daripada ke Ka'bah.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [110000416, 110000417, 110000418, 110000419],
+        "soal": {
+          "tanya": "Apa alasan ash-Shafuri bahwa kisah ar-Rifa'i di makam Nabi tidak boleh diingkari?",
+          "jawab": "Mengingkarinya membawa kepada akhir hidup yang buruk, dan karamah wali adalah benar."
+        }
+      },
+      {
+        "judul": "Nama Muhammad dan Ahmad dijaga sebelum masa Nabi saw., menurut asy-Syifa yang dinukil penulis",
+        "isi": "Penulis menukil dari asy-Syifa bahwa Allah menjaga nama Muhammad dan Ahmad agar tidak dipakai orang lain sebelum masa Nabi saw.; ketika masanya dekat, sebagian orang Arab menamai anaknya Muhammad karena berharap anaknya nabi itu. Dari an-Nawawi ia menukil bahwa orang pertama dalam Islam yang bernama Muhammad adalah Muhammad bin Hathib, dan Hathib diutus kepada al-Muqauqis, yang memberi hadiah berupa Mariyah dan saudarinya Sirin. Tidak ada yang bernama Ahmad sesudah Nabi saw. sebelum Ahmad bin al-Khalil di Bashrah pada tahun seratus tujuh puluh.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [110000419],
+        "soal": {
+          "tanya": "Siapa orang pertama dalam Islam yang bernama Muhammad menurut an-Nawawi dalam nukilan penulis?",
+          "jawab": "Muhammad bin Hathib, seorang sahabat putra sahabat."
+        }
+      }
+    ],
+    "kutipan": [],
+    "istilah": []
+  },
+  "asal": {
+    "pembuat": "claude-code",
+    "model": "claude-opus-5-5",
+    "plugin": "surau-redaksi@0.2.3",
+    "skill": "intisari-bab@1",
+    "operator": "agen",
+    "dibuat": "2026-11-28T03:47:30+07:00"
+  },
+  "periksa": {
+    "mandiri": [
+      {
+        "ke": 1,
+        "nilai": "benar",
+        "catatan": "p413-p414: niat ihram, anak yang baligh atau budak yang merdeka saat wukuf, larangan ihram, dan tiga pilihan fidyah dengan setengah sha' per orang sesuai uraian penulis."
+      },
+      {
+        "ke": 2,
+        "nilai": "benar",
+        "catatan": "p414: fidyah pendahuluan jimak, unta lalu sapi lalu tujuh kambing lalu makanan lalu puasa per mud, serta liwath disamakan sesuai teks."
+      },
+      {
+        "ke": 3,
+        "nilai": "benar",
+        "catatan": "p414: waktu wukuf, syarat layak ibadah, tidak disyaratkan tahu, keliru hari sah kecuali jumlahnya sedikit, keliru tempat wajib qadha karena bisa dihindari sesuai teks."
+      },
+      {
+        "ke": 4,
+        "nilai": "benar",
+        "catatan": "p414-p416: syarat thawaf ifadhah, alasan Ka'bah di kiri, sa'i, cukur untuk lelaki dan memendekkan untuk perempuan, minimal tiga helai sesuai teks."
+      },
+      {
+        "ke": 5,
+        "nilai": "benar",
+        "catatan": "p416: Zamzam dari al-Minhaj, al-Mawardi, az-Za'farani, lalu pernyataan penulis bahwa ziarah dianjurkan setiap waktu menyelisihi al-Minhaj, dan Ishaq bin Sinan tujuh belas kali sesuai teks."
+      },
+      {
+        "ke": 6,
+        "nilai": "benar",
+        "catatan": "p416-p419: kisah ar-Rifa'i dan dua bait syair, pernyataan penulis bahwa mengingkarinya membawa akhir buruk dan karamah wali benar, Raudhah, tiga masjid, dan pendapat sebagian ulama sesuai teks."
+      },
+      {
+        "ke": 7,
+        "nilai": "benar",
+        "catatan": "p419: penjagaan nama Muhammad dan Ahmad dari asy-Syifa, Muhammad bin Hathib, utusan ke al-Muqauqis, Mariyah dan Sirin, Ahmad bin al-Khalil tahun 170 sesuai teks."
+      }
+    ],
+    "independen": null,
+    "kode": {
+      "aturan": "konten@1",
+      "lolos": true,
+      "sumber_sha256": "58a823a1615e4eac72fa9ae17f996627c3c8cdc06cd7ab1fe3187ccd500b3f7d",
+      "draf_sha256": "ae42e61d380ff72f8c1df4347e7f95373c47f76abc1cd9f2409710227dd7f785",
+      "waktu": "2026-11-27T20:51:10.920Z"
+    }
+  }
+}

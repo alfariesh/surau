@@ -1,0 +1,150 @@
+{
+  "format": "surau-konten/1",
+  "jenis": "intisari-bab",
+  "lang": "id",
+  "edition_id": 11,
+  "section_id": 1100005,
+  "versi": 1,
+  "menggantikan": null,
+  "status": "draf",
+  "isi": {
+    "inti": "Dalam pasal zikir, ash-Shafuri menghimpun riwayat, ucapan ulama, dan kisah tentang keutamaan mengingat Allah, tasbih seluruh makhluk, dan rahasia kalimat tauhid yang mengantar banyak orang kepada Islam.",
+    "ringkasan": "Ash-Shafuri membuka dengan jawaban atas dua ayat tentang hati yang tenteram dan hati yang gemetar ketika zikir, lalu menukil riwayat keutamaan orang yang banyak berzikir dan ucapan kaum sufi. Ia menukil kisah-kisah tentang lalai dari zikir, pendapat ulama tentang tasbih benda-benda, serta keutamaan majelis zikir. Sesudah kisah katak dan tulah yang menimpa kaum Fir'aun, ia memusatkan pembahasan pada kalimat tauhid: keutamaan, rahasia hurufnya, perumpamaannya, tingkatan tauhid, dan banyak kisah orang yang masuk Islam karenanya.",
+    "gagasan": [
+      {
+        "judul": "Zikir rahmat menenteramkan dan zikir keagungan menggetarkan, menurut jawaban penulis",
+        "isi": "Ash-Shafuri menjawab bagaimana menyatukan ayat tentang hati yang tenteram dengan zikir dan ayat tentang hati yang gemetar ketika Allah disebut: yang kedua adalah zikir keagungan dan kerasnya siksa bagi pendurhaka, karena turun saat para sahabat berselisih tentang rampasan Badar, sedangkan yang pertama zikir rahmat bagi orang yang mendapat petunjuk dan kembali kepada Allah. Ia lalu menukil riwayat bahwa orang yang banyak berzikir dicintai Allah, dan bahwa orang yang berzikir di tengah orang-orang lalai seperti pohon hijau di antara pohon kering dan pelita di rumah yang gelap.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [110000024, 110000025],
+        "soal": {
+          "tanya": "Zikir apa yang dimaksud dengan hati yang gemetar menurut jawaban ash-Shafuri?",
+          "jawab": "Zikir keagungan Allah dan kerasnya siksa-Nya bagi orang yang mendurhakai-Nya."
+        }
+      },
+      {
+        "judul": "Banyak berzikir berarti rutin dengan zikir ma'tsur, menurut Ibnu ash-Shalah yang dinukil penulis",
+        "isi": "Penulis menukil kaum sufi bahwa zikir punya permulaan, pertengahan, puncak, pokok, cabang, syarat, dan hamparan berupa amal saleh, serta ucapan Abu Sa'id al-Kharraz tentang tahapan wali yang dibukakan pintu zikir. Ibnu ash-Shalah ditanya kapan seseorang tergolong banyak berzikir, dan menjawab bila ia rutin dengan zikir ma'tsur pagi, petang, dan di berbagai waktu. Ia juga menukil kisah orang yang ditemani binatang buas karena ia memohon agar Allah mengirim salah satu anjing-Nya bila ia lalai, dan kisah putri pemburu ikan di India yang melepas tangkapan ayahnya karena mendengar bahwa ikan hanya masuk jaring ketika ia lalai dari zikir.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [110000025, 110000026, 110000027],
+        "soal": {
+          "tanya": "Kapan seseorang tergolong banyak berzikir menurut jawaban Ibnu ash-Shalah yang dinukil penulis?",
+          "jawab": "Bila ia rutin membaca zikir ma'tsur pada pagi, petang, dan berbagai waktu."
+        }
+      },
+      {
+        "judul": "Ulama berbeda pendapat tentang tasbih benda mati, menurut nukilan penulis",
+        "isi": "Menurut Ibrahim an-Nakha'i yang dinukil penulis, segala sesuatu bertasbih sampai derit pintu; ulama lain menganggap keumuman itu khusus bagi yang berbicara, dan sebagian lagi bahwa yang berbicara bertasbih dengan ucapan dan yang diam dengan keadaannya. Ia menukil dari Thabaqat as-Subki bahwa yang lebih kuat adalah tasbih dengan ucapan meski tidak terdengar, dan dari tafsir ar-Razi bahwa benda mati bertasbih dengan keadaannya. Ia menyebut kisah orang yang mendengar tasbih batu lalu memohon agar pendengarannya ditutup supaya bisa beristinja, serta kisah burung hadiah yang dilepas al-Junaid sesudah burung itu berkata bahwa ia terkurung karena sekali lalai dari zikir.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [110000027, 110000028, 110000029],
+        "soal": {
+          "tanya": "Pendapat apa yang dinukil penulis dari tafsir ar-Razi tentang tasbih benda mati?",
+          "jawab": "Benda mati bertasbih dengan keadaannya, bukan dengan ucapan."
+        }
+      },
+      {
+        "judul": "Majelis zikir menghapus dosa dan menjadi taman surga, menurut riwayat dan ulama yang dinukil",
+        "isi": "Penulis menukil tafsir sebagian mufasir bahwa yang menzalimi diri adalah yang berzikir dengan lisan, yang pertengahan dengan hati, dan yang terdepan tidak pernah melupakan Tuhannya, serta tiga cahaya menurut Ibnu Atha'illah. Ia menukil kabar bahwa hamba datang ke majelis zikir dengan dosa seperti tali lalu pulang tanpa dosa, sehingga majelis itu disebut taman surga; ucapan Atha bahwa satu majelis zikir menghapus sepuluh majelis buruk; riwayat orang-orang bercahaya di atas mimbar mutiara yang saling mencintai karena Allah; dan ucapan al-Hasan al-Bashri bahwa satu ahli surga di majelis zikir diberi syafaat bagi semuanya.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [110000030, 110000031],
+        "soal": {
+          "tanya": "Berapa majelis buruk yang dihapus oleh satu majelis zikir menurut ucapan Atha yang dinukil penulis?",
+          "jawab": "Sepuluh majelis buruk dihapus oleh satu majelis zikir."
+        }
+      },
+      {
+        "judul": "Katak pun disebut tekun bertasbih, menurut kisah-kisah yang dinukil penulis",
+        "isi": "Dalam kisah yang dinukil penulis, Nabi Dawud as. hendak bertasbih dengan tasbih yang belum pernah diucapkan makhluk, lalu seekor katak berkata bahwa lidahnya tidak kering dari zikir selama tujuh puluh tahun dan ia tidak makan sepuluh malam karena sibuk dengan dua kalimat. Dari Ali ra. ia menukil katak di zaman Yunus as. yang berumur empat ribu tahun dan tidak bosan bertasbih. Ia lalu menukil dari ar-Razi kisah tulah yang menimpa kaum Fir'aun berturut-turut, yaitu topan, belalang, kutu, katak, dan darah, yang setiap kali diangkat lewat doa Musa as. mereka kembali ingkar, dan ucapan Wahb bahwa setiap bala berlangsung empat puluh hari.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [110000031, 110000032],
+        "soal": {
+          "tanya": "Berapa lama lidah katak tidak kering dari zikir dalam kisah Nabi Dawud as. yang dinukil penulis?",
+          "jawab": "Selama tujuh puluh tahun, dan ia tidak makan sepuluh malam."
+        }
+      },
+      {
+        "judul": "Kalimat tauhid memiliki rahasia pada huruf dan maknanya, menurut ulama yang dinukil penulis",
+        "isi": "Penulis menukil riwayat malaikat yang terus mengucapkan kalimat tauhid sampai tiupan sangkakala, dan riwayat bahwa memanjangkannya dengan pengagungan menghapus empat ribu dosa, sehingga menurut an-Nawawi dianjurkan dipanjangkan. Ia menyebut rahasia kalimat itu: hurufnya keluar dari rongga, tanpa huruf bertitik, dua belas huruf seperti bulan setahun, dan tujuh kata seperti tujuh pintu neraka. Ia menukil perumpamaannya dengan air, api, matahari, dan pohon kurma; bahwa kunci surga itu bergerigi berupa meninggalkan yang haram; serta pembagian tauhid al-Ghazali menjadi kulit dan isi, seperti buah badam.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [110000033, 110000035, 110000037, 110000038, 110000042],
+        "soal": {
+          "tanya": "Dengan apa jumlah tujuh kata dalam kalimat tauhid disandingkan menurut rahasia yang disebut penulis?",
+          "jawab": "Dengan tujuh pintu neraka, setiap kata menutup satu pintu bagi pengucapnya."
+        }
+      },
+      {
+        "judul": "Banyak orang masuk Islam karena kalimat tauhid, menurut kisah-kisah yang dinukil penulis",
+        "isi": "Abu Thalib, dalam kisah yang dinukil penulis, menolak mengucapkan kalimat tauhid karena khawatir dianggap takut. Penulis juga menyebut banyak kisah orang yang masuk Islam karenanya: putri raja Konstantinopel yang dibebaskan al-Junaid dari belenggu, seorang Nasrani dari majelis al-Hasan al-Bashri yang bersyahadat saat sakaratul maut, seorang perempuan yang hendak membeli berhala dari Ibrahim as., penyembah berhala di India yang memanggil ash-Shamad, Abu Dzar ra. dan berhala yang dikencingi rubah, dan dua bersaudara penyembah api di zaman Malik bin Dinar. Semua itu ia sebut sebagai kisah, sebagian dengan menyebut kitab asalnya.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [110000037, 110000042, 110000044, 110000045, 110000046, 110000053],
+        "soal": {
+          "tanya": "Mengapa Abu Thalib enggan mengucapkan kalimat tauhid dalam kisah yang dinukil penulis?",
+          "jawab": "Karena khawatir orang Quraisy menyangka ia mengucapkannya karena takut."
+        }
+      }
+    ],
+    "kutipan": [],
+    "istilah": []
+  },
+  "asal": {
+    "pembuat": "claude-code",
+    "model": "claude-opus-5-5",
+    "plugin": "surau-redaksi@0.2.3",
+    "skill": "intisari-bab@1",
+    "operator": "agen",
+    "dibuat": "2026-11-28T03:31:40+07:00"
+  },
+  "periksa": {
+    "mandiri": [
+      {
+        "ke": 1,
+        "nilai": "benar",
+        "catatan": "p110000024-p110000025: jawaban penulis (gemetar = zikir keagungan dan siksa, turun saat perselisihan rampasan Badar; tenteram = zikir rahmat bagi yang kembali) dan riwayat orang yang berzikir di tengah orang lalai sesuai teks; isi ayat tidak diparafrasekan lebih dari pokok soal."
+      },
+      {
+        "ke": 2,
+        "nilai": "benar",
+        "catatan": "p110000025-p110000027: tahapan zikir menurut kaum sufi, Abu Sa'id al-Kharraz, jawaban Ibnu ash-Shalah (rutin zikir ma'tsur pagi dan petang), kisah binatang buas, dan putri pemburu di India sesuai teks; kata singa diganti binatang buas karena teks menulis sab'."
+      },
+      {
+        "ke": 3,
+        "nilai": "benar",
+        "catatan": "p110000027-p110000029: an-Nakha'i (derit pintu), pendapat khusus dan umum, as-Subki (lebih kuat dengan ucapan), ar-Razi (dengan keadaan), kisah batu dan istinja, serta burung al-Junaid sesuai teks; urutan pembicara burung dirapikan."
+      },
+      {
+        "ke": 4,
+        "nilai": "benar",
+        "catatan": "p110000030-p110000031: tiga golongan dari sebagian mufasir, tiga cahaya Ibnu Atha'illah, majelis zikir disebut taman surga, Atha (sepuluh majelis), orang di mimbar mutiara, dan al-Hasan al-Bashri sesuai teks."
+      },
+      {
+        "ke": 5,
+        "nilai": "benar",
+        "catatan": "p110000031-p110000032: katak Dawud as. (tujuh puluh tahun, sepuluh malam), katak zaman Yunus as. (empat ribu tahun), lima tulah berurutan dari ar-Razi dan empat puluh hari menurut Wahb sesuai teks; bilangan disalin."
+      },
+      {
+        "ke": 6,
+        "nilai": "benar",
+        "catatan": "p110000033-p110000042: malaikat pengucap tauhid, empat ribu dosa bila dipanjangkan, anjuran an-Nawawi, rahasia huruf (rongga, tanpa titik, dua belas, tujuh), perumpamaan, gigi kunci surga, dan tauhid kulit-isi al-Ghazali sesuai teks; status yang disebut teks tidak disalin."
+      },
+      {
+        "ke": 7,
+        "nilai": "benar",
+        "catatan": "p110000037-p110000053: Abu Thalib, putri raja Konstantinopel dan al-Junaid, Nasrani di majelis al-Hasan, perempuan dan Ibrahim as., penyembah berhala di India, Abu Dzar dan rubah, dua bersaudara di zaman Malik bin Dinar sesuai teks; disebut sebagai kisah, bukan fakta."
+      }
+    ],
+    "independen": null,
+    "kode": {
+      "aturan": "konten@1",
+      "lolos": true,
+      "sumber_sha256": "eac6efbc2c0f8c03690a8ce64b55f4a795830240d481eb7e7c8dd5604dfc6972",
+      "draf_sha256": "2aef25fa3fb964beb299fd589e77625ff14fb9e8197da747051a0bef0fd9ffa8",
+      "waktu": "2026-11-27T20:39:08.411Z"
+    }
+  }
+}

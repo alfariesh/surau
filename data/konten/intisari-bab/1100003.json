@@ -1,0 +1,150 @@
+{
+  "format": "surau-konten/1",
+  "jenis": "intisari-bab",
+  "lang": "id",
+  "edition_id": 11,
+  "section_id": 1100003,
+  "versi": 1,
+  "menggantikan": null,
+  "status": "draf",
+  "isi": {
+    "inti": "Dalam bab ikhlas, ash-Shafuri menghimpun riwayat, ucapan ulama, dan kisah yang menunjukkan bahwa nilai amal bergantung pada niatnya, dan amal karena Allah berbeda hasilnya dari amal karena dunia.",
+    "ringkasan": "Ash-Shafuri membuka bab dengan ayat dan sabda tentang niat, lalu ucapan Ma'ruf al-Karkhi dan Uwais al-Qarni. Ia menukil kisah ahli ibadah yang hendak menebang pohon, penjelasan Ibnu al-'Arabi, dan kisah kijang yang mengunjungi Adam as. Ia menyisipkan masalah fikih tentang ibadah yang bercampur tujuan lain serta faedah tentang kesturi dan ambar. Sesudahnya ia menukil ucapan para sufi tentang ikhlas dan riya, kisah-kisah tentang amal fi sabilillah dan niat para raja, lalu menutup dengan doa perlindungan dari syirik tersembunyi.",
+    "gagasan": [
+      {
+        "judul": "Beramal karena Allah adalah derajat orang merdeka, menurut Ma'ruf al-Karkhi yang dinukil penulis",
+        "isi": "Ash-Shafuri membuka bab dengan ayat tentang beramal saleh tanpa menyekutukan Allah dan sabda bahwa amal bergantung pada niat. Ia menukil Ma'ruf al-Karkhi: orang yang beramal demi pahala tergolong pedagang, yang beramal karena takut neraka tergolong budak, dan yang beramal karena Allah tergolong orang merdeka. Ia juga menukil Uwais al-Qarni bahwa doa dari kejauhan lebih utama daripada berkunjung dan bertemu, dengan penjelasan bahwa riya bisa masuk ke dalam kunjungan dan pertemuan.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [110000008],
+        "soal": {
+          "tanya": "Termasuk golongan apa orang yang beramal karena takut neraka menurut Ma'ruf al-Karkhi yang dinukil penulis?",
+          "jawab": "Ia tergolong budak, sedangkan yang beramal karena Allah tergolong orang merdeka."
+        }
+      },
+      {
+        "judul": "Amal karena Allah berbuah sedangkan amal karena dunia tidak, menurut kisah yang dinukil penulis",
+        "isi": "Ash-Shafuri menukil kisah dari Ihya karya al-Ghazali: seorang ahli ibadah keluar hendak menebang pohon yang disembah orang, mengalahkan Iblis, lalu tergoda janji dua dinar setiap malam; ketika dinar itu berhenti dan ia keluar lagi, Iblis mengalahkannya karena marahnya kini demi dinar. Ia menukil Ibnu al-'Arabi bahwa ucapan Ibrahim as. tentang istrinya tidak dihitung demi Allah karena ada bagian dirinya di situ. Ia juga menukil kisah ad-Damiri tentang kijang yang mengunjungi Adam as. karena Allah lalu mendapat kesturi, sedangkan rombongan lain yang datang demi kesturi tidak mendapatkannya.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [110000008],
+        "soal": {
+          "tanya": "Mengapa Iblis bisa mengalahkan ahli ibadah itu pada kali kedua dalam kisah yang dinukil penulis?",
+          "jawab": "Karena marahnya yang pertama demi Allah, sedangkan yang kedua demi dua dinar."
+        }
+      },
+      {
+        "judul": "Ibadah tetap sah walau bercampur tujuan lain, menurut masalah fikih yang disebut penulis",
+        "isi": "Ash-Shafuri menyebut bahwa bila seseorang berkata kepada orang lain agar shalat fardu dengan imbalan satu dinar, shalatnya sah tetapi ia tidak berhak atas apa pun; puasa dengan niat diet sah, dan shalat untuk menghindari penagih utang juga sah. Ia menukil dari Syarh al-Muhadzdzab bahwa shalat dua gerhana lebih utama daripada shalat istisqa karena yang pertama karena Allah dan yang kedua untuk meminta hujan. Ia juga menyebut kesucian kesturi dan wadahnya, beberapa hukum terkait kesturi, serta faedah pengobatan kesturi dan ambar yang ia nukil dari kitab lain.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [110000008, 110000009],
+        "soal": {
+          "tanya": "Bagaimana hukum puasa yang diniatkan untuk diet menurut masalah fikih yang disebut ash-Shafuri?",
+          "jawab": "Puasanya tetap sah, sebagaimana shalat yang dilakukan untuk menghindari penagih utang."
+        }
+      },
+      {
+        "judul": "Tanda ikhlas adalah sama saja dipuji atau dicela, menurut ucapan ulama yang dinukil",
+        "isi": "Ash-Shafuri menukil kisah seseorang yang mengqadha shalat tiga puluh tahun karena sadar ia senang dilihat orang di saf pertama. Dzu an-Nun al-Mishri menyebut tanda ikhlas adalah sama saja pujian dan celaan, Abu Sulaiman ad-Darani memuji orang yang satu langkahnya murni karena Allah, dan al-Fudhail berkata meninggalkan amal karena manusia adalah riya, beramal karena manusia adalah syirik, dan ikhlas adalah diselamatkan Allah dari keduanya. Ia juga menukil kisah seorang Arab dusun yang lebih memilih shalat pertamanya karena dikerjakan untuk Allah, bukan karena takut cambuk Ali ra.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [110000009, 110000010],
+        "soal": {
+          "tanya": "Apa tanda ikhlas menurut Dzu an-Nun al-Mishri dalam ucapan yang dinukil penulis?",
+          "jawab": "Sama saja baginya antara dipuji dan dicela."
+        }
+      },
+      {
+        "judul": "Amal yang diniatkan karena Allah ditemukan pelakunya, menurut kisah-kisah yang dinukil penulis",
+        "isi": "Ash-Shafuri menukil kisah Ibnu Umar ra. yang menyebut untanya yang hilang fi sabilillah, lalu bergegas menujunya ketika diberi tahu tempatnya, kemudian kembali dan beristigfar. Dalam kisah mimpi yang ia nukil dari Abu Thalib al-Makki, seseorang dihalangi dari istana surga karena dahulu menyebut sesuatu fi sabilillah lalu menariknya; yang lain mendapati kucingnya yang mati dalam timbangan kebaikan karena ia mengharap pahalanya, tetapi tidak keledainya. Ia juga menukil kisah perempuan yang menolak bertemu anak yang telah ia serahkan kepada Allah, dan ucapan al-Hasan bahwa kekalnya penghuni dua negeri disebabkan niat mereka.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [110000010, 110000012],
+        "soal": {
+          "tanya": "Mengapa keledai orang itu tidak ditemukan dalam timbangan kebaikannya menurut kisah mimpi yang dinukil penulis?",
+          "jawab": "Karena ia tidak mengharap pahala dari Allah atas kematian keledainya, berbeda dengan kucingnya."
+        }
+      },
+      {
+        "judul": "Niat penguasa mengubah keberkahan, menurut kisah-kisah raja yang dinukil penulis",
+        "isi": "Ash-Shafuri menukil dari Ibnu Abbas kisah raja yang berniat merampas sapi yang susunya melimpah, lalu susunya berkurang separuh, dan kembali seperti semula ketika raja membatalkan niatnya. Ia menukil kisah Amir Syirwan yang mendapati delima menjadi masam saat ia berniat mengambil kebun, dan kembali manis saat niatnya baik. Ia juga menyebut kisah seorang pemfitnah yang ingin menjauhkan wazir dari raja dengan tipu daya bau bawang putih, tetapi surat perintah hukuman itu justru jatuh kepada dirinya sendiri, dan raja kembali mendekatkan wazir.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [110000012],
+        "soal": {
+          "tanya": "Apa yang terjadi pada susu sapi ketika raja berniat zalim menurut kisah yang dinukil penulis?",
+          "jawab": "Susunya berkurang separuh, lalu kembali seperti semula ketika raja membatalkan niatnya."
+        }
+      },
+      {
+        "judul": "Mengambil hak Allah dan meninggalkan bagian diri, menurut kisah ats-Tsauri yang dinukil penulis",
+        "isi": "Ash-Shafuri menukil kisah al-Junaid yang mengirim seratus dirham yang ditimbang ditambah segenggam tanpa timbangan kepada Abu al-Hasan ats-Tsauri. An-Nuri mengembalikan seratus dirham dan mengambil sisanya, karena menurutnya yang ditimbang untuk pahala diri al-Junaid, sedangkan yang tanpa timbangan untuk Allah; al-Junaid membenarkannya. Ia menutup bab dengan sabda yang ia nukil tentang syirik yang lebih samar daripada langkah semut, beserta doa memohon perlindungan dari syirik yang diketahui dan ampunan atas yang tidak diketahui.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [110000012, 110000013],
+        "soal": {
+          "tanya": "Bagian mana yang diambil Abu al-Hasan ats-Tsauri dari kiriman al-Junaid dalam kisah yang dinukil penulis?",
+          "jawab": "Segenggam tanpa timbangan, karena ia anggap untuk Allah; seratus dirham dikembalikan."
+        }
+      }
+    ],
+    "kutipan": [],
+    "istilah": []
+  },
+  "asal": {
+    "pembuat": "claude-code",
+    "model": "claude-opus-5-5",
+    "plugin": "surau-redaksi@0.2.3",
+    "skill": "intisari-bab@1",
+    "operator": "agen",
+    "dibuat": "2026-11-28T03:31:40+07:00"
+  },
+  "periksa": {
+    "mandiri": [
+      {
+        "ke": 1,
+        "nilai": "benar",
+        "catatan": "p110000008 awal: ayat disebut tanpa isi, sabda niat tanpa status, ucapan Ma'ruf al-Karkhi (pedagang, budak, merdeka) dan Uwais al-Qarni beserta alasan riya sesuai teks; sikap dinukil."
+      },
+      {
+        "ke": 2,
+        "nilai": "benar",
+        "catatan": "p110000008: kisah pohon dari Ihya (dua dinar, kalah pada kali kedua karena marah demi dinar), penjelasan Ibnu al-'Arabi soal ucapan tentang istri, dan kisah kijang ad-Damiri sesuai teks; tidak ditulis sebagai fakta sejarah."
+      },
+      {
+        "ke": 3,
+        "nilai": "benar",
+        "catatan": "p110000008-p110000009: shalat berimbalan dinar sah tanpa hak imbalan, puasa diet dan shalat menghindari penagih sah, gerhana lebih utama dari istisqa menurut Syarh al-Muhadzdzab, kesucian kesturi, dan faedah kesturi serta ambar yang dinukil; sikap penulis untuk masalah fikih yang ia susun."
+      },
+      {
+        "ke": 4,
+        "nilai": "benar",
+        "catatan": "p110000009-p110000010: qadha shalat tiga puluh tahun karena senang di saf pertama, Dzu an-Nun, ad-Darani, al-Fudhail (riya, syirik, ikhlas), dan kisah Arab dusun dengan Ali ra. sesuai teks; bilangan tiga puluh disalin."
+      },
+      {
+        "ke": 5,
+        "nilai": "benar",
+        "catatan": "p110000010 dan p110000012: unta Ibnu Umar ra., mimpi istana dari Abu Thalib al-Makki, kucing dan keledai, perempuan yang menyerahkan anaknya, dan ucapan al-Hasan tentang niat sesuai teks; urutan unta dirapikan agar sesuai (menuju lalu kembali beristigfar)."
+      },
+      {
+        "ke": 6,
+        "nilai": "benar",
+        "catatan": "p110000012: kisah sapi dari Ibnu Abbas (susu turun separuh), delima Amir Syirwan, dan pemfitnah wazir dengan bau bawang putih yang akhirnya dibunuh lewat surat itu sesuai teks."
+      },
+      {
+        "ke": 7,
+        "nilai": "benar",
+        "catatan": "p110000012-p110000013: kisah al-Junaid dan Abu al-Hasan (teks menulis ats-Tsauri) dengan seratus dirham dan segenggam, serta sabda syirik samar dan doanya tanpa status sesuai teks."
+      }
+    ],
+    "independen": null,
+    "kode": {
+      "aturan": "konten@1",
+      "lolos": true,
+      "sumber_sha256": "8bff50f60d05a29aae659d12b0fceebcff60766b2935db3ab38ca22ffc116354",
+      "draf_sha256": "3e45ed3fff31d0d5c1bda1ef7dfafe561ccb38bb0bf3b194e93acf3ffdd28687",
+      "waktu": "2026-11-27T20:39:08.408Z"
+    }
+  }
+}

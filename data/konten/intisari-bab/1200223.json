@@ -1,0 +1,149 @@
+{
+  "format": "surau-konten/1",
+  "jenis": "intisari-bab",
+  "lang": "id",
+  "edition_id": 12,
+  "section_id": 1200223,
+  "versi": 1,
+  "menggantikan": null,
+  "status": "draf",
+  "isi": {
+    "inti": "Menurut al-Ghazali, dalil syar'i yang tampak bertentangan sedapat mungkin dipadukan sebagai penjelasan, bukan dianggap nasakh, dan mujtahid baru boleh berhukum dengan keumuman sesudah mencari pengkhususnya sampai batas kemampuannya.",
+    "ringkasan": "Bab ini terdiri atas tiga fasal. Fasal pertama menetapkan wilayah pertentangan: dalil akal tidak bisa ditentang, sedangkan dalil syar'i yang benar-benar bertolak belakang berarti salah satunya menasakh; bila bisa dipadukan, ada tiga tingkat, dan al-Ghazali memilih perpaduan, berbeda dengan al-Qadhi yang menduga pertentangan. Fasal kedua membolehkan lafaz umum sampai kepada orang yang belum mendengar pengkhususnya. Fasal ketiga membahas kapan mujtahid boleh berhukum dengan keumuman: tidak sebelum mencari, dan tidak harus yakin dalil pengkhusus benar-benar tiada.",
+    "gagasan": [
+      {
+        "judul": "Dalil akal tidak bisa ditentang dalil syar'i, menurut al-Ghazali",
+        "isi": "Al-Ghazali menjelaskan bahwa perkara yang sudah ditetapkan akal tidak membuka ruang pertentangan, karena dalil akal mustahil dinasakh atau saling mendustakan. Dalil syar'i yang menyalahi akal, bila tidak mutawatir, diketahui tidak sahih; bila mutawatir, ia dita'wil, bukan dianggap bertentangan. Nash mutawatir yang tidak mungkin keliru dan tidak bisa dita'wil tetapi menyalahi akal itu mustahil ada. Ia memberi beberapa contoh lafaz yang dita'wil karena akal, dan menyatakan bahwa begitulah selalu ta'wil atas apa yang menyalahi akal.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [120002106, 120002107, 120002108, 120002109],
+        "soal": {
+          "tanya": "Apa yang dilakukan terhadap dalil syar'i mutawatir yang tampak menyalahi dalil akal, menurut al-Ghazali?",
+          "jawab": "Dalil itu dita'wil, tidak dianggap bertentangan dengan akal."
+        }
+      },
+      {
+        "judul": "Dua dalil syar'i yang mustahil dipadukan berarti salah satunya menasakh, menurut penulis",
+        "isi": "Bila dua dalil syar'i bertolak belakang sehingga mustahil dipadukan, seperti perintah membunuh orang murtad dan larangannya, penulis menyatakan salah satunya pasti menasakh yang lain. Bila urutan waktunya tidak diketahui, hukum dicari dari dalil lain; bila dalil lain tidak ditemukan, mujtahid memilih salah satunya. Alasannya, kemungkinannya hanya empat: memakai keduanya bertentangan, membuang keduanya mengosongkan kasus dari hukum, memakai satu tanpa penguat sewenang-wenang, sehingga tinggal memilih, yang boleh menjadi bentuk ibadah. Seandainya Allah membebani satu yang tertentu, tentu Ia memasang dalilnya, karena beban yang mustahil tidak dibolehkan.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [120002109, 120002110, 120002111],
+        "soal": {
+          "tanya": "Apa yang dilakukan mujtahid bila dua dalil bertentangan, tanggalnya tidak diketahui, dan tidak ada dalil lain, menurut penulis?",
+          "jawab": "Ia memilih untuk beramal dengan salah satunya."
+        }
+      },
+      {
+        "judul": "Dalil umum dan khusus dipadukan sebagai penjelasan, bukan nasakh, menurut al-Ghazali, berbeda dengan al-Qadhi",
+        "isi": "Pada tingkat pertama, lafaz umum dan khusus seperti zakat hasil bumi dan batas nisabnya, al-Qadhi menganggapnya bertentangan karena salah satunya mungkin nasakh, sedangkan al-Ghazali memilih menjadikannya penjelasan. Pada tingkat kedua, ketika ta'wilnya jauh, seperti dua riwayat tentang riba fadhl, ia mengakui ucapan al-Qadhi lebih kuat, tetapi tetap memilih perpaduan walau jauh daripada menduga nasakh. Ia memaparkan keberatan yang bisa diajukan al-Qadhi, lalu menjawab bahwa mengikuti dugaan dalam ushul ini bersandar pada amalan sahabat, yang tidak menasakh kecuali dengan nash dan keterpaksaan. Ia juga mencatat bahwa al-Qadhi sendiri mensyaratkan tidak adanya tanda yang menunjuk penjelasan.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [120002112, 120002113, 120002114, 120002116, 120002117, 120002118],
+        "soal": {
+          "tanya": "Mengapa al-Ghazali lebih memilih menjadikan dalil khusus sebagai penjelasan daripada menduga nasakh?",
+          "jawab": "Memakai kedua dalil adalah asal, dan para sahabat tidak menasakh kecuali dengan nash dan keterpaksaan."
+        }
+      },
+      {
+        "judul": "Keumuman larangan menghimpun dua saudari lebih kuat untuk dijaga, menurut penulis",
+        "isi": "Tingkat ketiga adalah dua lafaz umum yang masing-masing lebih luas dari sisi tertentu, seperti perintah membunuh orang murtad dan larangan membunuh perempuan. Contoh lainnya dua ayat tentang menghimpun dua saudari dalam pemilikan budak, yang menurut mazhab al-Qadhi saling bertentangan, dikuatkan ucapan Ali dan Utsman. Penulis memilih menjaga keumuman larangan menghimpun dua saudari karena dua hal: keumumannya belum dikhususkan secara disepakati, dan ia disebut dalam rangkaian perempuan yang diharamkan, sedangkan ayat yang lain tidak dimaksudkan menjelaskan yang halal. Ia membantah kaum yang menolak adanya dua keumuman tanpa penguat, karena penguatnya mungkin hanya samar bagi generasi kemudian.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [120002121, 120002122, 120002124, 120002125],
+        "soal": {
+          "tanya": "Apa dua alasan penulis menjaga keumuman larangan menghimpun dua saudari?",
+          "jawab": "Keumumannya belum dikhususkan secara disepakati, dan ia disebut dalam rangkaian perempuan yang diharamkan."
+        }
+      },
+      {
+        "judul": "Lafaz umum boleh sampai kepada orang yang belum mendengar pengkhususnya, menurut al-Ghazali",
+        "isi": "Al-Ghazali membantah pendapat bahwa memperdengarkan lafaz umum tanpa pengkhususnya tidak boleh karena menyesatkan. Menurutnya pembuat syariat wajib menyebut pengkhususnya, bersamaan atau belakangan, tetapi tidak setiap mujtahid harus menjumpainya; hukum Allah baginya adalah beramal dengan yang sampai kepadanya. Hal itu terjadi dengan ijmak, seperti dalil akal yang samar atas lafaz mutasyabih. Ia menjawab dua syubhat: nasakh pun boleh belum sampai, dan kebodohan itu dari pihak orang yang meyakini keumuman secara pasti. Yang benar adalah meyakini lafaz itu zhahir dalam keumuman tetapi mungkin dikhususkan, sehingga pendapat Abu Hanifah yang mewajibkan keyakinan pasti atas keumuman ia nilai keliru.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [120002128, 120002129, 120002131, 120002133, 120002134],
+        "soal": {
+          "tanya": "Bagaimana keyakinan yang benar terhadap lafaz umum sebelum pengkhususnya ditemukan, menurut al-Ghazali?",
+          "jawab": "Meyakini bahwa lafaz itu zhahir dalam keumuman, tetapi mungkin dikhususkan."
+        }
+      },
+      {
+        "judul": "Mujtahid tidak harus yakin pengkhusus tiada, cukup mencari sampai batas kemampuannya, menurut al-Ghazali",
+        "isi": "Al-Ghazali menyatakan tidak ada perselisihan bahwa berhukum dengan keumuman sebelum mencari sepuluh macam pengkhusus tidak boleh. Ia menukil tiga pendapat tentang batas pencarian: cukup dugaan kuat, harus keyakinan yang menenangkan hati, atau harus pasti tidak ada dalil, yaitu pendapat al-Qadhi. Dua jalan al-Qadhi untuk mencapai kepastian ia bantah: para sahabat beramal dengan keumuman tanpa kepastian, seperti dalam mukhabarah sebelum larangannya diriwayatkan. Pilihannya, kepastian setingkat itu tidak disyaratkan; mujtahid wajib mencari sampai yakin dirinya tidak mampu menemukan dalil lagi, sedangkan ketiadaan dalil itu sendiri tetap dugaan.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [120002137, 120002138, 120002139, 120002141, 120002143, 120002144],
+        "soal": {
+          "tanya": "Apa yang pasti dan apa yang hanya dugaan pada mujtahid sesudah mencari pengkhusus, menurut al-Ghazali?",
+          "jawab": "Ketidakmampuannya menemukan dalil itu pasti, sedangkan ketiadaan dalil itu sendiri hanya dugaan."
+        }
+      }
+    ],
+    "kutipan": [
+      {
+        "gagasan": 3,
+        "passage_id": 120002117,
+        "char_start": 0,
+        "char_end": 284,
+        "terjemahan": "Barangkali sebabnya, menjadikan keduanya bertentangan berarti menggugurkan keduanya bila urutan waktunya tidak tampak, sedangkan menjadikannya penjelasan berarti memakai keduanya; bila kita memilih antara memakai dan menggugurkan, memakai adalah asal, dan menggugurkan tidak boleh kecuali karena terpaksa."
+      },
+      {
+        "gagasan": 6,
+        "passage_id": 120002144,
+        "char_start": 553,
+        "char_end": 695,
+        "terjemahan": "Yang dipilih menurut kami, yakin akan ketiadaan dalil sampai batas ini tidak disyaratkan, dan bersegera sebelum mencari tidak dibolehkan."
+      }
+    ],
+    "istilah": []
+  },
+  "asal": {
+    "pembuat": "claude-code",
+    "model": "claude-opus-5-5",
+    "plugin": "surau-redaksi@0.2.3",
+    "skill": "intisari-bab@1",
+    "operator": "agen",
+    "dibuat": "2026-11-28T03:55:57+07:00"
+  },
+  "periksa": {
+    "mandiri": [
+      {
+        "ke": 1,
+        "nilai": "benar",
+        "catatan": "p2106-p2109 dibaca ulang: dalil akal tak bisa dinasakh, sam'i yang menyalahi akal tidak sahih atau dita'wil, nash mutawatir yang menyalahinya mustahil; isi ayat contoh tidak dituliskan."
+      },
+      {
+        "ke": 2,
+        "nilai": "benar",
+        "catatan": "p2109-p2111: salah satu menasakh, bila tanggal tak jelas dicari dalil lain lalu memilih, empat kemungkinan dan alasan tidak membebani yang mustahil sesuai teks."
+      },
+      {
+        "ke": 3,
+        "nilai": "benar",
+        "catatan": "p2112-p2118: pendapat al-Qadhi, al-mukhtar bayan di tingkat pertama dan kedua, pengakuan bahwa ucapan al-Qadhi lebih kuat di tingkat kedua, jawaban dengan amalan sahabat, dan syarat al-Qadhi sesuai teks."
+      },
+      {
+        "ke": 4,
+        "nilai": "benar",
+        "catatan": "p2121-p2125: dua keumuman berpotongan, mazhab al-Qadhi dan ucapan Ali-Utsman, dua alasan penulis, dan bantahan atas kaum (hadza fasid) sesuai teks."
+      },
+      {
+        "ke": 5,
+        "nilai": "benar",
+        "catatan": "p2128-p2134: bantahan atas yang melarang, wajib menyebut pengkhusus, contoh ijmak, dua syubhat dan jawabannya, serta penilaian keliru atas Abu Hanifah sesuai teks."
+      },
+      {
+        "ke": 6,
+        "nilai": "benar",
+        "catatan": "p2137-p2144: tanpa perselisihan wajib mencari, tiga pendapat dengan al-Qadhi pada kepastian, bantahan dua jalan al-Qadhi lewat kisah mukhabarah, dan al-mukhtar 'indana sesuai teks."
+      }
+    ],
+    "independen": null,
+    "kode": {
+      "aturan": "konten@1",
+      "lolos": true,
+      "sumber_sha256": "5889d690b00453e1b27a871099c054af2e90d9632a0723fb2ee1acd1dbdafea6",
+      "draf_sha256": "5ec77fa719966f1f379e81d7cbc67032ada120b552e86135fadbc42be6ff1ed3",
+      "waktu": "2026-11-27T20:55:57.347Z"
+    }
+  }
+}

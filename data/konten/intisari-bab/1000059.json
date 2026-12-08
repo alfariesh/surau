@@ -1,0 +1,142 @@
+{
+  "format": "surau-konten/1",
+  "edition_id": 10,
+  "section_id": 1000059,
+  "lang": "id",
+  "versi": 1,
+  "menggantikan": null,
+  "status": "draf",
+  "asal": {
+    "pembuat": "claude-code",
+    "model": "claude-opus-5-5",
+    "plugin": "surau-redaksi@0.2.3",
+    "skill": "intisari-bab@1",
+    "operator": "agen",
+    "dibuat": "2026-11-28T16:00:00+07:00"
+  },
+  "periksa": {
+    "mandiri": [
+      {
+        "ke": 1,
+        "nilai": "benar",
+        "catatan": "p945-p946: asal kata, dalil, kisah istri Tsabit dan penjelasan kufur nikmat sesuai; ayat tidak diparafrasekan."
+      },
+      {
+        "ke": 2,
+        "nilai": "benar",
+        "catatan": "p947-p949: definisi khulu', sharih dengan sebutan atau niat harta, niat sama atau berbeda sesuai."
+      },
+      {
+        "ke": 3,
+        "nilai": "benar",
+        "catatan": "p950-p951: rangkuman pendapat mu'tamad tentang bain, raj'i, dan tidak jatuh sesuai."
+      },
+      {
+        "ke": 4,
+        "nilai": "benar",
+        "catatan": "p952-p955: bentuk tukar-menukar, bentuk syarat, permintaan istri, dan syarat segera sesuai."
+      },
+      {
+        "ke": 5,
+        "nilai": "benar",
+        "catatan": "p957-p958: kaidah kata syarat, kecuali in, putus harapan, warisan dan idah talak sesuai."
+      },
+      {
+        "ke": 6,
+        "nilai": "benar",
+        "catatan": "p958: contoh empat istri, lima belas, tiga belas, dua belas budak sesuai."
+      }
+    ],
+    "independen": null,
+    "kode": {
+      "aturan": "konten@1",
+      "lolos": true,
+      "sumber_sha256": "4293ade24db0684bbca88495fe90f78db24b984bae2daf47c29ae1fb90bc9f01",
+      "draf_sha256": "5ba5010ec37792d495be3e1723152d3625daf61a41ca838b718df6a272fe31a3",
+      "waktu": "2026-11-27T20:47:49.651Z"
+    }
+  },
+  "jenis": "intisari-bab",
+  "isi": {
+    "inti": "Menurut Syaikh Nawawi, khulu' adalah perpisahan dengan tebusan yang kembali kepada pihak suami, dan akibatnya bergantung pada sebutan atau niat tebusan, siapa yang memulai, serta kata syarat yang dipakai.",
+    "ringkasan": "Penulis membuka fasal khulu' dengan asal katanya dan dalilnya, termasuk kisah istri Tsabit bin Qais. Ia lalu mendefinisikan khulu', menjelaskan kapan lafaz khulu' menjadi sharih atau kinayah, dan merangkum pendapat yang mu'tamad tentang kapan talaknya bain, raj'i, atau tidak jatuh. Sesudah itu ia membedakan khulu' yang dimulai suami dengan bentuk tukar-menukar, dengan bentuk syarat, dan yang dimulai istri, lalu kaidah kata syarat yang menuntut segera atau tidak, dan menutup dengan contoh perhitungan budak yang merdeka karena syarat berulang.",
+    "gagasan": [
+      {
+        "judul": "Penulis berdalil untuk khulu' dengan kisah istri Tsabit bin Qais",
+        "isi": "Penulis menjelaskan bahwa khulu' diambil dari kata yang berarti mencabut, dan dalilnya sebuah ayat serta sabda Nabi saw. kepada Tsabit bin Qais. Ia menuturkan sebabnya: istri Tsabit, Habibah binti Sahl al-Anshariyah, datang kepada Nabi saw. dan berkata bahwa ia tidak mencela Tsabit dalam akhlak maupun agama, tetapi tidak suka kufur dalam Islam, yang ia jelaskan sebagai kufur nikmat, yaitu suami punya jasa atas dirinya. Nabi saw. bertanya apakah ia mau mengembalikan kebun yang dijadikan maharnya, lalu ia mengiyakan, dan beliau menyuruh Tsabit menerima kebun itu dan menalaknya satu kali.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [100002945, 100002946],
+        "soal": {
+          "tanya": "Apa yang menurut penjelasan penulis dimaksud istri Tsabit dengan kufur dalam Islam?",
+          "jawab": "Kufur nikmat, yaitu suami memiliki jasa atas dirinya."
+        }
+      },
+      {
+        "judul": "Lafaz khulu' baru sharih bila disertai sebutan atau niat harta, menurut penulis",
+        "isi": "Menurut penulis, khulu' adalah perpisahan dari suami yang sah talaknya dengan tebusan yang dimaksudkan, yang kembali kepada pihak suami saja atau bersama orang lain, dengan lafaz talak, baik sharih maupun kinayah, atau lafaz khulu'. Lafaz khulu' tidak sharih kecuali disertai sebutan harta atau niatnya. Bila harta disebut, istri menjadi bain dengannya; bila diniatkan dan niat keduanya sama lalu istri menerima, yang disebut itu wajib, dan bila niat keduanya berbeda, wajib mahar mitsil. Lafaz tebusan dengan makna menebus diri juga termasuk khulu'.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [100002947, 100002948, 100002949],
+        "soal": {
+          "tanya": "Kapan lafaz khulu' menjadi sharih menurut penulis?",
+          "jawab": "Bila disertai sebutan harta atau niat harta."
+        }
+      },
+      {
+        "judul": "Tanpa sebutan tebusan, khulu' jatuh raj'i atau bain dengan mahar mitsil, menurut pendapat mu'tamad",
+        "isi": "Penulis merangkum pendapat yang mu'tamad: bila suami menegaskan tebusan atau meniatkannya lalu istri menerima, istri menjadi bain. Bila tanpa tebusan tetapi suami meniatkan talak dan menyimpan maksud meminta penerimaan istri, lalu istri yang rasyid menerima, ia bain dengan mahar mitsil. Bila suami tidak menyimpan maksud itu, atau istri tidak rasyid, talaknya raj'i, dan bila suami tidak meniatkan talak, tidak jatuh apa pun. Bila suami menyatakan khulu' dengan menafikan tebusan sambil meniatkan talak, jatuh talak raj'i.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [100002950, 100002951],
+        "soal": {
+          "tanya": "Apa akibat khulu' tanpa tebusan bila suami meniatkan talak tetapi istrinya tidak rasyid menurut pendapat mu'tamad?",
+          "jawab": "Talaknya jatuh raj'i bila istri menerima."
+        }
+      },
+      {
+        "judul": "Suami boleh menarik ucapan tukar-menukar sebelum diterima, tetapi tidak ucapan syarat, menurut penulis",
+        "isi": "Menurut penulis, bila suami memulai dengan bentuk tukar-menukar, seperti menyatakan talak atau khulu' dengan imbalan seribu, itu akad tukar-menukar yang bercampur syarat: ia boleh menariknya sebelum istri menerima, dan penerimaan istri harus segera, dengan ucapan, perbuatan seperti menyerahkan seribu menurut yang mu'tamad, atau isyarat orang bisu yang dipahami. Bila ia memulai dengan bentuk syarat dalam kalimat positif, seperti menggantungkan talak pada kapan pun istri memberinya sekian, ia tidak boleh menariknya, penerimaan lisan tidak disyaratkan, dan pemberian tidak harus segera. Bila istri yang memulai meminta talak dengan tebusan, ia boleh menariknya sebelum suami menjawab, dan jawaban suami harus segera.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [100002952, 100002953, 100002954, 100002955],
+        "soal": {
+          "tanya": "Bolehkah suami menarik talak yang ia gantungkan pada kapan pun istri memberinya sekian menurut penulis?",
+          "jawab": "Tidak boleh sebelum pemberian, karena itu bentuk syarat dari pihaknya."
+        }
+      },
+      {
+        "judul": "Kata syarat dalam kalimat negatif menuntut segera kecuali kata in, menurut penulis",
+        "isi": "Penulis menyimpulkan bahwa kata-kata syarat dalam kalimat positif pada dasarnya tidak menuntut segera, kecuali bila ada tebusan pada kata yang tidak menunjukkan waktu, seperti in dan idza, atau syarat dengan kehendak istri yang diajak bicara. Dalam kalimat negatif semuanya menuntut segera kecuali in: bila suami menggantungkan talak pada istri tidak masuk rumah, talak baru jatuh ketika sudah putus harapan masuk, misalnya salah satunya wafat, dan talak dihukumi jatuh sesaat sebelum wafat itu. Akibatnya pada warisan dan idah: bila talaknya bain, keduanya tidak saling mewarisi, dan istri menjalani idah talak, bukan idah wafat.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [100002957, 100002958],
+        "soal": {
+          "tanya": "Kapan talak yang digantungkan pada istri tidak masuk rumah jatuh menurut penulis?",
+          "jawab": "Ketika sudah putus harapan masuk, seperti salah satu dari keduanya wafat, dan dihukumi sesaat sebelumnya."
+        }
+      },
+      {
+        "judul": "Menurut penulis, menalak empat istri dengan syarat kullama memerdekakan lima belas budak",
+        "isi": "Penulis memberi contoh suami beristri empat yang menggantungkan kemerdekaan budaknya: setiap kali ia menalak satu istri, satu budak merdeka; setiap kali dua, dua budak; setiap kali tiga, tiga budak; setiap kali empat, empat budak. Bila ia menalak keempatnya sekaligus atau berurutan, lima belas budak merdeka, karena sifat satu terulang empat kali, sifat dua hanya terhitung dua kali, sedangkan tiga dan empat tidak berulang. Karena itu kata kullama hanya diperlukan pada dua syarat pertama; bila hanya dipakai pada yang pertama atau bersama dua yang terakhir, budak yang merdeka tiga belas, dan bila hanya pada yang kedua atau bersama keduanya, dua belas.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [100002958],
+        "soal": {
+          "tanya": "Berapa budak yang merdeka bila keempat istri ditalak dan kullama dipakai pada keempat syarat menurut penulis?",
+          "jawab": "Lima belas budak yang merdeka."
+        }
+      }
+    ],
+    "kutipan": [
+      {
+        "gagasan": 6,
+        "passage_id": 100002958,
+        "char_start": 1047,
+        "char_end": 1137,
+        "terjemahan": "Karena sifat satu terulang empat kali, sebab masing-masing dari keempatnya adalah satu pada dirinya sendiri."
+      }
+    ],
+    "istilah": []
+  }
+}

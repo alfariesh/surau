@@ -1,0 +1,150 @@
+{
+  "format": "surau-konten/1",
+  "jenis": "intisari-bab",
+  "lang": "id",
+  "edition_id": 11,
+  "section_id": 1100043,
+  "versi": 1,
+  "menggantikan": null,
+  "status": "draf",
+  "isi": {
+    "inti": "Ash-Shafuri menghimpun riwayat dan kisah tentang menepati janji, menjaga amanah, kesetiaan suami istri, keutamaan menikah, celaan khianat dan perbuatan kaum Luth, serta kisah Nabi Adam as. dan Hawa.",
+    "ringkasan": "Ash-Shafuri membuka bab dengan ayat tentang menunaikan amanah dan menepati janji, lalu menukil kisah Nabi saw. dan Nabi Ismail as. yang menunggu orang yang berjanji, serta penjelasan tiga tanda munafik. Ia menukil kisah Nabi Yusuf as. dan Zulaikha, kisah kesetiaan istri, keutamaan menikah, dan larangan memisahkan suami istri. Sesudah itu ia menukil kisah khianat, kisah kaum Luth beserta hukumnya, dan aneka riwayat tentang perempuan dan keluarga. Bab ditutup dengan kisah-kisah menjaga amanah dan kisah Nabi Adam as. dan Hawa sampai bertemu kembali.",
+    "gagasan": [
+      {
+        "judul": "Nabi saw. dan Nabi Ismail as. setia menepati janji, menurut kisah yang dinukil penulis",
+        "isi": "Ash-Shafuri menukil dari al-Ihya kisah seorang lelaki yang berjanji menemui Nabi saw. lalu lupa dua hari, dan ketika datang pada hari ketiga beliau masih menunggunya di tempat itu. Ia menukil kisah Nabi Ismail as. yang menunggu setahun, lalu setahun lagi, di tempat yang dijanjikan seseorang kepadanya. Atas pertanyaan mengapa Ismail disebut khusus menepati janji padahal setiap nabi begitu, jawabannya karena ia berulang kali berjanji lalu menepatinya. Ia juga menukil kisah orang Yaman yang kembali di tengah jalan untuk menyampaikan salam titipan kepada Abu Bakar ra. lalu dalam mimpi dijuluki Abu al-Wafa.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [110000528, 110000529],
+        "soal": {
+          "tanya": "Berapa lama Nabi saw. menunggu lelaki yang berjanji menemuinya dalam kisah yang dinukil penulis dari al-Ihya?",
+          "jawab": "Nabi saw. menunggu di tempat itu selama tiga hari."
+        }
+      },
+      {
+        "judul": "Tiga tanda munafik dikhususkan bagi orang munafik, menurut riwayat yang dinukil penulis",
+        "isi": "Penulis menukil dari tafsir al-Ala'i riwayat Ibnu Umar dan Ibnu Abbas ra. yang khawatir tidak selamat dari tiga tanda munafik: berdusta saat berbicara, mengingkari janji, dan berkhianat saat dipercaya. Dalam riwayat itu Nabi saw. tertawa dan menjelaskan bahwa ketiganya beliau khususkan bagi orang munafik, sambil mengaitkan setiap tanda dengan ayat tentang orang munafik, lalu menyatakan para sahabat bebas darinya. Tentang amanah, disebutkan bahwa setiap mukmin diberi amanah atas agamanya, seperti mandi junub secara tersembunyi maupun terang-terangan.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [110000529],
+        "soal": {
+          "tanya": "Apa jawaban Nabi saw. kepada para sahabat yang khawatir memiliki tiga tanda munafik, menurut riwayat yang dinukil penulis?",
+          "jawab": "Ketiga tanda itu dikhususkan bagi orang munafik dan para sahabat bebas darinya."
+        }
+      },
+      {
+        "judul": "Nabi Yusuf as. menunaikan nazarnya lalu menikahi Zulaikha, menurut kisah yang dinukil penulis",
+        "isi": "Ash-Shafuri menukil kisah Nabi Yusuf as. yang bernazar di penjara akan mengadakan jamuan bila keluar, lalu lupa hingga diingatkan Jibril. Jamuan sebulan itu belum dihadiri orang yang dimaksud, yaitu seorang perempuan tua buta yang ternyata Zulaikha; ia meminta penglihatan, kemudaan, dan pernikahan, lalu Jibril menyampaikan bahwa Allah telah memulihkan keduanya dan Yusuf pun menikahinya. Ia juga menukil kisah mimpi Zulaikha sebelum ke Mesir, dan bahwa ia disebut tetap terjaga untuk Yusuf walau menikah dengan raja Mesir.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [110000529, 110000531, 110000532],
+        "soal": {
+          "tanya": "Siapa perempuan tua buta yang ditunggu dalam jamuan Nabi Yusuf as. menurut kisah yang dinukil penulis?",
+          "jawab": "Perempuan itu ialah Zulaikha."
+        }
+      },
+      {
+        "judul": "Menikah dipuji dan memisahkan suami istri dicela, menurut riwayat yang dinukil penulis",
+        "isi": "Penulis menukil kisah dari Wahb bin Munabbih tentang dua perempuan di alam kubur: yang wafat dalam keadaan suaminya rida dinaungi burung, sedangkan yang wafat saat suaminya murka dipatuk burung. Ia menukil kisah janda yang setia kepada suami pertamanya, ucapan Mu'adz bin Jabal tentang keutamaan shalat orang yang menikah, dan sabda yang mencela orang yang mampu tetapi membujang. Ia menukil pula sabda agar menikah dan tidak menceraikan, ancaman bagi orang yang memisahkan suami dari istrinya, dan catatan bahwa talak bisa wajib, sunah, atau haram.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [110000532, 110000533],
+        "soal": {
+          "tanya": "Apa yang membedakan nasib dua perempuan di alam kubur dalam kisah Wahb bin Munabbih yang dinukil penulis?",
+          "jawab": "Yang satu wafat dalam keadaan suaminya rida, yang lain wafat saat suaminya murka."
+        }
+      },
+      {
+        "judul": "Khianat dan perbuatan kaum Luth diancam keras, menurut riwayat dan kisah yang dinukil penulis",
+        "isi": "Ash-Shafuri menukil kisah istri lelaki saleh Bani Israil yang bersumpah dengan tipu daya di sebuah gunung hingga gunung itu berguncang. Ia menyebut khianat istri Nabi Nuh as. dan Nabi Luth as., lalu menjawab mengapa istri nabi bisa kafir tetapi tidak berzina: zina termasuk hal paling menjauhkan orang dari dakwah, sedangkan kekufuran tidak dianggap aib oleh orang kafir. Ia menukil kisah kaum Luth, ancaman bagi pelaku perbuatan mereka, dan pendapat fikih bahwa hukumannya seperti hukuman zina, serta ucapan Izzuddin bin Abdussalam tentang mendahulukan mencegahnya.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [110000534, 110000535, 110000536],
+        "soal": {
+          "tanya": "Mengapa istri seorang nabi bisa kafir tetapi tidak berzina, menurut jawaban yang dinukil dalam bab ini?",
+          "jawab": "Zina termasuk hal yang paling menjauhkan orang dari dakwah, sedangkan kekufuran tidak dianggap aib oleh orang kafir."
+        }
+      },
+      {
+        "judul": "Perempuan diwasiatkan dengan baik dan anak perempuan membawa rahmat, menurut riwayat yang dinukil penulis",
+        "isi": "Penulis menukil kisah nelayan dan raja yang melarang orang mengikuti pendapat istrinya, serta ucapan Umar, al-Hasan al-Bashri, dan Ali ra. yang memperingatkan agar tidak menuruti kehendak istri begitu saja. Di sampingnya ia menukil sabda bahwa Allah berwasiat agar memperlakukan perempuan dengan baik, keutamaan istri yang mencuci pakaian suami dan memintal benang, keutamaan nafkah kepada keluarga, rahmat bagi rumah yang ada anak perempuannya, dan kewajiban adil di antara para istri dalam giliran malam. Ia juga menyebut kisah istri di Baghdad yang menyembunyikan pernikahan kedua suaminya.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [110000539, 110000540, 110000541],
+        "soal": {
+          "tanya": "Dalam hal apa adil di antara para istri diwajibkan menurut masalah fikih yang dinukil penulis?",
+          "jawab": "Dalam pembagian giliran malam, bukan dalam makan, minum, atau jimak."
+        }
+      },
+      {
+        "judul": "Amanah dipikul manusia atas pilihannya sendiri, menurut kisah yang dinukil penulis",
+        "isi": "Ash-Shafuri menukil ucapan Ibnu Mas'ud ra. tentang orang yang tidak menunaikan amanah lalu disuruh mengambilnya dari dasar neraka, kisah anak fasik yang tetap menjaga titipan ayahnya, dan kisah orang miskin di Mekah yang mengembalikan seribu dinar lalu diberi sepuluh ribu. Ia menukil kisah Dzun Nun yang menolak mengajarkan nama teragung kepada orang yang membuka wadah titipan, kisah amanah yang ditawarkan sebagai pilihan lalu dipikul Nabi Adam as., ucapan Ibnu Abbas ra. bahwa amanah mencakup shalat, zakat, haji, takaran, dan timbangan, serta kisah Adam dan Hawa sampai bertemu kembali.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [110000541, 110000542, 110000543, 110000544, 110000545, 110000554],
+        "soal": {
+          "tanya": "Apa saja yang termasuk amanah menurut ucapan Ibnu Abbas ra. yang dinukil penulis?",
+          "jawab": "Shalat, zakat, haji, takaran, dan timbangan."
+        }
+      }
+    ],
+    "kutipan": [],
+    "istilah": []
+  },
+  "asal": {
+    "pembuat": "claude-code",
+    "model": "claude-opus-5-5",
+    "plugin": "surau-redaksi@0.2.3",
+    "skill": "intisari-bab@1",
+    "operator": "agen",
+    "dibuat": "2026-11-28T15:20:00+07:00"
+  },
+  "periksa": {
+    "mandiri": [
+      {
+        "ke": 1,
+        "nilai": "benar",
+        "catatan": "p528-p529: Nabi menunggu tiga hari, Ismail menunggu setahun lalu setahun lagi (dibetulkan), jawaban tentang kekhususan Ismail, dan Abu al-Wafa sesuai teks."
+      },
+      {
+        "ke": 2,
+        "nilai": "benar",
+        "catatan": "p529: kekhawatiran Ibnu Umar dan Ibnu Abbas, tiga tanda dikhususkan bagi munafik, dan mukmin diberi amanah atas agamanya sesuai teks; isi ayat tidak ditulis."
+      },
+      {
+        "ke": 3,
+        "nilai": "benar",
+        "catatan": "p529, p531-p532: nazar Yusuf, jamuan sebulan, Zulaikha buta yang dipulihkan lalu dinikahi, mimpinya, dan keterjagaannya sesuai teks."
+      },
+      {
+        "ke": 4,
+        "nilai": "benar",
+        "catatan": "p532-p533: dua perempuan di kubur, janda yang setia, ucapan Mu'adz, celaan membujang, larangan memisahkan suami istri, dan hukum talak sesuai teks."
+      },
+      {
+        "ke": 5,
+        "nilai": "benar",
+        "catatan": "p534-p536: sumpah tipu daya di gunung, khianat istri Nuh dan Luth, jawaban tentang kafir dan zina, kisah kaum Luth, hukumannya, dan ucapan Izzuddin sesuai teks."
+      },
+      {
+        "ke": 6,
+        "nilai": "benar",
+        "catatan": "p539-p541: kisah nelayan dan raja, ucapan Umar, al-Hasan, dan Ali, wasiat berbuat baik kepada perempuan, nafkah, anak perempuan, dan adil giliran malam sesuai teks."
+      },
+      {
+        "ke": 7,
+        "nilai": "benar",
+        "catatan": "p541-p545, p554: amanah di dasar neraka, anak fasik menjaga titipan, seribu dan sepuluh ribu dinar, Dzun Nun, amanah dipilih Adam, ucapan Ibnu Abbas, dan Adam-Hawa bertemu sesuai teks."
+      }
+    ],
+    "independen": null,
+    "kode": {
+      "aturan": "konten@1",
+      "lolos": true,
+      "sumber_sha256": "095cc68b74582ecfc130b9987579221b22d47c2f4d95cfe8b9ca763cf200fe40",
+      "draf_sha256": "299fbcd0563b7b9be789cf81745828154eb0dcb52a1ef2230d9adba8075e1b61",
+      "waktu": "2026-11-27T20:51:10.989Z"
+    }
+  }
+}

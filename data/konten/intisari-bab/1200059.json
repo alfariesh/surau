@@ -1,0 +1,117 @@
+{
+  "format": "surau-konten/1",
+  "jenis": "intisari-bab",
+  "lang": "id",
+  "edition_id": 12,
+  "section_id": 1200059,
+  "versi": 1,
+  "menggantikan": null,
+  "status": "draf",
+  "isi": {
+    "inti": "Menurut al-Ghazali, al-Qur'an memuat majaz, tetap berbahasa Arab walau ada dua tiga kata asal asing, dan tidak memuat sesuatu yang tidak dapat dipahami orang Arab.",
+    "ringkasan": "Al-Ghazali membahas tiga masalah lafaz al-Qur'an. Pertama, al-Qur'an memuat majaz dalam arti lafaz yang dipakai di luar makna asalnya, bukan dalam arti batil. Kedua, ia menolak usaha al-Qadhi mengembalikan setiap kata asing ke bahasa Arab, karena dua tiga kata serapan tidak mengeluarkan al-Qur'an dari bahasa Arab. Ketiga, ia menafsirkan muhkam dan mutasyabih menurut bahasa, menolak tiga tafsiran lain, dan menegaskan bahwa huruf pembuka surah dan ayat sifat dapat dipahami orang Arab.",
+    "gagasan": [
+      {
+        "judul": "Al-Qur'an memuat majaz dalam arti pemakaian lafaz di luar makna asalnya, menurut al-Ghazali",
+        "isi": "Menurut al-Ghazali, lafaz Arab mencakup hakikat dan majaz, sehingga al-Qur'an juga memuat majaz, berbeda dengan sebagian orang. Kata majaz bisa berarti kebatilan yang tidak punya hakikat, dan al-Qur'an bersih darinya; mungkin itulah yang dimaksud orang yang mengingkari majaz dalam al-Qur'an. Majaz juga bisa berarti lafaz yang dipakai di luar makna asalnya, dan ini tidak bisa diingkari. Ia berdalil dengan banyak ayat yang menurutnya tidak terhitung jumlahnya.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [120000633],
+        "soal": {
+          "tanya": "Dalam arti apa al-Qur'an bersih dari majaz, menurut al-Ghazali?",
+          "jawab": "Dalam arti kebatilan yang tidak punya hakikat; adapun pemakaian lafaz di luar makna asalnya memang ada."
+        }
+      },
+      {
+        "judul": "Dua tiga kata asal asing tidak mengeluarkan al-Qur'an dari bahasa Arab, menurut al-Ghazali",
+        "isi": "Al-Qadhi berpendapat al-Qur'an seluruhnya berbahasa Arab tanpa kata asing, sedangkan sebagian kaum menyebut ada kata asal India dan Persia. Al-Qadhi bersusah payah mengembalikan kata-kata itu ke bahasa Arab dan berdalil dengan ayat. Al-Ghazali tidak menerima pendapat itu: dua atau tiga kata asal asing yang sudah dipakai orang Arab tidak mengeluarkan al-Qur'an dari bahasa Arab dan tidak memberi orang Arab alasan untuk berhujah. Syair Persia tetap disebut Persia walau memuat beberapa kata Arab yang beredar di lisan mereka, jadi susah payah itu tidak perlu.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [120000635, 120000636, 120000637],
+        "soal": {
+          "tanya": "Mengapa al-Ghazali menilai susah payah al-Qadhi soal kata asing tidak perlu?",
+          "jawab": "Karena beberapa kata asal asing yang dipakai orang Arab tidak mengeluarkan al-Qur'an dari bahasa Arab."
+        }
+      },
+      {
+        "judul": "Muhkam adalah yang jelas maknanya dan mutasyabih yang mengandung kemungkinan bertentangan, menurut al-Ghazali",
+        "isi": "Al-Ghazali berpendapat muhkam dan mutasyabih harus ditafsirkan menurut yang dikenal ahli bahasa bila tidak ada keterangan syariat. Ia menolak tafsiran bahwa mutasyabih adalah huruf pembuka surah, bahwa ia yang hanya diketahui Allah, atau bahwa ia kisah dan perumpamaan. Yang benar, muhkam punya dua makna: yang jelas maknanya tanpa kemungkinan lain, atau yang tersusun rapi tanpa pertentangan. Mutasyabih bisa berarti lafaz yang bermakna ganda, seperti quru', atau sifat Allah yang lahirnya mengesankan arah dan keserupaan sehingga perlu ditakwil.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [120000640, 120000641, 120000642, 120000643, 120000644],
+        "soal": {
+          "tanya": "Apa dua makna muhkam yang dinilai benar oleh al-Ghazali?",
+          "jawab": "Yang jelas maknanya tanpa kemungkinan lain, dan yang tersusun rapi tanpa pertentangan."
+        }
+      },
+      {
+        "judul": "Tidak ada bagian al-Qur'an yang tidak dipahami orang Arab, menurut kesimpulan al-Ghazali",
+        "isi": "Tentang apakah orang yang mendalam ilmunya ikut mengetahui takwil, al-Ghazali menilai keduanya mungkin; bila yang dimaksud waktu kiamat, berhenti lebih utama, selain itu disambung, sebab Allah tidak menyapa orang Arab dengan sesuatu yang tak bisa diketahui siapa pun. Huruf pembuka surah ia jelaskan dengan beberapa pendapat: nama surah, penarik perhatian, atau isyarat kepada seluruh huruf Arab. Ayat yang mengesankan arah ia sebut kinayah dan isti'arah yang dipahami orang Arab yang beriman bahwa Allah tidak serupa dengan apa pun.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [120000644, 120000645, 120000646, 120000648, 120000650],
+        "soal": {
+          "tanya": "Bagaimana al-Ghazali menjelaskan ayat sifat yang lahirnya mengesankan arah?",
+          "jawab": "Sebagai kinayah dan isti'arah yang dipahami orang Arab beriman, karena Allah tidak serupa dengan apa pun."
+        }
+      }
+    ],
+    "kutipan": [
+      {
+        "gagasan": 2,
+        "passage_id": 120000637,
+        "char_start": 392,
+        "char_end": 624,
+        "terjemahan": "Pendapat ini tidak kami terima, sebab adanya dua atau tiga kata yang asalnya asing di seluruh al-Qur'an, padahal orang Arab sudah memakainya dan kata itu beredar di lisan mereka, tidak mengeluarkan al-Qur'an dari bahasa Arab."
+      },
+      {
+        "gagasan": 4,
+        "passage_id": 120000648,
+        "char_start": 33,
+        "char_end": 105,
+        "terjemahan": "Maka tetaplah bahwa di dalam al-Qur'an tidak ada sesuatu yang tidak dipahami orang Arab."
+      }
+    ],
+    "istilah": []
+  },
+  "asal": {
+    "pembuat": "claude-code",
+    "model": "claude-opus-5-5",
+    "plugin": "surau-redaksi@0.2.3",
+    "skill": "intisari-bab@1",
+    "operator": "agen",
+    "dibuat": "2026-11-28T03:40:22+07:00"
+  },
+  "periksa": {
+    "mandiri": [
+      {
+        "ke": 1,
+        "nilai": "benar",
+        "catatan": "p633: dua makna majaz dan al-Qur'an memuat majaz dalam makna kedua; isi ayat tidak ditulis."
+      },
+      {
+        "ke": 2,
+        "nilai": "benar",
+        "catatan": "p635-p637: al-Qadhi, kaum yang menyebut kata asing, dan penolakan al-Ghazali dengan perumpamaan syair Persia sesuai teks; kutipan tepat."
+      },
+      {
+        "ke": 3,
+        "nilai": "benar",
+        "catatan": "p640-p644: tiga tafsiran ditolak, dua makna muhkam, contoh quru' dan sifat sesuai teks."
+      },
+      {
+        "ke": 4,
+        "nilai": "benar",
+        "catatan": "p644-p650: waqf dan athaf, pendapat tentang huruf pembuka, ayat sifat sebagai kinayah sesuai teks; kutipan tepat."
+      }
+    ],
+    "independen": null,
+    "kode": {
+      "aturan": "konten@1",
+      "lolos": true,
+      "sumber_sha256": "47dccab2e0417a4823f42bfd35401b9336068495222e9d977948d6d6ee543193",
+      "draf_sha256": "31c22df32d6ca18ab521ab0615466f7b82a3de7a7b01e75d9a94e662a794ca3f",
+      "waktu": "2026-11-27T20:43:09.006Z"
+    }
+  }
+}

@@ -1,0 +1,150 @@
+{
+  "format": "surau-konten/1",
+  "edition_id": 11,
+  "section_id": 1100010,
+  "lang": "id",
+  "versi": 1,
+  "menggantikan": null,
+  "status": "draf",
+  "asal": {
+    "pembuat": "claude-code",
+    "model": "claude-opus-5-5",
+    "plugin": "surau-redaksi@0.2.3",
+    "skill": "intisari-bab@1",
+    "operator": "agen",
+    "dibuat": "2026-11-28T03:30:00+07:00"
+  },
+  "periksa": {
+    "mandiri": [
+      {
+        "ke": 1,
+        "nilai": "benar",
+        "catatan": "p144: kematian hadiah mukmin, perumpamaan janin, makruh mengharap mati bagi yang aman agamanya, tiga kemuliaan dan tiga hukuman menurut nukilan dari at-Tadzkirah sesuai teks."
+      },
+      {
+        "ke": 2,
+        "nilai": "benar",
+        "catatan": "p144-p145: kisah Isa dan unta, Sufyan ats-Tsauri dan pujian Ibnu al-Mubarak, sembilan puluh sembilan tarikan, sepuluh kalimat sesudah shalat sesuai teks."
+      },
+      {
+        "ke": 3,
+        "nilai": "benar",
+        "catatan": "p145-p146: tiga macam sama' dari al-Haqa'iq, hukum rebana (mubah, makruh di masjid, haram saat Al-Qur'an dibaca), tepuk tangan, jawaban tentang syair dan Al-Qur'an sesuai teks."
+      },
+      {
+        "ke": 4,
+        "nilai": "benar",
+        "catatan": "p146-p147: empat malaikat dari an-Nasafi, ruh jisim halus menurut Ahlus Sunnah, ucapan Amr bin Dinar, khilaf berbicara di belakang jenazah dan pendapat yang dibenarkan sesuai teks."
+      },
+      {
+        "ke": 5,
+        "nilai": "benar",
+        "catatan": "p147-p149: mukmin di kubur seperti orang tenggelam, doa sebagai hadiah, faedah bacaan untuk ahli kubur dan shalat dua rakaat dari al-Mukhtar wa Mathali' al-Anwar; dinukil tanpa penilaian."
+      },
+      {
+        "ke": 6,
+        "nilai": "benar",
+        "catatan": "p149-p150: ziarah dianjurkan bagi laki-laki, tiga pendapat bagi perempuan, makruh tanzih menurut jumhur, perincian haram/makruh/tidak makruh, penutup keranda sesuai teks."
+      },
+      {
+        "ke": 7,
+        "nilai": "benar",
+        "catatan": "p151-p152: talqin dan para ulama yang menganjurkannya, pilihan bacaan penulis sendiri (dibuka ucapan penulis), khilaf shalat jenazah di masjid dan di kubur, tiga hari menurut Abu Hanifah sesuai teks; ayat hanya disebut temanya."
+      }
+    ],
+    "independen": null,
+    "kode": {
+      "aturan": "konten@1",
+      "lolos": true,
+      "sumber_sha256": "ce7fbe347f51623c966ed1a3462fbfc22e96b0209059060f3a487e6ac79647d5",
+      "draf_sha256": "cf72ca3e34b9ae1ea973a4de0b67a6db5d66513ae72563780dbf695522f8007d",
+      "waktu": "2026-11-27T20:51:58.584Z"
+    }
+  },
+  "jenis": "intisari-bab",
+  "isi": {
+    "inti": "Ash-Shafuri menghimpun riwayat, kisah, dan masalah fikih tentang mengingat kematian, keadaan ruh, hadiah bagi orang yang wafat, ziarah kubur, jenazah, dan talqin.",
+    "ringkasan": "Penulis membuka dengan riwayat bahwa kematian adalah hadiah bagi orang mukmin dan keutamaan mengingatnya, lalu kisah Nabi Isa as. dengan seekor unta dan zikir sepuluh kalimat. Ia menukil pembagian sama' dan hukum rebana, malaikat yang datang menjelang ajal, dan pendapat tentang ruh menurut al-Qurthubi. Sesudahnya ia menukil riwayat doa dan amalan yang dihadiahkan bagi orang yang wafat, hukum ziarah kubur bagi laki-laki dan perempuan, adab jenazah, talqin sesudah dikuburkan beserta pilihan bacaannya sendiri, dan masalah shalat jenazah di masjid dan di kubur.",
+    "gagasan": [
+      {
+        "judul": "Banyak mengingat mati dimuliakan dengan tiga hal, menurut ulama yang dinukil penulis",
+        "isi": "Penulis menukil sabda bahwa kematian adalah hadiah bagi orang mukmin, dan perumpamaan mukmin di dunia seperti janin yang menangis saat keluar lalu tidak ingin kembali setelah melihat cahaya. Ia menyebut bahwa mengharapkan kematian dimakruhkan bagi orang yang merasa aman agamanya. Dari at-Tadzkirah al-Qurthubi ia menukil bahwa orang yang banyak mengingat mati dimuliakan dengan tiga hal: segera bertobat, jiwa yang qana'ah, dan semangat beribadah, sedangkan orang yang melupakannya dihukum dengan menunda tobat, tidak rela dengan yang cukup, dan malas beribadah.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [110000144],
+        "soal": {
+          "tanya": "Apa tiga kemuliaan bagi orang yang banyak mengingat mati menurut nukilan penulis dari al-Qurthubi?",
+          "jawab": "Segera bertobat, jiwa yang qana'ah, dan semangat dalam beribadah."
+        }
+      },
+      {
+        "judul": "Sepuluh kalimat zikir disebut pengaman dari kengerian mati, menurut riwayat yang dinukil penulis",
+        "isi": "Penulis menyebut kisah Nabi Isa as. yang membisikkan kepada seekor unta gemuk bahwa ia akan mati, lalu unta itu kurus dan menyendiri tanpa makan dan minum. Ia menukil bahwa Sufyan ats-Tsauri bila mengingat mati tidak bisa dimanfaatkan berhari-hari, dan pujian Ibnu al-Mubarak atas ilmu dan wara'nya. Ia juga menukil riwayat bahwa kematian punya sembilan puluh sembilan tarikan, dan bahwa sepuluh kalimat zikir sesudah setiap shalat, seperti tahlil untuk setiap kengerian dan istighfar untuk setiap dosa, disebut sebagai pengamannya.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [110000144, 110000145],
+        "soal": {
+          "tanya": "Berapa tarikan kematian menurut riwayat yang dinukil penulis?",
+          "jawab": "Sembilan puluh sembilan tarikan."
+        }
+      },
+      {
+        "judul": "Sama' terbagi tiga, menurut kitab al-Haqa'iq yang dinukil penulis",
+        "isi": "Penulis menukil dari kitab al-Haqa'iq bahwa sama' ada tiga macam: yang menggerakkan badan, yang diperselisihkan seperti seruling, dan yang menarik ruh, yaitu panggilan gaib saat ruh mukmin dicabut. Rebana disebut mubah, makruh di masjid, dan haram ketika Al-Qur'an dibaca, sedangkan tepuk tangan berturut-turut haram bagi laki-laki. Sama' kaum sufi disebut tidak diingkari bila niatnya benar. Ia menukil jawaban mengapa orang larut saat mendengar syair dan bukan Al-Qur'an: Al-Qur'an kalam yang berat yang hanya pantas didengar dengan diam, dan syair kalam manusia yang sejenis dengan manusia.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [110000145, 110000146],
+        "soal": {
+          "tanya": "Kapan rebana menjadi haram menurut nukilan penulis dari kitab al-Haqa'iq?",
+          "jawab": "Ketika Al-Qur'an sedang dibaca, sedangkan di masjid hukumnya makruh."
+        }
+      },
+      {
+        "judul": "Ruh menyaksikan jasadnya dimandikan dan dikafani, menurut ulama yang dinukil penulis",
+        "isi": "Penulis menukil dari an-Nasafi kisah empat malaikat yang datang menjelang ajal dan mengabarkan habisnya langkah, minum, makan, dan napas seorang hamba. Dari at-Tadzkirah al-Qurthubi ia menukil bahwa menurut Ahlus Sunnah ruh adalah jisim halus, dan ucapan Amr bin Dinar bahwa ruh mayit berada di tangan malaikat sambil melihat jasadnya dimandikan, dikafani, dan diusung. Ia menukil pula bahwa sebagian ulama memakruhkan berbicara di belakang jenazah, sedangkan yang benar menurut Syarh al-Muhadzdzab berzikir di belakangnya dianjurkan dengan suara pelan.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [110000146, 110000147],
+        "soal": {
+          "tanya": "Bagaimana hukum berzikir di belakang jenazah menurut pendapat yang dibenarkan dalam nukilan penulis?",
+          "jawab": "Dianjurkan, dengan suara pelan, walaupun sebagian ulama memakruhkan berbicara di sana."
+        }
+      },
+      {
+        "judul": "Doa orang hidup sampai kepada mayit seperti hadiah, menurut riwayat yang dinukil penulis",
+        "isi": "Penulis menukil sabda bahwa mukmin di kuburnya seperti orang tenggelam yang menanti doa ayah, anak, saudara, atau sahabatnya, dan bahwa doa bagi orang yang wafat seperti hadiah bagi orang hidup yang dibawa malaikat di atas nampan cahaya. Ia menukil beberapa faedah: doa di atas kubur seorang mukmin, pahala bacaan yang dihadiahkan kepada ahli kubur, dan dari kitab al-Mukhtar wa Mathali' al-Anwar shalat dua rakaat pada malam pertama bagi mayit, yang disebut pengarang kitab itu faedah besar bagi setiap muslim.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [110000147, 110000148, 110000149],
+        "soal": {
+          "tanya": "Dengan apa doa bagi orang yang wafat diumpamakan dalam riwayat yang dinukil penulis?",
+          "jawab": "Seperti hadiah bagi orang hidup, yang dibawa malaikat kepada mayit."
+        }
+      },
+      {
+        "judul": "Ziarah kubur makruh tanzih bagi perempuan, menurut jumhur yang dinukil penulis",
+        "isi": "Penulis menukil bahwa ziarah kubur dianjurkan bagi laki-laki karena melembutkan hati dan mengingatkan akhirat. Bagi perempuan ada pendapat makruh, haram, dan mubah bila aman dari fitnah, yang terakhir ditegaskan al-Ghazali; menurut Syarh al-Muhadzdzab jumhur memastikan makruh tanzih. Ia menukil perincian: haram bila untuk memperbarui duka dan meratap, makruh bila untuk mengambil pelajaran kecuali perempuan tua, dan tidak makruh menziarahi kubur ulama dan orang saleh. Ia juga menyebut riwayat zikir saat melihat jenazah dan anjuran penutup keranda jenazah perempuan.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [110000149, 110000150],
+        "soal": {
+          "tanya": "Apa hukum ziarah kubur bagi perempuan menurut jumhur dalam nukilan penulis dari Syarh al-Muhadzdzab?",
+          "jawab": "Makruh tanzih, dengan perincian haram bila untuk meratap."
+        }
+      },
+      {
+        "judul": "Penulis memilih bacaan sendiri untuk talqin mayit sesudah dikuburkan",
+        "isi": "Penulis menukil riwayat talqin di atas kubur sesudah tanah diratakan, yang dianjurkan Qadhi Husain, al-Mutawalli, dan ar-Rafi'i dan dipilih Ibnu ash-Shalah, tanpa talqin bagi anak kecil dan orang gila. Ia lalu berkata bahwa banyak orang yang men-talqin terbiasa membaca ayat tentang setiap jiwa merasakan mati, sedangkan menurut dirinya yang dibaca adalah ayat tentang orang-orang yang istiqamah. Ia juga menukil perbedaan pendapat tentang shalat jenazah di masjid dan di kubur, termasuk batas tiga hari menurut Abu Hanifah.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [110000151, 110000152],
+        "soal": {
+          "tanya": "Ayat apa yang menurut penulis lebih tepat dibaca saat talqin mayit?",
+          "jawab": "Ayat tentang orang-orang yang istiqamah, bukan ayat tentang setiap jiwa merasakan mati."
+        }
+      }
+    ],
+    "kutipan": [],
+    "istilah": []
+  }
+}

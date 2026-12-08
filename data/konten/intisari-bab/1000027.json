@@ -1,0 +1,158 @@
+{
+  "format": "surau-konten/1",
+  "edition_id": 10,
+  "section_id": 1000027,
+  "lang": "id",
+  "versi": 1,
+  "menggantikan": null,
+  "status": "draf",
+  "asal": {
+    "pembuat": "claude-code",
+    "model": "claude-opus-5-5",
+    "plugin": "surau-redaksi@0.2.3",
+    "skill": "intisari-bab@1",
+    "operator": "agen",
+    "dibuat": "2026-11-28T10:30:00+07:00"
+  },
+  "periksa": {
+    "mandiri": [
+      {
+        "ke": 1,
+        "nilai": "benar",
+        "catatan": "p258-p265: definisi, tiga rukun, bercanda vs mengolok-olok, mu'athah tidak sah dengan pilihan an-Nawawi, dan syarat lafaz sesuai teks."
+      },
+      {
+        "ke": 2,
+        "nilai": "benar",
+        "catatan": "p266-p270: syarat pelaku, orang mabuk yang melampaui batas, larangan alat perang bagi harbi, Islam untuk budak Muslim dan mushaf, toleransi dirham bertulisan sesuai."
+      },
+      {
+        "ke": 3,
+        "nilai": "benar",
+        "catatan": "p271-p277: enam syarat barang, fudhuli batal dengan pendapat lain, najis, penglihatan dengan pendapat tiga imam, dua butir gandum sesuai."
+      },
+      {
+        "ke": 4,
+        "nilai": "benar",
+        "catatan": "p279-p291: tiga macam riba, tiga syarat sejenis, dua syarat beda jenis satu illat, kelebihan boleh, siasat makruh menurut ar-Ramli dan Ibnu Hajar sesuai."
+      },
+      {
+        "ke": 5,
+        "nilai": "benar",
+        "catatan": "p285-p290: definisi salam dan enam syaratnya serta contoh kurma basah di musim dingin sesuai."
+      },
+      {
+        "ke": 6,
+        "nilai": "benar",
+        "catatan": "p292-p297: memisahkan ibu dan anak belum mumayyiz dosa besar dan batal pada keduanya, menjual kepada pembuat minuman memabukkan, menimbun makanan pokok dan pengecualiannya sesuai."
+      },
+      {
+        "ke": 7,
+        "nilai": "benar",
+        "catatan": "p297-p304: menghadang pedagang, nukilan Ibnu Hajar dan asy-Syabramallisi, talaqqi dengan khiyar, menawar atas tawaran, najasy tanpa khiyar sesuai."
+      }
+    ],
+    "independen": null,
+    "kode": {
+      "aturan": "konten@1",
+      "lolos": true,
+      "sumber_sha256": "d9ec1fc69011ffc4fc9df6ef4cb7057d7efcb05e07d5e6ce77fe9017071d8d70",
+      "draf_sha256": "27d65539b6884454163ddd483d28423e4d9593d4cd9c979e31979a171669fc35",
+      "waktu": "2026-11-27T20:40:41.078Z"
+    }
+  },
+  "jenis": "intisari-bab",
+  "isi": {
+    "inti": "Menurut Syaikh Nawawi, jual beli sah dengan ijab dan kabul dari pelaku yang memenuhi syarat atas barang yang memenuhi enam syarat, sedangkan riba dan sejumlah transaksi yang merugikan orang lain diharamkan.",
+    "ringkasan": "Syaikh Nawawi membuka Bab Jual Beli dengan definisinya dan tiga rukun: pelaku akad, barang akad, dan lafaz, lalu merinci syarat lafaz ijab dan kabul serta khilaf tentang jual beli tanpa lafaz. Ia menyebut syarat pelaku akad dan pemilik baru, enam syarat barang akad, lalu riba dengan macam dan syaratnya, dan enam syarat khusus akad salam. Bab ditutup dengan transaksi yang diharamkan: memisahkan budak perempuan dari anaknya yang belum mumayyiz, menjual kepada orang yang akan bermaksiat, menimbun makanan pokok, menghadang pedagang dari luar, menawar atas tawaran orang lain, dan najasy.",
+    "gagasan": [
+      {
+        "judul": "Jual beli tanpa lafaz tidak sah menurut mazhab, tetapi an-Nawawi memilih sah",
+        "isi": "Penulis mendefinisikan jual beli sebagai akad yang memindahkan milik barang kepada pembeli dan milik harga kepada penjual, dengan tiga rukun: pelaku, barang, dan lafaz. Ijab dan kabul bisa dengan banyak bentuk, dan jual beli orang yang bercanda tetap sah, berbeda dengan yang mengolok-olok. Jual beli tanpa lafaz sama sekali (mu'athah) tidak sah, tetapi an-Nawawi bersama sekelompok ulama memilih sah pada barang yang biasa diperjualbelikan orang dengan cara itu, seperti roti dan daging. Lafaz harus tanpa jeda panjang, tanpa kata asing, tanpa penggantungan selain kehendak, tanpa batas waktu, kabul sesuai makna ijab, dan harga harus disebut.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [100002258, 100002259, 100002260, 100002261, 100002265],
+        "soal": {
+          "tanya": "Apa beda bercanda dan mengolok-olok dalam lafaz jual beli menurut penulis?",
+          "jawab": "Orang bercanda memaksudkan makna lafaz tetapi tidak rela, sedangkan pengolok tidak memaksudkan maknanya, sehingga jual belinya tidak sah."
+        }
+      },
+      {
+        "judul": "Orang kafir tidak sah memiliki budak Muslim dan mushaf, menurut penulis",
+        "isi": "Menurut penulis, pelaku akad disyaratkan dapat melihat, mukallaf, dan tidak dihalangi bertindak, sehingga jual beli anak kecil dan orang gila tidak sah, tetapi jual beli orang mabuk yang melampaui batas sah. Pemilik baru disyaratkan bukan orang kafir harbi bila yang dibeli alat perang seperti pedang dan tombak, karena ia akan memakainya memerangi kaum Muslim. Ia juga disyaratkan Muslim untuk memiliki budak Muslim atau murtad, dan untuk memiliki mushaf, hadits walau lemah, dan kitab ilmu yang memuat kisah orang saleh. Dirham dan dinar bertuliskan sebagian Al-Qur'an ditoleransi.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [100002266, 100002267, 100002268, 100002269, 100002270],
+        "soal": {
+          "tanya": "Mengapa kafir harbi tidak sah membeli alat perang menurut penulis?",
+          "jawab": "Karena ia akan memakainya untuk memerangi kaum Muslim."
+        }
+      },
+      {
+        "judul": "Barang akad harus memenuhi enam syarat, menurut penulis",
+        "isi": "Penulis menyebut enam syarat barang akad: dimiliki secara sempurna oleh yang berakad atau dikuasainya lewat perwakilan atau perwalian, suci, terlihat, diketahui, bermanfaat, dan dapat diserahkan. Jual beli orang yang bukan wakil atau wali (fudhuli) batal walau pemilik mengizinkan; ada pendapat lain bahwa sahnya bergantung pada kerelaan pemilik. Barang najis seperti kulit bangkai dan anjing tidak sah dijual, sedangkan pakaian yang terkena najis sah. Barang yang tidak dilihat salah satu pihak tidak sah dijual, dan ia menyebut pendapat lain, yang juga pendapat tiga imam, bahwa sah bila jenisnya disebut. Dua butir gandum tidak sah dijual karena tidak bermanfaat.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [100002271, 100002272, 100002274, 100002275, 100002276, 100002277],
+        "soal": {
+          "tanya": "Mengapa jual beli dua butir gandum tidak sah menurut penulis?",
+          "jawab": "Karena tidak ada manfaatnya akibat terlalu sedikit, walau di masa harga mahal."
+        }
+      },
+      {
+        "judul": "Riba ada tiga macam dan semuanya batal menurut kesepakatan ulama",
+        "isi": "Menurut penulis, riba haram secara sepakat dan ada tiga: riba fadhl, yaitu kelebihan salah satu imbalan, termasuk pinjaman yang mensyaratkan manfaat bagi pemberi pinjaman; riba yad, berpisah sebelum serah terima; dan riba nasa', mensyaratkan tempo pada salah satu imbalan. Makanan dan uang yang dijual dengan sejenisnya harus tunai, diserahterimakan sebelum berpisah, dan sama ukurannya; bila beda jenis tetapi sama illatnya cukup tunai dan serah terima, dan kelebihan boleh. Ia menukil ar-Ramli dan Ibnu Hajar bahwa siasat untuk keluar dari riba makruh, berbeda dengan yang membatasi makruhnya pada riba fadhl.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [100002279, 100002280, 100002281, 100002282, 100002284, 100002291],
+        "soal": {
+          "tanya": "Apa tiga syarat jual beli makanan dengan makanan sejenis menurut penulis?",
+          "jawab": "Tunai, serah terima sebelum berpisah, dan sama ukurannya."
+        }
+      },
+      {
+        "judul": "Akad salam punya enam syarat tambahan, menurut penulis",
+        "isi": "Penulis menyebut salam sebagai jual beli barang bersifat dalam tanggungan dengan pengganti yang wajib diserahkan di majelis. Syarat tambahannya enam: modal diterima sebelum berpisah, barang pesanan berupa utang dalam tanggungan, dapat diserahkan tanpa kesulitan besar pada waktu jatuh tempo, diketahui ukurannya dengan takaran, timbangan, hasta, atau hitungan, diketahui sifat-sifatnya oleh kedua pihak dan dua saksi adil, dan dijelaskan tempat penyerahannya menurut rincian tertentu. Memesan kurma basah untuk musim dingin tidak sah karena barangnya tidak ada saat jatuh tempo.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [100002285, 100002286, 100002287, 100002288, 100002289, 100002290],
+        "soal": {
+          "tanya": "Mengapa memesan kurma basah untuk diserahkan di musim dingin tidak sah menurut penulis?",
+          "jawab": "Karena barangnya tidak ada pada waktu wajib diserahkan."
+        }
+      },
+      {
+        "judul": "Penulis mengharamkan memisahkan ibu dari anaknya dan menimbun makanan pokok",
+        "isi": "Menurut penulis, haram memisahkan budak perempuan dari anaknya yang belum mumayyiz lewat jual beli, hibah, atau sejenisnya, kecuali lewat pembebasan dan wasiat; ia menyebutnya dosa besar dan jual belinya batal pada keduanya menurut pendapat yang lebih kuat. Haram pula menjual anggur dan sejenisnya kepada orang yang diduga membuatnya minuman memabukkan, dan setiap transaksi yang mengantar ke maksiat. Menimbun makanan pokok yang dibeli di masa mahal untuk dijual lebih tinggi saat kebutuhan orang memuncak haram bagi yang tahu larangannya, tetapi tidak haram bila makanan itu hasil kebunnya sendiri atau dibeli saat murah.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [100002292, 100002293, 100002294, 100002295, 100002296, 100002297],
+        "soal": {
+          "tanya": "Kapan menimbun makanan pokok tidak haram menurut penulis?",
+          "jawab": "Bila makanan itu hasil kebunnya sendiri, dibeli saat murah, atau untuk keluarganya sendiri."
+        }
+      },
+      {
+        "judul": "Menghadang pedagang dan menawar atas tawaran orang lain haram, menurut penulis",
+        "isi": "Penulis mengharamkan menghalangi pedagang dari luar yang membawa barang yang banyak dibutuhkan penduduk agar tidak segera menjual, dengan alasan mempersempit orang banyak; ia menukil perbedaan Ibnu Hajar dan asy-Syabramallisi tentang pedagang setempat. Haram pula membeli barang pedagang sebelum ia tahu harga pasar, dan pedagang punya khiyar bila tertipu. Menawar atas tawaran orang lain haram sesudah harga disepakati, dan lebih berat sesudah akad dalam masa khiyar. Najasy, yaitu menaikkan tawaran tanpa niat membeli untuk menipu orang lain, juga haram, tetapi pembeli tidak punya khiyar karena kelalaiannya.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [100002297, 100002298, 100002300, 100002301, 100002302, 100002304],
+        "soal": {
+          "tanya": "Mengapa pembeli yang tertipu najasy tidak punya khiyar menurut penulis?",
+          "jawab": "Karena ia lalai, tidak mencermati dan tidak bertanya."
+        }
+      }
+    ],
+    "kutipan": [
+      {
+        "gagasan": 3,
+        "passage_id": 100002271,
+        "char_start": 1330,
+        "char_end": 1464,
+        "terjemahan": "Yang menjadi patokan dalam akad adalah kenyataan sebenarnya, bukan dugaan pelaku akad, karena akad tidak memerlukan niat; penangguhan di sini adalah penangguhan untuk menjadi jelas, bukan penangguhan sah."
+      }
+    ],
+    "istilah": []
+  }
+}

@@ -1,0 +1,150 @@
+{
+  "format": "surau-konten/1",
+  "edition_id": 11,
+  "section_id": 1100012,
+  "lang": "id",
+  "versi": 1,
+  "menggantikan": null,
+  "status": "draf",
+  "asal": {
+    "pembuat": "claude-code",
+    "model": "claude-opus-5-5",
+    "plugin": "surau-redaksi@0.2.3",
+    "skill": "intisari-bab@1",
+    "operator": "agen",
+    "dibuat": "2026-11-28T03:30:00+07:00"
+  },
+  "periksa": {
+    "mandiri": [
+      {
+        "ke": 1,
+        "nilai": "benar",
+        "catatan": "p156-p157: tiga ratus, enam ratus, sembilan ratus derajat, tiga maqam sabar dengan derajatnya, ahli sabar masuk surga sebelum hisab menurut Abdullah bin Salam sesuai teks."
+      },
+      {
+        "ke": 2,
+        "nilai": "benar",
+        "catatan": "p157-p158: piutang kepada Allah dari al-Buni dengan syarat sabar dan rida, musibah menghapus dosa, ucapan para khalifah tentang menghitamkan pintu, Hazirat al-Quds sesuai teks."
+      },
+      {
+        "ke": 3,
+        "nilai": "benar",
+        "catatan": "p159: tujuh puluh ribu malaikat, arti kharif, sunah muakadah menjenguk menurut Syarh al-Muhadzdzab merata sampai kafir, kisah anak Yahudi sesuai teks; status isnad dari sumber tidak disalin."
+      },
+      {
+        "ke": 4,
+        "nilai": "benar",
+        "catatan": "p159-p161: zikir awal sakit, doa tiga pilihan, rintihan tasbih dan seterusnya, doa Yunus empat puluh kali (syahid bila wafat, ampunan bila sembuh) sesuai teks."
+      },
+      {
+        "ke": 5,
+        "nilai": "benar",
+        "catatan": "p161-p162: tiga anak dan dua anak sebagai penghalang neraka, khilaf nama penanya, Dawud as., rumah pujian, anak-anak yang menuntut orang tuanya sesuai teks."
+      },
+      {
+        "ke": 6,
+        "nilai": "benar",
+        "catatan": "p162-p164: ujian harta, anak, badan, godaan Iblis lewat istri, sumpah seratus cambukan, riwayat tujuh tahun lebih lalu delapan belas tahun menurut ar-Razi, jawaban delapan puluh tahun kelapangan sesuai teks."
+      },
+      {
+        "ke": 7,
+        "nilai": "benar",
+        "catatan": "p164-p166: surat takziah kepada Mu'adz, kisah Sulaiman, takziah sampai tiga hari dan pengecualian perempuan muda, haramnya meratap menurut ijmak yang dinyatakan penulis, ancaman bagi peratap sesuai teks."
+      }
+    ],
+    "independen": null,
+    "kode": {
+      "aturan": "konten@1",
+      "lolos": true,
+      "sumber_sha256": "fbe64d03d3c524edbd951c356914dae13fde0bf8d653bae578352fa8ed83e071",
+      "draf_sha256": "b1613d66d0d396371666e17b9f1bb6f5d0f2ec441cf254adac7a73097d6e7fa9",
+      "waktu": "2026-11-27T20:51:58.585Z"
+    }
+  },
+  "jenis": "intisari-bab",
+  "isi": {
+    "inti": "Ash-Shafuri menghimpun riwayat dan kisah tentang pahala sabar atas musibah, menjenguk orang sakit, kehilangan anak, kesabaran Nabi Ayyub as., takziah, dan haramnya meratapi mayit.",
+    "ringkasan": "Penulis berdalil dengan ayat tentang pahala orang sabar, lalu menukil riwayat tingkatan sabar dan orang sabar yang masuk surga sebelum hisab. Ia menukil riwayat musibah yang menghapus dosa, keutamaan dan hukum menjenguk orang sakit, zikir dan doa orang sakit, serta pahala orang tua yang kehilangan anak. Ia menyebut kisah panjang ujian Nabi Ayyub as., surat takziah kepada Mu'adz ra., kisah Nabi Sulaiman as. dengan dua malaikat, lalu menutup dengan hukum takziah dan ancaman bagi perempuan yang meratap.",
+    "gagasan": [
+      {
+        "judul": "Sabar atas musibah berderajat paling tinggi, menurut riwayat yang dinukil penulis",
+        "isi": "Penulis menukil riwayat dari Ibnu Abbas bahwa sabar dalam menunaikan fardu berpahala tiga ratus derajat, sabar dari hal yang diharamkan enam ratus derajat, dan sabar atas musibah sembilan ratus derajat. Ia menukil sebagian kaum arif bahwa sabar punya tiga maqam: meninggalkan keluhan atau sabar yang indah, derajat orang yang bertobat; rida dengan takdir, derajat orang zuhud; dan mencintai apa yang diperbuat Tuhan, derajat para shiddiq. Ia juga menukil ucapan Abdullah bin Salam bahwa ahli sabar dipanggil masuk surga sebelum hisab.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [110000156, 110000157],
+        "soal": {
+          "tanya": "Berapa derajat pahala sabar atas musibah menurut riwayat Ibnu Abbas yang dinukil penulis?",
+          "jawab": "Sembilan ratus derajat, di atas sabar menunaikan fardu dan sabar dari yang haram."
+        }
+      },
+      {
+        "judul": "Orang yang ditimpa musibah disebut berpiutang kepada Allah, menurut kisah yang dinukil penulis",
+        "isi": "Penulis menukil dari al-Maurid al-'Adzb karya al-Buni bahwa pada hari kiamat orang yang diuji dengan hal yang menyedihkan hati dipanggil sebagai pemilik piutang kepada Allah, tetapi hanya yang catatannya berisi sabar dan rida yang diantar malaikat ke surga tanpa timbangan. Ia menukil sabda bahwa musibah memutihkan wajah pemiliknya dan menghapus dosa sampai duri yang menusuk, serta ucapan para khalifah tentang dosa orang yang menghitamkan pintu dan pakaian karena berkabung. Dalam kisah Nabi Musa as., penghuni Hazirat al-Quds adalah orang yang sabar saat diuji dan bersyukur saat diberi nikmat.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [110000157, 110000158],
+        "soal": {
+          "tanya": "Siapa yang diantar malaikat ke surga sebagai pemilik piutang kepada Allah dalam kisah yang dinukil penulis dari al-Buni?",
+          "jawab": "Orang yang diuji dan catatan amalnya berisi sabar dan rida."
+        }
+      },
+      {
+        "judul": "Menjenguk orang sakit sunah muakadah, menurut Syarh al-Muhadzdzab yang dinukil penulis",
+        "isi": "Penulis menukil riwayat bahwa orang yang menjenguk saudaranya yang sakit tenggelam dalam rahmat dan didoakan tujuh puluh ribu malaikat sampai petang atau pagi, serta bahwa doa orang sakit dikabulkan. Ia menjelaskan bahwa kharif berarti tahun. Dari Syarh al-Muhadzdzab ia menukil bahwa menjenguk orang sakit sunah muakadah, dianjurkan merata kepada kawan dan lawan, yang dikenal dan tidak, bahkan orang kafir boleh dijenguk, dengan kisah anak Yahudi pelayan Nabi saw. yang masuk Islam saat dijenguk beliau.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [110000159],
+        "soal": {
+          "tanya": "Siapa saja yang dianjurkan dijenguk saat sakit menurut nukilan penulis dari Syarh al-Muhadzdzab?",
+          "jawab": "Kawan dan lawan, yang dikenal maupun tidak, bahkan orang kafir pun boleh dijenguk."
+        }
+      },
+      {
+        "judul": "Rintihan orang sakit bernilai tasbih, menurut sabda yang dinukil penulis",
+        "isi": "Penulis menukil zikir yang diucapkan di awal sakit dan doa yang diajarkan Nabi saw. kepada seorang sahabat: memohon segera sembuh, sabar atas bala, atau keluar dari dunia menuju luasnya rahmat. Ia menukil sabda bahwa rintihan orang sakit adalah tasbih, teriakannya tahlil, napasnya sedekah, tidurnya ibadah, dan berbaliknya dari sisi ke sisi seperti berperang di jalan Allah. Ia juga menukil riwayat bahwa doa Nabi Yunus as. yang dibaca empat puluh kali saat sakit berbuah pahala syahid bila wafat dan ampunan bila sembuh.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [110000159, 110000160, 110000161],
+        "soal": {
+          "tanya": "Berapa kali doa Nabi Yunus as. dibaca saat sakit menurut riwayat yang dinukil penulis?",
+          "jawab": "Empat puluh kali, dengan pahala syahid bila wafat dalam sakit itu."
+        }
+      },
+      {
+        "judul": "Anak yang wafat menjadi penghalang dari neraka bagi ibunya, menurut riwayat yang dinukil",
+        "isi": "Penulis menukil riwayat tentang kaum perempuan yang meminta hari khusus untuk belajar kepada Nabi saw., lalu beliau bersabda bahwa perempuan yang didahului wafat tiga anaknya akan terhalang dari neraka, juga dua anak. Ia menyebut perbedaan pendapat tentang nama perempuan yang bertanya itu. Ia menukil kisah Nabi Dawud as. yang berduka atas wafat anaknya, riwayat rumah yang dinamai rumah pujian bagi orang tua yang memuji Allah dan ber-istirja' saat anaknya wafat, dan riwayat anak-anak kaum muslim yang tidak mau masuk surga tanpa kedua orang tuanya.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [110000161, 110000162],
+        "soal": {
+          "tanya": "Apa nama rumah di surga bagi orang tua yang memuji Allah saat anaknya wafat menurut riwayat yang dinukil penulis?",
+          "jawab": "Rumah pujian, yang dibangun karena ia memuji Allah dan ber-istirja'."
+        }
+      },
+      {
+        "judul": "Nabi Ayyub tetap sabar atas ujian harta, anak, dan badan, menurut kisah yang dinukil",
+        "isi": "Penulis menyebut kisah Nabi Ayyub as. yang kaya dan tekun beribadah lalu didengki Iblis, kemudian diuji dengan habisnya harta, wafatnya anak-anak, dan penyakit di badannya, sementara ia tetap memuji Allah. Iblis menggoda istrinya, Rahmah, sehingga Ayyub bersumpah akan mencambuknya seratus kali, lalu Allah meringankannya dengan seikat tangkai. Penulis menukil riwayat lama ujian itu tujuh tahun lebih, lalu yang dibenarkan delapan belas tahun menurut ar-Razi, serta jawaban Ayyub bahwa delapan puluh tahun dalam kelapangan belum diimbangi dengan kesabarannya.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [110000162, 110000163, 110000164],
+        "soal": {
+          "tanya": "Berapa lama ujian Nabi Ayyub as. menurut riwayat yang dibenarkan dalam nukilan penulis dari ar-Razi?",
+          "jawab": "Ujian itu berlangsung delapan belas tahun."
+        }
+      },
+      {
+        "judul": "Takziah dianjurkan sampai tiga hari dan meratap diharamkan, menurut ash-Shafuri",
+        "isi": "Penulis menukil surat takziah Nabi saw. kepada Mu'adz ra. bahwa jiwa, harta, dan anak adalah titipan Allah yang akan diambil kembali, dan kisah dua malaikat yang mengingatkan Nabi Sulaiman as. bahwa kematian adalah jalan ke akhirat. Ia menyebut takziah dianjurkan sebelum dan sesudah pemakaman sampai tiga hari, kecuali perempuan muda yang hanya ditakziahi mahram dan suaminya. Ia lalu menyatakan bahwa meratapi mayit haram menurut ijmak kaum muslim, dan menukil riwayat ancaman bagi perempuan yang meratap dan para malaikat yang melaknat peratap dan pendengarnya.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [110000164, 110000165, 110000166],
+        "soal": {
+          "tanya": "Sampai berapa hari takziah dianjurkan menurut ash-Shafuri?",
+          "jawab": "Sampai tiga hari, sebelum maupun sesudah pemakaman."
+        }
+      }
+    ],
+    "kutipan": [],
+    "istilah": []
+  }
+}

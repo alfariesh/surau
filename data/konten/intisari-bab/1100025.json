@@ -1,0 +1,134 @@
+{
+  "format": "surau-konten/1",
+  "jenis": "intisari-bab",
+  "lang": "id",
+  "edition_id": 11,
+  "section_id": 1100025,
+  "versi": 1,
+  "menggantikan": null,
+  "status": "draf",
+  "isi": {
+    "inti": "Ash-Shafuri menghimpun riwayat tentang keutamaan bulan Sya'ban dan malam nisfunya, tata cara shalat tasbih yang ia nukil dari beberapa kitab, serta masalah puasa sesudah pertengahan Sya'ban.",
+    "ringkasan": "Penulis menukil riwayat tentang shalat dan puasa di awal Sya'ban, bulan yang disebut paling dicintai Nabi saw. dan dilalaikan manusia di antara Rajab dan Ramadhan. Ia lalu menukil riwayat tentang malam nisfu Sya'ban, pintu-pintu rahmat yang dibuka, dan orang-orang yang dikecualikan dari ampunan, disusul kisah Nabi Isa as. dengan seorang ahli ibadah. Sesudah itu ia menjelaskan shalat tasbih dari beberapa kitab, hikmah disembunyikannya beberapa perkara, dan masalah puasa sesudah pertengahan Sya'ban beserta cara memadukan riwayat Aisyah ra.",
+    "gagasan": [
+      {
+        "judul": "Sya'ban bulan yang dilalaikan manusia, menurut riwayat yang dinukil penulis",
+        "isi": "Ash-Shafuri menukil ucapan Aisyah ra. bahwa bulan yang paling dicintai Nabi saw. adalah Sya'ban, dan sabda bahwa Sya'ban adalah perisai dari neraka. Ia menukil riwayat Usamah yang bertanya mengapa Nabi saw. banyak berpuasa di bulan itu; jawabannya, Sya'ban bulan yang dilalaikan manusia di antara Rajab dan Ramadhan, dan di dalamnya amal manusia diangkat, sehingga beliau suka amalnya diangkat ketika berpuasa. Ia juga menukil riwayat bahwa Sya'ban dinamai demikian karena di dalamnya kebaikan yang banyak bercabang.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [110000353],
+        "soal": {
+          "tanya": "Mengapa Nabi saw. banyak berpuasa di bulan Sya'ban menurut riwayat Usamah yang dinukil penulis?",
+          "jawab": "Karena bulan itu dilalaikan manusia di antara Rajab dan Ramadhan, dan amal manusia diangkat di dalamnya."
+        }
+      },
+      {
+        "judul": "Ampunan malam nisfu Sya'ban punya pengecualian, menurut riwayat yang dinukil penulis",
+        "isi": "Penulis menukil riwayat bahwa Jibril datang pada malam nisfu Sya'ban dan mengabarkan dibukanya tiga ratus pintu rahmat, dan Allah mengampuni semua yang tidak menyekutukan-Nya kecuali penyihir, dukun, orang yang terus-menerus berzina, dan pecandu khamr. Dalam riwayat lain yang ia nukil, yang dikecualikan adalah orang musyrik dan orang yang memutus hubungan dengan saudaranya sesama muslim. Ia menukil pula riwayat tentang malaikat di tujuh pintu yang menyeru orang yang rukuk, sujud, berdoa, menangis, dan berbuat baik, sampai terbit fajar, serta pembebasan dari neraka sebanyak bulu kambing Bani Kalb.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [110000354, 110000355],
+        "soal": {
+          "tanya": "Siapa saja yang dikecualikan dari ampunan malam nisfu Sya'ban dalam riwayat pertama yang dinukil penulis?",
+          "jawab": "Penyihir, dukun, orang yang terus-menerus berzina, dan pecandu khamr."
+        }
+      },
+      {
+        "judul": "Dua rakaat nisfu Sya'ban melebihi ibadah empat ratus tahun, dalam kisah yang dinukil penulis",
+        "isi": "Ash-Shafuri menyebut kisah dari Raudh al-Afkar: Nabi Isa as. melihat batu putih di sebuah gunung, lalu batu itu terbelah dan keluar seorang lelaki bertongkat hijau yang diberi rezeki anggur setiap hari dan telah beribadah di dalamnya selama empat ratus tahun. Ketika Nabi Isa as. mengira tidak ada makhluk yang lebih utama darinya, disebutkan bahwa umat Nabi Muhammad saw. yang shalat dua rakaat pada malam nisfu Sya'ban lebih utama daripada ibadah empat ratus tahun itu, sehingga Nabi Isa as. berangan-angan menjadi bagian dari umat beliau.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [110000355],
+        "soal": {
+          "tanya": "Berapa lama lelaki di dalam batu itu beribadah dalam kisah Nabi Isa as. yang dinukil penulis?",
+          "jawab": "Ia beribadah selama empat ratus tahun."
+        }
+      },
+      {
+        "judul": "Shalat tasbih berisi tujuh puluh lima tasbih setiap rakaat, menurut kitab-kitab yang dinukil penulis",
+        "isi": "Penulis menukil asy-Syaikh Abdul Aziz ad-Dirini bahwa orang-orang saleh menjaga shalat tasbih, dan dari Raudh al-Afkar bahwa sebaiknya dikerjakan sesudah tergelincir matahari sebelum zuhur. Ia menukil riwayat tentang empat rakaat: sesudah bacaan diucapkan empat kalimat tasbih lima belas kali, lalu sepuluh kali masing-masing saat rukuk, bangkit, sujud, duduk, sujud kedua, dan duduk sebelum berdiri, sehingga tujuh puluh lima dalam setiap rakaat. Dari at-Targhib wa at-Tarhib ia menukil bahwa malam hari salam tiap dua rakaat dan siang hari boleh memilih, lalu ia menyebut bahwa menurut Syarh al-Muhadzdzab yang lebih utama salam tiap dua rakaat.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [110000355, 110000356],
+        "soal": {
+          "tanya": "Berapa jumlah tasbih dalam setiap rakaat shalat tasbih menurut tata cara yang dinukil penulis?",
+          "jawab": "Tujuh puluh lima tasbih dalam setiap rakaat."
+        }
+      },
+      {
+        "judul": "Beberapa perkara sengaja disembunyikan agar manusia bersungguh-sungguh, menurut an-Nasafi yang dinukil",
+        "isi": "Dalam sebuah lathifah, penulis menyebut bahwa malam bara'ah ditampakkan karena malam itu malam ketetapan, sedangkan lailatul qadar disembunyikan agar orang tidak bersandar padanya. Ia menukil an-Nasafi bahwa lailatul qadar disembunyikan agar orang bersungguh-sungguh sepanjang bulan, demikian pula saat terkabulnya doa di hari Jumat, nama Allah yang agung di antara nama-nama-Nya, dan wali di antara orang mukmin agar tidak seorang pun diremehkan. Ia menukil pula ucapan Ka'ab al-Ahbar dan Atha' bin Yasar tentang keutamaan malam nisfu Sya'ban.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [110000356],
+        "soal": {
+          "tanya": "Mengapa wali disembunyikan di antara orang mukmin menurut an-Nasafi yang dinukil penulis?",
+          "jawab": "Agar tidak seorang pun dari orang mukmin diremehkan."
+        }
+      },
+      {
+        "judul": "Puasa sesudah pertengahan Sya'ban haram bagi yang tidak terbiasa, menurut penjelasan penulis",
+        "isi": "Dalam sebuah masalah, ash-Shafuri menyebut bahwa berpuasa sesudah pertengahan Sya'ban haram bagi orang yang tidak punya kebiasaan berpuasa, berdasar sabda larangan berpuasa sesudah Sya'ban lewat separuh sampai Ramadhan, dan ia mencatat bahwa Imam Malik berpendapat puasa itu dianjurkan. Ia lalu memadukan dua riwayat Aisyah ra., yang satu menyebut Nabi saw. tidak pernah berpuasa sebulan penuh selain Ramadhan dan yang lain menyebut beliau berpuasa Sya'ban seluruhnya: yang dimaksud seluruhnya ialah sebagian besarnya.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [110000356],
+        "soal": {
+          "tanya": "Bagaimana penulis memadukan riwayat Aisyah ra. bahwa Nabi saw. berpuasa Sya'ban seluruhnya dengan riwayat yang menafikannya?",
+          "jawab": "Yang dimaksud seluruhnya ialah sebagian besar bulan Sya'ban."
+        }
+      }
+    ],
+    "kutipan": [],
+    "istilah": []
+  },
+  "asal": {
+    "pembuat": "claude-code",
+    "model": "claude-opus-5-5",
+    "plugin": "surau-redaksi@0.2.3",
+    "skill": "intisari-bab@1",
+    "operator": "agen",
+    "dibuat": "2026-11-28T04:05:00+07:00"
+  },
+  "periksa": {
+    "mandiri": [
+      {
+        "ke": 1,
+        "nilai": "benar",
+        "catatan": "p353: Aisyah, perisai dari neraka, riwayat Usamah (dilalaikan antara Rajab dan Ramadhan, amal diangkat), dan asal nama Sya'ban sesuai teks."
+      },
+      {
+        "ke": 2,
+        "nilai": "benar",
+        "catatan": "p354-p355: tiga ratus pintu rahmat, empat golongan yang dikecualikan, musyrik dan pemutus saudara, tujuh pintu, dan bulu kambing Bani Kalb sesuai teks."
+      },
+      {
+        "ke": 3,
+        "nilai": "benar",
+        "catatan": "p355: kisah dari Raudh al-Afkar (empat ratus tahun, dua rakaat nisfu Sya'ban lebih utama) sesuai teks."
+      },
+      {
+        "ke": 4,
+        "nilai": "benar",
+        "catatan": "p355-p356: ad-Dirini, waktu sesudah zawal, tata cara empat rakaat dan tujuh puluh lima tasbih (15 + 10 x 6 dicek), at-Targhib, dan Syarh al-Muhadzdzab sesuai teks."
+      },
+      {
+        "ke": 5,
+        "nilai": "benar",
+        "catatan": "p356: lathifah malam bara'ah dan lailatul qadar, an-Nasafi (perkara yang disembunyikan), Ka'ab al-Ahbar, dan Atha' bin Yasar sesuai teks."
+      },
+      {
+        "ke": 6,
+        "nilai": "benar",
+        "catatan": "p356: masalah haram puasa sesudah pertengahan Sya'ban bagi yang tidak terbiasa, pendapat Malik, dan pemaduan dua riwayat Aisyah sesuai teks; penilaian at-Tirmidzi di sumber tidak disalin."
+      }
+    ],
+    "independen": null,
+    "kode": {
+      "aturan": "konten@1",
+      "lolos": true,
+      "sumber_sha256": "17a5cae519f3d83a33b4b041093fa0ff6129dab2c9eb03ae8197f05b32e239b2",
+      "draf_sha256": "f548290cc55a627da18fa90f9af548a32da741cc563671c779702b5675aa2020",
+      "waktu": "2026-11-27T20:53:34.530Z"
+    }
+  }
+}

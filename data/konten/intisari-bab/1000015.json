@@ -1,0 +1,165 @@
+{
+  "format": "surau-konten/1",
+  "edition_id": 10,
+  "section_id": 1000015,
+  "lang": "id",
+  "versi": 1,
+  "menggantikan": null,
+  "status": "draf",
+  "asal": {
+    "pembuat": "claude-code",
+    "model": "claude-opus-5-5",
+    "plugin": "surau-redaksi@0.2.3",
+    "skill": "intisari-bab@1",
+    "operator": "agen",
+    "dibuat": "2026-11-28T03:45:00+07:00"
+  },
+  "periksa": {
+    "mandiri": [
+      {
+        "ke": 1,
+        "nilai": "benar",
+        "catatan": "p1325, p1327-p1328, p1330, p1332-p1333: dua puluh tujuh derajat, matan sunah muakkad (ar-Rafi'i, al-Mawardi) dan muktamad fardu kifayah menurut an-Nawawi, syiar, yang tidak wajib, Jumat fardu ain, perempuan di rumah sesuai teks."
+      },
+      {
+        "ke": 2,
+        "nilai": "benar",
+        "catatan": "p1339-p1343, p1346: jamaah selama imam belum salam, Jumat satu rakaat, keutamaan takbiratul ihram, rukuk yakin dan bantahan atas az-Zarkasyi, wajib mengikuti perbuatan, sisa sesudah salam akhir shalat sesuai teks."
+      },
+      {
+        "ke": 3,
+        "nilai": "benar",
+        "catatan": "p1347-p1348, p1352, p1355, p1371-p1372: dua belas syarat, niat, tumit dan pengecualian shalat khauf, kanan imam tidak lebih tiga hasta, tiga ratus hasta, penghalang, dan masjid walau lebih jauh sesuai teks."
+      },
+      {
+        "ke": 4,
+        "nilai": "benar",
+        "catatan": "p1377, p1381-p1382, p1401, p1404-p1405: dua rukun fi'li membatalkan bila sengaja dan tahu, satu rukun haram dan dosa besar, tiga rukun panjang tanpa i'tidal dan duduk, empat belas atau lima belas masalah sesuai teks."
+      },
+      {
+        "ke": 5,
+        "nilai": "benar",
+        "catatan": "p1411, p1419, p1427-p1428, p1434-p1435: ummi, empat batal lima sah, ternyata kafir dan sebagainya wajib mengulang, hadats dan najis tersembunyi tidak, najis tampak mengulang, urutan imam dan pengecualian imam ratib/penguasa/tuan rumah sesuai teks."
+      },
+      {
+        "ke": 6,
+        "nilai": "benar",
+        "catatan": "p1447-p1448: daftar uzur, arti uzur gugurnya tuntutan bukan keutamaan, pendapat ar-Ruyani yang disebut muktamad beserta tiga syarat dan keutamaan di bawah yang berjamaah sesuai teks."
+      },
+      {
+        "ke": 7,
+        "nilai": "benar",
+        "catatan": "p1449, p1453, p1455, p1460, p1462, p1465: pembagian tiga, dua belas syarat qashar, enam belas farsakh dua marhalah, enam dan dua syarat jamak, jamak hujan bagi mukim, nukilan al-Majmu' yang disebut sangat kuat sesuai teks."
+      }
+    ],
+    "independen": null,
+    "kode": {
+      "aturan": "konten@1",
+      "lolos": true,
+      "sumber_sha256": "a6b449c9509563926569a32c3f9d5066d6872f3b252bf90dd775bbbfd5d894e7",
+      "draf_sha256": "6bc640633c2ac4b6603b25e099e8c96ff167a5bd80e117d08c1ad177aa8c2b72",
+      "waktu": "2026-11-27T20:34:21.236Z"
+    }
+  },
+  "jenis": "intisari-bab",
+  "isi": {
+    "inti": "Menurut Syaikh Nawawi, jamaah dalam shalat fardu adalah fardu kifayah menurut pendapat yang muktamad, dan sahnya mengikuti imam bergantung pada dua belas syarat yang ia rinci satu per satu.",
+    "ringkasan": "Syaikh Nawawi membuka fasal ini dengan keutamaan jamaah dan perbedaan pendapat tentang hukumnya, lalu siapa yang tidak wajib berjamaah dan keutamaan jamaah di masjid. Ia menjelaskan kapan jamaah, takbiratul ihram, dan rakaat didapat, serta kewajiban makmum masbuk. Sesudah itu ia merinci dua belas syarat qudwah: niat, posisi, mengetahui gerakan imam, jarak, mengikuti imam tanpa mendahului atau tertinggal, dan sifat imam. Bagian akhir memuat urutan orang yang paling berhak menjadi imam, adab dan makruh jamaah, uzur meninggalkan jamaah, serta qashar dan jamak bagi musafir dan karena hujan.",
+    "gagasan": [
+      {
+        "judul": "Jamaah shalat fardu adalah fardu kifayah menurut pendapat yang muktamad",
+        "isi": "Syaikh Nawawi menyebut jamaah lebih utama daripada shalat sendirian dua puluh tujuh derajat. Lafaz yang ditandai kurung (matan) menyebutnya sunah muakkad, sesuai pendapat ar-Rafi'i dan al-Mawardi, tetapi ia menyatakan yang muktamad menurut an-Nawawi dan lainnya adalah fardu kifayah bagi laki-laki merdeka yang mukim dan tidak telanjang. Kewajibannya baru gugur bila syiarnya tampak; di kampung besar dan kota jamaah harus didirikan di beberapa tempat. Jamaah tidak wajib atas perempuan, budak, musafir, dan orang telanjang, sedangkan pada shalat Jumat jamaah fardu ain. Bagi perempuan, jamaah di rumah lebih utama daripada di masjid.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [100001325, 100001327, 100001328, 100001330, 100001332, 100001333],
+        "soal": {
+          "tanya": "Apa hukum jamaah shalat fardu selain Jumat menurut pendapat muktamad yang dipegang penulis?",
+          "jawab": "Fardu kifayah bagi laki-laki merdeka yang mukim dan tidak telanjang."
+        }
+      },
+      {
+        "judul": "Rakaat masbuk hanya didapat dengan rukuk yang yakin, menurut penulis",
+        "isi": "Menurut penulis, keutamaan jamaah selain Jumat didapat selama imam belum salam, sedangkan jamaah Jumat hanya didapat dengan satu rakaat bersama imam. Keutamaan takbiratul ihram didapat bila makmum hadir saat imam bertakbir dan segera menyusulnya, dan was-was ringan dimaafkan. Masbuk mendapatkan rakaat dengan takbiratul ihram dan rukuk yang dihitung bagi imam, dengan thuma'ninah sebelum imam bangkit dari batas paling sedikit rukuk, secara yakin; dugaan kuat tidak cukup, berbeda dengan az-Zarkasyi. Masbuk wajib mengikuti imam dalam perbuatan yang ia dapati, dan yang ia kerjakan sesudah salam imam adalah akhir shalatnya.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [100001339, 100001340, 100001341, 100001342, 100001343, 100001346],
+        "soal": {
+          "tanya": "Apakah dugaan kuat cukup bagi masbuk untuk mendapatkan rakaat dengan rukuk menurut penulis?",
+          "jawab": "Tidak cukup; ia harus yakin bertuma'ninah sebelum imam bangkit dari batas paling sedikit rukuk."
+        }
+      },
+      {
+        "judul": "Jarak makmum di luar masjid dibatasi tiga ratus hasta, menurut penulis",
+        "isi": "Penulis menyebut syarat qudwah ada dua belas, dimulai dengan niat mengikuti imam bersama takbiratul ihram. Makmum tidak boleh berada di depan imam; bagi yang berdiri ukurannya tumit, kecuali dalam shalat khauf yang sangat genting. Laki-laki yang sendirian disunahkan berdiri di kanan imam agak ke belakang, tidak lebih dari tiga hasta. Saf pertama paling utama bagi laki-laki, sedangkan bagi perempuan saf paling belakang. Di luar masjid, jarak antara imam dan makmum atau antarsaf tidak boleh lebih dari kira-kira tiga ratus hasta dan tidak ada penghalang yang menutup pandangan atau jalan; di dalam masjid qudwah sah walau lebih jauh, asal gerakan imam diketahui dan imam dapat dicapai.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [100001347, 100001348, 100001352, 100001355, 100001371, 100001372],
+        "soal": {
+          "tanya": "Berapa batas jarak imam dan makmum bila keduanya di luar masjid menurut penulis?",
+          "jawab": "Kira-kira tiga ratus hasta, dengan kelebihan tiga hasta atau kurang dimaafkan."
+        }
+      },
+      {
+        "judul": "Makmum yang beruzur boleh tertinggal tiga rukun panjang, menurut penjelasan penulis",
+        "isi": "Syaikh Nawawi menyebut shalat makmum batal bila ia mendahului atau tertinggal dari imam dua rukun fi'li tanpa uzur, dengan sengaja dan tahu larangannya, sedangkan karena lupa atau tidak tahu tidak membatalkan. Mendahului satu rukun fi'li dengan sengaja tidak membatalkan tetapi haram dan termasuk dosa besar. Makmum yang beruzur, seperti lambat bacaannya karena kelemahan lidah sementara imam cepat, dimaafkan tertinggal sampai tiga rukun panjang, yaitu rukuk dan dua sujud tanpa menghitung i'tidal dan duduk di antara dua sujud; pada rukun keempat ia wajib mengikuti imam bila tidak berniat mufaraqah. Ia menghitung uzur semacam itu empat belas masalah, dan sebagian ulama menghitungnya lima belas.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [100001377, 100001381, 100001382, 100001401, 100001404, 100001405],
+        "soal": {
+          "tanya": "Berapa rukun panjang yang dimaafkan tertinggal bagi makmum yang beruzur menurut penulis?",
+          "jawab": "Tiga rukun panjang, yaitu rukuk dan dua sujud."
+        }
+      },
+      {
+        "judul": "Imam yang ternyata berhadats tidak mewajibkan makmum mengulang, menurut penulis",
+        "isi": "Menurut penulis, qari tidak sah mengikuti ummi, yaitu orang yang merusak satu huruf al-Fatihah; laki-laki tidak sah mengikuti perempuan atau khuntsa, sehingga dari sembilan bentuk ada empat yang batal dan lima yang sah. Bila imam ternyata kafir, khuntsa, gila, atau ummi yang mampu belajar, makmum wajib mengulang karena kurang meneliti. Bila imam ternyata berhadats walau hadats besar, atau bernajis yang tersembunyi, makmum tidak mengulang; najis yang tampak mewajibkan pengulangan. Bila beberapa orang layak menjadi imam, didahulukan yang paling paham fikih shalat, lalu yang paling baik bacaannya, dan seterusnya, kecuali ada imam ratib, penguasa, atau tuan rumah.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [100001411, 100001419, 100001427, 100001428, 100001434, 100001435],
+        "soal": {
+          "tanya": "Wajibkah makmum mengulang bila imamnya ternyata berhadats menurut penulis?",
+          "jawab": "Tidak wajib, karena hadats termasuk hal yang tersembunyi dari makmum."
+        }
+      },
+      {
+        "judul": "Uzur menggugurkan tuntutan jamaah tetapi tidak memberi keutamaannya, kecuali menurut ar-Ruyani",
+        "isi": "Penulis menyebut keringanan meninggalkan jamaah karena uzur umum atau khusus, seperti hujan yang menyulitkan, angin kencang di malam hari, lumpur, panas atau dingin yang sangat, lapar dan haus di hadapan makanan, sakit, menahan hadats, dan takut atas jiwa atau harta. Menurutnya, arti uzur itu adalah gugurnya tuntutan, bukan didapatnya keutamaan jamaah. Ia lalu menukil ar-Ruyani bahwa orang itu tetap mendapat pahala jamaah bila shalat sendiri sedangkan niatnya berjamaah seandainya tidak ada uzur, dan menyebutnya muktamad dengan syarat: ia terbiasa berjamaah, tidak sengaja menimbulkan sebabnya, dan tidak dapat berjamaah di rumah; keutamaannya pun di bawah orang yang berjamaah.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [100001447, 100001448],
+        "soal": {
+          "tanya": "Dengan syarat apa orang beruzur tetap mendapat pahala jamaah menurut pendapat yang dinilai muktamad?",
+          "jawab": "Ia terbiasa berjamaah, tidak sengaja menimbulkan sebabnya, dan tidak dapat berjamaah di rumah."
+        }
+      },
+      {
+        "judul": "Qashar disyaratkan perjalanan sejauh enam belas farsakh, menurut penulis",
+        "isi": "Syaikh Nawawi membagi shalat lima waktu: shalat empat rakaat boleh diqashar dan dijamak, magrib hanya dijamak, dan subuh tidak keduanya. Musafir boleh mengqashar dengan dua belas syarat, di antaranya perjalanan jauh enam belas farsakh atau dua marhalah, tidak bermaksiat dengan perjalanan itu, dan niat qashar ketika takbiratul ihram. Jamak taqdim bersyarat enam, termasuk tertib, niat jamak, dan bersambung, sedangkan jamak ta'khir bersyarat dua. Orang mukim boleh menjamak taqdim karena hujan yang membasahi pakaian. Jamak karena sakit atau lumpur tidak masyhur, tetapi ia menukil dari al-Majmu' bahwa sekelompok ulama Syafi'iyah membolehkannya, dan pendapat itu disebut sangat kuat.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [100001449, 100001453, 100001455, 100001460, 100001462, 100001465],
+        "soal": {
+          "tanya": "Berapa jarak perjalanan jauh yang membolehkan qashar menurut penulis?",
+          "jawab": "Enam belas farsakh, yaitu dua marhalah."
+        }
+      }
+    ],
+    "kutipan": [
+      {
+        "gagasan": 4,
+        "passage_id": 100001382,
+        "char_start": 0,
+        "char_end": 142,
+        "terjemahan": "Kesimpulannya, makmum kadang mengalami uzur yang membolehkannya tertinggal dari imamnya tiga rukun panjang, dan itu ada dalam empat belas masalah."
+      },
+      {
+        "gagasan": 6,
+        "passage_id": 100001448,
+        "char_start": 561,
+        "char_end": 643,
+        "terjemahan": "Arti keadaan-keadaan ini sebagai uzur adalah gugurnya tuntutan karenanya, bukan didapatnya keutamaan jamaah."
+      }
+    ],
+    "istilah": []
+  }
+}

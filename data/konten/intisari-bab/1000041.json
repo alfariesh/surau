@@ -1,0 +1,110 @@
+{
+  "format": "surau-konten/1",
+  "edition_id": 10,
+  "section_id": 1000041,
+  "lang": "id",
+  "versi": 1,
+  "menggantikan": null,
+  "status": "draf",
+  "asal": {
+    "pembuat": "claude-code",
+    "model": "claude-opus-5-5",
+    "plugin": "surau-redaksi@0.2.3",
+    "skill": "intisari-bab@1",
+    "operator": "agen",
+    "dibuat": "2026-11-28T03:35:26+07:00"
+  },
+  "periksa": {
+    "mandiri": [
+      {
+        "ke": 1,
+        "nilai": "benar",
+        "catatan": "p2515: definisi, gugur bila ditolak, sunah dan wajib di awal Islam, serta contoh wajib, haram, makruh, dan mubah sesuai teks."
+      },
+      {
+        "ke": 2,
+        "nilai": "benar",
+        "catatan": "p2516-p2521: syarat pemberi, peminjam, barang, kepemilikan manfaat termasuk hak khusus, dan sighat dengan lafaz satu pihak sesuai teks."
+      },
+      {
+        "ke": 3,
+        "nilai": "benar",
+        "catatan": "p2522-p2523: tanggungan nilai hari rusak walau disyaratkan tidak, pengecualian pemakaian yang diizinkan dan kurban nazar, serta peminjam dibenarkan menurut an-Nihayah sesuai teks."
+      },
+      {
+        "ke": 4,
+        "nilai": "benar",
+        "catatan": "p2524-p2525: biaya pengembalian, hak menarik kapan saja, pengecualian kubur, kafan, shalat fardu, kapal, perempuan beridah, dan soal upah sesudah penarikan sesuai teks."
+      }
+    ],
+    "independen": null,
+    "kode": {
+      "aturan": "konten@1",
+      "lolos": true,
+      "sumber_sha256": "836dace1d9a5164a86385d2e842d97127c5a3679dc39af75a30f87cd5a3a0edb",
+      "draf_sha256": "2339b4d52665cb1e1a002c503e7f71bddca2db4c8094cfeeaebecef8575a2b9b",
+      "waktu": "2026-11-27T20:44:11.650Z"
+    }
+  },
+  "jenis": "intisari-bab",
+  "isi": {
+    "inti": "Menurut Syaikh Nawawi, 'ariyah adalah pembolehan memanfaatkan barang dengan cuma-cuma sementara barangnya tetap, dan peminjam menanggung kerusakan kecuali yang timbul dari pemakaian yang diizinkan.",
+    "ringkasan": "Penulis mendefinisikan 'ariyah, menyebut hukumnya yang bisa sunah, wajib, haram, makruh, atau mubah, lalu menguraikan empat rukunnya: pemberi pinjaman, peminjam, barang, dan sighat beserta syarat-syaratnya. Ia kemudian menjelaskan tanggungan peminjam atas kerusakan yang bukan karena pemakaian yang diizinkan, siapa yang dibenarkan saat berselisih, biaya pengembalian, dan hak kedua pihak untuk menarik kembali kapan saja beserta pengecualiannya, seperti tanah untuk kubur, kain untuk shalat fardu, kapal di tengah laut, dan tempat tinggal perempuan beridah.",
+    "gagasan": [
+      {
+        "judul": "Meminjamkan bisa menjadi wajib, haram, atau makruh, menurut penulis",
+        "isi": "Penulis mendefinisikan 'ariyah sebagai pembolehan memanfaatkan dengan cuma-cuma barang yang halal dimanfaatkan sementara barangnya tetap; pembolehan ini gugur bila ditolak, berbeda dengan pembolehan biasa. Meminjamkan sesudah diminta hukumnya sunah, dan pada awal Islam wajib. Ia bisa wajib, seperti meminjamkan kain untuk menolak panas atau dingin atau yang menjadi syarat sah shalat, tali untuk menyelamatkan orang tenggelam, dan pisau untuk menyembelih hewan yang dikhawatirkan mati. Ia haram, seperti meminjamkan hewan buruan kepada orang ihram, makruh, seperti meminjamkan budak muslim kepada orang kafir, dan bisa mubah.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [100002515],
+        "soal": {
+          "tanya": "Apa contoh meminjamkan yang wajib menurut penulis?",
+          "jawab": "Meminjamkan tali untuk menyelamatkan orang tenggelam atau kain yang menjadi syarat sah shalat."
+        }
+      },
+      {
+        "judul": "Barang pinjaman tidak harus milik pemberi pinjaman, menurut penulis",
+        "isi": "Menurut penulis, rukun 'ariyah empat. Pemberi pinjaman harus memilih sendiri dan sah berderma, sehingga orang yang dihajr tidak sah meminjamkan, kecuali safih meminjamkan tenaganya sendiri bila kerjanya bukan tujuan usaha. Peminjam harus tertentu dan layak menerima derma. Barang harus halal dimanfaatkan, manfaatnya dimiliki, dan barangnya tetap, walau tidak ditentukan, berbeda dengan ijarah. Pemberi pinjaman cukup memiliki manfaatnya, misalnya lewat sewa atau wakaf, bahkan sekadar hak khusus seperti anjing buruan. Sighatnya lafaz, tulisan dengan niat, atau isyarat orang bisu yang menunjukkan izin, dan cukup lafaz satu pihak dengan perbuatan pihak lain.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [100002516, 100002517, 100002518, 100002519, 100002520, 100002521],
+        "soal": {
+          "tanya": "Mengapa seseorang boleh meminjamkan barang yang tidak ia miliki, menurut penulis?",
+          "jawab": "Karena 'ariyah hanya berlaku atas manfaat, sehingga cukup ia memiliki manfaatnya."
+        }
+      },
+      {
+        "judul": "Peminjam tidak menanggung kerusakan karena pemakaian yang diizinkan, menurut penulis",
+        "isi": "Penulis menyebut peminjam menanggung nilai barang pada hari rusaknya, walau keduanya mensyaratkan tanpa tanggungan dan walau ia tidak lalai, seperti hewan yang jatuh ke sumur ketika berjalan, karena rusaknya terjadi saat pemakaian, bukan oleh pemakaian. Bila rusak karena pemakaian yang diizinkan, seperti tunggangan biasa lalu pincang atau pakaian biasa lalu usang, ia tidak menanggung, kecuali muatan pada kurban atau hadyu yang dinazarkan. Bila keduanya berselisih apakah kerusakan itu karena pemakaian yang diizinkan, peminjam dibenarkan dengan sumpahnya karena sulit mendatangkan bukti dan asalnya tanggungannya bebas, sebagaimana dalam an-Nihayah.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [100002522, 100002523],
+        "soal": {
+          "tanya": "Siapa yang dibenarkan bila berselisih apakah kerusakan terjadi karena pemakaian yang diizinkan, menurut penulis?",
+          "jawab": "Peminjam, dengan sumpahnya, karena sulit mendatangkan bukti dan asalnya tanggungannya bebas."
+        }
+      },
+      {
+        "judul": "Penarikan pinjaman terlarang sesudah jenazah diturunkan ke liang, menurut penulis",
+        "isi": "Menurut penulis, biaya pengembalian ditanggung peminjam, dan masing-masing pihak boleh menarik kembali kapan saja, juga pada pinjaman berjangka. Pengecualiannya antara lain tanah untuk mengubur jenazah selain kafir harbi dan murtad sesudah jenazah diturunkan ke liang kubur, kain kafan sesudah diletakkan, kain untuk menutup aurat dalam shalat fardu yang sudah dimulai, kapal bermuatan di tengah air yang dalam sampai tempat aman, dan tempat tinggal perempuan beridah bagi peminjamnya. Peminjam yang memakai barang sesudah penarikan tanpa tahu tidak wajib upah, tetapi wajib upah bila pemberi pinjaman telah gila, pingsan, atau wafat tanpa ia ketahui.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [100002524, 100002525],
+        "soal": {
+          "tanya": "Kapan pemberi pinjaman tanah untuk kubur tidak lagi boleh menarik pinjamannya, menurut penulis?",
+          "jawab": "Sesudah jenazah diturunkan ke ruang liang kubur, walau belum sampai ke dasarnya."
+        }
+      }
+    ],
+    "kutipan": [
+      {
+        "gagasan": 1,
+        "passage_id": 100002515,
+        "char_start": 27,
+        "char_end": 112,
+        "terjemahan": "Menurut syarak, 'ariyah adalah pembolehan memanfaatkan dengan cuma-cuma sesuatu yang halal dimanfaatkan sementara barangnya tetap."
+      }
+    ],
+    "istilah": []
+  }
+}

@@ -1,0 +1,165 @@
+{
+  "format": "surau-konten/1",
+  "edition_id": 10,
+  "section_id": 1000066,
+  "lang": "id",
+  "versi": 1,
+  "menggantikan": null,
+  "status": "draf",
+  "asal": {
+    "pembuat": "claude-code",
+    "model": "claude-opus-5-5",
+    "plugin": "surau-redaksi@0.2.3",
+    "skill": "intisari-bab@1",
+    "operator": "agen",
+    "dibuat": "2026-11-28T03:30:00+07:00"
+  },
+  "periksa": {
+    "mandiri": [
+      {
+        "ke": 1,
+        "nilai": "benar",
+        "catatan": "p3146-p3148: liwath seperti zina dengan pengecualian yang diperlakukan, ta'zir atas hewan dan mayat, pendapat qila dibunuh dengan empat cara, onani dan sihaq sesuai teks."
+      },
+      {
+        "ke": 2,
+        "nilai": "benar",
+        "catatan": "p3149-p3153: definisi qadzaf, syarat penuduh, delapan puluh dan empat puluh cambukan, lafaz tegas dan sindiran, pengecualian gurauan, dan membalas cacian dalam jumlah sesuai teks."
+      },
+      {
+        "ke": 3,
+        "nilai": "benar",
+        "catatan": "p3154-p3156: empat puluh dan dua puluh cambukan, pengakuan atau dua laki-laki, penolakan bau, mabuk, dan muntah, larangan hakim memakai pengetahuannya kecuali tuan sesuai teks."
+      },
+      {
+        "ke": 4,
+        "nilai": "benar",
+        "catatan": "p3156-p3159: pengecualian pelaku, zat padat memabukkan, tersedak suapan, dan tiga keadaan dalam kesimpulan penulis sesuai teks dan kutipan."
+      },
+      {
+        "ke": 5,
+        "nilai": "benar",
+        "catatan": "p3160-p3166: seperempat dinar dari hirz, tiga bentuk hirz, tiga rukun, dan empat syarat barang curian sesuai teks."
+      },
+      {
+        "ke": 6,
+        "nilai": "benar",
+        "catatan": "p3165-p3175: ghashab, syubhat kerabat, wakaf, barang masjid untuk penjagaan dan hiasan versus kepentingan jamaah, zakat, harta maslahat, dan pendapat azhar tentang suami istri sesuai teks."
+      },
+      {
+        "ke": 7,
+        "nilai": "benar",
+        "catatan": "p3176-p3184: urutan empat anggota, ta'zir dan penahanan nukilan asy-Syabramallisi, al-mu'tamad tentang sumpah yang dikembalikan, dan rujuk pengakuan sesuai teks dan kutipan."
+      }
+    ],
+    "independen": null,
+    "kode": {
+      "aturan": "konten@1",
+      "lolos": true,
+      "sumber_sha256": "9d256fe48f8f4ffeb9d4d899fad0cddd02acbdb20a216ac10308511e061ae99f",
+      "draf_sha256": "cae913d6dcd48303ff904163292348fccb1946ba1af6a4d36cf315546d510517",
+      "waktu": "2026-11-27T20:37:35.470Z"
+    }
+  },
+  "jenis": "intisari-bab",
+  "isi": {
+    "inti": "Menurut Syaikh Nawawi, liwath disamakan dengan zina, sedangkan qadzaf, minum khamar, dan pencurian masing-masing punya ukuran hukuman, syarat pelaku, dan cara penetapan yang ia rinci beserta pengecualiannya.",
+    "ringkasan": "Syaikh Nawawi membuka dengan cabang-cabang zina: liwath, mendatangi hewan, onani, dan sihaq. Ia lalu menjelaskan had qadzaf, syarat penuduh dan yang dituduh, ukuran cambuknya, serta lafaz tuduhan yang tegas dan sindiran, ditutup catatan tentang membalas cacian. Sesudah itu ia membahas had minum khamar, cara penetapannya, orang dan keadaan yang dikecualikan, termasuk zat padat yang memabukkan dan keadaan darurat. Bagian terakhir membahas had pencurian: nisab seperempat dinar, hirz, syarat barang curian, harta yang tidak menyebabkan potong tangan, urutan anggota yang dipotong, cara penetapan, rujuk dari pengakuan, dan sindiran hakim agar pelaku menarik pengakuan.",
+    "gagasan": [
+      {
+        "judul": "Liwath dihukum seperti zina, sedangkan mendatangi hewan cukup ta'zir menurut penulis",
+        "isi": "Penulis menyebut liwath, yaitu persetubuhan di dubur, dihukumi seperti zina dengan membedakan muhshan dan bukan, tetapi yang diperlakukan dicambuk dan diasingkan walau muhshan, bila ia mukallaf dan tidak dipaksa. Menyetubuhi istri di duburnya dita'zir bila diulang sesudah dilarang hakim. Mendatangi hewan atau mayat hanya dita'zir; ia juga menyebut pendapat yang dinukil dengan kata qila bahwa pelakunya dibunuh, dengan empat cara. Onani dengan tangan sendiri haram dan dita'zir, sihaq perempuan haram dan dita'zir, sedangkan onani dengan tangan istri atau budak perempuannya boleh.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [100003146, 100003147, 100003148],
+        "soal": {
+          "tanya": "Apa hukuman bagi orang yang mendatangi hewan menurut penjelasan penulis?",
+          "jawab": "Hanya ta'zir, baik hewan itu boleh dimakan atau tidak."
+        }
+      },
+      {
+        "judul": "Penuduh zina dicambuk delapan puluh kali bila merdeka, menurut penulis",
+        "isi": "Penulis mendefinisikan qadzaf sebagai menuduh zina dalam rangka mencela, bukan dalam rangka bersaksi, dan menyebutnya termasuk dosa besar terbesar sesudah membunuh dan zina. Penuduh yang terikat hukum, tahu keharamannya, tidak dipaksa, tidak diizinkan, dan bukan orang tua yang dituduh, bila menuduh orang muhshan, dicambuk delapan puluh kali bila merdeka dan empat puluh kali bila budak. Lafaz tegas seperti menyebut pezina menjadi qadzaf, sedangkan sindiran seperti menyebut fasik menjadi qadzaf hanya bila diniatkan; bila diingkari, ia dibenarkan dengan sumpah lalu dita'zir, kecuali bila ucapan itu gurauan. Orang yang dicaci boleh membalas sebanyak cacian itu dengan kata yang bukan dusta dan bukan tuduhan zina.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [100003149, 100003150, 100003151, 100003152, 100003153],
+        "soal": {
+          "tanya": "Berapa cambukan bagi penuduh zina yang berstatus budak menurut penulis?",
+          "jawab": "Empat puluh kali, sedangkan penuduh yang merdeka dicambuk delapan puluh kali."
+        }
+      },
+      {
+        "judul": "Had khamar hanya ditetapkan dengan pengakuan atau dua saksi laki-laki, menurut penulis",
+        "isi": "Menurut penulis, imam atau wakilnya mencambuk peminum khamar yang mukallaf, terikat hukum, tidak dipaksa, dan tahu keharamannya, empat puluh kali bila merdeka dan dua puluh bila bukan, walau ia tidak mabuk. Had ini ditetapkan dengan pengakuan atau kesaksian dua laki-laki, tidak dengan sumpah yang dikembalikan, tidak dengan satu laki-laki dan dua perempuan, dan tidak dengan bau, mabuk, atau muntah, karena mungkin ia keliru atau dipaksa dan had gugur karena syubhat. Hakim tidak menjatuhkan had dengan pengetahuannya sendiri, kecuali tuan atas budaknya. Laki-laki dicambuk berdiri dan perempuan duduk.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [100003154, 100003155, 100003156],
+        "soal": {
+          "tanya": "Mengapa bau khamar tidak cukup untuk menetapkan had menurut penulis?",
+          "jawab": "Karena mungkin ia meminumnya keliru atau dipaksa, dan had gugur karena syubhat."
+        }
+      },
+      {
+        "judul": "Minum khamar bisa haram dengan had, haram tanpa had, atau tidak haram, menurut penulis",
+        "isi": "Penulis mengecualikan anak kecil dan orang gila yang hanya dita'zir, kafir harbi dan semisalnya, orang yang dipaksa, dan orang yang dimaafkan karena tidak tahu keharamannya. Memasukkan khamar lewat dubur atau hidung, makanan yang dimasak dengannya, dan zat padat memabukkan seperti banyaknya ganja dan opium tidak menyebabkan had, walau sebagiannya haram. Orang yang tersedak suapan dan hanya menemukan khamar wajib menelannya dan tidak dihad. Ia menyimpulkan tiga keadaan: haram dengan had bila diminum sengaja tanpa uzur, haram tanpa had bila untuk haus atau obat yang belum sampai binasa, dan tidak haram sama sekali bila untuk menghindari binasa tanpa pengganti.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [100003156, 100003157, 100003158, 100003159],
+        "soal": {
+          "tanya": "Kapan minum khamar tidak haram dan tidak menyebabkan had menurut penulis?",
+          "jawab": "Bila tersedak suapan atau sangat haus sampai terancam binasa dan tidak menemukan minuman lain."
+        }
+      },
+      {
+        "judul": "Potong tangan butuh nisab seperempat dinar dari hirz, menurut penulis",
+        "isi": "Menurut penulis, imam memotong pergelangan tangan kanan pencuri baligh sesudah pemilik menuntut hartanya dan pencurian terbukti, bila ia mengeluarkan seperempat dinar emas murni atau senilainya dari hirz. Hirz bisa cukup dengan tempat yang kokoh saja, penjagaan saja, atau keduanya, dan ia merinci keadaan rumah yang terpisah dan yang di tengah permukiman. Rukun pencurian ada tiga: pencurian, pencuri, dan barang curian; jambret dan perampas tidak dipotong. Barang curian punya empat syarat: senilai seperempat dinar, milik orang lain, tidak ada syubhat bagi pencuri, dan berada dalam hirz.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [100003160, 100003161, 100003162, 100003163, 100003164, 100003166],
+        "soal": {
+          "tanya": "Apa saja empat syarat barang curian yang disebut penulis?",
+          "jawab": "Senilai seperempat dinar, milik orang lain, tanpa syubhat bagi pencuri, dan berada dalam hirz."
+        }
+      },
+      {
+        "judul": "Penulis membedakan harta wakaf, masjid, zakat, dan kerabat dalam potong tangan",
+        "isi": "Penulis menjelaskan pencuri tidak dipotong bila mencuri barang ghashab atau dari hirz ghashab, atau bila ada syubhat seperti harta bersama, harta orang tua atau anak, dan makanan di masa paceklik. Ia dipotong karena mencuri wakaf milik orang lain, dan karena mencuri pintu, tiang, atap, dan hiasan masjid, tetapi tidak karena tikar, lampu penerangan, dan mimbar yang dipakai untuk kepentingan jamaah. Mustahik zakat yang mencuri zakat dan muslim yang mencuri harta maslahat tidak dipotong. Lafaz yang ditandai kurung menyebut pendapat yang lebih kuat bahwa suami atau istri dipotong karena mencuri harta pasangannya yang terjaga darinya.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [100003165, 100003168, 100003169, 100003170, 100003171, 100003175],
+        "soal": {
+          "tanya": "Barang masjid apa yang menyebabkan potong tangan bila dicuri menurut penulis?",
+          "jawab": "Barang untuk menjaga dan menghiasi masjid, seperti pintu, tiang, atap, dan hiasannya."
+        }
+      },
+      {
+        "judul": "Pengakuan pencuri bisa ditarik untuk potong tangan tetapi tidak untuk harta, menurut penulis",
+        "isi": "Penulis menyebut urutan potong: tangan kanan, lalu kaki kiri pada pencurian kedua, tangan kiri pada yang ketiga, dan kaki kanan pada yang keempat; sesudah itu pencuri dita'zir dan ditahan sampai mati menurut nukilan asy-Syabramallisi. Lafaz yang ditandai kurung menyebut pencurian juga tetap dengan sumpah yang dikembalikan, tetapi penulis menegaskan bahwa al-mu'tamad menurut kebanyakan ulama sumpah itu tidak menetapkan potong tangan, hanya menetapkan harta. Rujuk dari pengakuan diterima untuk potong tangan, walau di tengah pelaksanaannya, tetapi tidak untuk harta, karena harta adalah hak manusia.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [100003176, 100003177, 100003178, 100003182, 100003183, 100003184],
+        "soal": {
+          "tanya": "Apa yang ditetapkan oleh sumpah yang dikembalikan dalam kasus pencurian menurut penulis?",
+          "jawab": "Sumpah itu menetapkan harta, tetapi tidak menetapkan potong tangan."
+        }
+      }
+    ],
+    "kutipan": [
+      {
+        "gagasan": 4,
+        "passage_id": 100003158,
+        "char_start": 0,
+        "char_end": 221,
+        "terjemahan": "Kesimpulannya, minum khamar kadang menyebabkan haram dan had, yaitu bila ia meminumnya untuk main-main dengan sengaja, tahu, dan tidak dipaksa; dan kadang menyebabkan haram tanpa had, bila ia meminumnya karena haus atau berobat dan keadaannya tidak sampai binasa."
+      },
+      {
+        "gagasan": 7,
+        "passage_id": 100003183,
+        "char_start": 0,
+        "char_end": 78,
+        "terjemahan": "Kesimpulannya, sumpah yang dikembalikan tidak menetapkan potong tangan, tetapi menetapkan harta."
+      }
+    ],
+    "istilah": []
+  }
+}

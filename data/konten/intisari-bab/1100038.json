@@ -1,0 +1,114 @@
+{
+  "format": "surau-konten/1",
+  "jenis": "intisari-bab",
+  "lang": "id",
+  "edition_id": 11,
+  "section_id": 1100038,
+  "versi": 1,
+  "menggantikan": null,
+  "status": "draf",
+  "isi": {
+    "inti": "Ash-Shafuri menghimpun riwayat dan kisah tentang keutamaan sedekah dan berbuat baik, serta menjawab sendiri beberapa pertanyaan tentang sedekah, seperti mengapa Nabi saw. tidak memakannya dan mengapa harta tidak berkurang karenanya.",
+    "ringkasan": "Ash-Shafuri membuka bab dengan riwayat tentang naungan sedekah dan manfaatnya di dunia dan akhirat, lalu menukil sedekah tanpa harta seperti tasbih dan senyum. Ia menukil banyak kisah orang bersedekah, dari Nabi saw. dengan delapan dirham sampai kisah Bani Israil, Nabi Dawud as., dan Ali ra. Ia menyebut perkara yang tidak boleh ditahan seperti air, garam, dan api, lalu menjawab pertanyaan tentang larangan sedekah bagi Nabi saw. dan tentang harta yang tidak berkurang. Bab ditutup dengan keutamaan berbuat baik, membalas kebaikan, dan memuliakan orang asing.",
+    "gagasan": [
+      {
+        "judul": "Sedekah menaungi pelakunya di dunia dan akhirat, menurut riwayat yang dinukil penulis",
+        "isi": "Ash-Shafuri menukil sabda bahwa setiap orang berada di bawah naungan sedekahnya sampai perkara manusia diputuskan, dan bahwa sedekah punya enam keutamaan: tiga di dunia, yaitu menambah rezeki, menambah harta, dan memakmurkan rumah, serta tiga di akhirat, yaitu menutup aurat, menaungi kepala, dan menjadi penghalang dari api. Ia menukil kisah budak perempuan Aisyah ra. yang dibebaskan dari neraka karena bersedekah setengah butir kurma, lalu riwayat bahwa tasbih, senyum, dan istigfar bagi orang beriman juga terhitung sedekah bagi yang tidak berharta.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [110000481, 110000482],
+        "soal": {
+          "tanya": "Apa tiga keutamaan sedekah di dunia menurut sabda yang dinukil penulis?",
+          "jawab": "Menambah rezeki, menambah harta, dan memakmurkan rumah."
+        }
+      },
+      {
+        "judul": "Sedikit sedekah berbuah banyak, menurut kisah-kisah yang dinukil penulis",
+        "isi": "Penulis menukil kisah Nabi saw. yang keluar membawa delapan dirham untuk membeli kemeja, lalu memberikan uangnya kepada budak perempuan yang kehilangan uang dan kemejanya kepada orang tua yang tidak berpakaian, hingga budak itu pun dimerdekakan tuannya. Ia menukil kisah budak seorang Yahudi yang bersedekah empat dirham di majelis Manshur bin Ammar, lalu tuannya memerdekakannya, memberinya empat ribu dirham, dan masuk Islam. Ia menambah kisah istri Habib al-Ajami dan kisah Aisyah ra. yang bersedekah dengan roti satu-satunya lalu mendapat hadiah kambing.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [110000482, 110000483, 110000484],
+        "soal": {
+          "tanya": "Berapa dirham yang dibawa Nabi saw. ke pasar dalam kisah yang dinukil penulis?",
+          "jawab": "Delapan dirham untuk membeli sebuah kemeja."
+        }
+      },
+      {
+        "judul": "Sedekah tidak menghapus kewajiban memutuskan perkara, menurut kisah Nabi Sulaiman as. yang dinukil penulis",
+        "isi": "Ash-Shafuri menukil kisah dua sekutu dari Bani Israil: yang satu membelanjakan hartanya untuk dunia, yang lain menyedekahkannya hingga jatuh miskin, lalu di akhirat yang bersedekah melihat temannya di tengah neraka; penulis menyebut bahwa begitulah ia menemukan kisah itu. Ia menukil kisah perempuan tua yang tepungnya diterbangkan angin; Nabi Dawud as. dua kali memberinya seribu dirham, lalu Nabi Sulaiman as. menegaskan bahwa memutuskan perkara wajib dan sedekah hanya keutamaan. Ia juga menukil kisah pemuda yang umurnya ditambah dua puluh tahun karena bersedekah dua puluh dirham.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [110000485, 110000486],
+        "soal": {
+          "tanya": "Apa alasan Nabi Sulaiman as. agar perempuan tua itu tetap meminta keputusan dalam kisah yang dinukil penulis?",
+          "jawab": "Memutuskan perkara itu wajib sedangkan sedekah hanya keutamaan, dan yang wajib lebih didahulukan."
+        }
+      },
+      {
+        "judul": "Air, garam, dan api tidak patut ditahan, menurut riwayat yang dinukil penulis",
+        "isi": "Penulis menukil riwayat Aisyah ra. bahwa tiga perkara tidak boleh ditolak bila diminta: air, garam, dan api. Memberi garam disebut seperti menyedekahkan semua yang dibuat lezat oleh garam, memberi api seperti menyedekahkan semua yang dimatangkannya, dan memberi minum di tempat yang tidak ada air seperti menghidupkan orang. Ia menukil pula jawaban Nabi saw. kepada Sa'd bin Ubadah bahwa sedekah paling besar pahalanya untuk ibunya yang wafat ialah memberi air minum, serta beberapa faedah tentang air, garam, dan besi.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [110000486, 110000487],
+        "soal": {
+          "tanya": "Sedekah apa yang disebut paling besar pahalanya ketika Sa'd bin Ubadah bertanya tentang ibunya, menurut riwayat yang dinukil penulis?",
+          "jawab": "Memberi air minum kepada orang lain."
+        }
+      },
+      {
+        "judul": "Sahabat yang bersedekah dibalas berlipat, menurut kisah-kisah yang dinukil penulis",
+        "isi": "Ash-Shafuri menukil kisah Umar bin Abdul Aziz yang menjual kembali madu yang dibeli dengan memakai kuda pos milik kaum muslimin dan menyerahkan kelebihannya ke baitulmal. Ia menukil kisah Ali ra. yang menyedekahkan enam dirham hasil menjual kain Fatimah ra., lalu membeli unta dari Jibril seharga seratus secara utang dan menjualnya kepada Mikail dengan untung enam puluh. Ia juga menukil kisah Usman ra. yang menebus baju besi Ali ra., dan kisah Usman ra. menyedekahkan kafilah gandum saat paceklik, karena Allah menjanjikan sepuluh kali lipat, lebih besar dari untung yang ditawarkan para pedagang.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [110000488],
+        "soal": {
+          "tanya": "Berapa keuntungan yang diperoleh Ali ra. sesudah menyedekahkan enam dirham dalam kisah yang dinukil penulis?",
+          "jawab": "Enam puluh dirham dari jual beli unta dengan Jibril dan Mikail."
+        }
+      },
+      {
+        "judul": "Larangan sedekah bagi Nabi saw. punya lima hikmah, menurut jawaban penulis",
+        "isi": "Ash-Shafuri menjawab mengapa Nabi saw. menganjurkan sedekah padahal haram memakannya: agar tidak ada yang mengira beliau menyuruhnya untuk diri sendiri, untuk menampakkan kemuliaan beliau, karena beliau rahmat bagi alam, karena tangan yang memberi lebih baik dari yang menerima, dan karena beliau menolak perbendaharaan bumi. Ia juga menjawab bahwa harta tidak berkurang karena sedekah sebab sedekah jatuh ke tangan Allah lalu dipelihara dan ditumbuhkan, dan bahwa sedekah menolak bala saat sedekah itu atau menolak bala hukuman, bukan bala ujian.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [110000488, 110000489, 110000490],
+        "soal": {
+          "tanya": "Bagaimana penulis menjelaskan bahwa harta tidak berkurang karena sedekah?",
+          "jawab": "Sedekah jatuh ke tangan Allah sebelum ke tangan peminta, lalu dipelihara dan ditumbuhkan, sehingga hakikatnya bertambah."
+        }
+      },
+      {
+        "judul": "Kebaikan wajib dibalas dan orang asing dimuliakan, menurut riwayat yang dinukil penulis",
+        "isi": "Penulis menukil kisah seorang saleh yang melindungi ular yang mengaku bertauhid lalu hendak dipatuknya, hingga datang malaikat yang menyebut dirinya kebaikan yang ia lakukan. Ia menukil sabda bahwa orang yang berbuat baik di dunia menjadi ahli kebaikan di akhirat, perintah membalas kebaikan atau mendoakan pelakunya, dan bahwa orang yang tidak berterima kasih kepada manusia tidak bersyukur kepada Allah. Ia menutup dengan riwayat keutamaan memuliakan orang asing dan kisah lelaki yang diterbangkan angin Nabi Sulaiman as. ke India tempat ajalnya ditetapkan.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [110000490, 110000491, 110000492],
+        "soal": {
+          "tanya": "Apa yang dianjurkan bagi orang yang tidak mampu membalas kebaikan, menurut sabda yang dinukil penulis?",
+          "jawab": "Mendoakan orang yang berbuat baik itu sampai yakin telah membalasnya."
+        }
+      }
+    ],
+    "kutipan": [],
+    "istilah": []
+  },
+  "asal": {
+    "pembuat": "claude-code",
+    "model": "claude-opus-5-5",
+    "plugin": "surau-redaksi@0.2.3",
+    "skill": "intisari-bab@1",
+    "operator": "agen",
+    "dibuat": "2026-11-28T15:20:00+07:00"
+  },
+  "periksa": {
+    "mandiri": [],
+    "independen": null,
+    "kode": {
+      "aturan": "konten@1",
+      "lolos": true,
+      "sumber_sha256": "ae9e8b5b1b178ed2c7d678439c770e492c0f3d16716312855e3ad44c93ae982a",
+      "draf_sha256": "8746f0ab776ca6e935f0a257ab087dbc7302be8898b7c4b8fe89fbc918f9376d",
+      "waktu": "2026-11-27T20:51:10.985Z"
+    }
+  }
+}

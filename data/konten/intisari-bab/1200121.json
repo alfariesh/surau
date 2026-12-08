@@ -1,0 +1,94 @@
+{
+  "format": "surau-konten/1",
+  "jenis": "intisari-bab",
+  "lang": "id",
+  "edition_id": 12,
+  "section_id": 1200121,
+  "versi": 1,
+  "menggantikan": null,
+  "status": "draf",
+  "isi": {
+    "inti": "Menurut al-Ghazali, orang awam termasuk dalam ijmak lewat persetujuan umum, tetapi penyelisihannya tidak diperhitungkan; yang diperhitungkan adalah pemilik perangkat ijtihad, termasuk ahli ushul.",
+    "ringkasan": "Al-Ghazali menjelaskan bahwa orang awam ikut bersepakat dalam perkara yang dipahami semua orang, dan dalam rincian mereka sepakat mengikuti ahli ijtihad, sehingga ijmak para mujtahid adalah ijmak seluruh umat. Bila seorang awam menyelisihi, ia menilai ijmak tetap terbentuk karena awam tidak punya perangkat dan sahabat sepakat tidak memperhitungkannya. Lalu ia membahas siapa yang diperhitungkan: ahli ushul lebih layak daripada penghafal furu', sedangkan ahli nahwu dan ahli kalam tergolong awam dalam fikih.",
+    "gagasan": [
+      {
+        "judul": "Orang awam ikut dalam ijmak lewat persetujuan umum kepada ahli ijtihad, menurut al-Ghazali",
+        "isi": "Menurut al-Ghazali, syariat ada yang dipahami awam dan khusus sekaligus, seperti shalat lima waktu dan wajibnya puasa, zakat, dan haji; di sini awam ikut bersepakat. Ada pula yang hanya dipahami kalangan khusus, seperti rincian hukum shalat dan jual beli; dalam hal ini awam bersepakat bahwa kebenaran adalah apa yang disepakati ahli hall wal 'aqd, tanpa menyimpan penyelisihan. Karena itu setiap yang disepakati para mujtahid juga disepakati dari pihak awam, seperti pasukan yang menyerahkan perdamaian kepada ahli pendapat lalu disebut kesepakatan seluruh pasukan.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [120001223, 120001224],
+        "soal": {
+          "tanya": "Bagaimana orang awam ikut dalam ijmak atas rincian hukum yang hanya dipahami kalangan khusus, menurut al-Ghazali?",
+          "jawab": "Mereka sepakat bahwa kebenaran adalah apa yang disepakati ahli hall wal 'aqd."
+        }
+      },
+      {
+        "judul": "Penyelisihan seorang awam tidak menghalangi ijmak, menurut pendapat yang dinilai paling sahih oleh penulis",
+        "isi": "Bila seorang awam menyelisihi kesepakatan kalangan khusus, sebagian orang menilai ijmak tidak terbentuk karena ia bagian dari umat. Penulis menilai paling sahih bahwa ijmak tetap terbentuk dengan dua dalil: awam tidak punya perangkat untuk mencari kebenaran, seperti anak kecil dan orang gila; dan dalil yang lebih kuat, sahabat sepakat bahwa awam tidak diperhitungkan dalam hal ini. Menurutnya awam yang berakal tidak akan menyelisihi, sebab ia menyerahkan yang tidak ia ketahui kepada yang tahu. Dalil bahwa awam berdosa bila menyelisihi ulama ia nilai tidak cukup untuk membuktikan hal ini.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [120001224, 120001225],
+        "soal": {
+          "tanya": "Apa dalil terkuat bahwa penyelisihan orang awam tidak menghalangi ijmak, menurut penulis?",
+          "jawab": "Sahabat telah sepakat bahwa orang awam tidak diperhitungkan dalam urusan ijmak."
+        }
+      },
+      {
+        "judul": "Ahli ushul yang menguasai sumber hukum lebih layak diperhitungkan daripada penghafal furu', menurut al-Ghazali",
+        "isi": "Sebagian kaum hanya memperhitungkan imam mazhab seperti asy-Syafi'i, Malik, dan Abu Hanifah, dan sebagian menambahkan fuqaha' penghafal furu' tetapi mengeluarkan ahli ushul. Al-Ghazali menilai yang benar justru ahli ushul yang menguasai cara menggali hukum lebih layak diperhitungkan, sebab yang dituntut adalah perangkat, bukan hafalan furu'. Buktinya, penyelisihan sahabat seperti al-Abbas, az-Zubair, Thalhah, dan Abu Ubaidah tetap diperhitungkan walau mereka tidak menonjol berfatwa. Ahli nahwu dan ahli kalam tidak diperhitungkan kecuali dalam masalah yang bertumpu pada ilmu mereka, dan masalah ini menurutnya ijtihadi.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [120001227, 120001228, 120001229, 120001230, 120001231],
+        "soal": {
+          "tanya": "Mengapa ahli nahwu dan ahli kalam tidak diperhitungkan dalam ijmak fikih, menurut al-Ghazali?",
+          "jawab": "Dalam ilmu ini mereka tergolong awam, kecuali bila masalahnya bertumpu pada nahwu atau ilmu kalam."
+        }
+      }
+    ],
+    "kutipan": [
+      {
+        "gagasan": 3,
+        "passage_id": 120001228,
+        "char_start": 0,
+        "char_end": 296,
+        "terjemahan": "Yang benar, ahli ushul yang mengenal sumber-sumber hukum dan cara mengambilnya dari mafhum dan manthuq, bentuk perintah, larangan, dan umum, serta cara memahami nash dan menetapkan illat lebih layak diperhitungkan pendapatnya daripada faqih yang menghafal furu'."
+      }
+    ],
+    "istilah": []
+  },
+  "asal": {
+    "pembuat": "claude-code",
+    "model": "claude-opus-5-5",
+    "plugin": "surau-redaksi@0.2.3",
+    "skill": "intisari-bab@1",
+    "operator": "agen",
+    "dibuat": "2026-11-28T04:25:00+07:00"
+  },
+  "periksa": {
+    "mandiri": [
+      {
+        "ke": 1,
+        "nilai": "benar",
+        "catatan": "p1223-p1224: dua bagian syariat, persetujuan umum awam kepada ahli hall wal 'aqd, dan perumpamaan pasukan sesuai teks."
+      },
+      {
+        "ke": 2,
+        "nilai": "benar",
+        "catatan": "p1224-p1225: dua pendapat, tarjih penulis dengan dua dalil (yang kedua lebih kuat), awam berakal menyerahkan, dan dalil dosa yang ia nilai tidak cukup sesuai teks; isi ayat tidak disebut."
+      },
+      {
+        "ke": 3,
+        "nilai": "benar",
+        "catatan": "p1226-p1231: pendapat kaum dinisbahkan dengan benar, pilihan penulis tentang ahli ushul, contoh sahabat, pengecualian nahwu dan kalam, serta sifat ijtihadi sesuai teks; kutipan tepat."
+      }
+    ],
+    "independen": null,
+    "kode": {
+      "aturan": "konten@1",
+      "lolos": true,
+      "sumber_sha256": "f5eb42a9e93530af5f0ed2563569bec50203a87b06291e0cca0e7b15757cb8cb",
+      "draf_sha256": "18a39562811da758c92c3501471e89f4422d4f3ff956a7cbe8f55f1a6c2248d5",
+      "waktu": "2026-11-27T20:43:22.426Z"
+    }
+  }
+}

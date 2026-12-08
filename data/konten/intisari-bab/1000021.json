@@ -1,0 +1,158 @@
+{
+  "format": "surau-konten/1",
+  "edition_id": 10,
+  "section_id": 1000021,
+  "lang": "id",
+  "versi": 1,
+  "menggantikan": null,
+  "status": "draf",
+  "asal": {
+    "pembuat": "claude-code",
+    "model": "claude-opus-5-5",
+    "plugin": "surau-redaksi@0.2.3",
+    "skill": "intisari-bab@1",
+    "operator": "agen",
+    "dibuat": "2026-11-28T03:30:00+07:00"
+  },
+  "periksa": {
+    "mandiri": [
+      {
+        "ke": 1,
+        "nilai": "benar",
+        "catatan": "p1906-p1912: empat cara menetapkan Ramadan, perbedaan dengan al-Qalyubi, kesaksian satu orang adil di hadapan hakim, kesamaan mathla' tanpa jarak qashar sesuai teks."
+      },
+      {
+        "ke": 2,
+        "nilai": "benar",
+        "catatan": "p1914-p1922: tiga syarat wajib, empat syarat sah, niat malam untuk fardu dan sebelum zawal untuk sunah, ta'yin, anjuran niat sebulan karena Imam Malik sesuai teks."
+      },
+      {
+        "ke": 3,
+        "nilai": "benar",
+        "catatan": "p1923-p1939: sengaja, tahu, pilihan, rincian keluarnya mani, liur murni, air mandi janabah tanpa menyelam, sepuluh pembatal sesuai teks."
+      },
+      {
+        "ke": 4,
+        "nilai": "benar",
+        "catatan": "p1940-p1949: tiga keadaan orang sakit, safar qashar dengan puasa lebih disukai tanpa bahaya, takut binasa dan menolong orang tenggelam, niat rukhsah, kaidah imsak sesuai teks."
+      },
+      {
+        "ke": 5,
+        "nilai": "benar",
+        "catatan": "p1950-p1966: kafarat atas yang menyetubuhi saja, sebelas syarat, syubhat menggugurkan seperti hudud, urutan kafarat dan empat macam kafarat sesuai teks."
+      },
+      {
+        "ke": 6,
+        "nilai": "benar",
+        "catatan": "p1967-p1980: empat macam berbuka, satu mud untuk fakir dan miskin, orang tua renta, hamil dan menyusui, penundaan qadha berulang tiap tahun, mayit dan kerabat yang berpuasa sesuai teks."
+      },
+      {
+        "ke": 7,
+        "nilai": "benar",
+        "catatan": "p1986-p2000: sepuluh sunah dan contoh tiga belas makruh, urutan kurma basah, kurma kering, air, manis, halwa sesuai teks."
+      }
+    ],
+    "independen": null,
+    "kode": {
+      "aturan": "konten@1",
+      "lolos": true,
+      "sumber_sha256": "d5b37583cc736609e06eaf0cd7f03e1815e00881036e6e1509ec4c55f35f99b5",
+      "draf_sha256": "c758800684d0738200cc1e9b055254f447cc9099518c2bd6d045518b5b78a50c",
+      "waktu": "2026-11-27T20:37:15.273Z"
+    }
+  },
+  "jenis": "intisari-bab",
+  "isi": {
+    "inti": "Menurut Syaikh Nawawi, puasa Ramadan wajib ditetapkan dengan salah satu dari empat cara, sah dengan niat dan menahan diri dari pembatal, serta melahirkan kewajiban qadha, kafarat, atau fidyah sesuai sebab berbukanya.",
+    "ringkasan": "Penulis membuka bab dengan hakikat puasa dan kewajiban Ramadan, empat cara menetapkan masuknya bulan, dan soal kesamaan mathla'. Ia lalu menyebut syarat wajib dan syarat sah, dua rukun puasa, yaitu niat dan menahan diri, beserta pembatal-pembatalnya dan yang dimaafkan. Sesudah itu ia menguraikan sebab yang membolehkan berbuka, kewajiban imsak, kafarat jima' dengan sebelas syaratnya, empat macam kafarat, empat macam berbuka di Ramadan, fidyah, serta puasa dan ibadah lain untuk orang yang telah wafat. Bab ditutup dengan sepuluh sunah dan tiga belas makruh puasa.",
+    "gagasan": [
+      {
+        "judul": "Masuknya Ramadan ditetapkan dengan salah satu dari empat cara, menurut penulis",
+        "isi": "Penulis menyebut puasa Ramadan wajib dengan salah satu dari empat hal: menyempurnakan Sya'ban tiga puluh hari, melihat hilal pada malam ketiga puluh, keputusan hakim berdasarkan kesaksian satu orang adil, atau dugaan hasil ijtihad bagi orang yang tidak tahu bulan, seperti tawanan. Orang yang melihat sendiri wajib berpuasa walau tidak adil, dan ini berbeda dengan pendapat al-Qalyubi bila hisab menyatakan hilal mustahil terlihat. Keputusan hakim berlaku bagi daerah yang mathla'-nya sama, yaitu terbit dan terbenamnya matahari dan bintang pada waktu yang sama, tanpa melihat jarak qashar.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [100001906, 100001907, 100001908, 100001910, 100001911, 100001912],
+        "soal": {
+          "tanya": "Apa ukuran kesamaan mathla' dua daerah menurut penulis?",
+          "jawab": "Terbenam dan terbitnya matahari dan bintang di kedua daerah terjadi pada waktu yang sama."
+        }
+      },
+      {
+        "judul": "Niat puasa fardu wajib di malam hari dan ditentukan jenisnya, menurut Syaikh Nawawi",
+        "isi": "Menurut Syaikh Nawawi, syarat wajib puasa ada tiga, yaitu Islam, taklif, dan mampu, sedangkan syarat sahnya empat, yaitu Islam, bersih dari haid dan nifas, berakal, dan waktu yang dapat dipuasai. Rukunnya dua, dan yang pertama niat untuk setiap hari. Puasa fardu, termasuk qadha, kafarat, dan nazar, wajib diniatkan di malam hari dan ditentukan jenisnya, sedangkan puasa sunah boleh diniatkan sebelum zawal selama belum ada yang membatalkan. Ia menganjurkan niat puasa sebulan penuh di awal Ramadan, karena itu mencukupi menurut Imam Malik, untuk berjaga bila lupa berniat di suatu malam.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [100001914, 100001915, 100001916, 100001918, 100001919, 100001922],
+        "soal": {
+          "tanya": "Mengapa penulis menganjurkan niat puasa sebulan penuh pada awal Ramadan?",
+          "jawab": "Karena niat itu mencukupi menurut Imam Malik, sehingga bisa diikuti bila lupa berniat di suatu malam."
+        }
+      },
+      {
+        "judul": "Puasa batal oleh pembatal yang dilakukan sengaja, tahu, dan atas pilihan sendiri, menurut penulis",
+        "isi": "Penulis menyebut puasa batal oleh jima', istimna', sengaja muntah, dan masuknya benda ke rongga tubuh melalui lubang terbuka, bila dilakukan dengan sengaja, tahu keharamannya, dan atas pilihan sendiri; orang yang lupa, jahil yang dimaafkan, dan yang dipaksa tidak batal. Keluarnya mani karena bersentuhan ia rinci menurut apa yang disentuh, ada atau tidaknya syahwat, dan ada atau tidaknya penghalang. Air liur yang suci dan murni dari tempatnya tidak membatalkan, begitu pula air mandi janabah yang tertelan tanpa menyelam. Pembatal lainnya haid, nifas, gila, pingsan sepanjang hari, dan murtad, sehingga seluruhnya sepuluh.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [100001923, 100001924, 100001927, 100001931, 100001934, 100001937],
+        "soal": {
+          "tanya": "Tiga syarat apa yang membuat makan atau minum membatalkan puasa menurut penulis?",
+          "jawab": "Dilakukan dengan sengaja, tahu keharamannya, dan atas pilihan sendiri, bukan karena dipaksa."
+        }
+      },
+      {
+        "judul": "Sakit, safar qashar, dan takut binasa membolehkan berbuka, menurut Syaikh Nawawi",
+        "isi": "Syaikh Nawawi membagi keadaan orang sakit menjadi tiga: bila ia menduga ada bahaya yang membolehkan tayamum, puasa makruh dan berbuka boleh; bila bahaya itu pasti atau kuat dugaannya, puasa haram dan berbuka wajib; bila sakitnya ringan, berbuka haram kecuali takut bertambah parah. Musafir dalam perjalanan qashar yang mubah boleh berbuka walau tidak berat, tetapi puasanya lebih disukai bila tidak membahayakan. Orang yang takut binasa, atau harus menolong orang tenggelam, juga boleh bahkan wajib berbuka, dan setiap yang mengambil keringanan wajib berniat rukhsah. Siapa yang tidak boleh berbuka padahal tahu harinya Ramadan wajib menahan diri sisa harinya.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [100001940, 100001942, 100001943, 100001944, 100001945, 100001949],
+        "soal": {
+          "tanya": "Kapan puasa orang sakit menjadi haram menurut Syaikh Nawawi?",
+          "jawab": "Bila bahaya yang membolehkan tayamum pasti terjadi atau kuat dugaannya, sehingga berbuka wajib."
+        }
+      },
+      {
+        "judul": "Kafarat jima' di siang Ramadan punya sebelas syarat, menurut penulis",
+        "isi": "Penulis menyebut orang yang merusak puasa Ramadan dengan jima' wajib qadha, ta'zir, dan kafarat, dan kafarat hanya atas pihak yang menyetubuhi. Ia meringkas syaratnya menjadi sebelas, di antaranya jima' itu merusak puasa dirinya sendiri, dilakukan pada puasa Ramadan yang pasti, ia berdosa karena puasa, dan tidak ada syubhat, karena kafarat seperti hudud gugur oleh syubhat. Kafaratnya memerdekakan budak mukmin yang sehat, bila tidak ada maka puasa dua bulan berturut-turut, dan bila tidak mampu memberi makan enam puluh orang miskin masing-masing satu mud. Ia juga menyebut empat macam kafarat: puasa, zhihar, pembunuhan tanpa memberi makan, dan sumpah yang bersifat pilihan.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [100001950, 100001951, 100001962, 100001963, 100001966],
+        "soal": {
+          "tanya": "Apa urutan kafarat jima' di siang Ramadan menurut penulis?",
+          "jawab": "Memerdekakan budak mukmin, lalu puasa dua bulan berturut-turut, lalu memberi makan enam puluh miskin."
+        }
+      },
+      {
+        "judul": "Fidyah satu mud per hari wajib karena hilangnya puasa atau penundaan qadha, menurut penulis",
+        "isi": "Penulis membagi berbuka di Ramadan menjadi empat: yang mewajibkan qadha saja, fidyah saja, qadha dan fidyah, dan yang tidak mewajibkan keduanya. Fidyah adalah satu mud makanan pokok untuk setiap hari, diberikan kepada fakir dan miskin. Orang tua renta yang tidak mampu berpuasa membayar fidyah tanpa qadha, sedangkan ibu hamil dan menyusui yang berbuka karena khawatir atas anaknya membayar qadha dan fidyah. Siapa menunda qadha tanpa uzur sampai datang Ramadan berikutnya wajib satu mud setiap hari, dan berulang setiap tahun. Bagi yang wafat sesudah sempat mengqadha, atau yang berbuka tanpa uzur, walinya memberi makan satu mud per hari dari peninggalannya, dan kerabatnya boleh berpuasa untuknya.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [100001967, 100001972, 100001974, 100001977, 100001979, 100001980],
+        "soal": {
+          "tanya": "Apa akibat menunda qadha Ramadan tanpa uzur sampai Ramadan berikutnya menurut penulis?",
+          "jawab": "Berdosa dan wajib fidyah satu mud untuk setiap hari, berulang setiap tahun penundaan."
+        }
+      },
+      {
+        "judul": "Puasa punya sepuluh sunah dan tiga belas makruh, menurut Syaikh Nawawi",
+        "isi": "Syaikh Nawawi menghitung sepuluh sunah puasa: sahur dan mengakhirkannya, menyegerakan berbuka, berbuka dengan kurma lalu air, doa sesudah berbuka, mandi janabah sebelum fajar, menjaga lisan, menahan diri dari syahwat yang mubah, memperbanyak sedekah dan tilawah di Ramadan, memperbanyak i'tikaf terutama sepuluh malam terakhir, mengkhatamkan Al-Qur'an, dan berturut-turut dalam qadha. Makruhnya tiga belas, di antaranya bersiwak sesudah zawal, mengakhirkan berbuka, berbekam, bertengkar, berdusta, mencium bagi yang tidak bergejolak syahwatnya, dan mengunyah permen karet yang tidak hancur.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [100001986, 100001987, 100001988, 100001996, 100001999, 100002000],
+        "soal": {
+          "tanya": "Bagaimana urutan keutamaan makanan untuk berbuka menurut Syaikh Nawawi?",
+          "jawab": "Kurma basah, lalu kurma kering, lalu air, lalu yang manis, lalu halwa."
+        }
+      }
+    ],
+    "kutipan": [
+      {
+        "gagasan": 4,
+        "passage_id": 100001949,
+        "char_start": 4,
+        "char_end": 143,
+        "terjemahan": "Setiap orang yang boleh berbuka padahal tahu hakikat hari itu tidak wajib menahan diri, tetapi disunahkan, dan setiap orang yang tidak boleh berbuka dalam keadaan itu wajib menahan diri."
+      }
+    ],
+    "istilah": []
+  }
+}

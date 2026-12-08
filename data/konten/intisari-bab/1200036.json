@@ -1,0 +1,78 @@
+{
+  "format": "surau-konten/1",
+  "jenis": "intisari-bab",
+  "lang": "id",
+  "edition_id": 12,
+  "section_id": 1200036,
+  "versi": 1,
+  "menggantikan": null,
+  "status": "draf",
+  "isi": {
+    "inti": "Menurut al-Ghazali, kelebihan di atas kadar paling sedikit dari kewajiban yang tidak berbatas, seperti mengusap kepala, adalah sunah, bukan bagian dari yang wajib.",
+    "ringkasan": "Masalah ini membahas kewajiban yang tidak punya batas tertentu, seperti mengusap kepala, thuma'ninah dalam rukuk dan sujud, dan lamanya berdiri. Sebagian kaum berpendapat seluruh perbuatan itu wajib karena perintahnya satu. Al-Ghazali memandang lebih tepat bahwa yang wajib hanya kadar paling sedikit yang sudah memenuhi nama perbuatan itu, sedangkan kelebihannya sunah, sebab meninggalkannya tidak diancam hukuman sama sekali.",
+    "gagasan": [
+      {
+        "judul": "Seluruh usapan kepala bernilai wajib karena perintahnya satu, menurut sebagian kaum",
+        "isi": "Sebagian kaum berpendapat bahwa orang yang mengusap seluruh kepalanya, atau memanjangkan thuma'ninah dan berdiri, menunaikan wajib pada seluruh perbuatannya. Alasan mereka, hubungan seluruh bagian dengan perintah itu sama, perintahnya satu yaitu perintah wajib, dan satu bagian tidak bisa dibedakan dari bagian lain, sehingga semuanya adalah pelaksanaan perintah. Al-Ghazali tidak memilih pendapat ini dan menilai pendapat lain lebih utama.",
+        "sikap": "refuted",
+        "jenis": "idea",
+        "dasar": [120000419],
+        "soal": {
+          "tanya": "Apa alasan kaum yang menganggap seluruh usapan kepala bernilai wajib?",
+          "jawab": "Perintahnya satu, yaitu perintah wajib, dan bagian-bagiannya tidak bisa dibedakan satu sama lain."
+        }
+      },
+      {
+        "judul": "Kelebihan dari kadar paling sedikit itu sunah, menurut al-Ghazali",
+        "isi": "Al-Ghazali menilai lebih utama dikatakan bahwa kelebihan di atas kadar paling sedikit adalah sunah, karena yang wajib hanya kadar paling sedikit yang sudah memenuhi nama perbuatan itu. Hal ini paling jelas pada thuma'ninah dan berdiri yang terjadi berurutan, juga pada usapan yang berurutan. Bila usapan terjadi sekaligus, tetap mungkin dikatakan kadar paling sedikitnya wajib dan sisanya sunah walau tidak bisa ditunjuk, sebab meninggalkan kelebihan itu sama sekali tidak diancam hukuman, sehingga batasan wajib tidak terpenuhi.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [120000419],
+        "soal": {
+          "tanya": "Mengapa kelebihan di atas kadar paling sedikit tidak tergolong wajib, menurut al-Ghazali?",
+          "jawab": "Meninggalkannya sama sekali tidak diancam hukuman, sehingga batasan wajib tidak terpenuhi padanya."
+        }
+      }
+    ],
+    "kutipan": [
+      {
+        "gagasan": 2,
+        "passage_id": 120000419,
+        "char_start": 527,
+        "char_end": 660,
+        "terjemahan": "Yang lebih utama adalah dikatakan: kelebihan di atas kadar paling sedikit itu sunah, sebab tidak wajib kecuali kadar paling sedikit yang sudah disebut dengan nama itu."
+      }
+    ],
+    "istilah": []
+  },
+  "asal": {
+    "pembuat": "claude-code",
+    "model": "claude-opus-5-5",
+    "plugin": "surau-redaksi@0.2.3",
+    "skill": "intisari-bab@1",
+    "operator": "agen",
+    "dibuat": "2026-11-28T11:00:00+07:00"
+  },
+  "periksa": {
+    "mandiri": [
+      {
+        "ke": 1,
+        "nilai": "benar",
+        "catatan": "p419 dibaca ulang: pendapat kaum (seluruhnya wajib karena perintahnya satu dan bagiannya tak terbedakan) setia; al-Ghazali menilai pendapat lain lebih utama, sikap refuted tepat."
+      },
+      {
+        "ke": 2,
+        "nilai": "benar",
+        "catatan": "p419: kelebihan sunah karena yang wajib hanya kadar paling sedikit, lebih jelas pada yang berurutan, alasan tanpa ancaman hukuman dan tanpa syarat pengganti sesuai teks; kutipan tepat."
+      }
+    ],
+    "independen": null,
+    "kode": {
+      "aturan": "konten@1",
+      "lolos": true,
+      "sumber_sha256": "3093ea13fa725f646681e243f0a67605c828c063d8a4cf8458ea5f30ec109d6b",
+      "draf_sha256": "756176562267b7c48ab8011fae1927e32b53b5877fd291614bce384515016781",
+      "waktu": "2026-11-27T20:29:40.762Z"
+    }
+  }
+}

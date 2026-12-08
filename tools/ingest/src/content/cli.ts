@@ -4,7 +4,8 @@
 //   pnpm konten impor <berkas…>        → cek lengkap, lalu salin ke data/konten/<jenis>/ (status draf)
 //   pnpm konten daftar                 → semua unit di data/konten beserta status dan pemeriksaannya
 //   pnpm konten calon <section_id>     → paragraf calon Faedah (layak saja; --semua: dengan alasan)
-//   --korpus produksi|staging          → korpus remote yang dibaca (bawaan produksi, sama dengan MCP)
+//   --korpus produksi|staging|lokal    → korpus yang dibaca (bawaan produksi, sama dengan MCP;
+//                                        lokal = build `pnpm ingest korpus` di data/build)
 //   --ganti                            → impor boleh menimpa unit yang ada bila versinya lebih tinggi
 //   --cap                              → cek: tulis cap kode baru ke periksa.kode berkas di data/konten
 //                                        yang lolos (sesudah perbaikan kecil; status kembali draf)
@@ -21,6 +22,7 @@ import {
 } from "node:fs";
 import { tmpdir } from "node:os";
 import { basename, join, relative, resolve, sep } from "node:path";
+import { DatabaseSync } from "node:sqlite";
 import { parseArgs } from "node:util";
 
 import {
@@ -37,6 +39,8 @@ import type { D1Db } from "@surau/db";
 import { z } from "zod";
 
 import { selectOnly } from "../llm/digest-staging.ts";
+import { sqliteD1 } from "../sqlite-d1.ts";
+import { CORPUS } from "../works/index.ts";
 
 const repo = resolve(import.meta.dirname, "../../../..");
 export const CONTENT_DIR = join(repo, "data/konten");
@@ -92,10 +96,22 @@ export async function checkOffline(input: unknown): Promise<OfflineResult> {
   return { ok: errors.length === 0, draft: parsed.data, errors, warnings: lint.warnings };
 }
 
-export const korpus = z.enum(["produksi", "staging"]);
+/** `lokal` = hasil `pnpm ingest korpus` di data/build (ADR-153): kitab yang belum dimuat ke staging. */
+export const korpus = z.enum(["produksi", "staging", "lokal"]);
 
-/** Binding D1 remote hanya-baca ke korpus produksi (DB yang dipakai MCP) atau staging. */
+/** Korpus hanya-baca: D1 remote produksi (DB yang dipakai MCP) atau staging, atau build lokal. */
 export async function openRemoteCorpus(which: z.infer<typeof korpus>) {
+  if (which === "lokal") {
+    const path = join(repo, "data/build", CORPUS.output);
+    if (!existsSync(path)) throw new Error(`${path} tidak ada. Jalankan: pnpm ingest korpus`);
+    const db = new DatabaseSync(path, { readOnly: true });
+    return {
+      db: selectOnly(sqliteD1(db)),
+      dispose: async () => {
+        db.close();
+      },
+    };
+  }
   const { getPlatformProxy } = await import("wrangler");
   let configPath = join(repo, "tools/ingest/wrangler.staging.jsonc");
   let tmp: string | null = null;

@@ -1,0 +1,158 @@
+{
+  "format": "surau-konten/1",
+  "edition_id": 10,
+  "section_id": 1000024,
+  "lang": "id",
+  "versi": 1,
+  "menggantikan": null,
+  "status": "draf",
+  "asal": {
+    "pembuat": "claude-code",
+    "model": "claude-opus-5-5",
+    "plugin": "surau-redaksi@0.2.3",
+    "skill": "intisari-bab@1",
+    "operator": "agen",
+    "dibuat": "2026-11-28T10:30:00+07:00"
+  },
+  "periksa": {
+    "mandiri": [
+      {
+        "ke": 1,
+        "nilai": "benar",
+        "catatan": "p51-p52: definisi, pendapat Ibnu ar-Rif'ah, pengingkar kafir kecuali jahil ma'dzur, penghapusan dosa menurut al-mu'tamad dan batasan asy-Syabramallisi yang disebut menyelisihi pendapat masyhur sesuai."
+      },
+      {
+        "ke": 2,
+        "nilai": "benar",
+        "catatan": "p53-p56: wajib sekali secara tidak segera, tahun 6, 8, 10 Hijriah, pengecualian yang menjadikannya segera, sunah menyegerakan karena khilaf Malik dan Ahmad, fardu kifayah menghidupkan Ka'bah sesuai."
+      },
+      {
+        "ke": 3,
+        "nilai": "benar",
+        "catatan": "p58-p70: lima tingkat syarat dan tujuh unsur kemampuan diri sesuai urutan teks; berhaji dengan harta haram berdosa tetapi gugur kewajibannya."
+      },
+      {
+        "ke": 4,
+        "nilai": "benar",
+        "catatan": "p72-p76: perwakilan dari harta mayat kecuali murtad, orang lumpuh dua marhalah, syarat wakil, dua macam sewa, dan pendapat ar-Ramli berbeda dengan al-Baghawi sesuai."
+      },
+      {
+        "ke": 5,
+        "nilai": "benar",
+        "catatan": "p77-p104: enam rukun, tidak diganti dam, rukun umrah selain wukuf, waktu wukuf, dan qadha luput wukuf beserta pengecualian terhalang sesuai."
+      },
+      {
+        "ke": 6,
+        "nilai": "benar",
+        "catatan": "p105-p115: sembilan syarat thawaf, perempuan haid yang ditinggal kafilah, dan kehati-hatian saat mencium Hajar Aswad sesuai."
+      },
+      {
+        "ke": 7,
+        "nilai": "kurang",
+        "catatan": "p130-p152: lima wajib dan urutan ifrad, tamattu', qiran sesuai; isi meringkas sunah haji dan rincian miqat sangat padat."
+      }
+    ],
+    "independen": null,
+    "kode": {
+      "aturan": "konten@1",
+      "lolos": true,
+      "sumber_sha256": "f5c1a59eefdd7ac754c1f9bbd86112fa53c0efa131a4c9fac9f883109e3eb83f",
+      "draf_sha256": "641c6bc0c2e02811892447158714ce4e531eec27fe50d04a87c00490b414f7c4",
+      "waktu": "2026-11-27T20:40:40.554Z"
+    }
+  },
+  "jenis": "intisari-bab",
+  "isi": {
+    "inti": "Menurut Syaikh Nawawi, haji dan umrah wajib sekali seumur hidup bagi mukallaf merdeka yang mampu, boleh ditunda dengan tekad, dan punya rukun yang tidak bisa diganti dam serta wajib yang bisa diganti dam.",
+    "ringkasan": "Syaikh Nawawi membuka dengan hakikat haji dan umrah, kedudukannya sebagai rukun Islam, dan keutamaannya menghapus dosa beserta batasan yang ia nukil. Ia lalu menjelaskan kewajibannya sekali seumur hidup secara tidak segera, lima tingkat syarat, tujuh unsur kemampuan dengan diri sendiri, dan kemampuan lewat orang lain beserta akad sewa haji. Sesudah itu ia menguraikan enam rukun haji, hukum luput wukuf, sa'i dan syaratnya, sembilan syarat thawaf dan sepuluh sunahnya, lima wajib haji dari miqat sampai melempar jumrah, lalu dua belas sunah haji.",
+    "gagasan": [
+      {
+        "judul": "Haji menghapus dosa termasuk tabi'at menurut al-mu'tamad, dengan batasan yang dinukil penulis",
+        "isi": "Penulis mendefinisikan haji sebagai menyengaja Ka'bah untuk nusuk disertai rukun-rukunnya, dan menukil pendapat Ibnu ar-Rif'ah bahwa haji adalah perbuatan itu sendiri. Nusuk ia sebut rukun Islam terakhir dan diketahui secara pasti dari agama, sehingga pengingkarnya kafir kecuali orang jahil yang dimaafkan. Haji menghapus dosa kecil dan besar, bahkan tabi'at, menurut al-mu'tamad bila ia wafat dalam hajinya atau sesudahnya sebelum sempat menunaikannya. Ia menukil asy-Syabramallisi yang membatasinya pada dosa melakukan, tanpa menggugurkan hak sesama manusia, dan menyebut pendapat itu menyelisihi kemutlakan pendapat lain yang masyhur.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [100002051, 100002052],
+        "soal": {
+          "tanya": "Menurut asy-Syabramallisi yang dinukil penulis, dosa apa yang dihapus oleh haji?",
+          "jawab": "Dosa melakukan perbuatan itu, tanpa menggugurkan hak sesama manusia seperti qishash dan pengembalian barang rampasan."
+        }
+      },
+      {
+        "judul": "Haji wajib sekali seumur hidup dan boleh ditunda, menurut penulis",
+        "isi": "Menurut penulis, haji dan umrah wajib bagi mukallaf merdeka yang mampu, sekali, dan boleh ditunda sesudah tahun pertama kemungkinan. Alasannya, haji difardukan tahun keenam Hijriah, Makkah ditaklukkan tahun kedelapan, tetapi Nabi saw. baru berhaji tahun kesepuluh. Penundaan boleh bila ia bertekad melakukannya; bila wafat sebelum menunaikannya, tampak bahwa ia bermaksiat sejak tahun terakhir kemungkinan. Kewajiban menjadi segera bila ia khawatir lumpuh, mati, atau hartanya binasa, bila merusak haji Islam, atau karena nazar. Menyegerakannya disunahkan untuk keluar dari khilaf Imam Malik dan Imam Ahmad, dan menghidupkan Ka'bah setiap tahun fardu kifayah.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [100002053, 100002054, 100002055, 100002056],
+        "soal": {
+          "tanya": "Apa alasan penulis bahwa kewajiban haji tidak harus segera?",
+          "jawab": "Haji difardukan tahun keenam Hijriah, tetapi Nabi saw. baru berhaji tahun kesepuluh walau Makkah ditaklukkan tahun kedelapan."
+        }
+      },
+      {
+        "judul": "Syarat haji bertingkat lima dan kemampuan diri punya tujuh unsur, menurut penulis",
+        "isi": "Penulis membagi syarat nusuk ke lima tingkat: sah secara mutlak (Islam dan waktu, yaitu Syawal sampai fajar hari nahr untuk haji, dan sepanjang tahun untuk umrah), sah dilakukan sendiri (ditambah tamyiz), sah nazarnya (ditambah taklif), jatuh sebagai fardu Islam (ditambah merdeka), dan wajib (ditambah kemampuan). Wali harta boleh berihram atas nama anak kecil dan orang gila. Kemampuan diri ada tujuh: bekal perjalanan, kendaraan bagi yang berjarak dua marhalah atau lebih, aman di jalan, air dan bekal di tempat biasanya dengan harga sepadan, pendamping bagi perempuan, sanggup bertahan di kendaraan tanpa bahaya berat, dan waktu yang cukup.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [100002058, 100002060, 100002062, 100002063, 100002064, 100002070],
+        "soal": {
+          "tanya": "Apa akibat berhaji dengan harta haram menurut penulis?",
+          "jawab": "Ia berdosa, tetapi kewajiban hajinya gugur."
+        }
+      },
+      {
+        "judul": "Haji dapat diwakilkan bagi mayat dan orang lumpuh, menurut penulis",
+        "isi": "Menurut penulis, kemampuan lewat orang lain mewajibkan haji diwakilkan dari harta peninggalan orang yang wafat dan masih punya kewajiban nusuk, kecuali orang murtad karena ia bukan ahli ibadah. Orang lumpuh yang berjarak dua marhalah atau lebih dari Makkah wajib mewakilkan, sedangkan yang lebih dekat harus berhaji sendiri, kecuali sakitnya membuatnya tak sanggup bergerak sama sekali. Wakil harus tidak lumpuh, terpercaya, dan sudah menunaikan fardunya. Sewa haji ada dua: sewa atas diri orang tertentu dan sewa atas tanggungan. Menurut yang dipegang ar-Ramli, sewa tanggungan yang disyaratkan dikerjakan sendiri batal, berbeda dengan nukilan dari al-Baghawi.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [100002072, 100002073, 100002074, 100002075, 100002076],
+        "soal": {
+          "tanya": "Mengapa haji tidak boleh diwakilkan untuk orang murtad menurut penulis?",
+          "jawab": "Karena orang murtad bukan termasuk ahli ibadah."
+        }
+      },
+      {
+        "judul": "Enam rukun haji tidak dapat diganti dam, menurut penulis",
+        "isi": "Penulis menyebut rukun haji enam: ihram (niat masuk haji), wukuf di Arafah, thawaf ifadhah, sa'i tujuh kali antara Shafa dan Marwah, menghilangkan rambut (paling sedikit tiga helai), dan tertib pada sebagian besar rukun. Rukun ini tidak diganti dam, harus dikerjakan, dan selain wukuf semuanya rukun umrah. Wukuf cukup dengan hadir di bagian tanah Arafah antara tergelincir matahari tanggal sembilan Dzulhijjah dan fajar hari nahr, tidak di udaranya. Yang luput wukuf bertahalul dengan amalan umrah dan wajib mengqadha segera tahun berikutnya, kecuali luputnya karena terhalang lalu menempuh jalan lain yang lebih jauh.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [100002077, 100002079, 100002080, 100002087, 100002088, 100002104],
+        "soal": {
+          "tanya": "Kapan waktu wukuf di Arafah menurut penulis?",
+          "jawab": "Antara tergelincir matahari tanggal sembilan Dzulhijjah dan terbit fajar hari nahr."
+        }
+      },
+      {
+        "judul": "Penulis menghitung sembilan syarat thawaf, di antaranya suci dan tujuh putaran",
+        "isi": "Menurut penulis, syarat thawaf dalam semua jenisnya ada sembilan: suci dari hadats dan najis, menutup aurat, niat bila thawaf berdiri sendiri di luar nusuk, mulai dari Hajar Aswad sejajar dengan seluruh bahu, menjadikan Ka'bah di sebelah kiri, seluruh badan dan pakaian berada di luar Ka'bah termasuk udara syadzarwan, tujuh putaran secara yakin, di dalam masjid, dan tidak dipalingkan ke tujuan lain. Perempuan haid yang khawatir tertinggal kafilah sebelum thawaf rukun boleh pergi, lalu bertahalul seperti orang terhalang di tempat yang sulit kembali, dan thawaf tetap menjadi tanggungannya.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [100002105, 100002110, 100002111, 100002113, 100002114, 100002115],
+        "soal": {
+          "tanya": "Apa yang perlu diperhatikan saat mencium Hajar Aswad menurut penulis?",
+          "jawab": "Kedua kaki tetap di tempatnya sampai badan tegak kembali agar tidak berada di udara syadzarwan."
+        }
+      },
+      {
+        "judul": "Lima wajib haji dapat diganti dam, berbeda dari dua belas sunahnya, menurut penulis",
+        "isi": "Penulis menyebut wajib haji lima: ihram dari miqat, bermalam di Muzdalifah sesaat pada paruh kedua malam, bermalam di Mina pada malam-malam tasyrik sebagian besar malam, thawaf wada' bagi yang hendak bepergian sejauh jarak qashar, dan melempar jumrah; masing-masing diganti dam bila ditinggalkan. Miqat ia bedakan bagi penduduk Makkah, orang dari luar miqat, dan yang tinggal di antara keduanya. Sunah haji ada dua belas, dimulai ifrad yang paling utama, lalu tamattu', lalu qiran, kemudian mandi-mandi sunah, memakai wewangian sebelum ihram, talbiyah, thawaf qudum, dan seterusnya.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [100002130, 100002131, 100002137, 100002140, 100002142, 100002152],
+        "soal": {
+          "tanya": "Bagaimana urutan keutamaan ifrad, tamattu', dan qiran menurut penulis?",
+          "jawab": "Ifrad paling utama, lalu tamattu', lalu qiran."
+        }
+      }
+    ],
+    "kutipan": [
+      {
+        "gagasan": 2,
+        "passage_id": 100002056,
+        "char_start": 0,
+        "char_end": 137,
+        "terjemahan": "Nusuk tidak wajib menurut asal syariat kecuali sekali seumur hidup, dan kadang wajib lebih dari itu karena sebab tertentu, seperti nazar dan qadha ketika merusak nusuk sunah."
+      }
+    ],
+    "istilah": []
+  }
+}

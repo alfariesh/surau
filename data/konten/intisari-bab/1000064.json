@@ -1,0 +1,158 @@
+{
+  "format": "surau-konten/1",
+  "edition_id": 10,
+  "section_id": 1000064,
+  "lang": "id",
+  "versi": 1,
+  "menggantikan": null,
+  "status": "draf",
+  "asal": {
+    "pembuat": "claude-code",
+    "model": "claude-opus-5-5",
+    "plugin": "surau-redaksi@0.2.3",
+    "skill": "intisari-bab@1",
+    "operator": "agen",
+    "dibuat": "2026-11-28T16:00:00+07:00"
+  },
+  "periksa": {
+    "mandiri": [
+      {
+        "ke": 1,
+        "nilai": "benar",
+        "catatan": "p1055-p1056: hak istri, raj'i dan bain hamil kecuali alat kebersihan, tujuh hak, penyerahan tidak sempurna sesuai."
+      },
+      {
+        "ke": 2,
+        "nilai": "benar",
+        "catatan": "p1056-p1057: satu mud, dua mud, satu setengah mud dan definisinya, penyerahan di tengah hari sesuai."
+      },
+      {
+        "ke": 3,
+        "nilai": "benar",
+        "catatan": "p1057-p1058: gugur bila makan bersama, pengecualian tanpa izin wali, lauk, garam, alat makan sesuai."
+      },
+      {
+        "ke": 4,
+        "nilai": "benar",
+        "catatan": "p1060-p1062: pakaian enam bulan, milik dan pinjaman, alat kebersihan, yang tidak wajib, air mandi karena suami sesuai."
+      },
+      {
+        "ke": 5,
+        "nilai": "benar",
+        "catatan": "p1062-p1066: tempat tinggal, kaidah milik dan pakai, sewa atau pinjam, satu pelayan dan syaratnya sesuai."
+      },
+      {
+        "ke": 6,
+        "nilai": "benar",
+        "catatan": "p1066-p1067: gugur karena nusyuz walau sesaat, menolak sentuhan, uzur dan pembuktiannya sesuai."
+      },
+      {
+        "ke": 7,
+        "nilai": "benar",
+        "catatan": "p1068-p1070: keluar tanpa izin, keperluan yang dikecualikan, bepergian sendiri dan bersama suami sesuai."
+      }
+    ],
+    "independen": null,
+    "kode": {
+      "aturan": "konten@1",
+      "lolos": true,
+      "sumber_sha256": "d442d7059010a6a50ad9fb6c40b6899819a4388b09d53ef85103a3ab1bab711e",
+      "draf_sha256": "9a31fd34f5302680aca8f980edd8f5fc354d30e3ce07193a84c562183ee899dc",
+      "waktu": "2026-11-27T20:47:49.657Z"
+    }
+  },
+  "jenis": "intisari-bab",
+  "isi": {
+    "inti": "Menurut Syaikh Nawawi, suami wajib memberi istri yang menyerahkan diri sepenuhnya nafkah, pakaian, tempat tinggal, dan pelayan menurut kadar yang ia rinci, dan kewajiban itu gugur karena nusyuz.",
+    "ringkasan": "Penulis menyebut hak istri yang menyerahkan diri sepenuhnya: makanan, lauk, pakaian, tempat tinggal, alat kebersihan, perabot, dan pelayan, serta siapa yang tidak berhak. Ia merinci kadar nafkah menurut keadaan suami, gugurnya nafkah bila istri makan bersama suami, lauk, alat makan, pakaian per enam bulan, dan alat kebersihan, serta yang tidak wajib seperti wewangian dan obat. Ia lalu menjelaskan tempat tinggal, kaidah hak milik dan hak pakai, kewajiban pelayan, dan gugurnya semua itu karena nusyuz, berupa menolak bersenang-senang, keluar rumah tanpa izin, atau bepergian sendiri.",
+    "gagasan": [
+      {
+        "judul": "Istri yang menyerahkan diri sepenuhnya berhak atas nafkah, pakaian, dan tempat tinggal, menurut penulis",
+        "isi": "Menurut penulis, istri yang menyerahkan dirinya dengan penyerahan sempurna, walaupun ia dzimmi, budak, sakit, atau mulia nasabnya, berhak atas nafkah, pakaian, dan tempat tinggal; istri yang ditalak raj'i dan istri bain yang hamil mendapat hal yang sama kecuali alat kebersihan. Ia menukil syair sebagian ulama yang menghitung tujuh hak istri: makanan, lauk, pakaian, tempat tinggal, alat kebersihan, perabot rumah, dan pelayan bila ia terbiasa dilayani di rumah keluarganya. Penyerahan yang tidak sempurna, seperti istri kecil yang belum kuat digauli atau yang hanya menyerahkan diri di rumah tertentu, tidak mewajibkan nafkah.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [100003055, 100003056],
+        "soal": {
+          "tanya": "Hak apa yang tidak didapat istri yang ditalak raj'i menurut penulis?",
+          "jawab": "Alat kebersihan; selebihnya ia mendapat hak yang sama dengan istri."
+        }
+      },
+      {
+        "judul": "Kadar nafkah harian diukur dari keadaan suami, satu sampai dua mud, menurut penulis",
+        "isi": "Penulis menyebut nafkah istri ditetapkan menurut keadaan suami walaupun ia masih kecil, dan ia berdalil dengan ayat tentang hal itu. Setiap fajar wajib satu mud makanan dari makanan pokok yang umum di tempat istri bagi suami yang miskin walaupun penghasilannya sangat luas, dan bagi budak walaupun mukatab atau sebagian merdeka; dua mud bagi suami kaya, yaitu yang tidak menjadi miskin karena dibebani dua mud; dan satu setengah mud bagi yang menengah. Bila penyerahan diri terjadi di tengah hari, istri mendapat bagian sisa hari itu, sedangkan istri yang nusyuz lalu kembali tidak mendapat nafkah hari itu.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [100003056, 100003057],
+        "soal": {
+          "tanya": "Berapa mud nafkah harian bagi suami yang menengah menurut penulis?",
+          "jawab": "Satu setengah mud makanan setiap hari."
+        }
+      },
+      {
+        "judul": "Nafkah gugur bila istri makan bersama suami secara wajar, menurut penulis",
+        "isi": "Menurut penulis, bila istri yang rasyid dengan kerelaannya, atau yang tidak rasyid dengan izin walinya, makan bersama suami sebagaimana biasa sampai cukup, nafkahnya gugur, karena para istri di berbagai masa merasa cukup dengan itu dan orang-orang, termasuk para mujtahid, menjalaninya. Bila istri tidak rasyid makan tanpa izin walinya, nafkahnya tidak gugur, dan bila ia makan kurang dari cukup, ia menuntut selisihnya. Nafkah disertai lauk yang umum di tempatnya menurut musim, termasuk buah, serta garam, air minum, biaya menggiling dan memasak, dan alat makan dari tembikar, batu, atau kayu; tambahan selebihnya termasuk kemewahan.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [100003057, 100003058],
+        "soal": {
+          "tanya": "Kapan nafkah istri yang tidak rasyid tidak gugur walaupun ia makan bersama suami menurut penulis?",
+          "jawab": "Bila ia makan bersama suami tanpa izin walinya."
+        }
+      },
+      {
+        "judul": "Pakaian istri adalah hak milik, sedangkan obat dan wewangian tidak wajib, menurut penulis",
+        "isi": "Penulis menyebut suami wajib memberi pakaian secukupnya setiap enam bulan untuk musim dingin dan panas, sesuai tinggi badan dan iklim negeri: gamis, kain, kerudung, alas kaki, dan selimut di musim dingin. Pakaian istri adalah pemberian milik dan imbalan walaupun tidak ia pakai, berbeda dengan pakaian budak yang hanya pinjaman pakai. Suami juga wajib memberi alat kebersihan seperti sisir dan minyak menurut kebiasaan negerinya, tetapi tidak wajib wewangian, inai, celak, perhiasan, obat, maupun upah dokter; bila suami membawakan perhiasan dan memintanya berhias, istri wajib memakainya. Air mandi karena sebab dari suami, seperti persetubuhan dan melahirkan, wajib atasnya.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [100003060, 100003061, 100003062],
+        "soal": {
+          "tanya": "Air mandi karena sebab apa yang wajib ditanggung suami menurut penulis?",
+          "jawab": "Air mandi karena sebab dari suami, seperti persetubuhan dan melahirkan anaknya, bukan karena haid."
+        }
+      },
+      {
+        "judul": "Hak milik diukur dari keadaan suami dan hak pakai dari keadaan istri, menurut penulis",
+        "isi": "Menurut penulis, suami wajib menyediakan tempat tinggal yang layak bagi istri menurut kebiasaan, tempat ia aman atas diri dan hartanya. Kaidahnya, segala yang berupa pemberian milik, seperti nafkah, pakaian, dan bejana, diukur dengan keadaan suami, sedangkan yang berupa hak pakai, seperti tempat tinggal dan pelayan, diukur dengan keadaan istri. Tempat tinggal tidak harus milik suami; cukup sewaan atau pinjaman. Bila istri termasuk yang biasa dilayani, suami wajib menyediakan satu pelayan, berupa perempuan, anak kecil, mahram, atau orang yang terpotong kemaluannya, baik suami kaya, menengah, maupun miskin.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [100003062, 100003063, 100003064, 100003065, 100003066],
+        "soal": {
+          "tanya": "Dengan keadaan siapa tempat tinggal dan pelayan diukur menurut kaidah yang disebut penulis?",
+          "jawab": "Dengan keadaan istri, karena keduanya berupa hak pakai, bukan pemberian milik."
+        }
+      },
+      {
+        "judul": "Semua tanggungan gugur karena nusyuz walaupun sesaat, menurut penulis",
+        "isi": "Penulis menyebut semua tanggungan istri gugur menurut ijmak karena nusyuz, yaitu keluar dari ketaatan kepada suami, walaupun sesaat dan walaupun istri tidak berdosa, seperti anak kecil, orang gila, atau yang dipaksa. Nusyuz terjadi dengan menolak bersenang-senang walaupun sekadar sentuhan, kecuali penolakan manja. Tanggungan tidak gugur bila penolakan karena uzur, seperti kemaluan suami terlalu besar yang dibuktikan empat perempuan, penyakit yang dibuktikan dua dokter laki-laki, atau luka. Seringnya suami bersetubuh atau lambat keluar mani tidak termasuk uzur kecuali menimbulkan kesulitan yang biasanya tidak tertanggung.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [100003066, 100003067],
+        "soal": {
+          "tanya": "Penolakan istri karena sebab apa yang tidak menggugurkan nafkah menurut penulis?",
+          "jawab": "Penolakan karena uzur, seperti penyakit yang membahayakan bila digauli atau luka di kemaluannya."
+        }
+      },
+      {
+        "judul": "Keluar rumah tanpa izin menggugurkan nafkah kecuali karena keperluan yang dikecualikan, menurut penulis",
+        "isi": "Menurut penulis, nusyuz juga terjadi bila istri keluar dari rumah tanpa izin dan tanpa dugaan rela suami; ia boleh berpegang pada kebiasaan yang menunjukkan kerelaan orang seperti suaminya. Ia boleh keluar bila rumah hampir roboh dengan tanda yang jelas, takut atas diri atau hartanya, mendatangi kadi untuk menuntut haknya, belajar atau bertanya urusan agama yang ia perlukan bila suami tidak mencukupinya, atau mencari nafkah bila suami tidak mampu. Bepergian sendiri tanpa izin, atau dengan izin untuk keperluannya sendiri, menggugurkan nafkah, sedangkan bepergian bersama suami dengan izinnya atau untuk keperluan suami tidak menggugurkannya.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [100003068, 100003069, 100003070],
+        "soal": {
+          "tanya": "Bolehkah istri keluar rumah untuk belajar urusan agama tanpa izin suami menurut penulis?",
+          "jawab": "Boleh bila ia memerlukannya dan suami atau mahramnya yang tepercaya tidak mencukupinya."
+        }
+      }
+    ],
+    "kutipan": [
+      {
+        "gagasan": 5,
+        "passage_id": 100003063,
+        "char_start": 0,
+        "char_end": 174,
+        "terjemahan": "Kaidahnya, segala yang berupa pemberian milik, seperti nafkah, pakaian, dan bejana, diukur dengan keadaan suami, sedangkan yang berupa hak pakai, seperti tempat tinggal dan pelayan, diukur dengan keadaan istri."
+      }
+    ],
+    "istilah": []
+  }
+}

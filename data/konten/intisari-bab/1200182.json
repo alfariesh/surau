@@ -1,0 +1,165 @@
+{
+  "format": "surau-konten/1",
+  "jenis": "intisari-bab",
+  "lang": "id",
+  "edition_id": 12,
+  "section_id": 1200182,
+  "versi": 1,
+  "menggantikan": null,
+  "status": "draf",
+  "isi": {
+    "inti": "Menurut al-Ghazali, bentuk perintah \"kerjakanlah\" tanpa qarinah pasti menuntut perbuatan, tetapi apakah tuntutan itu wajib atau sunah tidak diketahui, sehingga ia memilih tawaqquf.",
+    "ringkasan": "Al-Ghazali menegaskan bahwa perselisihan sebenarnya bukan tentang ada tidaknya bentuk perintah, melainkan tentang kata \"kerjakanlah\" yang lepas dari qarinah. Ia meringkas lima belas pemakaian perintah menjadi empat, lalu membahas dua tahap: kata itu pasti menuntut perbuatan, dan antara wajib dan sunah ia memilih tawaqquf karena tidak ada nukilan yang menetapkannya. Ia menjawab tiga pertanyaan atas dalilnya, membantah pendapat bahwa perintah untuk sunah, lalu pendapat bahwa perintah untuk wajib beserta dalil bahasa dan syariatnya. Penutupnya membahas perintah sesudah larangan.",
+    "gagasan": [
+      {
+        "judul": "Perselisihan bukan soal adanya bentuk perintah, tetapi makna kata kerjakanlah, menurut al-Ghazali",
+        "isi": "Al-Ghazali menilai salah judul perselisihan apakah perintah punya bentuk, sebab ucapan pembuat syariat yang menyebut kata memerintahkan atau mewajibkan jelas menunjukkan perintah dan wajib. Yang diperselisihkan adalah apakah kata kerjakanlah menunjukkan perintah bila lepas dari qarinah. Kata itu dipakai dalam lima belas makna dan larangan dalam tujuh makna. Menurutnya para ahli ushul memperbanyak hitungan karena gemar memperbanyak, dan yang sebenarnya hanya empat: wajib, sunah, irsyad, dan mubah; irsyad berbeda dari sunah karena untuk maslahat dunia.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [120001761, 120001763, 120001764, 120001765],
+        "soal": {
+          "tanya": "Apa beda irsyad dan sunah menurut al-Ghazali?",
+          "jawab": "Sunah untuk pahala akhirat, sedangkan irsyad untuk mengingatkan maslahat dunia."
+        }
+      },
+      {
+        "judul": "Kata kerjakanlah pasti menuntut perbuatan, bukan mubah atau ancaman, menurut al-Ghazali",
+        "isi": "Pada tahap pertama al-Ghazali menyatakan jauh dari benar orang yang menganggap kata kerjakanlah musytarak antara mubah, ancaman, dan tuntutan. Semua bahasa membedakan kerjakanlah, jangan kerjakan, dan kalau mau kerjakanlah, sebagaimana membedakan bentuk lampau, akan datang, dan sekarang. Ia juga menolak pendapat yang membawanya kepada mubah karena itu tingkat paling rendah: kata itu juga bisa berarti ancaman, dan yang ragu wajib tawaqquf. Kesimpulannya, kata itu menunjukkan unggulnya sisi berbuat atas meninggalkan.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [120001767, 120001768, 120001769, 120001770, 120001771],
+        "soal": {
+          "tanya": "Mengapa al-Ghazali menolak membawa kata kerjakanlah kepada makna mubah?",
+          "jawab": "Kata itu juga bisa berarti ancaman, dan membawanya ke tingkat terendah adalah istishhab, bukan mencari asal pembuatan bahasa."
+        }
+      },
+      {
+        "judul": "Antara wajib dan sunah, al-Ghazali memilih tawaqquf karena tidak ada nukilan",
+        "isi": "Pada tahap kedua, sebagian menganggap kata itu untuk wajib, sebagian untuk sunah, dan sebagian tawaqquf. Al-Ghazali memilih tawaqquf. Asal pembuatan bahasa hanya diketahui lewat akal atau nukilan; akal tidak berperan dalam bahasa, nukilan ahad bukan hujah, dan nukilan mutawatir tidak ada dalam empat jalannya. Ia menjawab tiga keberatan: pembedaan perintah dari mubah dan ancaman dikenal lewat penelusuran pemakaian; tawaqquf bukan mazhab, tetapi menahan diri dari menisbatkan kepada orang Arab yang tidak mereka nyatakan; dan ia tidak memastikan kata itu musytarak.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [120001772, 120001773, 120001774, 120001775, 120001776, 120001779],
+        "soal": {
+          "tanya": "Mengapa menurut al-Ghazali asal makna kata perintah tidak bisa diketahui lewat akal?",
+          "jawab": "Karena akal tidak berperan dalam menetapkan bahasa; bahasa hanya diketahui lewat nukilan."
+        }
+      },
+      {
+        "judul": "Kaum yang menganggap perintah untuk sunah dibantah al-Ghazali dari tiga segi",
+        "isi": "Pendapat bahwa perintah untuk sunah dipegang banyak ahli kalam, yaitu Mu'tazilah, dan sekelompok fuqaha; sebagian menisbatkannya kepada asy-Syafi'i, padahal ia menyatakan perintah ragu antara sunah dan wajib. Alasan mereka: kata itu dibawa kepada kadar bersama, yaitu tuntutan, sedangkan ancaman hukuman tidak diketahui. Al-Ghazali menjawab: ini penalaran, bukan nukilan bahasa; kalau kadar paling yakin yang diambil, mestinya mubah; dan sunah sendiri memuat bolehnya ditinggalkan, padahal itu juga tidak diketahui. Hadis tentang mengerjakan sebatas kemampuan juga tidak menunjukkan sunah, karena setiap kewajiban bersyarat kemampuan.",
+        "sikap": "refuted",
+        "jenis": "idea",
+        "dasar": [120001780, 120001781, 120001782, 120001783, 120001784, 120001787],
+        "soal": {
+          "tanya": "Apa jawaban al-Ghazali yang ia sebut paling tepat atas alasan kaum yang memilih sunah?",
+          "jawab": "Sunah memuat bolehnya ditinggalkan, sedangkan lafaz tidak menunjukkan bolehnya ditinggalkan, sehingga statusnya sebagai sunah pun diragukan."
+        }
+      },
+      {
+        "judul": "Dalil bahasa kaum yang mewajibkan perintah ditolak penulis sebagai klaim tanpa bukti",
+        "isi": "Bagi penulis, semua bantahan atas mazhab sunah berlaku juga di sini, ditambah bahwa sunah sungguh termasuk perintah, sehingga bila perintah untuk wajib maka pada sunah ia menjadi kiasan. Kaum yang mewajibkan berkata orang yang diperintah memahami wajibnya; penulis menjawab pemahaman itu dari qarinah. Mereka berkata wajib itu penting sehingga mesti punya bentuk; ia menjawab sunah juga penting, dan wajib punya kata lain. Mereka berkata hanya tersisa makna wajib; ia menjawab ada bagian keempat, yaitu tidak bermakna apa pun tanpa qarinah. Bahasa juga ditetapkan lewat nukilan, bukan kias atas larangan.",
+        "sikap": "refuted",
+        "jenis": "idea",
+        "dasar": [120001788, 120001789, 120001790, 120001791],
+        "soal": {
+          "tanya": "Mengapa penulis menolak mengkiaskan perintah kepada larangan dalam masalah wajib?",
+          "jawab": "Karena bahasa ditetapkan lewat nukilan, bukan kias; lagi pula menurutnya larangan pun ragu antara makruh dan haram."
+        }
+      },
+      {
+        "judul": "Dalil syariat bagi wajibnya setiap perintah tidak tegas, menurut penulis",
+        "isi": "Penulis menilai dalil syariat lebih dekat, tetapi tidak ada yang tegas. Ayat-ayat tentang taat dan ancaman bagi yang menyalahi perintah Rasul masih diperselisihkan, umum, atau tertuju pada pokok agama. Hadis Barirah, siwak, Abu Sa'id al-Khudri, dan al-Aqra' bin Habis adalah riwayat ahad yang tidak bisa menetapkan pokok seperti ini, dan masing-masing punya makna lain. Klaim ijmak umat juga dinilainya mengada-ada atas umat; kepastian wajibnya shalat, zakat, puasa, dan haramnya zina diketahui dari qarinah dan ancaman yang banyak, bukan dari bentuk perintah semata.",
+        "sikap": "refuted",
+        "jenis": "idea",
+        "dasar": [120001792, 120001793, 120001794, 120001796, 120001797, 120001799],
+        "soal": {
+          "tanya": "Dari mana umat memastikan wajibnya shalat dan zakat menurut penulis?",
+          "jawab": "Dari qarinah dan ancaman yang sangat banyak sepanjang masa kenabian, bukan dari bentuk perintah semata."
+        }
+      },
+      {
+        "judul": "Perintah sesudah larangan karena suatu sebab hanya mengangkat celaan, menurut pilihan al-Ghazali",
+        "isi": "Tentang kata kerjakanlah sesudah larangan, sebagian kaum menganggap larangan sebelumnya tidak berpengaruh, dan sebagian menganggapnya qarinah ke arah mubah. Al-Ghazali memilih perincian: bila larangan itu datang karena sebab dan perintah dikaitkan dengan hilangnya sebab itu, kebiasaan pemakaian menunjukkan perintah itu hanya mengangkat celaan sehingga hukum kembali seperti semula. Bila tidak demikian, bentuk itu tetap pada keraguan asalnya. Adapun bila yang dipakai ucapan bahwa mereka diperintah berburu sesudah halal, maknanya wajib atau sunah, bukan mubah.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [120001803, 120001804, 120001805],
+        "soal": {
+          "tanya": "Apa pengaruh larangan yang datang karena suatu sebab terhadap perintah sesudahnya, menurut al-Ghazali?",
+          "jawab": "Perintah itu hanya mengangkat celaan, sehingga hukumnya kembali seperti sebelum larangan."
+        }
+      }
+    ],
+    "kutipan": [
+      {
+        "gagasan": 1,
+        "passage_id": 120001764,
+        "char_start": 337,
+        "char_end": 445,
+        "terjemahan": "Segi-segi ini dihitung para ahli ushul karena kegemaran mereka memperbanyak, dan sebagiannya seperti saling tumpang tindih."
+      },
+      {
+        "gagasan": 3,
+        "passage_id": 120001773,
+        "char_start": 316,
+        "char_end": 497,
+        "terjemahan": "Yang terpilih adalah bahwa perkara ini ditawaqqufkan. Dalil pastinya: keberadaannya sebagai lafaz yang dibuat untuk salah satu bagian itu tidak lepas dari diketahui lewat akal atau nukilan."
+      }
+    ],
+    "istilah": []
+  },
+  "asal": {
+    "pembuat": "claude-code",
+    "model": "claude-opus-5-5",
+    "plugin": "surau-redaksi@0.2.3",
+    "skill": "intisari-bab@1",
+    "operator": "agen",
+    "dibuat": "2026-11-28T12:05:00+07:00"
+  },
+  "periksa": {
+    "mandiri": [
+      {
+        "ke": 1,
+        "nilai": "benar",
+        "catatan": "p1761-p1765: kesalahan judul perselisihan, lima belas dan tujuh pemakaian, komentar kegemaran memperbanyak, empat makna pokok, dan beda irsyad-sunah sesuai teks; isi ayat contoh tidak disebut."
+      },
+      {
+        "ke": 2,
+        "nilai": "benar",
+        "catatan": "p1767-p1771: penolakan musytarak antara mubah, ancaman, dan tuntutan; analogi bentuk waktu; jawaban fa in qila dua segi (ancaman, istishhab); kesimpulan unggulnya sisi berbuat setia."
+      },
+      {
+        "ke": 3,
+        "nilai": "benar",
+        "catatan": "p1772-p1779: tiga pendapat, pilihan tawaqquf, dalil akal/nukilan dan empat jalan mutawatir, serta jawaban tiga pertanyaan sesuai teks; jawaban ketiga memang menolak memastikan musytarak."
+      },
+      {
+        "ke": 4,
+        "nilai": "benar",
+        "catatan": "p1780-p1787: pemegang pendapat sunah (Mu'tazilah, sekelompok fuqaha, nisbah kepada asy-Syafi'i yang sebenarnya ragu), tiga jawaban, dan jawaban hadis kemampuan sesuai teks; sikap refuted tepat."
+      },
+      {
+        "ke": 5,
+        "nilai": "benar",
+        "catatan": "p1788-p1791: tambahan bantahan kiasan pada sunah, empat syubhat bahasa dan jawabannya, termasuk pilihan penulis bahwa larangan ragu antara tanzih dan haram, sesuai teks."
+      },
+      {
+        "ke": 6,
+        "nilai": "benar",
+        "catatan": "p1792-p1801: dalil ayat, empat hadis ahad, dan klaim ijmak dijawab; kepastian wajib dari qarinah; tidak menulis isi ayat atau status hadis, hanya menyebut ahad seperti teks."
+      },
+      {
+        "ke": 7,
+        "nilai": "kurang",
+        "catatan": "p1803-p1805: tiga pendapat dan perincian pilihan penulis setia; bagian keraguan asal diringkas tanpa rincian tersingkirnya kemungkinan mubah karena teksnya samar."
+      }
+    ],
+    "independen": null,
+    "kode": {
+      "aturan": "konten@1",
+      "lolos": true,
+      "sumber_sha256": "41783cd7f3955c6a052417af359144747f744d1483a951995c201429a8f672ab",
+      "draf_sha256": "a032b798ec9310d9c271ee91a5ac67c25d2768e6a4052f99897c7edb99410aa7",
+      "waktu": "2026-11-27T20:41:42.683Z"
+    }
+  }
+}

@@ -1,0 +1,158 @@
+{
+  "format": "surau-konten/1",
+  "jenis": "intisari-bab",
+  "lang": "id",
+  "edition_id": 12,
+  "section_id": 1200288,
+  "versi": 1,
+  "menggantikan": null,
+  "status": "draf",
+  "isi": {
+    "inti": "Menurut al-Ghazali, tarjih hanya berlaku di antara dua zhann, tidak di antara dua hal yang pasti, dan kewajibannya ditetapkan ijmak para salaf yang mendahulukan riwayat yang lebih kuat.",
+    "ringkasan": "Al-Ghazali menutup quthb keempat dengan tarjih. Ia mengurutkan dalil yang diperiksa mujtahid, mulai dari ijmak, lalu menjelaskan bahwa tarjih hanya terjadi di antara dua zhann dan bahwa kewajibannya ditetapkan ijmak. Ia merinci tujuh belas penguat dari sisi jalur periwayatan dan matan, lima penguat dari luar, dan enam hal yang dikira penguat padahal bukan. Bab terakhir membahas tarjih antar-'illah: sepuluh dari kekuatan ashl dan sekitar dua puluh lainnya, sebagian ia nilai lemah. Ia menegaskan bahwa sebagian tarjih hanya menghasilkan zhann bagi sebagian mujtahid.",
+    "gagasan": [
+      {
+        "judul": "Mujtahid memeriksa ijmak lebih dulu sebelum Kitab dan sunah, menurut al-Ghazali",
+        "isi": "Al-Ghazali menyebut mujtahid wajib mengembalikan pandangannya kepada ketiadaan hukum asal sebelum syariat, lalu mencari dalil sam'i yang mengubahnya. Yang pertama diperiksa adalah ijmak, karena Kitab dan sunah bisa dinasakh, dan ijmak yang menyalahi keduanya menjadi dalil pasti adanya nasakh. Lalu Kitab dan sunah yang sampai secara mutawatir pada satu tingkat, lalu keumuman dan lahiriah Kitab, lalu pengkhususnya berupa kabar ahad dan qiyas, lalu qiyas atas nash. Bila dua dalil setara, ia tawaqquf menurut satu pendapat dan memilih menurut pendapat lain.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [120003166, 120003167],
+        "soal": {
+          "tanya": "Mengapa ijmak diperiksa lebih dulu daripada Kitab dan sunah, menurut al-Ghazali?",
+          "jawab": "Kitab dan sunah bisa dinasakh, dan ijmak yang menyalahi keduanya menjadi dalil pasti adanya nasakh."
+        }
+      },
+      {
+        "judul": "Tarjih hanya terjadi di antara dua zhann, bukan dua yang pasti, menurut al-Ghazali",
+        "isi": "Al-Ghazali menjelaskan bahwa zhann bertingkat kekuatannya, sedangkan ilmu yang pasti tidak lebih kuat satu dari yang lain walau sebagian lebih jelas. Karena itu dua nash pasti yang bertentangan tidak ditarjih; yang datang belakangan menasakh yang pertama. Dua 'illah pasti yang bertentangan juga mustahil, berbeda dengan 'illah yang diduga, karena zhann berbeda menurut orangnya. Bila dua zhann setara, ada yang mewajibkan tawaqquf dan ada yang memilih. Ilmu dan zhann pun tidak mungkin berhimpun, sebab menduga kebalikan dari yang diketahui berarti ragu terhadapnya.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [120003170, 120003171, 120003172, 120003173],
+        "soal": {
+          "tanya": "Mengapa dua nash yang pasti dan bertentangan tidak bisa ditarjih, menurut al-Ghazali?",
+          "jawab": "Ilmu yang pasti tidak bertingkat kekuatannya; salah satunya pasti menasakh yang lain."
+        }
+      },
+      {
+        "judul": "Wajibnya tarjih ditetapkan ijmak para salaf, bukan dalam kesaksian, menurut penulis",
+        "isi": "Ditanya mengapa satu zhann didahulukan padahal masing-masing wajib diikuti bila sendirian, penulis menjawab bahwa ibadah bisa saja datang dengan menyamakan keduanya, tetapi ijmak menunjukkan sebaliknya. Para salaf mendahulukan sebagian riwayat karena ilmu, jumlah, keadilan, dan kedudukan perawinya, misalnya riwayat istri-istri Nabi saw. dan riwayat Aisyah ra. tentang bertemunya dua khitan. Begitu pula bila cabang lebih mirip salah satu dari dua ashl. Dalam kesaksian tidak ada tarjih dengan jumlah karena para ahli ijmak tidak melakukannya, sebab bab kesaksian dibangun di atas ta'abbud.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [120003176, 120003177, 120003178],
+        "soal": {
+          "tanya": "Mengapa kesaksian tidak ditarjih dengan banyaknya saksi, menurut penulis?",
+          "jawab": "Para ahli ijmak tidak melakukannya, karena bab kesaksian dibangun di atas ta'abbud."
+        }
+      },
+      {
+        "judul": "Dua kabar yang bertentangan dikompromikan dulu, lalu ditarjih dengan tujuh belas sebab, menurut al-Ghazali",
+        "isi": "Al-Ghazali menegaskan bahwa pertentangan dua kabar berarti salah satunya dusta atau dinasakh, kecuali bisa dikompromikan dengan menempatkannya pada dua keadaan. Bila tidak bisa dan urutannya tidak diketahui, yang lebih kuat diambil. Ia menyebut tujuh belas penguat dari sisi jalur periwayatan dan matan, antara lain matan yang tidak goyah, perawi yang dikenal teliti, riwayat yang didengar langsung lebih kuat dari yang tertulis, perawi yang mengalami sendiri peristiwanya, kesesuaian dengan amalan penduduk Madinah, dan jumlah perawi, walau satu perawi adil bisa lebih kuat dari dua orang.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [120003180, 120003181, 120003182, 120003188, 120003192, 120003201],
+        "soal": {
+          "tanya": "Apa yang dilakukan sebelum mentarjih dua kabar yang bertentangan, menurut al-Ghazali?",
+          "jawab": "Mengompromikan keduanya dengan menempatkan pada dua keadaan, atau mengenali mana yang datang belakangan."
+        }
+      },
+      {
+        "judul": "Beberapa hal yang dikira penguat kabar sebenarnya bukan penguat, menurut al-Ghazali",
+        "isi": "Al-Ghazali menyebut lima penguat dari luar kabar, seperti cara memakai kabar pada tempatnya, kabar yang tidak merendahkan kedudukan sahabat, dan kabar yang memang dimaksudkan menjelaskan hukum yang diperselisihkan. Ia lalu menyebut enam hal yang dikira penguat padahal bukan: diamalkan sebagian umat atau imam, karena mereka tidak wajib ditaklid; kabar yang asing, yang bila sahih tetap tidak dikalahkan; kabar yang menggugurkan had, yang oleh sebagian kaum dianggap lebih utama; kabar perbuatan yang menetapkan dan menafikan; kabar yang menetapkan pembebasan budak; dan kabar yang melarang atas yang membolehkan. Untuk beberapa di antaranya, alasannya hal itu tidak membedakan kejujuran perawi.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [120003202, 120003204, 120003206, 120003210, 120003212, 120003216],
+        "soal": {
+          "tanya": "Mengapa kabar yang menggugurkan had tidak didahulukan atas kabar yang mewajibkannya, menurut al-Ghazali?",
+          "jawab": "Hal itu tidak membuat kejujuran perawi dalam menukil lafaz berbeda tingkatnya."
+        }
+      },
+      {
+        "judul": "Tarjih 'illah kembali kepada lima pokok, dimulai dari kekuatan ashl, menurut al-Ghazali",
+        "isi": "Al-Ghazali menyebut tarjih 'illah kembali kepada lima hal: kekuatan ashl tempat 'illah diambil, kekuatan 'illah itu sendiri, kekuatan jalan penetapannya, penguat hukumnya, dan kesaksian ushul. Dari sisi ashl ada sepuluh, antara lain ashl yang diketahui dharuri lebih kuat dari yang diketahui lewat nazhar, karena pengingkar yang dharuri kafir; ashl yang tidak diperselisihkan nasakhnya; ashl yang tetap dengan kabar mutawatir atas kabar ahad; ashl yang disepakati pengguna qiyas; dan ashl yang mengubah ketiadaan hukum asal. Ia menegaskan bahwa yang ditarjih adalah 'illah yang diduga, bukan ashl yang diketahui.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [120003219, 120003225, 120003226, 120003228, 120003233, 120003235],
+        "soal": {
+          "tanya": "Mengapa ashl yang diketahui secara dharuri lebih kuat dari ashl yang diketahui lewat nazhar?",
+          "jawab": "Pengingkar yang dharuri menjadi kafir, sedangkan pengingkar yang nazhari tidak."
+        }
+      },
+      {
+        "judul": "Sebagian tarjih 'illah yang diajukan kaum ahli qiyas dinilai lemah oleh al-Ghazali",
+        "isi": "Dari sekitar dua puluh tarjih lain, al-Ghazali menilai sebagian lemah: tarjih dengan nash pasti, karena zhann hilang di hadapan yang pasti; mengembalikan hukum kepada hukum; 'illah yang lebih sering terjadi; mendahulukan 'illah yang menjalar atas yang terbatas bagi yang tidak menganggap 'illah terbatas rusak; 'illah yang menetapkan atas yang menafikan; dan 'illah yang hukumnya lebih ringan atau lebih berat. Sebagian lain ia terima atau tidak ia jauhkan, seperti 'illah berupa sebab, 'illah dengan dua ashl yang bersaksi, dan menyamakan sesuatu dengan sejenisnya. Ia menutup bahwa sebagian tarjih itu lemah dan hanya menghasilkan zhann bagi sebagian mujtahid.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [120003237, 120003245, 120003253, 120003254, 120003261, 120003271],
+        "soal": {
+          "tanya": "Mengapa tarjih dengan 'illah yang lebih sering terjadi dinilai jauh oleh al-Ghazali?",
+          "jawab": "Pengaruh 'illah hanya ada di tempat ia terwujud, bukan di tempat ia tidak ada."
+        }
+      }
+    ],
+    "kutipan": [
+      {
+        "gagasan": 2,
+        "passage_id": 120003170,
+        "char_start": 0,
+        "char_end": 210,
+        "terjemahan": "Ketahuilah bahwa tarjih hanya berlaku di antara dua zhann, karena zhann berbeda-beda kekuatannya, dan hal itu tidak terbayang pada dua hal yang diketahui, sebab sebagian ilmu tidak lebih kuat dan lebih dominan dari sebagian yang lain."
+      }
+    ],
+    "istilah": []
+  },
+  "asal": {
+    "pembuat": "claude-code",
+    "model": "claude-opus-5-5",
+    "plugin": "surau-redaksi@0.2.3",
+    "skill": "intisari-bab@1",
+    "operator": "agen",
+    "dibuat": "2026-11-28T03:53:52+07:00"
+  },
+  "periksa": {
+    "mandiri": [
+      {
+        "ke": 1,
+        "nilai": "benar",
+        "catatan": "p3166-p3167: urutan dalil dari ijmak sampai qiyas dan tawaqquf atau memilih bila setara sesuai teks; klaim ijmak tidak dinasakh dibuang karena teks sumber ambigu."
+      },
+      {
+        "ke": 2,
+        "nilai": "benar",
+        "catatan": "p3170-p3173: tarjih hanya antara dua zhann, dua nash dan dua 'illah pasti, dan mustahilnya ilmu berhimpun dengan zhann sesuai teks; kutipan tepat."
+      },
+      {
+        "ke": 3,
+        "nilai": "benar",
+        "catatan": "p3176-p3178: wajibnya tarjih karena ijmak salaf, contoh riwayat istri Nabi saw. dan Aisyah ra., dan kesaksian berbasis ta'abbud sesuai teks."
+      },
+      {
+        "ke": 4,
+        "nilai": "benar",
+        "catatan": "p3180-p3201: kompromi dulu lalu tarjih, contoh tujuh belas penguat dan catatan satu perawi adil bisa lebih kuat sesuai teks."
+      },
+      {
+        "ke": 5,
+        "nilai": "benar",
+        "catatan": "p3202-p3217: lima penguat luar dan enam yang bukan penguat sesuai teks; alasan kejujuran perawi dibatasi pada beberapa butir karena butir lain punya alasan sendiri."
+      },
+      {
+        "ke": 6,
+        "nilai": "benar",
+        "catatan": "p3219-p3235: lima pokok tarjih 'illah dan contoh sepuluh dari sisi ashl sesuai teks, termasuk catatan bahwa yang ditarjih 'illah yang diduga."
+      },
+      {
+        "ke": 7,
+        "nilai": "benar",
+        "catatan": "p3237-p3271: tarjih yang dinilai lemah (dengan syarat untuk 'illah menjalar) dan yang diterima atau tidak dijauhkan sesuai teks; penutup tentang zhann sebagian mujtahid tepat."
+      }
+    ],
+    "independen": null,
+    "kode": {
+      "aturan": "konten@1",
+      "lolos": true,
+      "sumber_sha256": "1ab60ad758af13b75639bca7c0a53fce1e66927c254f58f446e4f9c17734c778",
+      "draf_sha256": "fc2b9234cbf650879e92b20187aaf32f5636a36b77c9e67097dab73a122bf3a5",
+      "waktu": "2026-11-27T20:54:19.825Z"
+    }
+  }
+}

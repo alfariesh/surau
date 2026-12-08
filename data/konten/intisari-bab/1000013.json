@@ -1,0 +1,150 @@
+{
+  "format": "surau-konten/1",
+  "edition_id": 10,
+  "section_id": 1000013,
+  "lang": "id",
+  "versi": 1,
+  "menggantikan": null,
+  "status": "draf",
+  "asal": {
+    "pembuat": "claude-code",
+    "model": "claude-opus-5-5",
+    "plugin": "surau-redaksi@0.2.3",
+    "skill": "intisari-bab@1",
+    "operator": "agen",
+    "dibuat": "2026-11-28T11:00:00+07:00"
+  },
+  "periksa": {
+    "mandiri": [
+      {
+        "ke": 1,
+        "nilai": "benar",
+        "catatan": "p1097-p1102: lima belas dan sebelas kalimat, sunah kifayah dan 'ain, azan lebih utama dari jamaah beserta dua perumpamaannya sesuai teks."
+      },
+      {
+        "ke": 2,
+        "nilai": "benar",
+        "catatan": "p1104-p1110: hak fardu bukan waktu (muktamad), shalat berturut-turut, perempuan dan khuntsa, ash-shalatu jami'ah sekali, dan jenazah tanpa seruan sesuai teks."
+      },
+      {
+        "ke": 3,
+        "nilai": "benar",
+        "catatan": "p1112-p1119: delapan syarat (tiga pada pelaku, lima pada keduanya), azan pertama subuh sejak tengah malam, Jumat tidak, iqamah dalam waktu sesuai teks."
+      },
+      {
+        "ke": 4,
+        "nilai": "benar",
+        "catatan": "p1120-p1125: tatswib, tujuh belas dan dua puluh satu kalimat, dua azan subuh, tarji', telunjuk, suara tidak dikeraskan bila shalat sudah dikerjakan, iqamah tidak sesuai teks."
+      },
+      {
+        "ke": 5,
+        "nilai": "benar",
+        "catatan": "p1127-p1132: berdiri, kiblat dan berputar di negeri besar, menoleh di hai'alah dan alasannya, suci, tidak berlagu, muazin adil dan fasik sesuai teks."
+      },
+      {
+        "ke": 6,
+        "nilai": "benar",
+        "catatan": "p1133-p1140: menjawab walau junub/haid dengan khilaf as-Subki dan putranya, hauqalah, jawaban iqamah dan tatswib, shalawat, doa, segera takbir sesuai teks."
+      },
+      {
+        "ke": 7,
+        "nilai": "benar",
+        "catatan": "p1141-p1144: daftar makruh, tambahan syiar Zaidiyah, tidak sah bila menggantikan hai'alah, dan pembatal azan/iqamah sesuai teks."
+      }
+    ],
+    "independen": null,
+    "kode": {
+      "aturan": "konten@1",
+      "lolos": true,
+      "sumber_sha256": "bd3a24e199950ac92c5a11c88e21a67141a53029682042fb8f293606d0afc16a",
+      "draf_sha256": "a25e0ebf2aafb79ee5c70cd543cfd8aa24ac1b789410c4270e6d5eca49b5c64a",
+      "waktu": "2026-11-27T20:38:47.006Z"
+    }
+  },
+  "jenis": "intisari-bab",
+  "isi": {
+    "inti": "Menurut Syaikh Nawawi, azan berjumlah lima belas kalimat dan iqamah sebelas, keduanya sunah sebelum shalat fardu dengan delapan syarat, sejumlah sunah, jawaban bagi pendengar, serta hal yang memakruhkan dan membatalkannya.",
+    "ringkasan": "Penulis membuka fasal sunah sebelum shalat fardu dengan azan dan iqamah: pengertian, jumlah kalimat, hukumnya sebagai sunah kifayah atau sunah 'ain, dan keutamaan azan atas jamaah. Ia menjelaskan bahwa keduanya hanya untuk shalat fardu, aturan shalat yang berturut-turut, iqamah bagi perempuan, dan seruan untuk shalat sunah berjamaah. Lalu ia menguraikan delapan syarat, sunah khusus azan seperti tatswib dan tarji', sunah keduanya, jawaban dan doa bagi pendengar, kemudian hal yang memakruhkan dan membatalkan azan dan iqamah.",
+    "gagasan": [
+      {
+        "judul": "Azan yang sunah lebih utama dari jamaah yang fardu, menurut penulis",
+        "isi": "Penulis menyebut kalimat azan lima belas dan iqamah sebelas, sehingga sebagian besar azan diucapkan dua kali sedangkan sebagian besar iqamah sekali. Keduanya disunahkan bagi laki-laki walau shalat sendirian, sebagai sunah kifayah bagi jamaah dan sunah 'ain bagi orang yang sendiri, bahkan bila ia mendengar azan orang lain yang tidak memanggilnya. Menurutnya azan, walau sunah, lebih utama dari jamaah yang fardu 'ain pada shalat Jumat dan fardu kifayah pada shalat fardu lain, seperti membebaskan utang orang yang kesulitan lebih utama daripada menangguhkannya, dan memulai salam lebih utama daripada menjawabnya.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [100001097, 100001098, 100001099, 100001100, 100001102],
+        "soal": {
+          "tanya": "Berapa jumlah kalimat azan dan iqamah menurut penulis?",
+          "jawab": "Azan lima belas kalimat dan iqamah sebelas kalimat."
+        }
+      },
+      {
+        "judul": "Azan adalah hak shalat fardu, bukan hak waktu, menurut pendapat muktamad",
+        "isi": "Penulis menyebut azan dan iqamah hanya disunahkan untuk shalat fardu, dan menurut pendapat muktamad azan adalah hak shalat fardu, bukan hak waktunya. Untuk beberapa shalat yang berturut-turut, seperti dua shalat yang dijamak, azan hanya untuk yang pertama dan iqamah untuk masing-masing, kecuali bila waktunya berbeda. Azan perempuan dan khuntsa tidak sah untuk laki-laki, dan perempuan hanya disunahkan iqamah untuk dirinya atau jamaah perempuan. Untuk shalat sunah yang disunahkan berjamaah, seperti dua hari raya dan tarawih, diserukan ash-shalatu jami'ah sekali menurut pendapat muktamad, sedangkan shalat jenazah tidak diserukan karena pengantarnya sudah hadir.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [100001104, 100001105, 100001106, 100001107, 100001108, 100001109],
+        "soal": {
+          "tanya": "Apa yang diserukan untuk shalat sunah berjamaah seperti tarawih menurut penulis?",
+          "jawab": "Diserukan ash-shalatu jami'ah atau semisalnya, sekali menurut pendapat muktamad."
+        }
+      },
+      {
+        "judul": "Azan dan iqamah punya delapan syarat, kata penulis",
+        "isi": "Menurut penulis, azan dan iqamah punya delapan syarat. Tiga pada pelakunya: Islam, tamyiz walau anak kecil, dan laki-laki walau budak bila azannya bukan untuk perempuan. Lima pada keduanya: tertib, berturut-turut tanpa diam atau bicara yang lama, keras untuk jamaah, masuk waktu, dan tidak melanjutkan azan atau iqamah orang lain. Pengecualian waktu adalah azan pertama subuh yang masuk sejak tengah malam dan haram sebelumnya, sedangkan azan pertama Jumat tidak demikian menurut pendapat yang lebih kuat. Iqamah tidak sah sebelum waktu walau untuk subuh, dan jeda antara iqamah dan shalat tidak boleh lama.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [100001112, 100001114, 100001115, 100001117, 100001119],
+        "soal": {
+          "tanya": "Sejak kapan azan pertama subuh boleh dikumandangkan menurut penulis?",
+          "jawab": "Sejak tengah malam, dan haram dikumandangkan sebelum itu."
+        }
+      },
+      {
+        "judul": "Tatswib dan tarji' menjadikan azan subuh dua puluh satu kalimat, menurut penulis",
+        "isi": "Penulis menyebut sunah khusus azan, antara lain tatswib pada kedua azan subuh, yaitu ash-shalatu khairun minan naum dua kali sesudah dua hai'alah, sehingga kalimatnya tujuh belas. Subuh disunahkan dua azan, salah satunya sebelum fajar pada waktu sahur. Tarji' berarti mengucapkan dua syahadat masing-masing dua kali dengan suara pelan sebelum mengeraskannya, sehingga azan subuh dengan tarji' dan tatswib menjadi dua puluh satu kalimat. Sunah lain adalah meletakkan ujung telunjuk di lubang telinga, tartil, mengeraskan suara sebisanya kecuali bila shalat waktu itu sudah dikerjakan di masjid itu, dan azan di tempat tinggi. Iqamah tidak disunahkan semua itu.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [100001120, 100001121, 100001122, 100001124, 100001125],
+        "soal": {
+          "tanya": "Berapa jumlah kalimat azan subuh dengan tarji' dan tatswib menurut penulis?",
+          "jawab": "Dua puluh satu kalimat."
+        }
+      },
+      {
+        "judul": "Muazin fasik dimakruhkan tetapi tetap menghasilkan sunah, kata penulis",
+        "isi": "Menurut penulis, azan dan iqamah sama-sama disunahkan dengan berdiri, menghadap kiblat bila negerinya kecil, sedangkan di negeri besar disunahkan berputar, dan menoleh dengan wajah saja ke kanan pada hayya 'alash shalah dan ke kiri pada hayya 'alal falah, karena keduanya seruan kepada manusia. Disunahkan pula suci dari dua hadats dan najis, tidak berlagu, dan tidak memanjangkan huruf, yang bisa membatalkan bahkan mengkafirkan pelaku yang sengaja pada sebagian kata. Muazin disunahkan bersuara bagus dan adil, karena ia dipercaya atas waktu. Azan orang fasik makruh, tetapi pokok sunahnya tercapai walau beritanya tidak diterima.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [100001127, 100001128, 100001129, 100001130, 100001131, 100001132],
+        "soal": {
+          "tanya": "Mengapa muazin dan muqim menoleh khusus pada dua hai'alah menurut penulis?",
+          "jawab": "Karena keduanya seruan kepada manusia, seperti salam dalam shalat."
+        }
+      },
+      {
+        "judul": "Pendengar azan menjawab walau junub, menurut penulis yang menyelisihi as-Subki",
+        "isi": "Penulis menyebut pendengar azan dan iqamah disunahkan mengucapkan seperti ucapan keduanya, walau tidak berwudu, junub, haid, atau nifas, berbeda dengan as-Subki yang hanya menyunahkannya bagi orang berhadats kecil, dan dengan putranya yang membolehkan haid tetapi tidak junub. Pada setiap hai'alah ia mengucapkan hauqalah, pada qad qamatish shalah ia mengucapkan aqamahallahu wa adamaha, dan pada tatswib ia mengucapkan shadaqta wa bararta. Sesudahnya semua disunahkan bershalawat kepada Nabi saw., lalu membaca doa sesudah azan. Berdoa di antara azan dan iqamah disunahkan, sedangkan sesudah iqamah yang dituntut adalah segera takbiratul ihram.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [100001133, 100001134, 100001136, 100001139, 100001140],
+        "soal": {
+          "tanya": "Apa yang diucapkan pendengar ketika muazin mengucapkan hai'alah menurut penulis?",
+          "jawab": "Ia mengucapkan hauqalah, yaitu la haula wa la quwwata illa billah."
+        }
+      },
+      {
+        "judul": "Mengganti hai'alah dengan seruan kaum Zaidiyah membatalkan azan, menurut penulis",
+        "isi": "Menurut penulis, makruh azan dan iqamah dari orang berhadats, lebih berat dari orang junub dan lebih berat lagi pada iqamah, juga berlagu, memanjangkan huruf, yang menjadi haram bila mengubah makna, berbicara tanpa maslahat, duduk bagi yang mampu berdiri, dan menambahkan hayya 'ala khairil 'amal, karena itu syiar kaum Zaidiyah. Bila kalimat itu diucapkan sebagai ganti dua hai'alah, azan dan iqamahnya tidak sah, karena meninggalkan satu kalimatnya membatalkan. Pembatal keduanya adalah murtad, gila, mabuk, terputus diam atau bicara yang lama, dan meninggalkan satu kalimat wajib, kecuali segera kembali lalu mengulang kalimat sesudahnya.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [100001141, 100001142, 100001144],
+        "soal": {
+          "tanya": "Mengapa tambahan hayya 'ala khairil 'amal dimakruhkan menurut penulis?",
+          "jawab": "Karena kalimat itu merupakan syiar kaum Zaidiyah."
+        }
+      }
+    ],
+    "kutipan": [],
+    "istilah": []
+  }
+}

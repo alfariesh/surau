@@ -1,0 +1,158 @@
+{
+  "format": "surau-konten/1",
+  "edition_id": 10,
+  "section_id": 1000019,
+  "lang": "id",
+  "versi": 1,
+  "menggantikan": null,
+  "status": "draf",
+  "asal": {
+    "pembuat": "claude-code",
+    "model": "claude-opus-5-5",
+    "plugin": "surau-redaksi@0.2.3",
+    "skill": "intisari-bab@1",
+    "operator": "agen",
+    "dibuat": "2026-11-28T03:30:00+07:00"
+  },
+  "periksa": {
+    "mandiri": [
+      {
+        "ke": 1,
+        "nilai": "benar",
+        "catatan": "p1747-p1750: makna zakat, pengingkar zakat yang disepakati kafir dan yang diperselisihkan tidak, wajib atas muslim walau tidak mukallaf lewat wali, kafir asli, murtad, budak, baitulmal sesuai teks; paragraf awal sisa bab pakaian tidak dijadikan gagasan."
+      },
+      {
+        "ke": 2,
+        "nilai": "benar",
+        "catatan": "p1752-p1757: delapan jenis harta, dua puluh mitsqal dan dua ratus dirham, seperempat puluh, tujuh puluh dua butir jelai, tidak digenapkan antarjenis, nilai dagangan dengan mata uang modal sesuai teks."
+      },
+      {
+        "ke": 3,
+        "nilai": "benar",
+        "catatan": "p1761-p1766: syarat haul, nukilan ar-Ramli dari ar-Rafi'i dan al-mu'tamad asy-Syarqawi soal meminjamkan, haul baru karena hilang kepemilikan, makruh bila untuk lari dari zakat sesuai teks."
+      },
+      {
+        "ke": 4,
+        "nilai": "benar",
+        "catatan": "p1767-p1768: perhiasan mubah tidak dizakati, pengecualian berlebihan (dua ratus mitsqal), niat simpanan, dan tidak diketahui sampai setahun, perhiasan haram dan makruh dizakati sesuai teks."
+      },
+      {
+        "ke": 5,
+        "nilai": "benar",
+        "catatan": "p1776-p1784: makanan pokok, lima wasaq = tiga ratus sha' = seribu dua ratus mud, beras sepuluh wasaq, sepersepuluh dan separuhnya, tiga perempat bila sama, dihitung menurut masa hidup sesuai teks."
+      },
+      {
+        "ke": 6,
+        "nilai": "benar",
+        "catatan": "p1788-p1795: semua bilangan unta, sapi, dan kambing dicocokkan satu per satu dengan teks."
+      },
+      {
+        "ke": 7,
+        "nilai": "benar",
+        "catatan": "p1797-p1836: fitrah saat terbenam malam Id, kelebihan dari makanan hari dan malam Id, kaidah nafkah, satu sha' dari satu jenis, yang lebih tinggi mencukupi, lima waktu sesuai teks."
+      }
+    ],
+    "independen": null,
+    "kode": {
+      "aturan": "konten@1",
+      "lolos": true,
+      "sumber_sha256": "932eb85c48c4cc4351dc8377796edad245538355b8815a143e09f7bd87a4ed09",
+      "draf_sha256": "0576b62cceb44aecfda553e930b2655e7259d8750d98137c0b5644ed18222469",
+      "waktu": "2026-11-27T20:37:15.269Z"
+    }
+  },
+  "jenis": "intisari-bab",
+  "isi": {
+    "inti": "Menurut Syaikh Nawawi, zakat mal wajib atas muslim merdeka pada delapan jenis harta dengan nisab, haul, dan kadar tertentu, sedangkan zakat fitrah satu sha' makanan pokok wajib atas orang yang menanggung nafkah.",
+    "ringkasan": "Bagian ini dibuka dengan sisa pembahasan pakaian dan perhiasan, lalu penulis masuk ke zakat: maknanya, dasar kewajibannya, dan orang yang wajib berzakat. Ia menyebut delapan jenis harta yang dizakati, nisab emas dan perak, zakat perdagangan, syarat haul dan hal yang memutusnya, serta perhiasan yang tidak dizakati. Sesudah itu ia menguraikan zakat makanan pokok, buah kurma, dan anggur beserta kadar sepersepuluh atau seperduapuluh, lalu nisab dan kadar zakat unta, sapi, dan kambing. Bagian ditutup dengan zakat fitrah: syarat orang yang menunaikan dan yang ditunaikan, kaidah nafkah, kadar satu sha', urutan makanan pokok, dan lima waktunya.",
+    "gagasan": [
+      {
+        "judul": "Zakat wajib atas setiap muslim merdeka walau belum mukallaf, menurut penulis",
+        "isi": "Penulis menjelaskan zakat dinamai demikian karena menyucikan orang yang mengeluarkannya dan menjaganya dari bencana. Kewajibannya diketahui secara pasti dalam agama, sehingga yang mengingkari zakat yang disepakati menjadi kafir, tetapi tidak bila mengingkari yang diperselisihkan, seperti zakat rikaz, perdagangan, dan harta anak kecil. Zakat wajib atas setiap muslim walau belum mukallaf, dan walinya yang mengeluarkan bila ia meyakini kewajibannya. Orang kafir asli tidak wajib mengeluarkan walau sesudah masuk Islam, harta orang murtad ditangguhkan, budak dan mukatab tidak wajib, dan harta baitulmal serta wakaf untuk fakir dan masjid tidak dizakati.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [100001747, 100001748, 100001750],
+        "soal": {
+          "tanya": "Zakat apa saja yang pengingkarnya tidak dikafirkan menurut penulis?",
+          "jawab": "Zakat yang diperselisihkan, seperti zakat rikaz, perdagangan, dan harta anak kecil."
+        }
+      },
+      {
+        "judul": "Nisab emas dua puluh mitsqal dan perak dua ratus dirham, menurut Syaikh Nawawi",
+        "isi": "Syaikh Nawawi menyebut zakat mal wajib pada delapan jenis harta: emas, perak, tanaman, kurma, anggur, unta, sapi, dan kambing, sedangkan barang dagangan kembali kepada emas dan perak karena zakatnya dihitung dari nilainya. Pada emas yang mencapai dua puluh mitsqal dan perak yang mencapai dua ratus dirham wajib seperempat puluh, dengan timbangan Makkah. Satu mitsqal sama dengan tujuh puluh dua butir jelai sedang, dan nisab emas tidak digenapkan dengan perak. Barang dagangan dizakati seperempat puluh dari nilainya di akhir haul, dinilai dengan mata uang modal yang dipakai membelinya.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [100001752, 100001753, 100001754, 100001756, 100001757],
+        "soal": {
+          "tanya": "Dengan mata uang apa barang dagangan dinilai di akhir haul menurut Syaikh Nawawi?",
+          "jawab": "Dengan mata uang modal yang dipakai membeli barang itu."
+        }
+      },
+      {
+        "judul": "Haul terputus bila kepemilikan hilang di tengahnya, menurut penulis",
+        "isi": "Penulis mensyaratkan nisab emas dan perak sempurna sepanjang haul. Ia menukil ar-Ramli dari ar-Rafi'i bahwa meminjamkan nisab di tengah haul tidak memutus haul, tetapi menurut asy-Syarqawi yang mu'tamad adalah memulai haul baru bagi peminjam dan yang meminjamkan. Bila kepemilikan nisab hilang di tengah haul, misalnya dijual lalu dibeli lagi, haul dimulai dari awal, termasuk menukar emas dengan perak di luar perdagangan. Menghilangkan kepemilikan semata-mata untuk lari dari zakat makruh, sedangkan bila karena keperluan tidak makruh.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [100001761, 100001762, 100001763, 100001764, 100001765, 100001766],
+        "soal": {
+          "tanya": "Apa hukum menjual nisab di tengah haul semata-mata untuk menghindari zakat menurut penulis?",
+          "jawab": "Makruh, karena itu lari dari ibadah; bila karena keperluan tidak makruh."
+        }
+      },
+      {
+        "judul": "Perhiasan mubah tidak dizakati kecuali berlebihan atau diniatkan simpanan, menurut penulis",
+        "isi": "Menurut penulis, perhiasan emas atau perak yang mubah, seperti perhiasan perempuan, tidak dizakati walau dibuat untuk dipinjamkan atau disewakan. Pengecualiannya bila berlebihan, seperti gelang kaki yang sepasangnya seberat dua ratus mitsqal, bila disertai niat menyimpan, atau bila pemiliknya tidak tahu, misalnya mewarisinya dan baru tahu sesudah setahun. Perhiasan yang haram, seperti celak, jarum, dan tusuk gigi dari emas atau perak, perhiasan emas bagi laki-laki, serta yang makruh seperti tambalan kecil untuk hiasan, tetap wajib dizakati.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [100001767, 100001768],
+        "soal": {
+          "tanya": "Kapan perhiasan perempuan yang mubah tetap wajib dizakati menurut penulis?",
+          "jawab": "Bila berlebihan, diniatkan sebagai simpanan, atau pemiliknya tidak mengetahuinya sampai lewat setahun."
+        }
+      },
+      {
+        "judul": "Makanan pokok lima wasaq dizakati sepersepuluh atau separuhnya, menurut Syaikh Nawawi",
+        "isi": "Syaikh Nawawi menyebut zakat tanaman khusus pada makanan pokok, seperti gandum dan beras, serta kurma dan anggur, karena makanan pokok termasuk kebutuhan yang tanpanya tidak ada kehidupan; zaitun, za'faran, dan madu tidak termasuk. Nisabnya lima wasaq yang sudah dibersihkan, yaitu tiga ratus sha' atau seribu dua ratus mud, sedangkan beras yang disimpan dalam kulitnya sepuluh wasaq. Yang diairi tanpa biaya, seperti hujan dan sungai, dizakati sepersepuluh, dan yang diairi dengan biaya separuhnya. Bila pengairan dengan dan tanpa biaya sama, wajib tiga perempat dari sepersepuluh, dihitung menurut lama masa hidup tanaman, bukan jumlah siraman.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [100001776, 100001777, 100001778, 100001779, 100001781, 100001784],
+        "soal": {
+          "tanya": "Berapa nisab zakat makanan pokok dalam mud menurut Syaikh Nawawi?",
+          "jawab": "Seribu dua ratus mud, yaitu lima wasaq atau tiga ratus sha'."
+        }
+      },
+      {
+        "judul": "Kadar zakat unta, sapi, dan kambing berjenjang menurut bilangannya, menurut penulis",
+        "isi": "Penulis merinci zakat unta: setiap lima ekor satu kambing sampai dua puluh lima, lalu bintu makhadh, pada tiga puluh enam bintu labun, empat puluh enam hiqqah, enam puluh satu jadza'ah, tujuh puluh enam dua bintu labun, sembilan puluh satu dua hiqqah, dan seratus dua puluh satu tiga bintu labun, kemudian setiap empat puluh satu bintu labun dan setiap lima puluh satu hiqqah. Pada sapi, tiga puluh ekor satu tabi' dan empat puluh satu musinnah. Pada kambing, empat puluh ekor satu kambing, seratus dua puluh satu dua ekor, dua ratus satu tiga ekor, empat ratus empat ekor, lalu setiap seratus satu kambing.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [100001788, 100001789, 100001790, 100001791, 100001794, 100001795],
+        "soal": {
+          "tanya": "Berapa zakat tiga puluh ekor sapi menurut penulis?",
+          "jawab": "Satu ekor tabi', yaitu sapi yang genap berumur satu tahun."
+        }
+      },
+      {
+        "judul": "Zakat fitrah satu sha' wajib atas penanggung nafkah, menurut Syaikh Nawawi",
+        "isi": "Menurut Syaikh Nawawi, zakat fitrah wajib atas orang merdeka saat terbenam matahari malam Idulfitri, untuk dirinya dan orang yang nafkahnya ia tanggung, bila ada kelebihan dari makanan tanggungannya pada hari dan malam Id. Kaidahnya, siapa yang wajib menafkahi seorang muslim wajib pula membayar fitrahnya, dengan sejumlah pengecualian. Kadarnya satu sha' dari makanan pokok yang dominan di negerinya, tidak boleh dari dua jenis untuk satu orang, dan yang lebih tinggi derajatnya mencukupi untuk yang lebih rendah. Fitrah punya lima waktu: boleh sejak awal Ramadan, wajib, sunah sebelum shalat Id, makruh sesudahnya, dan haram sesudah hari Id.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [100001797, 100001801, 100001806, 100001823, 100001827, 100001836],
+        "soal": {
+          "tanya": "Kapan menunda zakat fitrah menjadi haram menurut Syaikh Nawawi?",
+          "jawab": "Sesudah hari Idulfitri berakhir, dan fitrah itu menjadi qadha."
+        }
+      }
+    ],
+    "kutipan": [
+      {
+        "gagasan": 7,
+        "passage_id": 100001827,
+        "char_start": 304,
+        "char_end": 607,
+        "terjemahan": "Itu berbeda dengan zakat mal, karena di dalamnya tidak cukup mengeluarkan satu jenis untuk jenis lain, seperti emas untuk perak dan sebaliknya, sebab zakat mal berkaitan dengan harta, sehingga ia diperintah membantu orang fakir dengan apa yang Allah berikan kepadanya, sedangkan fitrah adalah zakat badan sehingga yang diperhatikan adalah makanan badan, dan yang lebih tinggi derajatnya memenuhi tujuan itu dan lebih."
+      }
+    ],
+    "istilah": []
+  }
+}

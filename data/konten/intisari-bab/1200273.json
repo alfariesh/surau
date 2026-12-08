@@ -1,0 +1,165 @@
+{
+  "format": "surau-konten/1",
+  "jenis": "intisari-bab",
+  "lang": "id",
+  "edition_id": 12,
+  "section_id": 1200273,
+  "versi": 1,
+  "menggantikan": null,
+  "status": "draf",
+  "isi": {
+    "inti": "Menurut al-Ghazali, ijtihad adalah mencurahkan kemampuan penuh untuk mengetahui hukum syariat, menuntut delapan ilmu dengan banyak keringanan, dapat terbagi per bidang, dan boleh terjadi pada masa Nabi saw.",
+    "ringkasan": "Al-Ghazali membuka quthb keempat dengan tiga rukun ijtihad. Ia mendefinisikan ijtihad, menyebut dua syarat mujtahid, lalu merinci delapan ilmu yang dibutuhkan beserta keringanannya: empat sumber hukum, dua ilmu pendahulu, dan dua ilmu penyempurna. Menurutnya ijtihad bisa terbagi per bidang, dan mufti tidak wajib menjawab setiap masalah. Ia lalu menetapkan bahwa yang menjadi lahan ijtihad adalah hukum syar'i tanpa dalil pasti, dan membahas dua masalah: ijtihad para sahabat pada masa Nabi saw. dan ijtihad Nabi saw. sendiri.",
+    "gagasan": [
+      {
+        "judul": "Adil adalah syarat diterimanya fatwa, bukan syarat sahnya ijtihad, menurut al-Ghazali",
+        "isi": "Al-Ghazali menjelaskan bahwa secara bahasa ijtihad berarti mencurahkan kesungguhan dalam pekerjaan yang berat, lalu dalam istilah ulama dikhususkan bagi upaya mujtahid mencari pengetahuan hukum syariat. Ijtihad yang sempurna adalah mencurahkan kemampuan sampai merasa tak sanggup mencari lebih jauh. Mujtahid punya dua syarat: menguasai sumber-sumber hukum syariat serta mampu menimbang dan mendahulukan yang patut didahulukan, dan bersifat adil. Namun adil menurutnya syarat diterimanya fatwa, bukan syarat sahnya ijtihad bagi dirinya sendiri.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [120002868, 120002869, 120002870, 120002871, 120002872],
+        "soal": {
+          "tanya": "Untuk apa sifat adil disyaratkan bagi mujtahid menurut al-Ghazali?",
+          "jawab": "Sebagai syarat diterimanya fatwanya, bukan syarat sahnya ijtihad bagi dirinya sendiri."
+        }
+      },
+      {
+        "judul": "Mujtahid cukup mengenal ayat hukum dan letak hadits tanpa menghafal, menurut al-Ghazali",
+        "isi": "Menurut al-Ghazali sumber hukum ada empat: Al-Qur'an, sunah, ijmak, dan akal. Dari Al-Qur'an cukup ayat-ayat hukum, kira-kira lima ratus ayat, tanpa wajib dihafal asal tahu letaknya. Dari sunah cukup hadits hukum, cukup dengan memiliki kitab rujukan seperti Sunan Abu Dawud dan mengetahui letak setiap bab. Dari ijmak cukup memastikan fatwanya tidak menyelisihi ijmak, misalnya sesuai salah satu mazhab ulama atau perkaranya baru. Akal yang dimaksud adalah sandaran ketiadaan asal, yang hanya berubah oleh nash atau kias atas nash.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [120002873, 120002875, 120002876, 120002878, 120002879, 120002880],
+        "soal": {
+          "tanya": "Berapa ayat yang perlu dikenal mujtahid dari Al-Qur'an menurut al-Ghazali?",
+          "jawab": "Hanya ayat-ayat hukum, kira-kira lima ratus ayat, tanpa wajib menghafalnya."
+        }
+      },
+      {
+        "judul": "Keyakinan teguh tentang pokok iman sudah cukup bagi mujtahid, menurut al-Ghazali",
+        "isi": "Dua ilmu pendahulu adalah pengetahuan tentang penyusunan dalil dan syaratnya, serta bahasa dan nahwu. Sebagian ulama berkata mujtahid harus mengetahui barunya alam, sifat Pencipta, dan kebenaran rasul. Al-Ghazali meringankan: yang wajib hanya keyakinan teguh, karena dengan itu ia muslim, dan Islam syarat mufti. Melewati taklid menuju dalil bukan syarat tersendiri, tetapi pasti terjadi pada orang yang mencapai derajat ijtihad. Bahasa pun cukup sekadar untuk memahami percakapan Arab dan membedakan zhahir, mujmal, dan 'amm, tanpa harus setingkat al-Khalil dan al-Mubarrad.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [120002881, 120002882, 120002883, 120002884, 120002885],
+        "soal": {
+          "tanya": "Apa batas minimal pengetahuan pokok iman bagi mujtahid menurut al-Ghazali?",
+          "jawab": "Keyakinan teguh yang menjadikannya muslim; menekuni ilmu kalam tidak disyaratkan."
+        }
+      },
+      {
+        "judul": "Mujtahid boleh bersandar pada imam yang menilai adil para perawi, menurut al-Ghazali",
+        "isi": "Dua ilmu penyempurna adalah nasikh mansukh dan periwayatan. Mujtahid cukup memastikan ayat atau hadits yang ia pakai bukan mansukh. Hadits yang diterima umat tidak perlu diteliti sanadnya; selain itu ia perlu mengenal perawi dan keadilannya. Menurut al-Ghazali mengikuti al-Bukhari dan Muslim dalam hal itu tetap taklid, dan mengenal sendiri keadaan perawi sulit pada zamannya karena banyaknya perantara, sehingga keringanannya adalah mengikuti penilaian imam yang adil setelah diketahui mazhabnya benar. Ilmu kalam dan cabang fikih tidak disyaratkan, walau melatihnya menjadi jalan meraih ijtihad di zamannya.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [120002886, 120002887, 120002888, 120002889, 120002890],
+        "soal": {
+          "tanya": "Mengapa cabang-cabang fikih tidak menjadi syarat ijtihad menurut al-Ghazali?",
+          "jawab": "Cabang fikih justru dilahirkan para mujtahid sesudah mencapai derajat ijtihad, jadi tidak mungkin menjadi syaratnya."
+        }
+      },
+      {
+        "judul": "Ijtihad dapat terbagi per bidang, dan mufti tidak wajib menjawab semua masalah, menurut al-Ghazali",
+        "isi": "Al-Ghazali menyebut keringanan yang sering dilupakan: delapan ilmu itu hanya disyaratkan bagi mujtahid mutlak yang berfatwa dalam seluruh syariat. Baginya ijtihad bukan kedudukan yang tak terbagi; orang yang menguasai jalan kias boleh berfatwa dalam masalah kias walau tidak mahir hadits, dan ahli faraidh cukup menguasai pokok faraidh. Mufti juga tidak disyaratkan menjawab setiap masalah: Malik ditanya empat puluh masalah dan menjawab tidak tahu pada tiga puluh enam, dan asy-Syafi'i serta para sahabat pun sering tawaqquf. Syaratnya hanya berfatwa dalam perkara yang ia tahu.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [120002891, 120002892, 120002893],
+        "soal": {
+          "tanya": "Berapa masalah yang dijawab Malik dengan tidak tahu, menurut kisah yang dinukil al-Ghazali?",
+          "jawab": "Tiga puluh enam dari empat puluh masalah yang ditanyakan kepadanya."
+        }
+      },
+      {
+        "judul": "Ijtihad sahabat boleh di hadapan Nabi saw. maupun saat beliau tiada, menurut al-Ghazali",
+        "isi": "Lahan ijtihad menurut al-Ghazali adalah hukum syar'i yang tidak punya dalil pasti; masalah akal dan kalam kebenarannya satu dan yang keliru berdosa, dan perkara jelas seperti wajibnya shalat lima waktu juga bukan lahan ijtihad. Tentang ijtihad pada masa Nabi saw., ada yang melarang, membolehkan, atau membolehkan hanya bagi hakim yang jauh dari beliau. Pilihannya: boleh di hadapan maupun saat beliau tiada, dengan izin atau diamnya beliau, karena tidak mustahil dan tidak membawa kerusakan. Terjadinya terbukti saat beliau tiada lewat kisah Mu'adz, sedangkan di hadapan beliau belum ada dalil.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [120002895, 120002897, 120002898, 120002899, 120002901],
+        "soal": {
+          "tanya": "Apa pilihan al-Ghazali tentang ijtihad para sahabat di hadapan Nabi saw.?",
+          "jawab": "Boleh secara akal, tetapi belum ada dalil bahwa hal itu terjadi di hadapan beliau."
+        }
+      },
+      {
+        "judul": "Nabi saw. boleh berijtihad, tetapi tentang terjadinya al-Ghazali memilih tawaqquf",
+        "isi": "Al-Ghazali memilih bahwa Nabi saw. boleh diperintah berijtihad dalam perkara tanpa nash, dan bila diperintah demikian, dugaannya menjadi tanda hukum sehingga tidak ada kemungkinan keliru. Menyelisihi ijtihad beliau haram karena ijmak. Tentang terjadinya, ada yang menetapkan, ada yang mengingkari, dan yang paling benar menurutnya tawaqquf karena tidak ada dalil pasti; dalil kedua pihak ia jawab, seperti kisah tawanan Badar dan pengecualian idzkhir. Ia membantah Qadariyah yang menolak penetapan ibadah lewat ijtihad, walau menurutnya terjadinya jauh dan yang tampak semuanya dari wahyu.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [120002904, 120002905, 120002908, 120002910, 120002912, 120002918],
+        "soal": {
+          "tanya": "Apa sikap yang dinilai paling benar oleh al-Ghazali tentang terjadinya ijtihad Nabi saw.?",
+          "jawab": "Tawaqquf, karena tidak ada dalil pasti yang menetapkan atau menafikannya."
+        }
+      }
+    ],
+    "kutipan": [
+      {
+        "gagasan": 5,
+        "passage_id": 120002892,
+        "char_start": 71,
+        "char_end": 228,
+        "terjemahan": "Menurutku ijtihad bukan kedudukan yang tidak terbagi; boleh dikatakan seorang alim memiliki kedudukan ijtihad dalam sebagian hukum dan tidak dalam sebagian lain."
+      },
+      {
+        "gagasan": 5,
+        "passage_id": 120002893,
+        "char_start": 354,
+        "char_end": 451,
+        "terjemahan": "Ia berfatwa dalam perkara yang ia tahu bahwa ia mengetahuinya, dan membedakan antara yang tidak ia ketahui dan yang ia ketahui."
+      }
+    ],
+    "istilah": []
+  },
+  "asal": {
+    "pembuat": "claude-code",
+    "model": "claude-opus-5-5",
+    "plugin": "surau-redaksi@0.2.3",
+    "skill": "intisari-bab@1",
+    "operator": "agen",
+    "dibuat": "2026-11-28T03:55:18+07:00"
+  },
+  "periksa": {
+    "mandiri": [
+      {
+        "ke": 1,
+        "nilai": "benar",
+        "catatan": "p2868-p2872: makna ijtihad, ijtihad sempurna, dua syarat mujtahid, dan adil sebagai syarat diterimanya fatwa sesuai."
+      },
+      {
+        "ke": 2,
+        "nilai": "benar",
+        "catatan": "p2873-p2880: empat sumber dengan keringanan (lima ratus ayat, kitab rujukan hadits, ijmak, akal) sesuai bilangan di teks."
+      },
+      {
+        "ke": 3,
+        "nilai": "benar",
+        "catatan": "p2881-p2885: dua ilmu pendahulu, pendapat 'mereka' dan keringanan penulis berupa keyakinan teguh, batas bahasa tanpa setingkat al-Khalil dan al-Mubarrad sesuai."
+      },
+      {
+        "ke": 4,
+        "nilai": "benar",
+        "catatan": "p2886-p2890: nasikh mansukh dan periwayatan, taklid kepada al-Bukhari dan Muslim, keringanan mengikuti penilaian imam, dan cabang fikih bukan syarat sesuai; tanpa menilai status hadits."
+      },
+      {
+        "ke": 5,
+        "nilai": "benar",
+        "catatan": "p2891-p2893: ijtihad terbagi per bidang, Malik tiga puluh enam dari empat puluh, dan syarat berfatwa dalam yang diketahui sesuai; dua kutipan tepat."
+      },
+      {
+        "ke": 6,
+        "nilai": "benar",
+        "catatan": "p2895-p2901: lahan ijtihad, tiga pendapat, pilihan penulis boleh di hadapan dan saat tiada, terjadinya terbukti lewat kisah Mu'adz saja sesuai; status riwayat lain tidak ditulis."
+      },
+      {
+        "ke": 7,
+        "nilai": "benar",
+        "catatan": "p2904-p2918: pilihan boleh, tawaqquf tentang terjadinya sebagai yang paling benar, jawaban tawanan Badar dan idzkhir, bantahan Qadariyah, dan 'terjadinya jauh' sesuai teks."
+      }
+    ],
+    "independen": null,
+    "kode": {
+      "aturan": "konten@1",
+      "lolos": true,
+      "sumber_sha256": "852aad45b993342b8eb9fb65593a76c4a7d5b84d97501670b5687d35baa0adc7",
+      "draf_sha256": "5b46c6727442d8e4d4564381f9f0cd81536cf73e0b19a303169ebb642503340b",
+      "waktu": "2026-11-27T20:55:57.079Z"
+    }
+  }
+}

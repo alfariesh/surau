@@ -1,0 +1,165 @@
+{
+  "format": "surau-konten/1",
+  "edition_id": 10,
+  "section_id": 1000060,
+  "lang": "id",
+  "versi": 1,
+  "menggantikan": null,
+  "status": "draf",
+  "asal": {
+    "pembuat": "claude-code",
+    "model": "claude-opus-5-5",
+    "plugin": "surau-redaksi@0.2.3",
+    "skill": "intisari-bab@1",
+    "operator": "agen",
+    "dibuat": "2026-11-28T16:00:00+07:00"
+  },
+  "periksa": {
+    "mandiri": [
+      {
+        "ke": 1,
+        "nilai": "benar",
+        "catatan": "p960-p961: lima hukum talak beserta contohnya sesuai; alasan tentang akhlak perempuan tidak dimuat."
+      },
+      {
+        "ke": 2,
+        "nilai": "benar",
+        "catatan": "p962-p965: mukalaf, wakil dan hakim tidak menggantungkan, orang dipaksa, lapisan masyarakat, patokan paksaan sesuai."
+      },
+      {
+        "ke": 3,
+        "nilai": "benar",
+        "catatan": "p965-p968: kata talak, firaq, sarah, masdar, terjemahan dan khilafnya, niat bila ada pengalih sesuai."
+      },
+      {
+        "ke": 4,
+        "nilai": "benar",
+        "catatan": "p968-p970: kada, talak disandarkan kepada Allah, kaidah, jawaban ya sesuai."
+      },
+      {
+        "ke": 5,
+        "nilai": "benar",
+        "catatan": "p971-p975: niat menyertai bagian mana pun, terdengar sendiri, isyarat bisu dan tiga pengecualian, lafaz haram dan kafarat sesuai."
+      },
+      {
+        "ke": 6,
+        "nilai": "benar",
+        "catatan": "p977-p981: kinayah lain, bukan kinayah, sumpah pengingkar niat, kasus mencium, bilangan dengan niat, isyarat jari sesuai."
+      },
+      {
+        "ke": 7,
+        "nilai": "benar",
+        "catatan": "p982-p984: perwakilan, tamlik segera, kapan pun dengan khilaf Ibnu Hajar, pengakuan dipaksa dengan tanda sesuai."
+      }
+    ],
+    "independen": null,
+    "kode": {
+      "aturan": "konten@1",
+      "lolos": true,
+      "sumber_sha256": "0058cdc2800877f684c17498fc79e9b5609b6f46335baa39d7f11f0f6e85e160",
+      "draf_sha256": "1c98467ee6f61778aba5ee71aec61eca150ec457d99f54455cb6347e78c39fc9",
+      "waktu": "2026-11-27T20:47:49.653Z"
+    }
+  },
+  "jenis": "intisari-bab",
+  "isi": {
+    "inti": "Menurut Syaikh Nawawi, talak bisa wajib, haram, sunah, makruh, atau mubah, jatuh dari suami mukalaf dengan lafaz sharih tanpa niat atau dengan kinayah yang diniatkan, dan bisa diwakilkan atau diserahkan kepada istri.",
+    "ringkasan": "Penulis mendefinisikan talak dan membaginya ke dalam lima hukum dengan contoh masing-masing. Ia lalu menyebut siapa yang sah talaknya, batas paksaan, dan lafaz sharih dari kata talak, firaq, dan sarah beserta bentuk masdar dan terjemahannya. Sesudah itu ia membahas kasus-kasus lafaz, seperti talak yang disandarkan kepada Allah dan jawaban ya atas pertanyaan, lalu lafaz kinayah yang butuh niat beserta contohnya, isyarat orang bisu, dan bilangan talak yang diniatkan. Bagian ditutup dengan mewakilkan talak, menyerahkannya kepada istri, dan pengakuan dipaksa atau keseleo lidah.",
+    "gagasan": [
+      {
+        "judul": "Talak bisa wajib, haram, sunah, makruh, atau mubah, menurut penulis",
+        "isi": "Penulis menyebut lima hukum talak. Wajib, seperti talak suami yang ila' dan dua hakam saat persengketaan. Haram, seperti talak bid'i, yaitu menalak istri yang sudah digauli saat haid tanpa tebusan darinya atau saat suci yang ia gauli, talak sebelum memenuhi gilirannya, dan talak orang sakit untuk menghalangi istri dari warisan. Sunah, seperti talak orang yang tidak mampu memenuhi hak istri, atau suami yang sama sekali tidak cenderung kepadanya lalu diperintah salah satu orang tuanya tanpa maksud menyusahkan. Makruh, yaitu menalak istri yang baik keadaannya, karena memutus keturunan dan menyakiti istri serta keluarganya. Mubah, bila suami tidak sepenuhnya berhasrat kepadanya dan tidak rela menanggungnya.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [100002960, 100002961],
+        "soal": {
+          "tanya": "Talak apa yang disebut penulis sebagai talak bid'i yang haram?",
+          "jawab": "Menalak istri yang sudah digauli saat haid tanpa tebusan darinya, atau saat suci yang ia gauli."
+        }
+      },
+      {
+        "judul": "Talak orang yang dipaksa tidak jatuh, dan paksaan berbeda menurut kedudukan orang, menurut penulis",
+        "isi": "Menurut penulis, talak jatuh dari suami mukalaf secara langsung atau digantungkan; wakil suami dan hakim dalam kasus ila' tidak sah menggantungkan talak, dan talak anak kecil, orang gila, orang pingsan, dan orang tidur tidak sah. Talak orang yang hilang akalnya karena sebab yang ia berdosa, seperti minuman, tetap jatuh. Talak orang yang dipaksa dengan ancaman yang sesuai keadaannya tidak jatuh, dan ancaman itu berbeda menurut lapisan masyarakat: pukulan ringan di depan orang banyak adalah paksaan bagi orang yang menjaga muruah, tetapi tidak bagi selainnya. Patokannya, apa yang mudah dilakukan orang yang dipaksa bukan paksaan.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [100002962, 100002963, 100002964, 100002965],
+        "soal": {
+          "tanya": "Apa patokan paksaan dalam talak menurut penulis?",
+          "jawab": "Apa yang mudah dilakukan oleh orang yang dipaksa bukanlah paksaan, dan sebaliknya adalah paksaan."
+        }
+      },
+      {
+        "judul": "Lafaz sharih talak berasal dari kata talak, firaq, dan sarah, menurut penulis",
+        "isi": "Penulis menyebut talak jatuh dengan turunan kata talak, firaq, dan sarah karena ketiganya masyhur bermakna lepasnya ikatan nikah. Bentuk masdar menjadi kinayah bila menjadi predikat, tetapi sharih bila menjadi pelaku, objek, atau subjek kalimat. Terjemahan kata talak ke bahasa lain sharih menurut mazhab, walaupun dari orang yang fasih berbahasa Arab, sedangkan jalan kedua menganggapnya kinayah; terjemahan firaq dan sarah kinayah menurut yang mu'tamad. Lafaz sharih tidak butuh niat menjatuhkan, tetapi butuh maksud memakai lafaz itu untuk maknanya bila ada pengalih, kecuali orang yang dipaksa, yang butuh keduanya.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [100002965, 100002966, 100002967, 100002968],
+        "soal": {
+          "tanya": "Bagaimana hukum terjemahan kata firaq dan sarah dalam talak menurut yang mu'tamad?",
+          "jawab": "Keduanya kinayah, berbeda dengan terjemahan kata talak yang sharih menurut mazhab."
+        }
+      },
+      {
+        "judul": "Talak yang disandarkan kepada Allah sharih, sedangkan jual beli yang disandarkan kinayah, menurut penulis",
+        "isi": "Menurut penulis, ucapan suami bahwa ia hampir tidak menalak istrinya bukan pengakuan talak, karena menurut yang sahih penafian kata kada bukan penetapan. Ucapan bahwa Allah menalak istrinya menjatuhkan talak karena sharih, berbeda dengan ucapan bahwa Allah menjualnya yang kinayah, sebab talak berdiri sendiri sedangkan jual beli butuh penerimaan. Kaidahnya, apa yang bisa dilakukan seseorang sendiri lalu disandarkan kepada Allah adalah sharih, dan yang tidak bisa adalah kinayah. Jawaban ya atas pertanyaan apakah ia menalak istrinya sharih bila penanya meminta talak dijatuhkan, dan menjadi pengakuan bila penanya hanya bertanya kabar.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [100002968, 100002969, 100002970],
+        "soal": {
+          "tanya": "Apa kaidah penulis tentang lafaz yang disandarkan kepada Allah?",
+          "jawab": "Yang bisa dilakukan seseorang sendiri menjadi sharih, dan yang tidak bisa menjadi kinayah."
+        }
+      },
+      {
+        "judul": "Kinayah talak butuh niat dan lafaznya tidak terbatas, menurut penulis",
+        "isi": "Penulis menyebut talak jatuh dengan kinayah, yaitu lafaz yang mengandung makna talak dan lainnya, bila disertai niat; yang mu'tamad, cukup niat menyertai bagian mana pun dari lafaz itu. Lafaz harus diucapkan sampai terdengar oleh dirinya sendiri, dan isyarat orang bisu dianggap kecuali dalam shalat, kesaksian, dan pelanggaran sumpah. Contoh kinayah adalah menyatakan istri haram baginya: bila diniatkan talak, jatuh talak, dan bila diniatkan haramnya diri istri atau tidak diniatkan apa pun, tidak jatuh apa-apa tetapi wajib kafarat sumpah. Setiap lafaz kemerdekaan menjadi kinayah talak dan sebaliknya, demikian pula kinayah talak dan zihar.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [100002971, 100002972, 100002973, 100002974, 100002975],
+        "soal": {
+          "tanya": "Apa akibat menyatakan istri haram baginya tanpa niat apa pun menurut penulis?",
+          "jawab": "Tidak jatuh talak, tetapi ia wajib membayar kafarat sumpah."
+        }
+      },
+      {
+        "judul": "Bilangan talak yang diniatkan jatuh, tetapi isyarat jari saja tidak cukup, menurut penulis",
+        "isi": "Menurut penulis, lafaz yang menyuruh istri beridah atau menyatakan tidak lagi butuh kepadanya termasuk kinayah, sedangkan menyebut talak sebagai aib bukan kinayah walaupun diniatkan. Suami yang mengingkari niat dibenarkan dengan sumpahnya. Bila ia menggantungkan talak pada mencium madunya lalu menciumnya sesudah wafat, istri tidak tertalak, berbeda dengan mencium ibunya yang sudah wafat. Bila ia mengucapkan talak dan meniatkan dua atau tiga, jatuh yang diniatkan walaupun istri belum digauli. Bila ia berisyarat dengan dua jari saat mengucapkan talak, tidak jatuh lebih dari satu kecuali dengan niat, karena talak hanya berbilang dengan lafaz atau niat.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [100002977, 100002979, 100002980, 100002981],
+        "soal": {
+          "tanya": "Mengapa isyarat dua jari saat mengucapkan talak tidak menjadikannya dua menurut penulis?",
+          "jawab": "Karena talak hanya berbilang dengan lafaz atau niat, dan keduanya tidak ada."
+        }
+      },
+      {
+        "judul": "Menyerahkan talak kepada istri adalah tamlik yang menuntut jawaban segera, menurut penulis",
+        "isi": "Penulis menyebut bila suami menyerahkan talak istrinya kepada orang lain, itu perwakilan yang tidak butuh penerimaan, dan suami boleh menariknya sebelum talak dijatuhkan. Bila ia berkata kepada istrinya yang mukalaf agar menalak dirinya bila mau, itu tamlik, sehingga istri harus segera menjawab dengan menjatuhkan talak, dan ucapan menerima saja tidak cukup; jeda sebentar tidak merusak. Bila digantungkan dengan kapan pun ia mau, tidak disyaratkan segera menurut yang dipegang sekelompok ulama, berbeda dengan Ibnu Hajar. Suami yang mengaku dipaksa, pingsan, atau keseleo lidah dibenarkan dengan sumpahnya bila ada tanda yang mendukung.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [100002982, 100002983, 100002984],
+        "soal": {
+          "tanya": "Kapan pengakuan suami bahwa lidahnya keseleo dibenarkan secara lahir menurut penulis?",
+          "jawab": "Bila ada tanda yang menunjukkan kebenaran pengakuannya; selain itu ia butuh bukti."
+        }
+      }
+    ],
+    "kutipan": [
+      {
+        "gagasan": 2,
+        "passage_id": 100002965,
+        "char_start": 0,
+        "char_end": 96,
+        "terjemahan": "Patokannya, segala yang mudah dilakukan oleh orang yang dipaksa bukanlah paksaan, dan kebalikannya adalah paksaan."
+      },
+      {
+        "gagasan": 4,
+        "passage_id": 100002970,
+        "char_start": 0,
+        "char_end": 155,
+        "terjemahan": "Kaidahnya, segala yang bisa dilakukan seseorang sendiri bila ia sandarkan kepada Allah adalah sharih, dan segala yang tidak bisa ia lakukan sendiri bila ia sandarkan kepada Allah adalah kinayah."
+      }
+    ],
+    "istilah": []
+  }
+}

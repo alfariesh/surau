@@ -1,0 +1,126 @@
+{
+  "format": "surau-konten/1",
+  "jenis": "intisari-bab",
+  "lang": "id",
+  "edition_id": 12,
+  "section_id": 1200124,
+  "versi": 1,
+  "menggantikan": null,
+  "status": "draf",
+  "isi": {
+    "inti": "Menurut al-Ghazali, kesepakatan mayoritas tidak menjadi ijma' dan bukan hujjah selama ada minoritas, walau satu orang, yang menyelisihinya, sebab keterjagaan dari kesalahan hanya milik umat secara keseluruhan.",
+    "ringkasan": "Al-Ghazali menukil dua pendapat lain: kesepakatan mayoritas adalah hujjah, dan minoritas baru membatalkan ijma' bila mencapai jumlah mutawatir. Ia berpegang bahwa keterjagaan hanya milik seluruh umat, lalu berdalil dengan sikap para sahabat yang membiarkan perorangan berbeda pendapat. Ia menjawab dua syubhat lawan: ucapan satu orang tidak menghasilkan ilmu, dan celaan atas orang yang menyendiri. Terakhir ia menolak anggapan bahwa pendapat mayoritas adalah hujjah, dan membatasi anjuran mengikuti mayoritas pada kabar dan pada muqallid.",
+    "gagasan": [
+      {
+        "judul": "Keterjagaan dari kesalahan hanya milik seluruh umat, bukan mayoritasnya, menurut al-Ghazali",
+        "isi": "Al-Ghazali berpegang bahwa keterjagaan dari kesalahan hanya tetap bagi umat secara keseluruhan, dan kesepakatan mayoritas bukan kesepakatan semua orang. Bila dikatakan bahwa kata umat kadang dipakai untuk mayoritas, seperti ucapan bahwa Bani Tamim melindungi tetangga, ia menjawab: yang berpegang pada lafaz umum memaknainya semua orang, dan pengkhususan tidak boleh sewenang-wenang tanpa dalil. Ia juga menyebut riwayat tentang sedikitnya pengikut kebenaran, sehingga tanpa patokan, jalan keluarnya hanya ucapan semua orang.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [120001248, 120001249, 120001250, 120001251],
+        "soal": {
+          "tanya": "Mengapa al-Ghazali menolak memaknai kata umat sebagai mayoritas dalam soal ijma'?",
+          "jawab": "Lafaz umum dimaknai semua orang, dan pengkhususan tanpa dalil adalah kesewenang-wenangan."
+        }
+      },
+      {
+        "judul": "Para sahabat membiarkan perorangan berbeda pendapat, sebagai dalil kedua al-Ghazali",
+        "isi": "Dalil kedua al-Ghazali adalah kesepakatan sahabat membolehkan perorangan berbeda pendapat, seperti Ibnu Abbas yang sendirian menolak 'aul. Bila dikatakan bahwa mereka mengingkari Ibnu Abbas soal mut'ah dan riba nasi'ah, Aisyah mengingkari Ibnu Arqam soal 'inah, juga Abu Musa soal tidur dan Abu Thalhah soal makan butiran hujan es, ia menjawab bahwa pengingkaran itu karena menyelisihi sunah yang masyhur atau dalil yang jelas, bukan karena menyendiri. Seandainya pun karena menyendiri, orang yang menyendiri itu balik mengingkari mereka, sehingga ijma' tidak terjadi.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [120001251, 120001252],
+        "soal": {
+          "tanya": "Menurut jawaban al-Ghazali, mengapa para sahabat mengingkari pendapat Ibnu Abbas tentang mut'ah?",
+          "jawab": "Karena menyelisihi sunah yang masyhur di antara mereka atau dalil yang jelas, bukan karena menyendiri."
+        }
+      },
+      {
+        "judul": "Ucapan satu orang tak menolak ilmu dari jumlah mutawatir, kata lawan; penulis membantahnya",
+        "isi": "Syubhat pertama lawan: ucapan satu orang tentang dirinya tidak menghasilkan ilmu, maka bagaimana ia menolak ucapan jumlah mutawatir; dari sini sebagian kaum berkata minoritas baru membatalkan ijma' bila mencapai jumlah mutawatir. Al-Ghazali menilainya rusak dari tiga segi: benarnya mayoritas bukan benarnya seluruh umat; dustanya satu orang tidak diketahui; dan ibadah terkait dengan yang ditampakkan, bukan yang disembunyikan. Umat menyembunyikan selain yang ditampakkan hanya karena takut atau terpaksa, dan itu pasti tersiar.",
+        "sikap": "refuted",
+        "jenis": "idea",
+        "dasar": [120001253, 120001254, 120001255, 120001256],
+        "soal": {
+          "tanya": "Ada berapa segi kerusakan syubhat pertama menurut al-Ghazali?",
+          "jawab": "Tiga segi: benarnya mayoritas bukan benarnya seluruh umat, dusta satu orang tak diketahui, dan ibadah terkait yang tampak."
+        }
+      },
+      {
+        "judul": "Celaan atas orang yang menyendiri tidak mengenai orang yang belum masuk kesepakatan, menurut penulis",
+        "isi": "Syubhat kedua lawan: menyelisihi jamaah adalah menyendiri yang dicela, seperti kambing yang terpisah dari kawanannya. Penulis menjawab bahwa yang menyendiri ialah orang yang keluar dari jamaah sesudah masuk ke dalamnya; orang yang tidak pernah masuk tidak disebut menyendiri. Riwayat tentang golongan terbesar dan setan bersama orang yang sendiri ia pahami sebagai celaan bagi yang memberontak kepada imam hingga memicu fitnah, sedangkan sebutan dua orang adalah dorongan mencari teman dalam perjalanan.",
+        "sikap": "refuted",
+        "jenis": "idea",
+        "dasar": [120001257, 120001258],
+        "soal": {
+          "tanya": "Siapa yang disebut menyendiri dari jamaah menurut jawaban penulis?",
+          "jawab": "Orang yang keluar dari jamaah sesudah masuk ke dalam kesepakatan, bukan orang yang tidak pernah masuk."
+        }
+      },
+      {
+        "judul": "Mengikuti mayoritas hanya lebih utama bagi muqallid, bukan bagi mujtahid, menurut al-Ghazali",
+        "isi": "Sebagian orang berkata pendapat mayoritas adalah hujjah walau bukan ijma'; al-Ghazali menilainya sewenang-wenang karena tidak ada dalilnya. Sebagian lain bermaksud bahwa mengikuti mayoritas lebih utama. Menurutnya, ini benar dalam kabar dan bagi muqallid yang tidak menemukan penguat di antara para mujtahid selain banyaknya jumlah. Adapun mujtahid wajib mengikuti dalil, bukan mayoritas, karena bila satu atau dua orang menyelisihinya ia tidak wajib mengikuti mereka.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [120001258, 120001259],
+        "soal": {
+          "tanya": "Bagi siapa mengikuti pendapat mayoritas dinilai lebih utama oleh al-Ghazali?",
+          "jawab": "Dalam kabar, dan bagi muqallid yang tidak menemukan penguat selain banyaknya jumlah."
+        }
+      }
+    ],
+    "kutipan": [
+      {
+        "gagasan": 5,
+        "passage_id": 120001259,
+        "char_start": 140,
+        "char_end": 341,
+        "terjemahan": "Adapun mujtahid, ia wajib mengikuti dalil, bukan mayoritas, sebab bila satu orang menyelisihinya ia tidak wajib mengikutinya, dan bila ia diikuti seorang penyelisih lain pun ia tidak wajib mengikuti."
+      }
+    ],
+    "istilah": []
+  },
+  "asal": {
+    "pembuat": "claude-code",
+    "model": "claude-opus-5-5",
+    "plugin": "surau-redaksi@0.2.3",
+    "skill": "intisari-bab@1",
+    "operator": "agen",
+    "dibuat": "2026-11-28T03:34:49+07:00"
+  },
+  "periksa": {
+    "mandiri": [
+      {
+        "ke": 1,
+        "nilai": "benar",
+        "catatan": "p1248-p1251 dibaca ulang: keterjagaan seluruh umat, jawaban atas makna umat sebagai mayoritas, dan riwayat sedikitnya ahli kebenaran sesuai teks."
+      },
+      {
+        "ke": 2,
+        "nilai": "benar",
+        "catatan": "p1251-p1252: 'aul Ibnu Abbas, daftar pengingkaran (mut'ah, riba nasi'ah, 'inah, tidur, hujan es) dan dua jawaban penulis setia."
+      },
+      {
+        "ke": 3,
+        "nilai": "benar",
+        "catatan": "p1253-p1256: syubhat jumlah mutawatir dinisbahkan kepada lawan dan sebagian kaum, tiga segi kerusakan dan soal taqiyah sesuai, sikap refuted tepat."
+      },
+      {
+        "ke": 4,
+        "nilai": "benar",
+        "catatan": "p1257-p1258: definisi menyendiri sesudah masuk jamaah dan tafsir penulis atas riwayat golongan terbesar serta dua orang sesuai teks."
+      },
+      {
+        "ke": 5,
+        "nilai": "benar",
+        "catatan": "p1258-p1259: pendapat mayoritas sebagai hujjah dinilai sewenang-wenang; anjuran mengikuti mayoritas dibatasi pada kabar dan muqallid, mujtahid ikut dalil; kutipan tepat."
+      }
+    ],
+    "independen": null,
+    "kode": {
+      "aturan": "konten@1",
+      "lolos": true,
+      "sumber_sha256": "597d03a81a2eb304e7c3465168fcd591339c9cc6c228a9f665aabbae04ac7a35",
+      "draf_sha256": "6dfaca58f80ca2e8d9fd9d53618d6dfef17e2616dc7c94dc0d1108bc1318b9c0",
+      "waktu": "2026-11-27T20:45:01.916Z"
+    }
+  }
+}

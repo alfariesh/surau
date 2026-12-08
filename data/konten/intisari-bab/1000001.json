@@ -1,0 +1,149 @@
+{
+  "format": "surau-konten/1",
+  "edition_id": 10,
+  "section_id": 1000001,
+  "lang": "id",
+  "versi": 1,
+  "menggantikan": null,
+  "status": "draf",
+  "asal": {
+    "pembuat": "claude-code",
+    "model": "claude-opus-5-5",
+    "plugin": "surau-redaksi@0.2.3",
+    "skill": "intisari-bab@1",
+    "operator": "agen",
+    "dibuat": "2026-11-28T03:30:00+07:00"
+  },
+  "periksa": {
+    "mandiri": [
+      {
+        "ke": 1,
+        "nilai": "benar",
+        "catatan": "p3, p5, p6 dibaca ulang: syarah Qurrat al-'Ain karya al-Malibari, sumber utama Nihayat al-Amal, Nihayah, Tuhfah, Fath al-Jawad, hasyiyah, dan penisbahan benar-salah sesuai teks."
+      },
+      {
+        "ke": 2,
+        "nilai": "benar",
+        "catatan": "p7, p12, p15, p16: sembilan macam nama, Allah nama Dzat wajib ada, nukilan al-Bandaniji, dan alasan urutan Allah, ar-Rahman, ar-Rahim sesuai."
+      },
+      {
+        "ke": 3,
+        "nilai": "benar",
+        "catatan": "p19, p21, p22: urutan keutamaan makhluk, definisi sahabat, keutamaan sesuai urutan khilafah, empat puluh, tiga ratus tiga belas, tujuh ratus, seribu empat ratus sesuai."
+      },
+      {
+        "ke": 4,
+        "nilai": "benar",
+        "catatan": "p23, p26, p27, p29, p33, p34: tiga bahasan tauhid, definisi fikih, peletak Abu Hanifah kecuali empat bab oleh asy-Syafi'i, fardu 'ain dan kifayah sesuai."
+      },
+      {
+        "ke": 5,
+        "nilai": "benar",
+        "catatan": "p36-p38: tingkatan mujtahid, ar-Ramli dan Ibnu Hajar muqallid, taklid kepada imam empat, larangan taklid kepada sahabat, al-Asy'ari, al-Maturidi, al-Junaid, iman muqallid sesuai; ayat hanya disebut sebagai dalil."
+      },
+      {
+        "ke": 6,
+        "nilai": "benar",
+        "catatan": "p39-p41: melihat Allah tanpa cara, tempatnya surga tanpa khilaf, Jumat dan hari raya, khusus pagi dan petang, ucapan Abu Yazid sesuai."
+      }
+    ],
+    "independen": null,
+    "kode": {
+      "aturan": "konten@1",
+      "lolos": true,
+      "sumber_sha256": "f599832a89a8b7908548ee7ad3d80b5d60797768b054cada5f0bfa9e54044d01",
+      "draf_sha256": "f4079044ec487e8d92f8064477925294a02003d8a43b240bdb462721709f6b06",
+      "waktu": "2026-11-27T20:34:28.617Z"
+    }
+  },
+  "jenis": "intisari-bab",
+  "isi": {
+    "inti": "Syaikh Nawawi membuka syarahnya atas Qurrat al-'Ain dengan menyatakan isinya dinukil dari para penyusun mazhab Syafi'i, lalu menjelaskan basmalah, keutamaan Nabi saw. dan sahabat, pengertian fikih, serta kewajiban taklid bagi yang bukan mujtahid.",
+    "ringkasan": "Penulis memperkenalkan dirinya dan kitabnya sebagai syarah atas Qurrat al-'Ain karya Zain ad-Din al-Malibari, dengan sumber utama Nihayat al-Amal, Nihayat al-Muhtaj, dan Tuhfat al-Muhtaj. Ia lalu menerangkan sembilan macam nama dalam basmalah dan urutan Allah, ar-Rahman, ar-Rahim, kemudian makna hamdalah dan shalawat, urutan keutamaan makhluk dan sahabat. Sesudah itu ia menguraikan pengertian fikih beserta pokok-pokok ilmunya, tingkatan mujtahid dan kewajiban bertaklid kepada salah satu imam empat dalam furu', al-Asy'ari atau al-Maturidi dalam akidah, dan al-Junaid dalam tasawuf, lalu menutup dengan keyakinan melihat Allah Swt. di surga.",
+    "gagasan": [
+      {
+        "judul": "Penulis menyatakan seluruh isi syarahnya dinukil dari ibarat para penyusun",
+        "isi": "Syaikh Nawawi menyebut kitab ini syarah atas Qurrat al-'Ain bi Muhimmat ad-Din karya Zain ad-Din al-Malibari, ditulis untuk memberi manfaat kepada saudara-saudaranya yang ia sebut kurang mampu seperti dirinya, dan dinamai Nihayat az-Zain. Ia menyatakan tidak ada yang berasal dari dirinya; semuanya diambil dari ibarat para penyusun, sebagian besar dari Nihayat al-Amal karya ad-Dimyathi, lalu Nihayat al-Muhtaj karya ar-Ramli, Tuhfat al-Muhtaj karya Ibnu Hajar, Fath al-Jawad, an-Nihayah syarah Abi Syuja', dan berbagai hasyiyah. Yang benar ia nisbahkan kepada mereka, yang keliru kepada pikirannya sendiri.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [100000003, 100000005, 100000006],
+        "soal": {
+          "tanya": "Dari mana sebagian besar isi Nihayat az-Zain diambil menurut pengakuan penulisnya?",
+          "jawab": "Dari Nihayat al-Amal karya ad-Dimyathi, lalu Nihayat al-Muhtaj, Tuhfat al-Muhtaj, dan kitab-kitab lain."
+        }
+      },
+      {
+        "judul": "Nama Allah menunjuk Dzat yang wajib ada, menurut penjelasan penulis atas basmalah",
+        "isi": "Dalam menjelaskan basmalah, penulis membagi nama menjadi sembilan macam menurut apa yang ditunjuknya: dzat, bagian dzat, sifat hakiki, sifat idhafi, sifat salbi, dan gabungan-gabungannya, dan nama al-Ilah termasuk gabungan ketiganya. Allah ia sebut nama bagi Dzat yang wajib ada, yang tidak mungkin tiada di masa lalu, kini, maupun nanti. Ia menukil al-Bandaniji bahwa nama yang teragung adalah Allah menurut ahli ilmu. Allah didahulukan karena nama dzat, sedangkan ar-Rahman didahulukan atas ar-Rahim karena khusus bagi Allah dan lebih kuat maknanya.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [100000007, 100000012, 100000015, 100000016],
+        "soal": {
+          "tanya": "Mengapa ar-Rahman didahulukan atas ar-Rahim dalam basmalah menurut penulis?",
+          "jawab": "Karena ar-Rahman khusus bagi Allah dan lebih kuat maknanya, sedangkan yang khusus didahulukan atas yang umum."
+        }
+      },
+      {
+        "judul": "Keutamaan sahabat mengikuti urutan khilafah, menurut penjelasan penulis atas shalawat",
+        "isi": "Menurut penulis, Nabi saw. makhluk paling utama, lalu Ibrahim, Musa, Isa, dan Nuh sebagai ulul 'azmi, kemudian rasul lain, para nabi, empat pemimpin malaikat, dan seterusnya. Sahabat ia definisikan sebagai orang yang bertemu Nabi saw. sesudah kenabian semasa hidup beliau, walau buta atau belum mumayiz. Sahabat terbaik adalah empat khalifah dengan keutamaan sesuai urutan khilafah, lalu sisa sepuluh yang dijanjikan surga, ahli Dar al-Khaizuran yang berjumlah empat puluh, ahli Badr tiga ratus tiga belas, ahli Uhud tujuh ratus, kemudian ahli Hudaibiyah seribu empat ratus.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [100000019, 100000021, 100000022],
+        "soal": {
+          "tanya": "Bagaimana urutan keutamaan empat khalifah menurut penulis?",
+          "jawab": "Keutamaan mereka sesuai urutan khilafah: Abu Bakar, Umar, Utsman, lalu Ali."
+        }
+      },
+      {
+        "judul": "Fikih menurut istilah adalah dugaan kuat atas hukum syar'i amali, kata penulis",
+        "isi": "Penulis membagi bahasan tauhid menjadi tiga: ilahiyat, nubuwwat, dan sam'iyyat, yaitu perkara yang hanya diketahui dari wahyu seperti pertanyaan Munkar dan Nakir, kebangkitan, dan shirath. Fikih menurut bahasa adalah paham, dan menurut istilah dugaan kuat tentang hukum syar'i amali yang diperoleh dari dalil-dalil rincinya. Ia menyebut pokok ilmunya: objeknya perbuatan mukallaf, sumbernya Al-Qur'an, sunah, ijmak, kias, dan lainnya, peletaknya secara umum Abu Hanifah kecuali bab taflis, hajr, sabq, dan rami yang pertama disusun asy-Syafi'i. Mempelajarinya fardu 'ain untuk perkara yang dijalani seseorang dan fardu kifayah selebihnya.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [100000023, 100000026, 100000027, 100000029, 100000033, 100000034],
+        "soal": {
+          "tanya": "Bab apa saja yang menurut penulis pertama kali disusun oleh asy-Syafi'i, bukan Abu Hanifah?",
+          "jawab": "Bab taflis, hajr, sabq, dan rami."
+        }
+      },
+      {
+        "judul": "Yang bukan mujtahid mutlak wajib bertaklid kepada salah satu imam empat, menurut penulis",
+        "isi": "Penulis membedakan mujtahid mutlak, mujtahid mazhab seperti al-Muzani dan al-Buwaithi, dan mujtahid fatwa seperti an-Nawawi dan ar-Rafi'i, bukan ar-Ramli dan Ibnu Hajar yang ia sebut muqallid saja. Orang yang tidak punya keahlian ijtihad mutlak menurutnya wajib bertaklid dalam furu' kepada salah satu dari empat imam, tidak kepada mujtahid lain seperti Sufyan ats-Tsauri dan al-Auza'i, juga tidak kepada pembesar sahabat karena mazhab mereka tidak terhimpun, dan ia berdalil dengan sebuah ayat. Dalam akidah ia bertaklid kepada al-Asy'ari atau al-Maturidi, dan dalam tasawuf kepada imam seperti al-Junaid. Ia juga menyebut iman muqallid diperselisihkan, dan yang lebih sahih ia mukmin yang berdosa bila mampu bernalar.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [100000036, 100000037, 100000038],
+        "soal": {
+          "tanya": "Mengapa taklid kepada pembesar sahabat tidak dibolehkan menurut penulis?",
+          "jawab": "Karena mazhab mereka tidak terhimpun dan tidak dibukukan."
+        }
+      },
+      {
+        "judul": "Orang beriman melihat Allah di surga tanpa cara, menurut keyakinan yang ditegaskan penulis",
+        "isi": "Saat menjelaskan doa penyusun matan agar matanya sejuk dengan memandang wajah Allah, penulis menyebut wajib meyakini bahwa Allah Swt. dilihat dengan mata di akhirat oleh orang beriman tanpa cara seperti makhluk, tanpa berhadapan, arah, atau tempat. Tempat melihat-Nya adalah surga tanpa perselisihan; penghuninya melihat-Nya pada hari seperti Jumat dan hari raya, dan orang-orang khusus di antara mereka melihat-Nya setiap pagi dan petang. Ia menutup dengan ucapan Abu Yazid al-Busthami bahwa sebagian hamba khusus Allah akan meminta tolong dari surga bila terhalang melihat-Nya sesaat.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [100000039, 100000040, 100000041],
+        "soal": {
+          "tanya": "Seberapa sering orang-orang khusus di antara penghuni surga melihat Allah menurut penulis?",
+          "jawab": "Setiap hari, pagi dan petang, sedangkan penghuni surga lainnya pada hari seperti Jumat dan hari raya."
+        }
+      }
+    ],
+    "kutipan": [
+      {
+        "gagasan": 1,
+        "passage_id": 100000005,
+        "char_start": 0,
+        "char_end": 88,
+        "terjemahan": "Tidak ada sesuatu pun dari apa yang tertulis dalam kitab ini yang berasal dariku; seluruhnya diambil dari ibarat para penyusun."
+      },
+      {
+        "gagasan": 5,
+        "passage_id": 100000038,
+        "char_start": 0,
+        "char_end": 172,
+        "terjemahan": "Kesimpulannya, Imam asy-Syafi'i dan yang semisalnya adalah penunjuk umat dalam furu', Imam al-Asy'ari dan yang semisalnya penunjuk umat dalam ushul, dan al-Junaid serta yang semisalnya penunjuk umat dalam tasawuf."
+      }
+    ],
+    "istilah": []
+  }
+}

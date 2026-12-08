@@ -1,0 +1,150 @@
+{
+  "format": "surau-konten/1",
+  "jenis": "intisari-bab",
+  "lang": "id",
+  "edition_id": 11,
+  "section_id": 1100016,
+  "versi": 1,
+  "menggantikan": null,
+  "status": "draf",
+  "isi": {
+    "inti": "Menurut riwayat dan kisah yang dihimpun ash-Shafuri, takwa ditempuh dengan melawan hawa nafsu, menjaga diri dari zina, dan memperbanyak kebaikan seperti sedekah dan berbakti kepada orang tua.",
+    "ringkasan": "Ash-Shafuri membuka bab takwa dengan ayat dan riwayat, lalu nasihat Luqman tentang lima sifat orang bertakwa. Ia menukil banyak kisah tentang melawan hawa nafsu, beberapa tafsir tentang makna takwa, dan contoh kesungguhan ibadah orang-orang terdahulu. Bagian berikutnya berisi ancaman zina dari berbagai riwayat, pembahasan tentang burhan yang dilihat Nabi Yusuf as., dan kisah orang yang meninggalkan maksiat karena takut kepada Allah. Bab ditutup dengan riwayat perbandingan amal kebaikan dengan shalat sunah, wasiat Nabi saw. kepada Abu Dzar, dan mimpi tentang amal yang menolong umat.",
+    "gagasan": [
+      {
+        "judul": "Lima sifat menjadikan seseorang bertakwa, menurut nasihat Luqman yang dinukil penulis",
+        "isi": "Penulis menukil riwayat bahwa orang yang bertakwa kepada Allah hidup kuat dan berjalan aman di negeri Allah. Ia lalu menyebut dialog Luqman dengan anaknya tentang sifat terbaik: bila satu, agama; bila dua, agama dan harta; bila tiga, ditambah satu lagi; bila empat, ditambah akhlak yang baik; bila lima, ditambah kedermawanan. Menurut Luqman, siapa yang menghimpun lima sifat itu adalah orang yang bertakwa, bersih, wali Allah, dan bebas dari setan. Penulis juga menyebut beberapa hikmah Luqman dan perbedaan pendapat tentang nama anaknya.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [110000217, 110000218],
+        "soal": {
+          "tanya": "Sifat apa yang ditambahkan Luqman ketika sifat terbaik itu menjadi lima, menurut nukilan penulis?",
+          "jawab": "Kedermawanan, sesudah agama, harta, dan akhlak yang baik disebut lebih dulu."
+        }
+      },
+      {
+        "judul": "Melawan hawa nafsu disebut jihad terbesar dalam riwayat dan kisah yang dinukil penulis",
+        "isi": "Penulis menukil kisah Nabi Musa as. yang tertidur lalu mendapati serigala menggembalakan kambingnya, dan wahyu agar ia menjadi seperti yang dikehendaki Allah. Ia menyebut kisah dari ayahnya tentang lelaki yang selamat di laut karena hafal ayat tentang takwa, kisah rahib yang memperoleh kasyf dengan menyelisihi nafsunya lalu masuk Islam, dan riwayat bahwa jihad melawan nafsu adalah jihad yang lebih besar. Sebagian ulama menyebut Nabi Yahya as. dinamai demikian karena menghidupkan dirinya dengan meninggalkan syahwat. Kisah lain menyebut mahar bidadari adalah menahan diri dari syahwat.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [110000218, 110000219, 110000220],
+        "soal": {
+          "tanya": "Dengan cara apa rahib dalam kisah yang dinukil penulis memperoleh kemampuan menyingkap hal tersembunyi?",
+          "jawab": "Dengan menyelisihi nafsunya, sebagaimana ia juga menyelisihi nafsunya saat menerima Islam."
+        }
+      },
+      {
+        "judul": "Takwa berarti taat tanpa durhaka dan ingat tanpa lupa, menurut para mufasir yang dinukil",
+        "isi": "Penulis menukil Ibnu Abbas yang memaknai takwa yang sebenarnya sebagai ketaatan yang sebenarnya, dan Mujahid yang menjelaskannya sebagai Allah ditaati tanpa didurhakai, diingat tanpa dilupakan, dan disyukuri tanpa diingkari. Sebagian orang menganggap perintah itu dihapus, tetapi jumhur menyelisihinya. Al-Ghazali dalam Minhaj al-'Abidin membagi takwa menjadi tiga: dari syirik, dari maksiat, dan dari bid'ah. Penulis juga menyebut contoh kesungguhan: Amr bin Athiyyah bertasbih empat ratus ribu kali sehari, Imam Ahmad shalat dhuha tiga ratus rakaat, dan Ibnu Jarir menulis empat puluh lembar sehari selama empat puluh tahun.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [110000220],
+        "soal": {
+          "tanya": "Menjadi berapa bagian al-Ghazali membagi takwa dalam Minhaj al-'Abidin, menurut nukilan penulis?",
+          "jawab": "Tiga bagian: takwa dari syirik, dari maksiat, dan dari bid'ah."
+        }
+      },
+      {
+        "judul": "Zina membawa enam hukuman di dunia dan akhirat, menurut riwayat yang dinukil penulis",
+        "isi": "Penulis menukil kisah istri saleh yang tangannya dicengkeram tukang air karena suaminya mencengkeram tangan wanita lain, serta riwayat agar menjaga kehormatan istri orang supaya istri sendiri terjaga. Ia menukil ancaman zina: angin busuk di neraka, iman dicabut seperti baju, dan pintu-pintu neraka di kubur. Ia menyebut kisah pemuda yang meminta izin berzina lalu ditanya apakah ia rela hal itu menimpa ibu dan kerabatnya, serta wabah yang menewaskan tujuh puluh ribu kaum Musa. Abu Hurairah menyebut enam hukuman: tiga di dunia dan tiga di akhirat, dan penulis menjelaskan kekal di neraka itu bila ia menghalalkannya atau bermakna waktu yang lama.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [110000221, 110000222, 110000223],
+        "soal": {
+          "tanya": "Apa tiga hukuman zina di dunia menurut ucapan Abu Hurairah yang dinukil penulis?",
+          "jawab": "Umur yang pendek, kefakiran yang panjang, dan hilangnya cahaya wajah."
+        }
+      },
+      {
+        "judul": "Nabi Yusuf as. tetap maksum dari zina, menurut ar-Razi yang dinukil penulis",
+        "isi": "Penulis menukil beberapa pendapat tentang burhan yang dilihat Nabi Yusuf as.: tulisan di dinding, Jibril dalam rupa Nabi Ya'qub, sumur tempat ia dibuang, atau bidadari. Dari ar-Razi ia menukil bahwa keinginan masing-masing sesuai dengan yang layak baginya, sedangkan yang lain menyebut Yusuf menginginkan jalan yang halal. Ar-Razi membedakan keburukan sebagai pendahuluan zina seperti mencium dan menyentuh, dan kekejian sebagai perbuatannya. Yusuf maksum di masa kecil dan dewasa, dan siapa yang menyangka hal yang tidak layak tentang nabi itu telah menyelisihi Allah dan sejalan dengan Iblis.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [110000223, 110000224],
+        "soal": {
+          "tanya": "Bagaimana ar-Razi, dalam nukilan penulis, membedakan keburukan dan kekejian dalam kisah Nabi Yusuf as.?",
+          "jawab": "Keburukan adalah pendahuluan zina seperti mencium dan menyentuh, sedangkan kekejian adalah perbuatan zina itu."
+        }
+      },
+      {
+        "judul": "Meninggalkan maksiat karena takut kepada Allah menyelamatkan dari api, menurut kisah yang dinukil penulis",
+        "isi": "Penulis menukil kisah dari sebagian orang saleh tentang pandai besi yang mengambil besi dari api dengan tangannya tanpa terluka. Ia pernah menahan makanan dari tetangga perempuan yang kelaparan supaya mau berzina, lalu bertobat dan memberinya makan, dan perempuan itu mendoakan agar ia diharamkan dari api di dunia dan akhirat. Penulis menukil riwayat bahwa siapa yang mampu berbuat haram dengan perempuan lalu meninggalkannya karena takut kepada Allah diamankan dari kejutan terbesar. Ia juga menyebut perumpamaan tanaman Nabi Musa as.: yang dimasukkan ke neraka adalah orang yang tidak ada kebaikan padanya.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [110000224, 110000225],
+        "soal": {
+          "tanya": "Mengapa pandai besi dalam kisah yang dinukil penulis tidak terluka oleh api?",
+          "jawab": "Karena doa perempuan yang tidak jadi ia paksa berzina sesudah ia bertobat dan memberinya makan."
+        }
+      },
+      {
+        "judul": "Sedekah dan bakti kepada orang tua melebihi banyak shalat sunah, menurut riwayat yang dinukil",
+        "isi": "Penulis menukil riwayat Anas tentang perbandingan amal: sepotong roti yang disedekahkan lebih dicintai daripada dua ratus rakaat sunah, meninggalkan sesuap makanan haram daripada dua ribu rakaat, meninggalkan ghibah daripada sepuluh ribu rakaat, dan memenuhi kebutuhan janda daripada tiga puluh ribu rakaat; berbakti kepada orang tua lebih dicintai daripada ibadah seribu tahun. Ia menukil wasiat Nabi saw. kepada Abu Dzar, dimulai dengan takwa sebagai pokok segala urusan, lalu membaca Al-Qur'an, sedikit tertawa, berkata benar walau pahit, dan lama diam. Ia juga menukil riwayat penglihatan Nabi saw. tentang bakti, wudhu, mandi junub, dan syahadat yang menolong orang-orang dari umatnya.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [110000225, 110000226, 110000227, 110000228],
+        "soal": {
+          "tanya": "Lebih dicintai daripada berapa rakaat sunah meninggalkan ghibah, menurut riwayat Anas yang dinukil penulis?",
+          "jawab": "Lebih dicintai daripada sepuluh ribu rakaat sunah."
+        }
+      }
+    ],
+    "kutipan": [],
+    "istilah": []
+  },
+  "asal": {
+    "pembuat": "claude-code",
+    "model": "claude-opus-5-5",
+    "plugin": "surau-redaksi@0.2.3",
+    "skill": "intisari-bab@1",
+    "operator": "agen",
+    "dibuat": "2026-11-28T03:45:00+07:00"
+  },
+  "periksa": {
+    "mandiri": [
+      {
+        "ke": 1,
+        "nilai": "benar",
+        "catatan": "p217-p218: riwayat orang bertakwa hidup kuat dan aman, dialog Luqman (agama, harta, akhlak baik, kedermawanan; lima sifat = takwa, bersih, wali, bebas dari setan) sesuai; sifat ketiga yang ejaannya meragukan sengaja tidak disebut."
+      },
+      {
+        "ke": 2,
+        "nilai": "benar",
+        "catatan": "p218-p220: kisah Musa dan serigala, kisah dari ayah penulis, rahib yang menyelisihi nafsu, jihad terbesar, penamaan Yahya, mahar bidadari sesuai teks; isi ayat tidak diparafrasekan."
+      },
+      {
+        "ke": 3,
+        "nilai": "benar",
+        "catatan": "p220: tafsir Ibnu Abbas dan Mujahid, klaim nasakh yang diselisihi jumhur, tiga takwa menurut al-Ghazali, serta bilangan 400.000 tasbih, 300 rakaat, 40 lembar 40 tahun sesuai teks."
+      },
+      {
+        "ke": 4,
+        "nilai": "benar",
+        "catatan": "p221-p223: kisah tukang air, ancaman zina, pemuda yang minta izin, wabah 70.000, enam hukuman Abu Hurairah dan penjelasan penulis tentang kekal (bila menghalalkan atau waktu lama) sesuai."
+      },
+      {
+        "ke": 5,
+        "nilai": "benar",
+        "catatan": "p223-p224: pendapat tentang burhan, nukilan ar-Razi tentang keinginan masing-masing, beda keburukan dan kekejian, kemaksuman Yusuf dan celaan bagi yang menyangka buruk sesuai teks."
+      },
+      {
+        "ke": 6,
+        "nilai": "benar",
+        "catatan": "p224-p225: kisah pandai besi dan doa perempuan, riwayat aman dari kejutan terbesar, perumpamaan tanaman Musa sesuai teks; tidak disajikan sebagai fakta sejarah."
+      },
+      {
+        "ke": 7,
+        "nilai": "benar",
+        "catatan": "p225-p228: bilangan riwayat Anas (200, 2.000, 10.000, 30.000 rakaat, seribu tahun) dicek ulang, wasiat kepada Abu Dzar dan riwayat penglihatan Nabi saw. sesuai; penilaian derajat di teks tidak disalin."
+      }
+    ],
+    "independen": null,
+    "kode": {
+      "aturan": "konten@1",
+      "lolos": true,
+      "sumber_sha256": "2f0115092e7fe3abbf8e1a3a8970bc73d0873db5962116c18ae0aac6facb1c7e",
+      "draf_sha256": "4206278113ba7077196970cb59255d0121ffb8452c0eca81e18abb4e0d502721",
+      "waktu": "2026-11-27T20:47:30.805Z"
+    }
+  }
+}

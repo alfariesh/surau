@@ -1,0 +1,118 @@
+{
+  "format": "surau-konten/1",
+  "jenis": "intisari-bab",
+  "lang": "id",
+  "edition_id": 11,
+  "section_id": 1100027,
+  "versi": 1,
+  "menggantikan": null,
+  "status": "draf",
+  "isi": {
+    "inti": "Ash-Shafuri menghimpun nukilan para ulama tentang Lailatul Qadar: turunnya Al-Qur'an, ukuran seribu bulan, perbedaan pendapat tentang malamnya, kisah keutamaannya, dan beberapa masalah fikih yang berkaitan.",
+    "ringkasan": "Penulis membuka dengan surah al-Qadr dan keterangan al-Qurthubi tentang turunnya Al-Qur'an, lalu menukil hitungan seribu bulan dan ucapan para ulama tentang keutamaan beramal pada malam itu. Ia menyebut kisah raja saleh Bani Israil yang dinukil Ka'b al-Ahbar sebagai sebab turunnya surah itu. Sesudahnya ia menukil perbedaan pendapat tentang malamnya, lalu menutup dengan tujuh faedah: salam Allah, turunnya malaikat dengan empat panji, amalan bacaan, catatan dari tulisan ayahnya, masalah nazar dan talak, serta puasa enam hari Syawal.",
+    "gagasan": [
+      {
+        "judul": "Malam yang lebih baik dari seribu bulan diukur para ulama yang dinukil penulis",
+        "isi": "Ash-Shafuri menukil keterangan al-Qurthubi bahwa Al-Qur'an diturunkan sekaligus dari Lauh Mahfuzh ke langit dunia dan diletakkan di Bait al-'Izzah, lalu dibawa Jibril berangsur-angsur selama dua puluh tiga tahun. Seribu bulan ia hitung delapan puluh tiga tahun empat bulan. Ia menukil Ibnu Abd as-Salam bahwa satu kebaikan pada malam itu lebih utama dari tiga puluh ribu kebaikan di malam lain, dan Ibnu Mas'ud yang menganjurkan berniat menghidupkannya sejak awal Muharram sampai akhir tahun.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [110000372],
+        "soal": {
+          "tanya": "Berapa lama seribu bulan menurut hitungan yang dinukil ash-Shafuri dalam bab Lailatul Qadar?",
+          "jawab": "Delapan puluh tiga tahun empat bulan."
+        }
+      },
+      {
+        "judul": "Raja saleh Bani Israil menjadi sebab turunnya surah al-Qadr, menurut kisah yang dinukil penulis",
+        "isi": "Penulis menukil kisah dari Ka'b al-Ahbar tentang seorang raja saleh Bani Israil yang berangan-angan berjihad dengan harta dan anaknya. Ia dikaruniai seribu anak yang satu per satu ia siapkan berjihad hingga gugur, selama seribu bulan, lalu ia sendiri berjihad dan gugur. Orang-orang mengira tidak ada yang bisa menyamai keutamaannya, lalu surah itu diturunkan. Ia juga menukil Abu Bakr al-Warraq bahwa kerajaan Sulaiman as. dan Dzulqarnain masing-masing lima ratus bulan, dan amal malam itu dijadikan lebih baik dari keduanya.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [110000372, 110000373],
+        "soal": {
+          "tanya": "Dalam kisah yang dinukil penulis dari Ka'b al-Ahbar, berapa anak yang dikaruniakan kepada raja saleh itu?",
+          "jawab": "Seribu anak, yang satu per satu gugur dalam jihad."
+        }
+      },
+      {
+        "judul": "Kebanyakan ulama menetapkan Lailatul Qadar pada malam kedua puluh tujuh, menurut nukilan penulis",
+        "isi": "Ash-Shafuri menyebut perbedaan pendapat tentang malamnya: kebanyakan ulama berpendapat malam kedua puluh tujuh Ramadan, sedangkan asy-Syafi'i menilai riwayat terkuat menurutnya malam kedua puluh satu. Ia menukil dari penulis at-Tanbih bahwa huruf nama malam itu sembilan dan disebut tiga kali, sehingga hasil kalinya dua puluh tujuh. Ibnu Abbas berpendapat sama dan berhujah dengan bilangan tujuh pada langit, bumi, lautan, hari, dan sujud. Penulis juga menukil janji pahala bagi yang shalat empat rakaat pada malam itu.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [110000373],
+        "soal": {
+          "tanya": "Malam keberapa yang dinilai asy-Syafi'i sebagai riwayat terkuat tentang Lailatul Qadar menurut nukilan penulis?",
+          "jawab": "Malam kedua puluh satu."
+        }
+      },
+      {
+        "judul": "Malaikat turun membawa empat panji pada Lailatul Qadar, dalam riwayat yang dinukil penulis",
+        "isi": "Dalam faedah pertama penulis menukil bahwa salam Allah kepada para nabi mewariskan kemenangan, keselamatan, atau mukjizat, dan salam-Nya kepada umat Nabi saw. pada malam itu mewariskan rahmat. Dalam faedah kedua ia menukil riwayat bahwa Jibril, Mikail, dan Israfil diperintah memilih malaikat yang paling penyayang untuk mengunjungi para pendosa, membawa empat panji: pujian, ampunan, kemuliaan, dan rahmat. Ia juga menukil ucapan Ka'b al-Ahbar tentang membaca kalimat tauhid tiga kali pada malam itu, dan keutamaan membaca surah al-Qadr menurut riwayat dari Ali ra.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [110000373, 110000374, 110000375],
+        "soal": {
+          "tanya": "Apa saja empat panji yang dibawa malaikat pada Lailatul Qadar menurut riwayat yang dinukil penulis?",
+          "jawab": "Panji pujian, panji ampunan, panji kemuliaan, dan panji rahmat."
+        }
+      },
+      {
+        "judul": "Hari pertama Ramadan menunjukkan malam Lailatul Qadar, menurut catatan yang dinukil penulis dari ayahnya",
+        "isi": "Ash-Shafuri menyebut ia melihat dalam tulisan tangan ayahnya ucapan Syaikh Abu al-Hasan, yang mengaku tidak pernah luput melihat malam itu sejak baligh. Bila awal Ramadan hari Ahad atau Rabu, malamnya kedua puluh sembilan; Senin kedua puluh satu; Selasa atau Jumat kedua puluh tujuh; Kamis kedua puluh lima; dan Sabtu kedua puluh tiga. Ia lalu menukil masalah fikih dari al-Mawardi: orang yang bernazar shalat pada malam itu wajib shalat setiap malam sepuluh terakhir, dan talak yang digantungkan pada malam itu jatuh sesudah sepuluh terakhir berlalu.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [110000374, 110000375],
+        "soal": {
+          "tanya": "Bila awal Ramadan jatuh pada hari Kamis, malam keberapa Lailatul Qadar menurut catatan Syaikh Abu al-Hasan?",
+          "jawab": "Malam kedua puluh lima."
+        }
+      }
+    ],
+    "kutipan": [],
+    "istilah": []
+  },
+  "asal": {
+    "pembuat": "claude-code",
+    "model": "claude-opus-5-5",
+    "plugin": "surau-redaksi@0.2.3",
+    "skill": "intisari-bab@1",
+    "operator": "agen",
+    "dibuat": "2026-11-28T15:00:00+07:00"
+  },
+  "periksa": {
+    "mandiri": [
+      {
+        "ke": 1,
+        "nilai": "benar",
+        "catatan": "p372 dibaca ulang: turunnya Al-Qur'an sekaligus lalu berangsur 23 tahun (al-Qurthubi), 83 tahun 4 bulan, 30.000 kebaikan (Ibnu Abd as-Salam), dan anjuran niat Ibnu Mas'ud sesuai teks; ayat tidak diparafrasekan."
+      },
+      {
+        "ke": 2,
+        "nilai": "benar",
+        "catatan": "p372-p373: kisah raja seribu anak dari Ka'b al-Ahbar dan 500 bulan kerajaan Sulaiman serta Dzulqarnain menurut Abu Bakr al-Warraq sesuai teks; dinukil sebagai kisah."
+      },
+      {
+        "ke": 3,
+        "nilai": "benar",
+        "catatan": "p373: mayoritas malam 27, asy-Syafi'i malam 21 sebagai riwayat terkuat menurutnya, hitungan 9 x 3 dari penulis at-Tanbih, hujah bilangan tujuh Ibnu Abbas, dan shalat empat rakaat sesuai teks."
+      },
+      {
+        "ke": 4,
+        "nilai": "benar",
+        "catatan": "p373-p375: salam kepada para nabi, empat panji (pujian, ampunan, kemuliaan, rahmat), kalimat tauhid tiga kali (Ka'b), dan bacaan surah al-Qadr dari Ali sesuai teks."
+      },
+      {
+        "ke": 5,
+        "nilai": "benar",
+        "catatan": "p374-p375: catatan dari tulisan ayah penulis (Ahad/Rabu 29, Senin 21, Selasa/Jumat 27, Kamis 25, Sabtu 23) dan masalah nazar serta talak dari al-Mawardi dicek satu per satu; sesuai."
+      }
+    ],
+    "independen": null,
+    "kode": {
+      "aturan": "konten@1",
+      "lolos": true,
+      "sumber_sha256": "2dff15ab70563b952d20d59fcdb3292201b2853bdd73b1cdf1e960304d7bf29d",
+      "draf_sha256": "d5dce9a0c2d33eae523c3718401ef2fd3ec2dc15f40e31f97b48bb63a714618b",
+      "waktu": "2026-11-27T20:51:10.913Z"
+    }
+  }
+}

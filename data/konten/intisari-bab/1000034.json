@@ -1,0 +1,110 @@
+{
+  "format": "surau-konten/1",
+  "edition_id": 10,
+  "section_id": 1000034,
+  "lang": "id",
+  "versi": 1,
+  "menggantikan": null,
+  "status": "draf",
+  "asal": {
+    "pembuat": "claude-code",
+    "model": "claude-opus-5-5",
+    "plugin": "surau-redaksi@0.2.3",
+    "skill": "intisari-bab@1",
+    "operator": "agen",
+    "dibuat": "2026-11-28T03:29:03+07:00"
+  },
+  "periksa": {
+    "mandiri": [
+      {
+        "ke": 1,
+        "nilai": "benar",
+        "catatan": "p2405: definisi, contoh hajr demi orang lain dengan batas sepertiga harta, dan tiga hajr demi diri sebagai pokok bab sesuai teks."
+      },
+      {
+        "ke": 2,
+        "nilai": "benar",
+        "catatan": "p2406: hajr gila terangkat tanpa kadi tanpa khilaf, pengecualian tindakan anak, dan rusyd sebagai baik agama dan harta sesuai teks."
+      },
+      {
+        "ke": 3,
+        "nilai": "benar",
+        "catatan": "p2407-p2408: lima belas tahun pasti, sembilan tahun, perbedaan ar-Ramli dan Ibnu Hajar, dan bulu kemaluan anak kafir sesuai teks."
+      },
+      {
+        "ke": 4,
+        "nilai": "benar",
+        "catatan": "p2410: terlepas tanpa hakim, kadi wajib hajr atas safah baru, perbedaan Malik, dan tindakan sah orang safih sesuai teks."
+      }
+    ],
+    "independen": null,
+    "kode": {
+      "aturan": "konten@1",
+      "lolos": true,
+      "sumber_sha256": "b674c3024039d9921c39b7838a4d0867607f06fcfe57246559402148e6666887",
+      "draf_sha256": "8b70af45fcebe34f8ad5122e52763cc381e71fa30f1b834d36a33e220f5742d8",
+      "waktu": "2026-11-27T20:44:11.641Z"
+    }
+  },
+  "jenis": "intisari-bab",
+  "isi": {
+    "inti": "Menurut Syaikh Nawawi, hajr adalah larangan bertindak atas harta, ada yang demi hak orang lain dan ada yang demi kemaslahatan diri, yaitu hajr gila, kanak-kanak, dan safah.",
+    "ringkasan": "Penulis membuka fasal hajr dengan definisinya dan membaginya menjadi hajr demi hak orang lain, seperti pada mukatab, orang pailit, penggadai, orang sakit, budak, dan murtad, serta hajr demi diri sendiri yang menjadi pokok bab. Ia lalu menjelaskan hajr gila dan hajr kanak-kanak beserta tindakan yang tetap dianggap dan kapan keduanya berakhir. Sesudah itu ia menyebut tanda-tanda baligh beserta perbedaan ar-Ramli dan Ibnu Hajar soal usia sembilan tahun, kemudian terlepasnya hajr ketika anak baligh dalam keadaan rasyid, penyerahan hartanya, dan tindakan yang sah dari orang safih.",
+    "gagasan": [
+      {
+        "judul": "Hajr terbagi menurut kepentingan yang dilindunginya, menurut penulis",
+        "isi": "Penulis mendefinisikan hajr sebagai larangan dari tindakan atas harta. Sebagiannya disyariatkan untuk kemaslahatan diri dan orang lain, seperti mukatab yang tidak boleh dijual tuannya tanpa izinnya; sebagian lagi untuk orang lain saja, seperti orang pailit demi para pemberi utang, penggadai atas barang gadainya sampai utang lunas, orang sakit pada tindakan tanpa imbalan sepadan melebihi sepertiga harta, budak demi hak tuannya, dan murtad demi hak kaum muslimin. Yang demi kemaslahatan diri saja adalah hajr gila, kanak-kanak, dan safah, dan inilah yang menjadi pokok bab.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [100002405],
+        "soal": {
+          "tanya": "Hajr apa saja yang menurut penulis disyariatkan hanya untuk kemaslahatan diri orang itu?",
+          "jawab": "Hajr karena gila, karena masih kanak-kanak, dan karena safah."
+        }
+      },
+      {
+        "judul": "Hajr gila dan kanak-kanak berakhir tanpa keputusan kadi, menurut penulis",
+        "isi": "Menurut penulis, hajr gila berlaku dengan adanya gila itu saja: perwalian dan semua ucapan orang gila gugur, tetapi kepemilikan lewat mencari kayu, perusakan yang wajib diganti, dan nasab karena hubungannya tetap berlaku. Hajr ini terangkat dengan sembuhnya tanpa dibuka kadi, tanpa khilaf. Hajr kanak-kanak berlaku sejak lahir, walau sebagian tindakan anak tetap dianggap, seperti ibadah anak yang mumayyiz, mengantar hadiah, dan memberi izin masuk rumah. Ia terangkat dengan baligh, lalu digantikan hajr safah bila belum rasyid, yaitu baik agama dan hartanya sekaligus.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [100002406],
+        "soal": {
+          "tanya": "Apakah hajr karena gila perlu dibuka oleh kadi agar terangkat, menurut penulis?",
+          "jawab": "Tidak, ia terangkat dengan sembuhnya saja tanpa dibuka kadi, tanpa khilaf."
+        }
+      },
+      {
+        "judul": "Usia sembilan tahun untuk keluar mani diperselisihkan ar-Ramli dan Ibnu Hajar, menurut penulis",
+        "isi": "Penulis menyebut baligh terjadi dengan genap lima belas tahun hijriah secara pasti, keluar mani pada waktu yang mungkin, atau haid pada waktu yang mungkin, yaitu genap sembilan tahun hijriah. Menurut ar-Ramli, sembilan tahun itu batas pasti untuk mani bagi laki-laki maupun perempuan dan perkiraan untuk haid; Ibnu Hajar berpendapat untuk mani pun sembilan tahun itu perkiraan seperti haid. Tumbuhnya bulu kemaluan yang kasar pada anak orang kafir atau yang tidak diketahui keislamannya menjadi tanda baligh, laki-laki maupun perempuan.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [100002407, 100002408],
+        "soal": {
+          "tanya": "Apa perbedaan ar-Ramli dan Ibnu Hajar tentang usia sembilan tahun untuk keluar mani, menurut penulis?",
+          "jawab": "Bagi ar-Ramli batas pasti, sedangkan bagi Ibnu Hajar perkiraan seperti pada haid."
+        }
+      },
+      {
+        "judul": "Anak yang baligh dalam keadaan rasyid diberi hartanya, menurut penulis, berbeda dengan Imam Malik",
+        "isi": "Menurut penulis, anak yang baligh dalam keadaan rasyid terlepas hajrnya dengan baligh itu sendiri, dan yang baligh belum rasyid terlepas ketika menjadi rasyid, karena hajr itu tidak ditetapkan hakim. Berbeda dengan safah yang datang kemudian, ketika kadi wajib menetapkan hajr. Hartanya diserahkan walau ia perempuan, sehingga tindakannya sah tanpa izin suami, berbeda dengan Imam Malik. Orang safih yang terkena hajr tetap sah Islamnya, ibadahnya kecuali menyalurkan zakat tanpa ditentukan penerimanya, dan tindakan bukan harta seperti talak, khulu', serta pengakuan atas hukuman qishash atau had.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [100002410],
+        "soal": {
+          "tanya": "Siapa yang menurut penulis wajib menetapkan hajr atas safah yang datang sesudah seseorang baligh rasyid?",
+          "jawab": "Kadi wajib menetapkan hajr atas orang safih karena pemborosan yang datang kemudian itu."
+        }
+      }
+    ],
+    "kutipan": [
+      {
+        "gagasan": 1,
+        "passage_id": 100002405,
+        "char_start": 0,
+        "char_end": 46,
+        "terjemahan": "Hajr adalah larangan dari tindakan-tindakan atas harta."
+      }
+    ],
+    "istilah": []
+  }
+}

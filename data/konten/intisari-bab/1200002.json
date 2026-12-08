@@ -1,0 +1,149 @@
+{
+  "format": "surau-konten/1",
+  "jenis": "intisari-bab",
+  "lang": "id",
+  "edition_id": 12,
+  "section_id": 1200002,
+  "versi": 1,
+  "menggantikan": null,
+  "status": "draf",
+  "isi": {
+    "inti": "Menurut al-Ghazali, ushul fikih adalah ilmu tentang dalil hukum dan cara penunjukannya secara garis besar, yang ia susun dalam satu mukadimah dan empat quthb.",
+    "ringkasan": "Shadr al-kitab menjelaskan lima hal. Pertama, batasan fikih dan ushul fikih: ushul membahas Kitab, Sunnah, dan ijma' serta cara penunjukannya secara garis besar. Kedua, kedudukannya: ilmu kalam adalah ilmu kulli yang menetapkan dasar ilmu-ilmu agama, sedangkan ushul fikih ilmu juz'i yang mengambil dasarnya secara taklid. Ketiga, empat quthb ilmu ini: hukum, dalil, cara istitsmar, dan mujtahid. Keempat, cara semua bab ushul masuk di bawah empat quthb itu. Kelima, alasan adanya mukadimah tentang ilmu, dalil, dan nazhar, dan kritik penulis terhadap ushuliyyun yang mencampurnya dengan ilmu lain.",
+    "gagasan": [
+      {
+        "judul": "Ushul fikih membahas dalil hukum secara garis besar, bukan rinci, menurut al-Ghazali",
+        "isi": "Fikih pada asal bahasanya berarti ilmu dan paham, lalu dalam kebiasaan ulama menjadi ilmu tentang hukum syar'i bagi perbuatan mukallaf, seperti wajib, haram, mubah, sunah, makruh, sah, dan batal; karena itu ahli kalam, filsuf, ahli nahwu, ahli hadits, dan mufassir tidak disebut faqih. Ushul fikih adalah ilmu tentang dalil hukum-hukum itu, yaitu Kitab, Sunnah, dan ijma', syarat sahnya, dan cara penunjukannya secara garis besar. Ilmu khilaf membahas dalil secara rinci per masalah, sedangkan ushul tidak menyentuh satu masalah pun, bahkan sebagai contoh.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [120000011, 120000012, 120000013, 120000014, 120000015],
+        "soal": {
+          "tanya": "Apa beda ushul fikih dengan ilmu khilaf dalam membahas dalil, menurut al-Ghazali?",
+          "jawab": "Ushul membahas dalil dan cara penunjukannya secara garis besar, sedangkan ilmu khilaf membahasnya rinci per masalah."
+        }
+      },
+      {
+        "judul": "Ilmu kalam adalah ilmu kulli tertinggi yang menetapkan dasar ilmu-ilmu agama, menurut penulis",
+        "isi": "Penulis membagi ilmu menjadi ilmu akal dan ilmu agama, dan masing-masing ada yang kulli dan yang juz'i. Di antara ilmu agama, kalam adalah yang kulli: ahli kalam membahas yang paling umum, yaitu yang ada, lalu turun bertahap sampai menetapkan kebenaran rasul dengan mukjizat, dan di situ akal berhenti dan menerima dari Nabi saw. Mufassir, ahli hadits, faqih, dan ushuli masing-masing mengambil satu bagian khusus; ushuli hanya membahas cara sabda dan perbuatan Rasul saw. menunjukkan hukum. Karena itu kalam adalah ilmu tertinggi kedudukannya.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [120000018, 120000019, 120000020, 120000021, 120000023, 120000024],
+        "soal": {
+          "tanya": "Mengapa ilmu kalam disebut ilmu tertinggi kedudukannya oleh penulis?",
+          "jawab": "Karena kalam menetapkan dasar seluruh ilmu agama, dan dari situ turun ke ilmu-ilmu juz'i."
+        }
+      },
+      {
+        "judul": "Menguasai kalam bukan syarat menjadi ushuli atau faqih, jawab al-Ghazali kepada penyanggah",
+        "isi": "Penyanggah berkata: kalau begitu, ushuli, faqih, mufassir, dan ahli hadits harus lebih dulu menguasai kalam. Al-Ghazali menjawab bahwa itu bukan syarat untuk menjadi ushuli atau faqih, tetapi syarat untuk menjadi alim mutlak yang penuh dengan ilmu agama. Setiap ilmu juz'i punya dasar yang diterima secara taklid di dalamnya dan dibuktikan di ilmu lain. Faqih tidak wajib membuktikan adanya perbuatan pilihan manusia, yang diingkari kaum Jabariyah, atau adanya kalam Allah Swt.; ushuli pun menerima dari ahli kalam bahwa sabda Rasul saw. adalah hujah.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [120000024, 120000025, 120000026],
+        "soal": {
+          "tanya": "Apa jawaban al-Ghazali kepada orang yang mensyaratkan penguasaan kalam bagi seorang ushuli?",
+          "jawab": "Itu syarat menjadi alim mutlak, bukan syarat menjadi ushuli, karena dasar ilmu juz'i diterima secara taklid."
+        }
+      },
+      {
+        "judul": "Empat quthb ushul fikih adalah buah, pembuah, cara memetik, dan pemetik, menurut al-Ghazali",
+        "isi": "Menurut al-Ghazali, tujuan ushuli adalah mengetahui cara memetik hukum dari dalil, sehingga ia harus membahas hukum, dalil, cara memetik, dan sifat orang yang memetik. Hukum adalah buah, seperti wajib, haram, sunah, makruh, mubah, qadha', ada', sah, dan rusak. Pembuahnya adalah dalil, yaitu Kitab, Sunnah, dan ijma' saja. Cara memetiknya empat: penunjukan lewat bunyi lafal, lewat makna tersirat, lewat tuntutan dan keharusan lafal, dan lewat makna yang dipahami akal. Pemetiknya adalah mujtahid, yang dihadapkan dengan muqallid yang wajib mengikutinya.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [120000028, 120000029, 120000030, 120000033, 120000034, 120000035],
+        "soal": {
+          "tanya": "Apa saja empat quthb ushul fikih menurut susunan al-Ghazali?",
+          "jawab": "Hukum sebagai buah, dalil sebagai pembuah, cara istitsmar, dan mujtahid sebagai pemetik."
+        }
+      },
+      {
+        "judul": "Bab-bab ushul yang tercerai berai terhimpun di bawah empat quthb, menurut penulis",
+        "isi": "Penulis menunjukkan isi tiap quthb. Quthb hukum memuat hakikat hukum sebagai khitab syariat, bukan sifat perbuatan, tanpa peran akal dan tanpa hukum sebelum datangnya syariat; pembagian hukum; bahwa tidak ada hakim selain Allah Swt.; mukallaf; perbuatan; dan sebab, illat, dan syarat. Quthb dalil memuat Kitab, Sunnah, kitab naskh yang hanya berlaku pada keduanya karena ijma' tidak dinaskh, dan ijma'. Quthb ketiga memuat perintah, larangan, umum, khusus, mafhum, dan qiyas. Quthb keempat memuat sifat mujtahid dan muqallid serta hukum ijtihad. Menurutnya, pembahasan quthb hukum disebarkan para ushuli lain di banyak tempat tanpa ikatan.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [120000037, 120000038, 120000039, 120000040],
+        "soal": {
+          "tanya": "Mengapa naskh dibahas bersama Kitab dan Sunnah, bukan bersama ijma', dalam susunan penulis?",
+          "jawab": "Karena naskh hanya terjadi pada Kitab dan Sunnah, sedangkan ijma' tidak dimasuki naskh."
+        }
+      },
+      {
+        "judul": "Para ushuli melampaui batas ilmunya dengan mencampur kalam, nahwu, dan furu', menurut al-Ghazali",
+        "isi": "Karena batasan ushul fikih memuat kata ma'rifah, dalil, dan hukum, para ushuli membahas batasan ilmu, dalil, dan nazhar, lalu sampai membuktikan ilmu kepada kaum Sufasthaiyah dan nazhar kepada pengingkarnya. Al-Ghazali menilainya melampaui batas ilmu ini: ahli kalam mencampurnya dengan kalam, sebagian ushuli dengan nahwu, dan sebagian fuqaha' Ma Wara'a an-Nahr seperti Abu Zaid dengan banyak furu'. Menyebut batasan masih lebih bisa dimaafkan daripada membuktikannya. Meski begitu, ia tetap memuat sebagian, terbatas pada uraian sumber pengetahuan akal yang berguna bagi semua ilmu.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [120000042, 120000043],
+        "soal": {
+          "tanya": "Mengapa al-Ghazali tetap memuat pembahasan tentang ilmu dan nazhar walau menilainya di luar ushul?",
+          "jawab": "Karena menyapih orang dari kebiasaan itu berat, dan jiwa enggan terhadap hal yang asing."
+        }
+      }
+    ],
+    "kutipan": [
+      {
+        "gagasan": 3,
+        "passage_id": 120000026,
+        "char_start": 0,
+        "char_end": 209,
+        "terjemahan": "Maka setiap orang yang menguasai salah satu ilmu juz'i pasti bertaklid dalam dasar-dasar ilmunya, sampai ia naik ke ilmu yang lebih tinggi, sehingga ia telah melampaui ilmunya menuju ilmu lain."
+      },
+      {
+        "gagasan": 6,
+        "passage_id": 120000043,
+        "char_start": 345,
+        "char_end": 428,
+        "terjemahan": "Karena menyapih dari kebiasaan itu berat, dan jiwa enggan terhadap hal yang asing."
+      }
+    ],
+    "istilah": []
+  },
+  "asal": {
+    "pembuat": "claude-code",
+    "model": "claude-opus-5-5",
+    "plugin": "surau-redaksi@0.2.3",
+    "skill": "intisari-bab@1",
+    "operator": "agen",
+    "dibuat": "2026-11-28T03:35:00+07:00"
+  },
+  "periksa": {
+    "mandiri": [
+      {
+        "ke": 1,
+        "nilai": "benar",
+        "catatan": "p11-p15: makna fikih, ushul sebagai dalil secara garis besar, beda dengan ilmu khilaf, tanpa contoh masalah, sesuai teks."
+      },
+      {
+        "ke": 2,
+        "nilai": "benar",
+        "catatan": "p18-p24: kalam ilmu kulli, alur turun sampai kebenaran rasul, ushuli terbatas pada sabda dan perbuatan Rasul, sesuai teks."
+      },
+      {
+        "ke": 3,
+        "nilai": "benar",
+        "catatan": "p24-p26: sanggahan fa in qila dan jawaban qulna dipisah dengan benar; Jabariyah dan taklid dasar ilmu juz'i tepat; kutipan p26 setia."
+      },
+      {
+        "ke": 4,
+        "nilai": "benar",
+        "catatan": "p28-p35: buah, pembuah (tiga dalil saja), empat cara istitsmar, mujtahid dan muqallid sesuai teks."
+      },
+      {
+        "ke": 5,
+        "nilai": "benar",
+        "catatan": "p37-p40: isi empat quthb, naskh hanya pada Kitab dan Sunnah; klaim tercerai berai dibatasi ke quthb hukum sesuai teks."
+      },
+      {
+        "ke": 6,
+        "nilai": "benar",
+        "catatan": "p42-p43: kritik terhadap ahli kalam, ahli nahwu, dan Abu Zaid serta alasan tetap memuat madarik al-'uqul sesuai teks; kutipan tepat."
+      }
+    ],
+    "independen": null,
+    "kode": {
+      "aturan": "konten@1",
+      "lolos": true,
+      "sumber_sha256": "4c5d736b702dd2140bde5363bdd3b31597fcaf49e4c8a226f2e77b10ec0beebd",
+      "draf_sha256": "5c27bdd28cac6d0a31c40d6ecaf915c5c25dbf6f8786c6a7da2f152133cbbbe4",
+      "waktu": "2026-11-27T20:39:05.294Z"
+    }
+  }
+}

@@ -1,0 +1,158 @@
+{
+  "format": "surau-konten/1",
+  "jenis": "intisari-bab",
+  "lang": "id",
+  "edition_id": 12,
+  "section_id": 1200012,
+  "versi": 1,
+  "menggantikan": null,
+  "status": "draf",
+  "isi": {
+    "inti": "Menurut al-Ghazali, kata hadd, ilmu, dan wajib perlu dipahami dari maknanya lebih dulu, dan banyak perselisihan definisi lahir dari kata yang bermakna ganda.",
+    "ringkasan": "Bagian ini menguji kaidah definisi pada tiga contoh. Pada hadd al-hadd, al-Ghazali menunjukkan empat tingkat wujud sesuatu dan bahwa kata hadd bermakna ganda, sehingga tiap makna punya definisi sendiri. Ia menjelaskan kapan perselisihan definisi masuk akal. Pada definisi ilmu, ia mengkritik beberapa definisi, termasuk definisi Mu'tazilah, lalu menjelaskan ilmu dengan pembagian dan perumpamaan cermin. Pada definisi wajib, ia membagi perbuatan menurut hubungannya dengan khitab syariat, dan menutup dengan penjelasan bahwa hadd haqiqi hanya satu.",
+    "gagasan": [
+      {
+        "judul": "Perselisihan tentang hadd al-hadd lahir dari kata bermakna ganda, menurut al-Ghazali",
+        "isi": "Sebagian orang mendefinisikan hadd sebagai hakikat sesuatu, sebagian sebagai lafal yang menjelaskannya secara menghimpun dan mencegah, dan orang ketiga mengira ini perselisihan lalu membela salah satunya. Al-Ghazali menilai orang ketiga itu bingung, karena perselisihan baru ada bila keduanya membicarakan hal yang sama. Sesuatu punya empat tingkat: hakikatnya, gambarannya di benak yaitu ilmu, lafal, dan tulisan. Makna mencegah ada pada keempatnya, tetapi kata hadd lazim dipakai untuk hakikat dan lafal, sehingga punya dua definisi, dan pemakai lafal pun berbeda antara lafzhi, rasmi, dan haqiqi.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [120000116, 120000118, 120000119, 120000120],
+        "soal": {
+          "tanya": "Mengapa orang yang menganggap hadd al-hadd sebagai masalah khilaf dinilai bingung oleh al-Ghazali?",
+          "jawab": "Karena kedua definisi itu tidak membicarakan hal yang sama, padahal perselisihan butuh objek yang sama."
+        }
+      },
+      {
+        "judul": "Kata bermakna ganda seperti akal membutuhkan beberapa definisi, menurut penulis",
+        "isi": "Penulis mengajarkan agar orang yang diminta mendefinisikan suatu kata memeriksa dulu apakah kata itu musytarak, lalu memberi definisi sebanyak maknanya. Kata manusia dipakai untuk biji mata, manusia yang dikenal, gambar di dinding, dan mayat. Kata akal dipakai untuk sebagian ilmu dharuri, naluri yang menyiapkan manusia untuk ilmu nazhari, pengetahuan dari pengalaman, ketenangan sikap, dan perpaduan ilmu dengan amal, sehingga al-Hajjaj tidak disebut berakal tetapi cerdik. Karena itu akal didefinisikan sebagai sebagian ilmu dharuri menurut al-Qadhi Abu Bakr al-Baqillani, atau sebagai naluri menurut makna lain.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [120000122, 120000123, 120000124, 120000125],
+        "soal": {
+          "tanya": "Mengapa akal tidak bisa didefinisikan dengan satu definisi saja, menurut penulis?",
+          "jawab": "Karena kata akal dipakai untuk beberapa makna yang berbeda, sehingga tiap makna butuh definisi sendiri."
+        }
+      },
+      {
+        "judul": "Perselisihan definisi masuk akal hanya pada dua keadaan, jawab al-Ghazali kepada penyanggah",
+        "isi": "Penyanggah bertanya: orang-orang berselisih tentang definisi, apakah mereka semua tidak berakal? Al-Ghazali menjawab bahwa perselisihan definisi terjadi di dua tempat. Pertama, bila kata itu ada dalam Kitab Allah, Sunnah, atau ucapan seorang imam yang bermakna ganda, lalu orang berselisih tentang maksudnya; penjelasannya termasuk tafsir, bukan nalar akal. Kedua, bila perselisihan di masalah lain merembet ke definisi: Mu'tazilah mendefinisikan ilmu sebagai keyakinan tentang sesuatu, padahal menurut al-Ghazali yang tiada bukan sesuatu tetapi bisa diketahui; begitu pula yang menolak adanya naluri akal.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [120000126, 120000127],
+        "soal": {
+          "tanya": "Apa dua keadaan yang membuat perselisihan definisi masuk akal, menurut al-Ghazali?",
+          "jawab": "Kata itu ada dalam teks yang diperselisihkan maksudnya, atau perselisihan di masalah lain merembet ke definisi."
+        }
+      },
+      {
+        "judul": "Definisi ilmu sebagai ma'rifah hanya lafzhi dan definisi lainnya lebih jauh, menurut al-Ghazali",
+        "isi": "Al-Ghazali menilai definisi ilmu sebagai ma'rifah hanya hadd lafzhi, jenis paling lemah, dan tidak keluar dari itu walau ditambah ma'rifah terhadap yang diketahui sebagaimana adanya. Definisi sebagai sesuatu yang dengannya orang mengetahui lebih jauh lagi, sebab yang diturunkan dari kata ilmu lebih samar daripada asalnya. Definisi sebagai sifat yang memungkinkan perbuatan rapi adalah rasmi dengan menyebut lazim, dan terlalu sempit karena tidak mencakup ilmu tentang Allah Swt. dan sifat-Nya. Ia lalu menegaskan bahwa ilmu juga kata bermakna ganda, termasuk pada ilmu Allah yang lebih tinggi.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [120000130, 120000131],
+        "soal": {
+          "tanya": "Apa kekurangan definisi ilmu sebagai sifat yang memungkinkan perbuatan rapi, menurut al-Ghazali?",
+          "jawab": "Ia hanya menyebut lazim dan terlalu sempit karena tidak mencakup ilmu tentang Allah dan sifat-Nya."
+        }
+      },
+      {
+        "judul": "Ilmu berbeda dari keyakinan muqallid, dan definisi Mu'tazilah keliru dari dua segi, menurut al-Ghazali",
+        "isi": "Ilmu sebagai penangkapan akal sulit didefinisikan secara haqiqi, tetapi bisa dijelaskan dengan pembagian. Ilmu jelas berbeda dari kehendak dan kemampuan, dari syak dan zhan karena ilmu pasti, dan dari kebodohan karena ilmu sesuai kenyataan. Yang sering tertukar adalah keyakinan muqallid yang pasti dan benar. Karena itu Mu'tazilah mendefinisikan ilmu sebagai keyakinan tentang sesuatu sebagaimana adanya, yang menurut al-Ghazali keliru: menyempitkan pada sesuatu, dan mencakup muqallid yang bukan alim. Keyakinan tetap walau objeknya berubah, sedangkan ilmu adalah tersingkapnya hakikat dan tidak goyah oleh syubhat.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [120000132, 120000133, 120000134],
+        "soal": {
+          "tanya": "Dari dua segi apa definisi ilmu menurut Mu'tazilah dinilai keliru oleh al-Ghazali?",
+          "jawab": "Ia menyempitkan ilmu pada sesuatu padahal yang tiada juga diketahui, dan mencakup keyakinan muqallid."
+        }
+      },
+      {
+        "judul": "Ilmu ibarat gambar yang tercetak di cermin akal, tanpa berarti menyatu, menurut penulis",
+        "isi": "Penulis menjelaskan ilmu dengan perumpamaan penglihatan: mata menangkap gambaran yang sesuai dengan benda, bukan bendanya, seperti api terlihat di cermin tanpa api itu masuk. Pada cermin ada tiga hal: besinya, kilapnya, dan gambar yang tercetak. Begitu pula jiwa manusia seperti besi cermin, akal seperti kilap yang menyiapkannya, dan tercetaknya hakikat hal-hal yang dipahami adalah ilmu. Jiwa bisa menampung gambaran seluruh wujud, tetapi orang yang mengira hal itu sebagai hulul keliru, seperti orang yang mengira gambar benar-benar berada di dalam cermin.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [120000134, 120000135, 120000136, 120000137, 120000138],
+        "soal": {
+          "tanya": "Apa kekeliruan orang yang mengira gambaran wujud di jiwa sebagai hulul, menurut penulis?",
+          "jawab": "Seperti mengira gambar berada di dalam cermin, padahal hanya tampak seolah-olah di dalamnya."
+        }
+      },
+      {
+        "judul": "Wajib dipahami dengan membagi perbuatan menurut khitab syariat, menurut al-Ghazali",
+        "isi": "Al-Ghazali menilai kebanyakan definisi wajib, seperti yang diberi pahala bila dikerjakan dan disiksa bila ditinggalkan, hanya menyebut lazim. Ia membagi perbuatan mukallaf menurut hubungannya dengan khitab syariat: yang tidak terkait khitab, yang disamakan antara melakukan dan meninggalkan yaitu mubah, yang lebih dikuatkan dikerjakan tanpa hukuman bila ditinggalkan yaitu mandub, dan dengan hukuman yaitu wajib; pembedaan wajib dan fardhu hanya soal istilah. Yang dikuatkan ditinggalkan terbagi makruh dan haram. Hukuman berarti perbuatan itu sebab siksa, dan sebab bisa terhalang ampunan. Hadd haqiqi hanya satu, sedangkan lafzhi dan rasmi bisa banyak.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [120000139, 120000140, 120000141],
+        "soal": {
+          "tanya": "Mengapa tidak semua peninggal wajib pasti disiksa, menurut al-Ghazali?",
+          "jawab": "Karena perbuatan itu sebab siksa, dan sebab bisa terhalang oleh hal lain seperti ampunan."
+        }
+      }
+    ],
+    "kutipan": [
+      {
+        "gagasan": 5,
+        "passage_id": 120000134,
+        "char_start": 1003,
+        "char_end": 1113,
+        "terjemahan": "Keyakinan adalah ikatan pada hati, sedangkan ilmu adalah terurainya ikatan itu; maka keduanya berbeda."
+      }
+    ],
+    "istilah": []
+  },
+  "asal": {
+    "pembuat": "claude-code",
+    "model": "claude-opus-5-5",
+    "plugin": "surau-redaksi@0.2.3",
+    "skill": "intisari-bab@1",
+    "operator": "agen",
+    "dibuat": "2026-11-28T03:35:00+07:00"
+  },
+  "periksa": {
+    "mandiri": [
+      {
+        "ke": 1,
+        "nilai": "benar",
+        "catatan": "p116-p120: tiga pendapat tentang hadd al-hadd, penilaian penulis atas yang ketiga, empat tingkat wujud, sesuai teks."
+      },
+      {
+        "ke": 2,
+        "nilai": "benar",
+        "catatan": "p122-p125: kata manusia dan akal bermakna ganda, al-Hajjaj, definisi al-Qadhi al-Baqillani sebagai salah satu makna, sesuai teks."
+      },
+      {
+        "ke": 3,
+        "nilai": "benar",
+        "catatan": "p126-p127: sanggahan fa in qulta dan dua keadaan perselisihan; contoh Mu'tazilah dan pendapat penulis bahwa yang tiada bukan sesuatu tepat."
+      },
+      {
+        "ke": 4,
+        "nilai": "benar",
+        "catatan": "p130-p131: penilaian atas tiga definisi ilmu dan ilmu sebagai kata bermakna ganda sesuai teks."
+      },
+      {
+        "ke": 5,
+        "nilai": "benar",
+        "catatan": "p132-p134: pembagian, keyakinan muqallid, dua kekeliruan definisi Mu'tazilah, ikatan dan terurainya ikatan; kutipan tepat."
+      },
+      {
+        "ke": 6,
+        "nilai": "benar",
+        "catatan": "p134-p138: perumpamaan mata dan cermin, kekeliruan hulul sesuai teks."
+      },
+      {
+        "ke": 7,
+        "nilai": "benar",
+        "catatan": "p139-p141: definisi wajib yang menyebut lazim, pembagian lima, fardhu soal istilah, sebab dan ampunan, satu hadd haqiqi sesuai teks; ayat tidak disentuh."
+      }
+    ],
+    "independen": null,
+    "kode": {
+      "aturan": "konten@1",
+      "lolos": true,
+      "sumber_sha256": "932cb6e78972b3b2b0d3b20891f2aa22d1fa6f66272a42992d224c3df980c350",
+      "draf_sha256": "fbc8b391e34f55b4541fd8787c8a0c2e178d58740cbe07b623d7d2dfcf27d6d2",
+      "waktu": "2026-11-27T20:39:05.559Z"
+    }
+  }
+}

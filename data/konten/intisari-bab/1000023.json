@@ -1,0 +1,126 @@
+{
+  "format": "surau-konten/1",
+  "edition_id": 10,
+  "section_id": 1000023,
+  "lang": "id",
+  "versi": 1,
+  "menggantikan": null,
+  "status": "draf",
+  "asal": {
+    "pembuat": "claude-code",
+    "model": "claude-opus-5-5",
+    "plugin": "surau-redaksi@0.2.3",
+    "skill": "intisari-bab@1",
+    "operator": "agen",
+    "dibuat": "2026-11-28T10:30:00+07:00"
+  },
+  "periksa": {
+    "mandiri": [
+      {
+        "ke": 1,
+        "nilai": "benar",
+        "catatan": "p31-p32: definisi, sunah setiap waktu, wajib dengan nazar, haram tanpa izin, makruh bagi perempuan berpenampilan, utama di sepuluh terakhir sesuai."
+      },
+      {
+        "ke": 2,
+        "nilai": "benar",
+        "catatan": "p33-p36: tiga tingkat menghidupkan, keutamaan walau tidak melihat (al-mu'tamad), terbatas di sepuluh terakhir menurut asy-Syafi'i, malam tertentu dan pendapat pembanding sesuai."
+      },
+      {
+        "ke": 3,
+        "nilai": "benar",
+        "catatan": "p37-p39: tanda-tanda, sesaat seperti kilat, urutan tujuh malam dan tiga hari utama, malam lebih utama dari siang sesuai."
+      },
+      {
+        "ke": 4,
+        "nilai": "benar",
+        "catatan": "p40-p43: empat rukun, syarat, tiga tingkat iktikaf, hukum keluar dengan dan tanpa niat kembali, uzur yang tidak memutus keberturutan sesuai."
+      },
+      {
+        "ke": 5,
+        "nilai": "benar",
+        "catatan": "p44-p49: sembilan pembatal, akibat pada tiga jenis iktikaf, haramnya bersetubuh di masjid, ghibah mengurangi pahala sesuai."
+      }
+    ],
+    "independen": null,
+    "kode": {
+      "aturan": "konten@1",
+      "lolos": true,
+      "sumber_sha256": "c40b2500033b703814b9e53e3846709a9dc62c471432b5d640b19c22c213edec",
+      "draf_sha256": "3fbefd052e1d1c781a7472aba4e25463cefd8b01e2b01ba58b1600bb037074c8",
+      "waktu": "2026-11-27T20:40:40.383Z"
+    }
+  },
+  "jenis": "intisari-bab",
+  "isi": {
+    "inti": "Menurut Syaikh Nawawi, iktikaf adalah berdiam di masjid dengan niat, paling utama di sepuluh malam terakhir Ramadan untuk mencari Lailatul Qadar, dan batal oleh sembilan perkara.",
+    "ringkasan": "Syaikh Nawawi mendefinisikan iktikaf dan hukumnya yang bisa sunah, wajib, haram, atau makruh, lalu menyebut keutamaannya di sepuluh hari terakhir Ramadan karena Lailatul Qadar. Ia menguraikan tiga tingkat menghidupkan malam itu, pendapat tentang waktunya, tanda-tandanya, dan urutan malam serta hari paling utama. Sesudah itu ia menyebut empat rukun dan syarat iktikaf, tiga tingkat iktikaf beserta hukum keluar masjid, dan uzur yang tidak memutus keberturutan. Bab ditutup dengan sembilan pembatal, akibatnya pada tiap jenis iktikaf, dan larangan bersetubuh di masjid.",
+    "gagasan": [
+      {
+        "judul": "Iktikaf sunah di setiap waktu tetapi bisa wajib, haram, atau makruh, menurut penulis",
+        "isi": "Penulis mendefinisikan iktikaf secara syar'i sebagai berdiam di masjid oleh orang tertentu dengan niat, dan hukumnya sunah di setiap waktu. Ia menjadi wajib karena nazar, haram bagi istri dan budak tanpa izin, dan makruh bagi perempuan yang menarik perhatian walau dengan izin, sehingga semua hukum berlaku padanya kecuali mubah. Iktikaf di sepuluh hari terakhir Ramadan lebih utama daripada di waktu lain karena mencari Lailatul Qadar untuk dihidupkan.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [100002031, 100002032],
+        "soal": {
+          "tanya": "Mengapa iktikaf di sepuluh hari terakhir Ramadan lebih utama menurut penulis?",
+          "jawab": "Karena untuk mencari Lailatul Qadar agar dapat menghidupkannya."
+        }
+      },
+      {
+        "judul": "Lailatul Qadar menetap pada satu malam di sepuluh terakhir, menurut pendapat al-mu'tamad",
+        "isi": "Menurut penulis, menghidupkan Lailatul Qadar ada tiga tingkat: tertinggi menghidupkan malamnya dengan shalat, tengah menghidupkan sebagian besarnya dengan zikir, dan terendah shalat Isya dan Subuh berjamaah. Pelakunya mendapat keutamaannya walau tidak melihatnya menurut al-mu'tamad, tetapi keadaan yang melihatnya lebih sempurna, dan yang melihatnya disunahkan menyembunyikannya. Malam itu khusus umat ini, tetap ada sampai kiamat, dan menurut Imam asy-Syafi'i terbatas di sepuluh terakhir Ramadan. Al-mu'tamad menurutnya ia menetap pada satu malam tertentu; ada yang menyebut malam ke-21, ke-23, atau ke-27, dan pendapat pembandingnya menyatakan ia berpindah.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [100002033, 100002034, 100002035, 100002036],
+        "soal": {
+          "tanya": "Apa tingkat paling rendah menghidupkan Lailatul Qadar menurut penulis?",
+          "jawab": "Shalat Isya berjamaah dan shalat Subuh berjamaah."
+        }
+      },
+      {
+        "judul": "Penulis mengurutkan tujuh malam paling utama dimulai malam Maulid",
+        "isi": "Penulis menyebut Lailatul Qadar termasuk rahasia yang Allah Swt. tampakkan kepada hamba yang Ia kehendaki. Tandanya, malamnya sedang, tidak panas dan tidak dingin, dan matahari pagi terbit putih tanpa banyak sinar; ia hanya sesaat seperti kilat, tetapi seluruh malam menjadi utama karenanya, sehingga dianjurkan menghidupkan semua malam sepuluh terakhir. Malam paling utama ia urutkan tujuh: malam Maulid, Lailatul Qadar, Isra, Arafah, Jumat, Nisfu Sya'ban, lalu malam hari raya. Hari paling utama Arafah, Nisfu Sya'ban, lalu Jumat, dan malam lebih utama daripada siang.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [100002037, 100002038, 100002039],
+        "soal": {
+          "tanya": "Apa urutan hari paling utama menurut penulis?",
+          "jawab": "Hari Arafah, lalu Nisfu Sya'ban, lalu hari Jumat."
+        }
+      },
+      {
+        "judul": "Iktikaf punya empat rukun dan tiga tingkat, menurut penulis",
+        "isi": "Rukun iktikaf menurut penulis empat: niat, berdiam yang lebih lama dari kadar tuma'ninah shalat, masjid, dan orang yang beriktikaf; syaratnya Islam, berakal, dan bebas dari hadats besar. Iktikaf ada tiga tingkat: mutlak, berjangka tanpa berturut-turut, dan berjangka serta berturut-turut. Pada yang mutlak dan berjangka tanpa berturut, keluar selain untuk buang hajat tanpa niat kembali lalu kembali mewajibkan niat baru, sedangkan keluar dengan niat kembali tidak. Pada yang berturut-turut, keberturutan tidak putus karena uzur seperti lupa, haid atau nifas, sakit berat, dan azan muazin tetap di menara dekat masjid; keluar tanpa uzur memutusnya.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [100002040, 100002041, 100002042, 100002043],
+        "soal": {
+          "tanya": "Berapa rukun iktikaf menurut penulis dan apa saja?",
+          "jawab": "Empat: niat, berdiam melebihi kadar tuma'ninah, masjid, dan orang yang beriktikaf."
+        }
+      },
+      {
+        "judul": "Sembilan perkara membatalkan iktikaf, menurut penulis, dengan akibat berbeda",
+        "isi": "Penulis menyebut sembilan perkara yang membatalkan iktikaf, di antaranya bersetubuh, keluar mani karena bersentuhan dengan syahwat, mabuk yang disengaja, murtad, haid dan nifas bila masa iktikaf umumnya bebas darinya, dan keluar tanpa uzur. Pada iktikaf nazar yang berjangka dan berturut, iktikaf batal dan wajib diulang dari awal; pada yang berjangka tanpa berturut, waktunya tidak dihitung lalu ia melanjutkan dengan niat baru; pada yang mutlak, kelanjutannya terputus tetapi yang telah lalu tetap terhitung. Bersetubuh di masjid haram secara mutlak, sedangkan ghibah, mencela, atau makan yang haram tidak membatalkan, hanya mengurangi pahala.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [100002044, 100002045, 100002047, 100002048, 100002049],
+        "soal": {
+          "tanya": "Apakah ghibah membatalkan iktikaf menurut penulis?",
+          "jawab": "Tidak membatalkan, tetapi mengurangi pahalanya."
+        }
+      }
+    ],
+    "kutipan": [
+      {
+        "gagasan": 2,
+        "passage_id": 100002035,
+        "char_start": 118,
+        "char_end": 215,
+        "terjemahan": "Orang yang beramal mendapatkan keutamaannya walaupun tidak melihatnya, menurut pendapat al-mu'tamad, tetapi keadaan orang yang melihatnya lebih sempurna."
+      }
+    ],
+    "istilah": []
+  }
+}

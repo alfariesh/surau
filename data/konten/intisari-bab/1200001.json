@@ -1,0 +1,110 @@
+{
+  "format": "surau-konten/1",
+  "jenis": "intisari-bab",
+  "lang": "id",
+  "edition_id": 12,
+  "section_id": 1200001,
+  "versi": 1,
+  "menggantikan": null,
+  "status": "draf",
+  "isi": {
+    "inti": "Menurut al-Ghazali, ilmu adalah ketaatan yang paling menguntungkan, dan ilmu yang paling mulia adalah fikih dan ushulnya karena memadukan akal dan wahyu.",
+    "ringkasan": "Al-Ghazali membuka kitab dengan pujian kepada Allah Swt. dan shalawat kepada Nabi saw., lalu menegaskan bahwa dunia adalah tempat berdagang yang barangnya ketaatan. Ketaatan ada dua, amal dan ilmu, dan ilmu lebih menguntungkan karena ia amal hati dan usaha akal. Ia membagi ilmu menjadi tiga: akal murni, naql murni, dan gabungan keduanya, yaitu fikih dan ushulnya. Ia lalu menceritakan karya-karyanya terdahulu dan menjelaskan bahwa al-Mustashfa ditulis atas permintaan para pelajar fikih, di antara dua karyanya yang lain.",
+    "gagasan": [
+      {
+        "judul": "Ilmu lebih menguntungkan daripada amal lahir karena ia amal hati, menurut al-Ghazali",
+        "isi": "Al-Ghazali menyebut akal sebagai hakim yang tidak dicopot dan syariat sebagai saksi yang adil; keduanya sepakat bahwa dunia adalah negeri tipuan, kendaraan amal, tempat singgah, dan tempat berdagang yang barangnya ketaatan dan labanya keberuntungan di hari kiamat. Ketaatan ada dua, amal dan ilmu. Ilmu yang paling berhasil dan paling menguntungkan, sebab ia juga amal, tetapi amal hati yang merupakan anggota paling mulia dan usaha akal yang merupakan sesuatu paling mulia.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [120000002, 120000003, 120000004],
+        "soal": {
+          "tanya": "Mengapa ilmu disebut ketaatan yang paling menguntungkan dalam pembukaan al-Mustashfa?",
+          "jawab": "Karena ilmu juga amal, yaitu amal hati dan usaha akal, yang paling mulia."
+        }
+      },
+      {
+        "judul": "Ilmu terbagi tiga dan yang termulia memadukan akal dan wahyu, menurut penulis",
+        "isi": "Penulis membagi ilmu menjadi tiga. Pertama, ilmu akal murni yang tidak didorong syariat, seperti hitung, geometri, dan ilmu bintang; isinya berkisar antara dugaan yang keliru dan pengetahuan benar yang tidak bermanfaat, sebab manfaat sejati adalah pahala akhirat. Kedua, ilmu naql murni seperti hadits dan tafsir, yang cukup dengan kekuatan hafalan. Ketiga, yang paling mulia, ilmu yang memadukan akal dan wahyu, yaitu fikih dan ushulnya: tidak semata akal yang tidak diterima syariat, dan tidak semata taklid yang tidak didukung akal.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [120000005, 120000006],
+        "soal": {
+          "tanya": "Mengapa fikih dan ushulnya dinilai ilmu paling mulia oleh penulis?",
+          "jawab": "Karena keduanya mengambil dari akal dan syariat sekaligus, tidak semata akal dan tidak semata taklid."
+        }
+      },
+      {
+        "judul": "Karya fikih dan ushul ditulis al-Ghazali di masa muda, sebelum karya jalan akhirat",
+        "isi": "Karena kemuliaan fikih dan keuntungannya bagi agama, dunia, dan akhirat, para ulamanya menjadi yang paling tinggi kedudukannya dan paling banyak pengikutnya. Al-Ghazali menceritakan bahwa di masa mudanya ia mencurahkan sebagian umurnya untuk ilmu ini dan menulis banyak kitab tentang cabang dan ushul fikih. Sesudah itu ia beralih kepada ilmu jalan akhirat dan rahasia batin agama, lalu menulis kitab panjang seperti Ihya' 'Ulum ad-Din, kitab ringkas seperti Jawahir al-Qur'an, dan kitab menengah seperti Kimiya' as-Sa'adah.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [120000007],
+        "soal": {
+          "tanya": "Kitab apa saja yang disebut al-Ghazali sebagai karyanya tentang ilmu jalan akhirat?",
+          "jawab": "Ihya' 'Ulum ad-Din yang panjang, Jawahir al-Qur'an yang ringkas, dan Kimiya' as-Sa'adah yang menengah."
+        }
+      },
+      {
+        "judul": "Al-Ghazali menyusun al-Mustashfa di antara Tahdzib al-Ushul yang panjang dan al-Mankhul yang ringkas",
+        "isi": "Ketika kembali mengajar, sekelompok pelajar fikih meminta al-Ghazali menulis kitab ushul fikih yang memadukan susunan dan ketelitian, di tengah antara yang kurang dan yang membosankan. Kitab itu dimaksudkan di bawah Tahdzib al-Ushul yang cenderung panjang, dan di atas al-Mankhul yang cenderung ringkas. Ia memenuhinya dan memberi susunan yang membuat pembaca sejak awal melihat seluruh tujuan ilmu ini, sebab menurutnya pelajar yang tidak menguasai garis besar suatu ilmu di awal tidak bisa berharap meraih rahasianya.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [120000008],
+        "soal": {
+          "tanya": "Mengapa al-Ghazali menyusun al-Mustashfa agar pembaca melihat seluruh tujuan ilmu sejak awal?",
+          "jawab": "Karena pelajar yang tidak menguasai garis besar ilmu di awal tidak bisa berharap meraih rahasianya."
+        }
+      }
+    ],
+    "kutipan": [
+      {
+        "gagasan": 4,
+        "passage_id": 120000008,
+        "char_start": 902,
+        "char_end": 1063,
+        "terjemahan": "Setiap ilmu yang garis besar dan dasar-dasarnya tidak dikuasai pelajar pada awal kajiannya, maka ia tidak bisa berharap meraih rahasia dan tujuan-tujuannya."
+      }
+    ],
+    "istilah": []
+  },
+  "asal": {
+    "pembuat": "claude-code",
+    "model": "claude-opus-5-5",
+    "plugin": "surau-redaksi@0.2.3",
+    "skill": "intisari-bab@1",
+    "operator": "agen",
+    "dibuat": "2026-11-28T03:35:00+07:00"
+  },
+  "periksa": {
+    "mandiri": [
+      {
+        "ke": 1,
+        "nilai": "benar",
+        "catatan": "p2-p4 dibaca ulang: akal hakim dan syariat saksi, dunia tempat berdagang, ketaatan dua dan ilmu amal hati sesuai teks; tanpa isi ayat amanah."
+      },
+      {
+        "ke": 2,
+        "nilai": "benar",
+        "catatan": "p5-p6: tiga ilmu (akal murni, naql murni, gabungan) beserta alasan dan contoh setia; sikap penulis tepat."
+      },
+      {
+        "ke": 3,
+        "nilai": "benar",
+        "catatan": "p7: urutan karya (fikih dan ushul di masa muda, lalu Ihya', Jawahir, Kimiya') sesuai teks."
+      },
+      {
+        "ke": 4,
+        "nilai": "benar",
+        "catatan": "p8: permintaan pelajar, posisi di antara Tahdzib al-Ushul dan al-Mankhul, alasan susunan, kutipan tepat; frasa ikhlal dirapikan menjadi yang kurang."
+      }
+    ],
+    "independen": null,
+    "kode": {
+      "aturan": "konten@1",
+      "lolos": true,
+      "sumber_sha256": "8a9d14d5a87f171cefe52bf81bf6a84b259e0369e992ff5e11ef77524ddb8775",
+      "draf_sha256": "3d3b9dfd42161f987fd619a9e2305f0aa7ff339a975f91b32f8f8a1755dc603d",
+      "waktu": "2026-11-27T20:39:05.162Z"
+    }
+  }
+}

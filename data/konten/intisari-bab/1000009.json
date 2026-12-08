@@ -1,0 +1,142 @@
+{
+  "format": "surau-konten/1",
+  "edition_id": 10,
+  "section_id": 1000009,
+  "lang": "id",
+  "versi": 1,
+  "menggantikan": null,
+  "status": "draf",
+  "asal": {
+    "pembuat": "claude-code",
+    "model": "claude-opus-5-5",
+    "plugin": "surau-redaksi@0.2.3",
+    "skill": "intisari-bab@1",
+    "operator": "agen",
+    "dibuat": "2026-11-28T11:00:00+07:00"
+  },
+  "periksa": {
+    "mandiri": [
+      {
+        "ke": 1,
+        "nilai": "benar",
+        "catatan": "p871-p873: semangat dan hati kosong, khusyuk sunah pada seluruh dan wajib bukan syarat pada sebagian, bisikan jiwa makruh, nukilan al-Qadhi Husain sesuai teks."
+      },
+      {
+        "ke": 2,
+        "nilai": "benar",
+        "catatan": "p874-p875: tadabbur global, tartil bila waktu cukup, satu huruf tartil vs dua huruf, pengecualian al-Kahfi, dan pengecualian bacaan pengganti al-Fatihah sesuai teks."
+      },
+      {
+        "ke": 3,
+        "nilai": "benar",
+        "catatan": "p876-p878: nukilan al-Wana'i, asy-Syabramallisi, dan asy-Syanwani tentang syarat mengetahui makna zikir dengan pengecualian al-Qur'an dan shalawat; sikap reported tepat."
+      },
+      {
+        "ke": 4,
+        "nilai": "benar",
+        "catatan": "p878-p893: memandang tempat sujud, pengecualian tasyahud dan khauf, memejamkan mata sunah dan wajib, zikir pelan kecuali untuk mengajar sesuai teks."
+      },
+      {
+        "ke": 5,
+        "nilai": "benar",
+        "catatan": "p894-p895: empat tingkat sutrah, dua pertiga hasta dan tiga hasta, urutan, hak menolak, pengecualian lalai dan celah saf sesuai teks."
+      },
+      {
+        "ke": 6,
+        "nilai": "benar",
+        "catatan": "p896-p904: menoleh (batal bagi yang telentang), meludah di masjid haram, menahan hadats dinilai saat takbir dan rinciannya, kuburan, dan shalat sendirian saat jamaah sesuai teks."
+      }
+    ],
+    "independen": null,
+    "kode": {
+      "aturan": "konten@1",
+      "lolos": true,
+      "sumber_sha256": "61f5af0b23d2075121cc5876b29e01ebe7229b1f3974e860a37e95719a52ad46",
+      "draf_sha256": "047d948227bdc5175fc542dc23138df5656ce41cbb3beb4e8ff3b9eabd5ed510",
+      "waktu": "2026-11-27T20:38:46.331Z"
+    }
+  },
+  "jenis": "intisari-bab",
+  "isi": {
+    "inti": "Menurut Syaikh Nawawi, shalat disunahkan dimasuki dengan semangat, hati kosong, dan khusyuk, diiringi tadabbur, sutrah, serta zikir sesudahnya, sementara sejumlah perbuatan seperti menoleh dan menahan hadats dimakruhkan.",
+    "ringkasan": "Penulis membuka cabang ini dengan sunah memasuki shalat dengan semangat dan hati yang kosong dari urusan dunia, lalu khusyuk, tadabbur bacaan, tartil, dan tadabbur zikir. Ia menyebut sunah memandang tempat sujud, zikir dan doa pelan sesudah shalat beserta wirid yang panjang sesudah subuh, kemudian empat tingkat sutrah dan hukum orang yang lewat di depan orang shalat. Terakhir ia menghitung hal-hal yang dimakruhkan dalam shalat, seperti menoleh, memandang langit, meludah ke depan atau kanan, menahan hadats, dan shalat di kuburan.",
+    "gagasan": [
+      {
+        "judul": "Khusyuk pada sebagian shalat wajib tetapi bukan syarat sah, menurut penulis",
+        "isi": "Penulis menyebut shalat disunahkan dimasuki dengan semangat dan hati yang kosong dari kesibukan dunia, karena hal itu lebih mendekatkan pada tujuannya. Khusyuk pada seluruh shalat disunahkan, sedangkan khusyuk pada sebagian shalat wajib tetapi bukan syarat, sebagaimana disampaikan sebagian ulama. Khusyuk hati berarti tidak menghadirkan selain apa yang sedang dikerjakan, sehingga memikirkan surga, neraka, dan keadaan mulia lain yang tidak terkait dengan saat itu termasuk bisikan jiwa yang makruh. Memikirkan urusan dunia atau masalah fikih juga makruh, sebagaimana dikatakan al-Qadhi Husain.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [100000871, 100000872, 100000873],
+        "soal": {
+          "tanya": "Bagaimana kedudukan khusyuk pada sebagian shalat menurut penulis?",
+          "jawab": "Wajib, tetapi bukan syarat sahnya shalat."
+        }
+      },
+      {
+        "judul": "Satu huruf dengan tartil lebih utama dari dua huruf tanpanya, kata penulis",
+        "isi": "Menurut penulis, tadabbur bacaan berarti merenungkan maknanya secara global tanpa berlebihan, karena yang dimaksud adalah hadirnya khusyuk dan adab. Tartil, yaitu pelan dalam mengeluarkan huruf, disunahkan bila waktunya cukup, dan bila tidak, wajib bergegas. Satu huruf dengan tartil lebih utama dari dua huruf tanpanya, kecuali bacaan yang dituntut khusus seperti al-Kahfi pada hari Jumat, yang lebih utama dituntaskan walau cepat. Pembaca disunahkan memohon rahmat saat melewati ayat rahmat dan berlindung saat melewati ayat azab, kecuali dalam bacaan pengganti al-Fatihah agar muwalah tidak terputus.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [100000874, 100000875],
+        "soal": {
+          "tanya": "Mengapa permohonan rahmat tidak dibaca dalam bacaan pengganti al-Fatihah menurut penulis?",
+          "jawab": "Supaya muwalah bacaan pengganti itu tidak terputus."
+        }
+      },
+      {
+        "judul": "Zikir berpahala bila maknanya diketahui, menurut ulama yang dinukil penulis",
+        "isi": "Penulis menukil al-Wana'i bahwa zikir tidak berpahala kecuali bila maknanya diketahui, walau dari satu sisi. Asy-Syabramallisi juga mensyaratkan pengetahuan makna walau dari satu sisi, dan menurutnya cukup membayangkan bahwa tasbih, tahmid, dan semacamnya memuat pengagungan dan pujian kepada Allah. Asy-Syanwani menukil dari para ulama besar bahwa seseorang tidak diberi pahala atas zikir kecuali bila ia mengetahui dan menghadirkan maknanya walau secara global, selain al-Qur'an dan shalawat kepada Nabi saw.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [100000876, 100000877, 100000878],
+        "soal": {
+          "tanya": "Bacaan apa yang dikecualikan dari syarat mengetahui makna dalam nukilan asy-Syanwani?",
+          "jawab": "Al-Qur'an dan shalawat kepada Nabi saw."
+        }
+      },
+      {
+        "judul": "Pandangan diarahkan ke tempat sujud sepanjang shalat, menurut penulis",
+        "isi": "Penulis menyebut disunahkan terus memandang tempat sujud sepanjang shalat, walau di hadapan Ka'bah, karena lebih dekat pada khusyuk; dalam shalat jenazah pun tidak memandang mayat. Pengecualiannya, saat tasyahud pandangan tidak melewati telunjuk selama terangkat, dan dalam shalat khauf dengan musuh di depan ia memandang ke arah musuh. Memejamkan mata disunahkan bila tempat sujud bergambar atau dinding berhias mengganggu, dan wajib bila ada barisan orang telanjang. Sesudah shalat disunahkan zikir dan doa pelan, kecuali bagi yang ingin mengajari orang. Ia lalu menyebut zikir sesudah shalat lima waktu dan wirid panjang sesudah subuh.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [100000878, 100000879, 100000880, 100000881, 100000884, 100000893],
+        "soal": {
+          "tanya": "Kapan memejamkan mata dalam shalat menjadi wajib menurut penulis?",
+          "jawab": "Bila di hadapannya ada barisan orang yang telanjang."
+        }
+      },
+      {
+        "judul": "Sutrah punya empat tingkat yang bertingkat, menurut penulis",
+        "isi": "Menurut penulis, sutrah punya empat tingkat berurutan: dinding atau tiang, lalu tongkat yang ditancapkan, keduanya setinggi dua pertiga hasta atau lebih dan berjarak tiga hasta atau kurang; lalu sajadah yang dibentangkan, lalu garis memanjang di depannya, keduanya dengan ujung dekat kiblat tidak lebih dari tiga hasta. Tingkat berikutnya baru cukup bila yang sebelumnya tidak mudah. Dengan sutrah seperti itu, orang yang shalat dan orang lain disunahkan menolak orang yang lewat, dan lewat di depannya haram, kecuali bila orang yang shalat lalai seperti berdiri di tengah jalan, atau untuk menutup celah saf. Tanpa sutrah yang memenuhi syarat, ia tidak berhak menolak.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [100000894, 100000895],
+        "soal": {
+          "tanya": "Berapa jarak paling jauh antara orang shalat dan dinding sutrahnya menurut penulis?",
+          "jawab": "Tiga hasta atau kurang dari itu."
+        }
+      },
+      {
+        "judul": "Penulis menghitung perbuatan yang dimakruhkan dalam shalat",
+        "isi": "Penulis menyebut makruh menoleh dengan wajah tanpa keperluan, kecuali bagi yang shalat telentang karena tolehannya membatalkan; juga berisyarat dengan mata atau bibir tanpa keperluan, memandang langit, dan meludah ke depan atau kanan, sedangkan meludah di masjid ia sebut haram. Shalat sambil menahan hadats makruh, dinilai pada saat takbiratul ihram; yang sunah mengosongkan diri dulu walau kehilangan jamaah bila waktunya lapang, dan bila sempit shalat tetap wajib kecuali khawatir bahaya yang tidak tertanggung. Makruh pula shalat di kuburan karena berhadapan dengan najis, kecuali bila jauh menurut kebiasaan, serta shalat sendirian saat jamaah yang dituntut sedang berlangsung.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [100000896, 100000897, 100000899, 100000902, 100000903, 100000904],
+        "soal": {
+          "tanya": "Pada saat apa kemakruhan shalat sambil menahan hadats dinilai menurut penulis?",
+          "jawab": "Pada saat takbiratul ihram, termasuk bila dorongan itu biasanya kembali di tengah shalat."
+        }
+      }
+    ],
+    "kutipan": [
+      {
+        "gagasan": 2,
+        "passage_id": 100000874,
+        "char_start": 17,
+        "char_end": 212,
+        "terjemahan": "Yaitu merenungkan maknanya secara global, tanpa berlebihan, tetapi membayangkan maknanya secara global sehingga tercapai khusyuk dan adab; itulah yang dimaksud, dan dengannya dada menjadi lapang dan hati menjadi bercahaya."
+      }
+    ],
+    "istilah": []
+  }
+}

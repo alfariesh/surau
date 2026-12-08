@@ -1,0 +1,150 @@
+{
+  "format": "surau-konten/1",
+  "jenis": "intisari-bab",
+  "lang": "id",
+  "edition_id": 11,
+  "section_id": 1100033,
+  "versi": 1,
+  "menggantikan": null,
+  "status": "draf",
+  "isi": {
+    "inti": "Ash-Shafuri menukil riwayat dan kisah tentang pahala jihad, ribath, memanah, dan mati syahid, lalu menjelaskan sendiri beda syahid akhirat dan syahid dunia-akhirat menurut mazhab Syafi'i dan Hanafi.",
+    "ringkasan": "Penulis membuka dengan riwayat sebab turunnya beberapa ayat jihad dan riwayat tentang arwah syuhada Uhud, lalu menukil pahala besar bagi orang yang berperang dan berjaga di perbatasan. Ia menyebut tafsir-tafsir huruf pembuka surah Thaha, keutamaan memanah, dan asal busur. Sesudahnya ia menukil kisah-kisah orang yang gugur dan disambut bidadari, kisah Iblis yang mencegah seseorang mati syahid, daftar orang yang disebut syahid, kisah Masyithah dan Asiyah, lalu penjelasannya tentang hukum memandikan syahid dan beberapa kisah serta keterangan penutup tentang arwah syuhada.",
+    "gagasan": [
+      {
+        "judul": "Arwah syuhada Uhud berada dalam burung hijau di surga, menurut riwayat yang dinukil penulis",
+        "isi": "Penulis menukil riwayat Ibnu Abbas tentang ucapan Abdullah bin Rawahah yang ingin mengetahui amal paling dicintai Allah, lalu kewajiban jihad turun dan mereka tidak menyukainya. Ia menukil sabda bahwa arwah syuhada Uhud ditempatkan dalam burung hijau yang mendatangi sungai surga dan bernaung di lentera emas di bawah Arasy, dan mereka berharap saudara mereka tahu agar tidak enggan berjihad. Ia juga menukil riwayat panjang dari Ali ra. tentang pahala para pejuang sejak berniat, berangkat, sampai gugur dan disambut bidadari.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [110000421, 110000422],
+        "soal": {
+          "tanya": "Di mana arwah syuhada Uhud ditempatkan menurut riwayat yang dinukil penulis?",
+          "jawab": "Dalam burung hijau yang mendatangi sungai surga dan bernaung di lentera emas di bawah Arasy."
+        }
+      },
+      {
+        "judul": "Amal penjaga perbatasan terus bertambah sampai kiamat, menurut riwayat dinukil penulis",
+        "isi": "Penulis menukil riwayat bahwa orang yang berjaga sehari di jalan Allah dijadikan antara dirinya dan neraka tujuh parit, masing-masing seluas tujuh langit dan tujuh bumi, dan berjaga semalam setara seribu malam shalat dan puasa. Ia menukil pula sabda bahwa setiap orang yang wafat diakhiri amalnya kecuali orang yang berjaga di jalan Allah, yang amalnya terus bertambah sampai hari kiamat dan ia aman dari fitnah kubur.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [110000422, 110000423],
+        "soal": {
+          "tanya": "Apa keistimewaan amal orang yang berjaga di jalan Allah sesudah ia wafat menurut riwayat yang dinukil penulis?",
+          "jawab": "Amalnya tidak terputus tetapi terus bertambah sampai hari kiamat, dan ia aman dari fitnah kubur."
+        }
+      },
+      {
+        "judul": "Busur adalah senjata pertama yang diturunkan, menurut nukilan penulis dari Uyun al-Majalis",
+        "isi": "Penulis menukil beragam tafsir huruf pembuka surah Thaha: dari al-'Ala'i, al-Qurthubi, al-Qusyairi, dan lainnya, sampai ucapan Abu Bakr ra. bahwa maknanya termasuk rahasia yang hanya diketahui Allah. Lalu ia menukil riwayat keutamaan memanah di jalan Allah, seperti menjadi cahaya pada hari kiamat dan setara memerdekakan budak. Dari Uyun al-Majalis ia menukil bahwa busur adalah senjata pertama yang diturunkan, karena tanaman Adam as. dicabut burung gagak, lalu ia diberi busur untuk memanahnya sehingga tanamannya selamat.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [110000423, 110000424],
+        "soal": {
+          "tanya": "Mengapa busur disebut senjata pertama yang diturunkan menurut nukilan penulis dari Uyun al-Majalis?",
+          "jawab": "Karena Adam diberi busur untuk memanah gagak yang mencabut tanamannya."
+        }
+      },
+      {
+        "judul": "Para syuhada disambut bidadari saat gugur, menurut kisah-kisah yang dinukil penulis",
+        "isi": "Penulis menukil kisah Abdul Wahid bin Zaid tentang seorang pemuda yang menjual diri dan hartanya kepada Allah, lalu bermimpi bertemu bidadari bernama al-'Aina' yang berkata ia akan berbuka bersamanya, dan pada hari itu ia gugur. Ia menukil kisah sepuluh tawanan yang dipenggal satu per satu sementara bidadari turun menjemput ruh mereka, dan orang kesepuluh selamat sehingga disebut orang yang terhalang. Ia juga menukil kisah budak hitam di Khaibar yang masuk Islam lalu gugur, dan Nabi saw. menyebut istrinya dari bidadari sedang membersihkan debu dari wajahnya.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [110000424, 110000425],
+        "soal": {
+          "tanya": "Apa yang terjadi pada pemuda yang bermimpi tentang al-'Aina' dalam kisah Abdul Wahid bin Zaid yang dinukil penulis?",
+          "jawab": "Ia berperang pada hari itu sampai gugur, sesuai kabar bahwa ia akan berbuka bersamanya."
+        }
+      },
+      {
+        "judul": "Orang yang disebut syahid ada sembilan golongan, menurut faedah yang dinukil penulis",
+        "isi": "Penulis menukil kisah dari kitab al-Ara'is karya ats-Tsa'labi tentang seorang lelaki yang melaknat Iblis seribu kali sehari, lalu dibangunkan Iblis dari bawah tembok yang hampir roboh supaya ia tidak mati syahid. Lalu ia menyebut sembilan golongan syahid: yang tertimpa reruntuhan, orang asing, yang terbunuh membela hartanya, yang sakit perut, yang terkena wabah, yang tenggelam, yang terbakar, perempuan yang wafat karena melahirkan, dan yang terbunuh di jalan Allah, terlebih bila berperang di laut. Yang terbunuh secara zalim juga syahid, seperti penyisir rambut putri Firaun.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [110000425],
+        "soal": {
+          "tanya": "Mengapa Iblis membangunkan lelaki yang tidur di bawah tembok menurut kisah yang dinukil penulis?",
+          "jawab": "Supaya lelaki itu tidak mati syahid tertimpa tembok yang roboh."
+        }
+      },
+      {
+        "judul": "Yang dibunuh secara zalim adalah syahid akhirat saja dalam mazhab Syafi'i, menurut penjelasan penulis",
+        "isi": "Penulis menukil kisah Masyithah yang disiksa dan anaknya dibunuh Firaun karena tauhidnya, dan Asiyah yang disiksa lalu dibukakan pintu surga. Ash-Shafuri menjelaskan bahwa keduanya, juga tawanan yang dibunuh orang kafir, bukan syahid dunia yang tidak dimandikan dan tidak dishalatkan, karena Umar dan Utsman dibunuh secara zalim tetapi dimandikan dan dishalatkan; mereka syahid akhirat. Ia menegaskan itu mazhab Syafi'i, sedangkan menurut mazhab Hanafi yang dibunuh zalim dengan senjata tajam dan diketahui pembunuhnya adalah syahid dunia dan akhirat. Syahid dunia dan akhirat menurutnya adalah yang wafat dalam perang melawan orang kafir.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [110000425, 110000426, 110000427],
+        "soal": {
+          "tanya": "Mengapa korban pembunuhan zalim tidak termasuk syahid dunia dalam mazhab Syafi'i menurut penjelasan penulis?",
+          "jawab": "Karena Umar dan Utsman dibunuh secara zalim tetapi tetap dimandikan dan dishalatkan."
+        }
+      },
+      {
+        "judul": "Syahid dinamai demikian karena disaksikan masuk surga, menurut keterangan ulama yang dinukil penulis",
+        "isi": "Penulis menukil kisah dari an-Nasafi tentang seorang mujahid yang mengumpulkan debu dari pakaiannya menjadi bata dan berwasiat agar diletakkan di bawah kepalanya di kubur, lalu terlihat dalam mimpi diampuni berkat bata itu. Ia menukil kisah seorang tawanan yang menolak murtad dan godaan seorang budak perempuan yang kemudian masuk Islam, serta ucapan Amr bin al-Ash tentang negeri para syuhada. Dari Syarh al-Muhadzdzab ia menukil tiga alasan nama syahid: Allah dan Rasul-Nya bersaksi baginya dengan surga, malaikat rahmat menyaksikan ruhnya, atau ruhnya menyaksikan negeri keselamatan.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [110000427],
+        "soal": {
+          "tanya": "Apa salah satu alasan nama syahid menurut keterangan Syarh al-Muhadzdzab yang dinukil penulis?",
+          "jawab": "Allah dan Rasul-Nya bersaksi baginya dengan surga."
+        }
+      }
+    ],
+    "kutipan": [],
+    "istilah": []
+  },
+  "asal": {
+    "pembuat": "claude-code",
+    "model": "claude-opus-5-5",
+    "plugin": "surau-redaksi@0.2.3",
+    "skill": "intisari-bab@1",
+    "operator": "agen",
+    "dibuat": "2026-11-28T03:48:21+07:00"
+  },
+  "periksa": {
+    "mandiri": [
+      {
+        "ke": 1,
+        "nilai": "benar",
+        "catatan": "p421-p422: ucapan Abdullah bin Rawahah (dirapikan menjadi mereka tidak menyukainya, sesuai teks), arwah syuhada Uhud dalam burung hijau, dan riwayat Ali tentang pahala pejuang sesuai teks."
+      },
+      {
+        "ke": 2,
+        "nilai": "benar",
+        "catatan": "p422-p423: tujuh parit seluas tujuh langit dan bumi, semalam setara seribu malam, dan amal yang terus bertambah serta aman dari fitnah kubur sesuai teks; penilaian sanad di teks tidak disalin."
+      },
+      {
+        "ke": 3,
+        "nilai": "benar",
+        "catatan": "p423-p424: tafsir-tafsir huruf pembuka Thaha termasuk ucapan Abu Bakr, keutamaan memanah, dan asal busur dari gagak dan tanaman Adam sesuai teks."
+      },
+      {
+        "ke": 4,
+        "nilai": "benar",
+        "catatan": "p424-p425: kisah Abdul Wahid bin Zaid dan al-'Aina', sepuluh tawanan, dan budak hitam di Khaibar sesuai teks; disajikan sebagai kisah."
+      },
+      {
+        "ke": 5,
+        "nilai": "benar",
+        "catatan": "p425: kisah ats-Tsa'labi tentang Iblis dan tembok, sembilan golongan syahid, keutamaan perang di laut, dan penyisir putri Firaun sesuai teks."
+      },
+      {
+        "ke": 6,
+        "nilai": "benar",
+        "catatan": "p425-p427: kisah Masyithah dan Asiyah, lalu penjelasan penulis (qala mu'allifuhu, qultu) tentang syahid akhirat dengan dalil Umar dan Utsman, mazhab Syafi'i dan Hanafi, dan syahid dunia-akhirat sesuai teks."
+      },
+      {
+        "ke": 7,
+        "nilai": "benar",
+        "catatan": "p427: kisah bata dari debu (an-Nasafi), tawanan dan budak perempuan, ucapan Amr bin al-Ash, dan tiga alasan nama syahid dari Syarh al-Muhadzdzab sesuai teks."
+      }
+    ],
+    "independen": null,
+    "kode": {
+      "aturan": "konten@1",
+      "lolos": true,
+      "sumber_sha256": "a103aee9db7ecd6fed8d1187f5614d734e1fceac7b97b1df34a6694a2fe5ab39",
+      "draf_sha256": "b2b6fed0fd1af6fa1eb2098b4114e24ecdd466058c2f1639d72bda59d339470b",
+      "waktu": "2026-11-27T20:51:10.921Z"
+    }
+  }
+}

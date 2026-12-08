@@ -1,0 +1,142 @@
+{
+  "format": "surau-konten/1",
+  "jenis": "intisari-bab",
+  "lang": "id",
+  "edition_id": 12,
+  "section_id": 1200264,
+  "versi": 1,
+  "menggantikan": null,
+  "status": "draf",
+  "isi": {
+    "inti": "Menurut al-Ghazali, hukum yang dapat dikiaskan harus hukum syar'i yang tidak menuntut kepastian, dan kias pada sebab hukum, termasuk hudud dan kafarat, berjalan lewat tanqih al-manath.",
+    "ringkasan": "Al-Ghazali membahas rukun ketiga kias, yaitu hukum. Nama bahasa dan hukum akal tidak ditetapkan dengan kias, begitu pula perkara yang menuntut kepastian. Ketiadaan asal hanya dimasuki qiyas ad-dalalah, sedangkan ketiadaan yang datang kemudian dimasuki qiyas al-'illah. Ia lalu membela kias pada penetapan sebab hukum terhadap bantahan Abu Zaid ad-Dabusi dengan dua jalan, tanqih al-manath dan hikmah, dan menutup dengan kaum yang menolak kias dalam kafarat dan hudud: bila maksud mereka bahwa yang berlaku di sana hanya tanqih al-manath, ia menyetujuinya.",
+    "gagasan": [
+      {
+        "judul": "Nama bahasa dan hukum akal tidak ditetapkan dengan kias, menurut al-Ghazali",
+        "isi": "Al-Ghazali mensyaratkan hukum yang dikiaskan berupa hukum syar'i yang tidak dituntut diketahui secara pasti. Karena itu nama khamar tidak ditetapkan bagi nabidz, zina bagi liwath, atau pencurian bagi penggali kubur lewat kias, sebab orang Arab memberi nama karena suatu sifat tanpa memberlakukannya pada semua yang bersifat sama. Apakah orang yang dipaksa, saksi, atau sekutu tergolong pembunuh juga dikenali lewat kajian akal, bukan kias. Namun boleh dikatakan syariat menyamakan sekutu dengan pembunuh tunggal dalam hukum, lalu yang lain dikiaskan kepadanya.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [120002736, 120002738, 120002739, 120002740, 120002741],
+        "soal": {
+          "tanya": "Mengapa nama khamar tidak boleh ditetapkan bagi nabidz lewat kias, menurut al-Ghazali?",
+          "jawab": "Orang Arab memberi nama karena suatu sifat tanpa memberlakukan nama itu pada setiap yang memiliki sifat tersebut."
+        }
+      },
+      {
+        "judul": "Shalat keenam dan puasa Syawal batal bukan karena syarat kepastian, menurut al-Ghazali",
+        "isi": "Perkara yang dituntut diketahui pasti, seperti menetapkan khabar ahad dengan mengiaskannya pada kesaksian, tidak ditetapkan dengan kias; contoh shalat keenam dan puasa Syawal biasa dikemukakan dengan alasan pokok semacam itu harus diketahui pasti. Al-Ghazali menilai alasan ini perlu ditinjau, sebab witir bisa disebut shalat keenam dan kewajibannya diperselisihkan. Menurutnya kias itu batal karena kebatalannya diketahui: bila wajib, mustahil menurut kebiasaan tidak tersebar luas, atau tidak ada asal yang bisa dijadikan sandaran kias.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [120002742, 120002744, 120002745],
+        "soal": {
+          "tanya": "Apa sebab batalnya kias untuk mewajibkan puasa Syawal, menurut penjelasan al-Ghazali?",
+          "jawab": "Kebatalannya diketahui, sebab kewajiban seperti itu pasti tersebar luas, dan tidak ada asal yang bisa dijadikan sandaran."
+        }
+      },
+      {
+        "judul": "Ketiadaan asal hanya dimasuki qiyas ad-dalalah, bukan qiyas al-'illah, menurut pilihan al-Ghazali",
+        "isi": "Al-Ghazali memilih bahwa ketiadaan hukum yang asli, yakni keadaan sebelum syariat datang, hanya dimasuki qiyas ad-dalalah: ketiadaan hukum pada satu hal dijadikan petunjuk ketiadaannya pada yang serupa, sebagai tambahan dalil di atas istishhab. Qiyas al-'illah tidak berlaku karena ketiadaan itu bukan hukum syar'i yang baru sehingga tidak butuh 'illah; 'illah hanya untuk yang baru terjadi. Adapun ketiadaan yang datang kemudian, seperti bebasnya tanggungan dari utang, adalah hukum syar'i yang membutuhkan 'illah, sehingga qiyas al-'illah berlaku padanya.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [120002746],
+        "soal": {
+          "tanya": "Mengapa qiyas al-'illah tidak berlaku pada ketiadaan hukum yang asli, menurut al-Ghazali?",
+          "jawab": "Ketiadaan itu bukan hukum syar'i yang baru, padahal 'illah hanya dibutuhkan untuk sesuatu yang baru terjadi."
+        }
+      },
+      {
+        "judul": "Bantahan Abu Zaid ad-Dabusi terhadap kias pada sebab hukum ditolak al-Ghazali",
+        "isi": "Hukum syar'i ada dua: hukum itu sendiri dan penetapan sebab-sebabnya, misalnya zina dijadikan sebab rajam lalu liwath dijadikan sebab karena 'illah yang sama. Abu Zaid ad-Dabusi mengingkarinya: hukum mengikuti sebab, bukan hikmah sebab, sebab hikmah hanyalah buah. Al-Ghazali menilai pendapat ini rusak. Penetapan sebab adalah hukum syar'i yang 'illahnya bisa dipahami dan diberlakukan ke sebab lain; mengakui kemungkinannya lalu menolak memberlakukannya adalah membeda-bedakan tanpa dasar. Bila mereka hanya berkata hal itu tidak terjadi, perselisihan ushulnya hilang.",
+        "sikap": "refuted",
+        "jenis": "idea",
+        "dasar": [120002748, 120002749, 120002750],
+        "soal": {
+          "tanya": "Apa alasan Abu Zaid ad-Dabusi menolak kias pada penetapan sebab hukum?",
+          "jawab": "Menurutnya hukum mengikuti sebab, bukan hikmah sebab, karena hikmah hanya buah, bukan 'illah."
+        }
+      },
+      {
+        "judul": "Kias pada sebab hukum dapat ditempuh lewat tanqih al-manath dan hikmah, menurut al-Ghazali",
+        "isi": "Al-Ghazali menunjukkan dua jalan. Pertama, tanqih al-manath: liwath dan penggali kubur disamakan dengan zina dan pencurian, seperti makan disamakan dengan jimak dalam kafarat puasa, karena hadnya bukan had nama zina melainkan perbuatan yang menjadi poros hukumnya. Kedua, hikmah berupa maslahat yang sesuai: larangan memutus perkara saat marah diberlakukan pada lapar dan haus yang sangat, dan perwalian anak kecil pada orang gila. Dalilnya, Umar dan Ali ra. sepakat membunuh sekelompok orang karena membunuh satu orang demi mencegah pembunuhan.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [120002752, 120002753, 120002755, 120002756, 120002757, 120002758],
+        "soal": {
+          "tanya": "Bagaimana al-Ghazali menjawab keberatan bahwa pencegahan adalah buah yang datang sesudah qishash?",
+          "jawab": "Yang menjadi 'illah adalah kebutuhan akan pencegahan, dan kebutuhan itu ada lebih dulu sebelum qishash."
+        }
+      },
+      {
+        "judul": "Kaum yang menolak kias dalam kafarat dan hudud disetujui al-Ghazali bila maksudnya tanqih al-manath",
+        "isi": "Dinukil dari suatu kaum bahwa kias tidak berlaku dalam kafarat dan hudud. Al-Ghazali mula-mula menyebutnya keliru, karena menyamakan makan dengan jimak dan penggali kubur dengan pencuri adalah kias. Namun bila mereka maksudkan bahwa itu tanqih al-manath, bukan istinbath, menurutnya keadilan menuntut menyetujui mereka. Jalan kedua kembali kepada jalan pertama: menta'lil sebab berarti mengubahnya, sebab begitu makan disamakan dengan jimak, ternyata porosnya bukan jimak tetapi berbuka. Berbeda dengan ta'lil hukum, seperti nabidz yang digabungkan dengan khamar tanpa mengubah kedudukan khamar.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [120002759, 120002760, 120002761, 120002762, 120002763, 120002764],
+        "soal": {
+          "tanya": "Apa beda ta'lil hukum dan ta'lil sebab menurut al-Ghazali?",
+          "jawab": "Ta'lil hukum menetapkan hukum di tempatnya lalu memperluasnya, sedangkan ta'lil sebab mengubah sebab itu sehingga ia tidak lagi menjadi poros."
+        }
+      }
+    ],
+    "kutipan": [
+      {
+        "gagasan": 6,
+        "passage_id": 120002761,
+        "char_start": 174,
+        "char_end": 266,
+        "terjemahan": "Ta'lil itu menetapkan, bukan mengubah, sedangkan ta'lil sebab-sebab hukum niscaya mengubahnya."
+      }
+    ],
+    "istilah": []
+  },
+  "asal": {
+    "pembuat": "claude-code",
+    "model": "claude-opus-5-5",
+    "plugin": "surau-redaksi@0.2.3",
+    "skill": "intisari-bab@1",
+    "operator": "agen",
+    "dibuat": "2026-11-28T03:55:18+07:00"
+  },
+  "periksa": {
+    "mandiri": [
+      {
+        "ke": 1,
+        "nilai": "benar",
+        "catatan": "p2736-p2741: syarat hukum syar'i, nama bahasa dan hukum akal tidak dengan kias, serta pengecualian penyamaan sekutu dalam hukum sesuai teks."
+      },
+      {
+        "ke": 2,
+        "nilai": "benar",
+        "catatan": "p2742-p2745: kaidah dinyatakan, lalu alasan 'harus diketahui pasti' ditinjau penulis lewat witir; sebab batalnya (tidak tersebar luas, tanpa asal) tepat."
+      },
+      {
+        "ke": 3,
+        "nilai": "benar",
+        "catatan": "p2746: pilihan penulis (al-mukhtar) qiyas ad-dalalah untuk ketiadaan asal dan qiyas al-'illah untuk ketiadaan yang datang kemudian, contoh bara'ah dzimmah sesuai."
+      },
+      {
+        "ke": 4,
+        "nilai": "benar",
+        "catatan": "p2748-p2750: pendapat Abu Zaid ad-Dabusi dinukil lalu dinilai rusak; argumen membeda-bedakan tanpa dasar dan hilangnya perselisihan bila hanya soal terjadinya sesuai; sikap refuted tepat."
+      },
+      {
+        "ke": 5,
+        "nilai": "benar",
+        "catatan": "p2752-p2758: dua manhaj, contoh marah dan lapar, anak kecil dan orang gila, Umar dan Ali, serta jawaban kebutuhan pencegahan mendahului qishash sesuai teks."
+      },
+      {
+        "ke": 6,
+        "nilai": "benar",
+        "catatan": "p2759-p2764: kaum yang menolak kias dalam kafarat dan hudud mula-mula disalahkan lalu disetujui bila maksudnya tanqih al-manath; beda ta'lil hukum dan sebab tepat; kutipan sesuai."
+      }
+    ],
+    "independen": null,
+    "kode": {
+      "aturan": "konten@1",
+      "lolos": true,
+      "sumber_sha256": "5bf3bdaccc46c18b0417f3a158a7fa522b7c3dc83b1a9bd551a84d3f13c87445",
+      "draf_sha256": "19c432ae2c9ce0428b903e84335dcb34ac80a0c2f04bb13bdcac69fb039cd70f",
+      "waktu": "2026-11-27T20:55:56.693Z"
+    }
+  }
+}

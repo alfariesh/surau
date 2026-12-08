@@ -1,0 +1,142 @@
+{
+  "format": "surau-konten/1",
+  "edition_id": 11,
+  "section_id": 1100007,
+  "lang": "id",
+  "versi": 1,
+  "menggantikan": null,
+  "status": "draf",
+  "asal": {
+    "pembuat": "claude-code",
+    "model": "claude-opus-5-5",
+    "plugin": "surau-redaksi@0.2.3",
+    "skill": "intisari-bab@1",
+    "operator": "agen",
+    "dibuat": "2026-11-28T03:30:00+07:00"
+  },
+  "periksa": {
+    "mandiri": [
+      {
+        "ke": 1,
+        "nilai": "benar",
+        "catatan": "p98: kisah suara tasbih dari kubur Daniel, keterangan al-'Ara'is (nabi bukan rasul, zaman Bukhtanashar), dan perintah Umar menshalatkan lalu menguburkan sesuai teks."
+      },
+      {
+        "ke": 2,
+        "nilai": "benar",
+        "catatan": "p98-p99: jawaban soal istighfar Rasul, ar-Razi tentang istighfar sebagai pengaman, dua pengaman Ibnu Abbas, lima syafaat ar-Raudhah yang ditambah al-Qurthubi sampai sebelas sesuai teks."
+      },
+      {
+        "ke": 3,
+        "nilai": "benar",
+        "catatan": "p99-p100: faedah musyawarah, ar-Razi (perkara tanpa nash, perintah menunjukkan wajib), asy-Syafi'i memaknai anjuran, ar-Raudhah wajib bagi Nabi menurut pendapat terkuat; atribusi tepat."
+      },
+      {
+        "ke": 4,
+        "nilai": "benar",
+        "catatan": "p100-p101: istighfar tujuh puluh kali sebelum Asar, perumpamaan sabun dan wewangian dengan arah keutamaan yang benar, lebih dari tujuh puluh kali sehari semalam; dinukil, tanpa status."
+      },
+      {
+        "ke": 5,
+        "nilai": "benar",
+        "catatan": "p101: tasbih sujud lebih utama, tiga batas terendah, sembilan sampai sebelas paling sempurna, ketentuan bagi munfarid dan imam tidak lebih dari tiga, pendapat Imam Ahmad (batal bila sengaja, sujud sahwi bila lupa) sesuai teks."
+      },
+      {
+        "ke": 6,
+        "nilai": "benar",
+        "catatan": "p102-p104: zikir para nabi dari kitab Abu as-Sa'adat dan pernyataan penulis tidak menemukan biografinya tentang kesalehan dan ilmu sesuai teks; kutipan p102 2776-2884 adalah kalimat penulis sendiri."
+      }
+    ],
+    "independen": null,
+    "kode": {
+      "aturan": "konten@1",
+      "lolos": true,
+      "sumber_sha256": "9d2ccb43e4908e47fdc4b7d73ca16db116486922eec1b504220e4f9a567e5d6b",
+      "draf_sha256": "bb344720c26ee3545973ca3207e3ac8be1f2003959d50685043d717142ee524a",
+      "waktu": "2026-11-27T20:51:58.578Z"
+    }
+  },
+  "jenis": "intisari-bab",
+  "isi": {
+    "inti": "Ash-Shafuri menghimpun beberapa faedah tentang zikir selain Al-Qur'an, terutama istighfar dan tasbih, dari riwayat, kisah, dan nukilan para ulama tafsir serta fikih.",
+    "ringkasan": "Penulis membuka dengan kisah zikir yang terdengar dari kubur Nabi Daniel as. dan kisah seorang Arab badui yang memohon ampun di makam Nabi saw. Ia menukil ar-Razi dan lainnya tentang istighfar sebagai pengaman dari azab, syafaat Nabi saw., dan faedah musyawarah. Sesudahnya ia menukil riwayat keutamaan istighfar, jawaban tentang mana yang lebih utama antara istighfar dan tahlil, hukum tasbih rukuk dan sujud, lalu deretan zikir para nabi yang ia nukil dari sebuah kitab atas nama Abu as-Sa'adat.",
+    "gagasan": [
+      {
+        "judul": "Zikir dari kubur Nabi Daniel dalam kisah yang dinukil penulis",
+        "isi": "Penulis menyebut kisah Nabi Yahya as. yang melewati kubur Nabi Daniel as. lalu mendengar suara tasbih yang memuji Allah yang perkasa dengan kekuasaan dan kekekalan, dan bahwa orang yang mengucapkannya dimohonkan ampun oleh langit dan tujuh bumi. Ia menambahkan dari kitab al-'Ara'is bahwa Daniel nabi yang tidak diutus sebagai rasul, ahli takwil mimpi, pada zaman Bukhtanashar, serta kisah Abu Musa al-Asy'ari ra. yang menemukan jenazah berkafan tenunan emas lalu Umar ra. memerintahkan agar ia dishalatkan dan dikuburkan di tempat tersembunyi.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [110000098],
+        "soal": {
+          "tanya": "Apa yang didengar Nabi Yahya as. dari kubur Nabi Daniel as. dalam kisah yang dinukil penulis?",
+          "jawab": "Suara tasbih yang memuji kekuasaan dan kekekalan Allah serta penaklukan hamba dengan kematian."
+        }
+      },
+      {
+        "judul": "Istighfar dan syafaat Nabi menjadi pengaman, menurut ulama yang dinukil penulis",
+        "isi": "Penulis menukil kisah seorang Arab badui yang memohon ampun di makam Nabi saw. dan jawaban mengapa istighfar Rasul disertakan: mereka belum rela dengan keputusan beliau sehingga perlu meminta maaf. Dari ar-Razi ia menukil bahwa istighfar adalah pengaman dari azab dan ucapan Ibnu Abbas tentang dua pengaman, Rasul yang telah wafat dan istighfar yang tetap ada. Ia juga menukil bahwa syafaat Nabi saw. berlangsung di dunia dan akhirat; menurut ar-Raudhah syafaat beliau pada hari kiamat ada lima, dan al-Qurthubi serta lainnya menambahnya hingga sebelas.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [110000098, 110000099],
+        "soal": {
+          "tanya": "Apa dua pengaman umat dalam ucapan Ibnu Abbas yang dinukil penulis?",
+          "jawab": "Rasul yang sudah wafat dan istighfar yang tetap ada."
+        }
+      },
+      {
+        "judul": "Musyawarah Nabi mengandung beberapa faedah, menurut nukilan penulis dari ar-Razi",
+        "isi": "Penulis menukil beberapa faedah perintah bermusyawarah: meneladani Nabi saw. dalam bermusyawarah, dan bahwa pengetahuan manusia berbeda-beda sehingga seseorang bisa terpikir kemaslahatan dunia yang tidak terpikir oleh orang lain. Ar-Razi menyebut musyawarah itu dalam perkara yang tidak ada nashnya, dan bahwa perintahnya menunjukkan wajib, sedangkan asy-Syafi'i memaknainya sebagai anjuran. Menurut ar-Raudhah yang dinukil penulis, musyawarah termasuk kewajiban khusus bagi Nabi saw. menurut pendapat yang paling kuat.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [110000099, 110000100],
+        "soal": {
+          "tanya": "Bagaimana asy-Syafi'i memaknai perintah bermusyawarah menurut nukilan penulis?",
+          "jawab": "Asy-Syafi'i memaknainya sebagai anjuran, sedangkan ar-Razi menyebutnya menunjukkan wajib."
+        }
+      },
+      {
+        "judul": "Istighfar laksana sabun dan tahlil laksana wewangian, menurut jawaban yang disebut penulis",
+        "isi": "Penulis menukil riwayat tentang istighfar tujuh puluh kali sebelum Asar dan doa istighfar bagi diri, kedua orang tua, dan kaum mukmin. Dalam sebuah masalah ia menyebut jawaban atas pertanyaan mana yang lebih utama: istighfar seperti sabun sehingga lebih utama bagi orang yang banyak tergelincir, sedangkan tahlil seperti wewangian sehingga lebih utama bagi orang yang dijaga Allah dari dosa. Ia menukil pula riwayat bahwa Nabi saw. beristighfar lebih dari tujuh puluh kali sehari semalam dan bahwa catatan amal yang berisi istighfar dilipat dalam keadaan bercahaya.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [110000100, 110000101],
+        "soal": {
+          "tanya": "Bagi siapa istighfar lebih utama daripada tahlil menurut jawaban yang disebut penulis?",
+          "jawab": "Bagi orang yang banyak tergelincir, karena istighfar diibaratkan seperti sabun."
+        }
+      },
+      {
+        "judul": "Tasbih sujud lebih utama daripada tasbih rukuk, menurut fikih yang dinukil penulis",
+        "isi": "Penulis menukil masalah fikih bahwa tasbih sujud lebih utama daripada tasbih rukuk. Tiga kali adalah batas terendah kesempurnaan dan yang paling sempurna sembilan sampai sebelas kali, sedangkan sekali saja sudah mendapat tasbih. Menurut Syarh al-Muhadzdzab dianjurkan menambah pujian sesudahnya, dan ketentuan itu untuk orang yang shalat sendiri, sedangkan imam tidak menambah lebih dari tiga kali. Menurut Imam Ahmad tasbih dan takbir itu wajib, batal shalatnya bila ditinggalkan dengan sengaja, dan diganti sujud sahwi bila terlupa.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [110000101],
+        "soal": {
+          "tanya": "Apa akibat meninggalkan tasbih rukuk dan sujud dengan sengaja menurut Imam Ahmad yang dinukil penulis?",
+          "jawab": "Shalatnya batal, sedangkan bila terlupa ia melakukan sujud sahwi."
+        }
+      },
+      {
+        "judul": "Penulis tidak menemukan biografi Abu as-Sa'adat yang ia nukil zikir para nabinya",
+        "isi": "Penulis menukil zikir-zikir tasbih yang disandarkan kepada Nabi Ismail, Musa, Adam, dan Yunus as. beserta pahala besar yang disebutkan, juga kisah Ibrahim as. dan Dzulqarnain, dari sebuah kitab atas nama Abu as-Sa'adat. Ia lalu mengatakan bahwa ia melihatnya begitu di sebuah kitab dari sebagian tokoh besar yang tertulis karangan Abu as-Sa'adat, dan ia tidak menemukan biografinya yang menerangkan kesalehan maupun ilmunya. Sebelumnya ia menukil riwayat zikir yang diiringi para malaikat sampai ke bawah Arasy.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [110000102, 110000103, 110000104],
+        "soal": {
+          "tanya": "Apa yang dikatakan penulis tentang Abu as-Sa'adat, sumber zikir para nabi yang ia nukil?",
+          "jawab": "Ia tidak menemukan biografinya yang menerangkan kesalehan maupun ilmunya."
+        }
+      }
+    ],
+    "kutipan": [
+      {
+        "gagasan": 6,
+        "passage_id": 110000102,
+        "char_start": 2776,
+        "char_end": 2884,
+        "terjemahan": "Begitulah aku melihatnya di sebuah kitab dari sebagian tokoh besar yang tertulis padanya karangan Abu as-Sa'adat, dan aku tidak menemukan biografinya tentang kesalehan maupun ilmu, wallahu a'lam."
+      }
+    ],
+    "istilah": []
+  }
+}

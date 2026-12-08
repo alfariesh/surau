@@ -1,0 +1,70 @@
+{
+  "format": "surau-konten/1",
+  "jenis": "intisari-bab",
+  "lang": "id",
+  "edition_id": 12,
+  "section_id": 1200041,
+  "versi": 1,
+  "menggantikan": null,
+  "status": "draf",
+  "isi": {
+    "inti": "Menurut al-Ghazali, makruh berlawanan dengan wajib sehingga satu perbuatan tidak bisa sekaligus diperintah dan dimakruhkan, kecuali kemakruhannya tertuju pada hal di luar perbuatan itu.",
+    "ringkasan": "Al-Ghazali menetapkan bahwa makruh dan wajib saling berlawanan seperti haram dan wajib, sehingga yang makruh tidak masuk ke dalam perintah. Pengecualiannya bila kemakruhan beralih dari zat yang diperintahkan kepada hal lain, seperti shalat di pemandian, kandang unta, dan dasar lembah. Ia mencontohkan pula bahwa perintah thawaf tidak mencakup thawaf orang berhadas yang dilarang, sedangkan dalam shalat di tanah rampasan larangannya terpisah dari yang diperintahkan.",
+    "gagasan": [
+      {
+        "judul": "Yang makruh tidak masuk ke dalam perintah, menurut al-Ghazali",
+        "isi": "Al-Ghazali menyatakan bahwa sebagaimana haram berlawanan dengan wajib, makruh juga berlawanan dengan wajib, sehingga satu perbuatan tidak bisa sekaligus diperintahkan dan dimakruhkan. Karena itu, perintah thawaf tidak mencakup thawaf orang berhadas yang dilarang, sebab yang dilarang tidak menjadi yang diperintahkan. Dalam shalat di tanah rampasan, menurutnya, yang dilarang terpisah dari yang diperintahkan: yang diperintahkan shalat, yang dilarang perampasan yang menyertainya.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [120000464, 120000465, 120000466],
+        "soal": {
+          "tanya": "Mengapa perintah thawaf tidak mencakup thawaf orang berhadas, menurut al-Ghazali?",
+          "jawab": "Sebab thawaf orang berhadas dilarang, dan yang dilarang tidak menjadi sesuatu yang diperintahkan."
+        }
+      },
+      {
+        "judul": "Kemakruhan shalat di pemandian tertuju pada hal di luar shalat, menurut penulis",
+        "isi": "Penulis mengecualikan keadaan ketika kemakruhan beralih dari zat yang diperintahkan kepada hal lain. Contohnya shalat di pemandian, kandang unta, dan dasar lembah: yang dimakruhkan di dasar lembah adalah bahaya banjir, di pemandian percikan air atau gangguan setan, dan di kandang unta larinya unta, semuanya hal yang menyibukkan hati dalam shalat. Hal-hal itu berada di luar hakikat, syarat, dan rukun shalat, sehingga perintah dan kemakruhan tidak berkumpul pada satu perbuatan.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [120000465],
+        "soal": {
+          "tanya": "Apa yang dimakruhkan pada shalat di dasar lembah, menurut penulis?",
+          "jawab": "Yang dimakruhkan adalah keterpaparan pada bahaya banjir yang bisa menyibukkan hati, bukan shalatnya itu sendiri."
+        }
+      }
+    ],
+    "kutipan": [],
+    "istilah": []
+  },
+  "asal": {
+    "pembuat": "claude-code",
+    "model": "claude-opus-5-5",
+    "plugin": "surau-redaksi@0.2.3",
+    "skill": "intisari-bab@1",
+    "operator": "agen",
+    "dibuat": "2026-11-28T03:34:04+07:00"
+  },
+  "periksa": {
+    "mandiri": [
+      {
+        "ke": 1,
+        "nilai": "benar",
+        "catatan": "p464-p466: makruh berlawanan dengan wajib, contoh thawaf orang berhadas dan pemisahan shalat dari perampasan sesuai teks; isi ayat tidak ditulis."
+      },
+      {
+        "ke": 2,
+        "nilai": "benar",
+        "catatan": "p465: tiga tempat dan sebab kemakruhannya (banjir, percikan atau setan, larinya unta) setia; kalimat rubbama yang ambigu tidak dijadikan klaim, kesimpulan di luar hakikat, syarat, rukun dipertahankan."
+      }
+    ],
+    "independen": null,
+    "kode": {
+      "aturan": "konten@1",
+      "lolos": true,
+      "sumber_sha256": "649383d7dfbfe88a80901bb3239d637d4734175bf8bf8b6bbd2feb3473d663d9",
+      "draf_sha256": "1878d2dc26960c41d65666d2362579f467f58bbb1f40a2daf669f1b918a89f43",
+      "waktu": "2026-11-27T20:34:33.895Z"
+    }
+  }
+}

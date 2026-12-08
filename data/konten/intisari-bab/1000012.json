@@ -1,0 +1,142 @@
+{
+  "format": "surau-konten/1",
+  "edition_id": 10,
+  "section_id": 1000012,
+  "lang": "id",
+  "versi": 1,
+  "menggantikan": null,
+  "status": "draf",
+  "asal": {
+    "pembuat": "claude-code",
+    "model": "claude-opus-5-5",
+    "plugin": "surau-redaksi@0.2.3",
+    "skill": "intisari-bab@1",
+    "operator": "agen",
+    "dibuat": "2026-11-28T11:00:00+07:00"
+  },
+  "periksa": {
+    "mandiri": [
+      {
+        "ke": 1,
+        "nilai": "benar",
+        "catatan": "p1025-p1029: niat keluar seketika atau nanti, ragu dan menggantungkan, empat macam ibadah dengan tingkat kesepakatan dan pendapat lebih sahih sesuai teks."
+      },
+      {
+        "ke": 2,
+        "nilai": "benar",
+        "catatan": "p1030-p1040: syarat gerakan banyak, tiga langkah, hitungan kaki dan tangan beserta alasannya, gerakan ringan, uzur, gerakan keji, panggilan Nabi saw. sesuai teks."
+      },
+      {
+        "ke": 3,
+        "nilai": "benar",
+        "catatan": "p1041-p1053: dua huruf atau satu huruf dipahami, uzur lupa/terselip/tidak tahu, enam kata, berdehem, dan panggilan orang tua pada fardu dan sunah sesuai teks."
+      },
+      {
+        "ke": 4,
+        "nilai": "benar",
+        "catatan": "p1054-p1059: pembatal puasa, sisa makanan, makan sedikit dengan pengecualiannya, menambah rukun fi'li kecuali mengikuti imam, menganggap fardu sunah sesuai teks."
+      },
+      {
+        "ke": 5,
+        "nilai": "benar",
+        "catatan": "p1062-p1072: hadats, ragu seukuran rukun, aurat, kiblat termasuk didorong orang (muktamad), murtad, najis dan rincian masjid serta mushaf sesuai teks."
+      },
+      {
+        "ke": 6,
+        "nilai": "benar",
+        "catatan": "p1087-p1093: enam syarat mengubah fardu menjadi sunah, haram bila syarat pertama hilang, boleh tanpa sunah pada empat berikutnya, dan empat hukum tanpa makruh sesuai teks."
+      }
+    ],
+    "independen": null,
+    "kode": {
+      "aturan": "konten@1",
+      "lolos": true,
+      "sumber_sha256": "2b4ab3058d508ffdafce78fa30800f0cc419ac098171a6b3fd0f4bf7a147208f",
+      "draf_sha256": "5bbb4c658a4debafc99151aad4dfc065f5f09af281c39c3538fb60624080a49f",
+      "waktu": "2026-11-27T20:38:46.843Z"
+    }
+  },
+  "jenis": "intisari-bab",
+  "isi": {
+    "inti": "Menurut Syaikh Nawawi, shalat batal karena dua puluh hal, di antaranya niat memutus, gerakan banyak, ucapan dua huruf, dan hadats, sedangkan mengubah fardu menjadi sunah untuk berjamaah disunahkan dengan enam syarat.",
+    "ringkasan": "Penulis menghitung dua puluh pembatal shalat. Ia memulai dengan niat memutus shalat dan ragu memutusnya, disertai empat macam ibadah terkait putusnya niat, lalu gerakan banyak yang berturut-turut, ucapan manusia dua huruf atau satu huruf yang dipahami beserta uzurnya, makan dan pembatal puasa, menambah rukun fi'li, dan menganggap fardu sebagai sunah. Sesudah itu ia menyebut hadats, ragu dalam niat atau syarat, terbukanya aurat, berpaling dari kiblat, murtad, najis, mendahului atau tertinggal dari imam dua rukun, dan memindahkan niat. Ia menutup dengan syarat mengubah shalat fardu menjadi sunah untuk mendapatkan jamaah.",
+    "gagasan": [
+      {
+        "judul": "Shalat dan Islam batal hanya dengan memutus niat, menurut penulis",
+        "isi": "Penulis menyebut pembatal pertama adalah niat keluar dari shalat sebelum waktunya, baik seketika maupun nanti sesudah satu rakaat, karena shalat batal seketika itu juga. Pembatal kedua adalah ragu apakah akan memutusnya atau menggantungkannya pada sesuatu, walau mustahil menurut kebiasaan, karena bertentangan dengan kepastian niat yang harus terus ada. Ia menyebut empat macam ibadah terkait putusnya niat: Islam dan shalat batal dengan sekadar memutus niat menurut kesepakatan, haji dan umrah tidak batal menurut kesepakatan, puasa dan iktikaf tidak batal menurut pendapat yang lebih sahih, sedangkan wudu dan mandi tidak batal bagian yang sudah lewat tetapi sisanya butuh niat baru.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [100001025, 100001026, 100001027, 100001028, 100001029],
+        "soal": {
+          "tanya": "Ibadah apa yang tidak batal dengan memutus niat menurut kesepakatan dalam penjelasan penulis?",
+          "jawab": "Haji dan umrah tidak batal dengan memutus niat menurut kesepakatan."
+        }
+      },
+      {
+        "judul": "Tiga gerakan berturut-turut membatalkan walau karena lupa, kata penulis",
+        "isi": "Menurut penulis, gerakan banyak menurut kebiasaan, yakin banyaknya, berat, dan berturut-turut tanpa uzur membatalkan shalat walau karena lupa, seperti tiga langkah atau tiga pukulan berturut-turut. Langkah kaki pergi dan kembali dihitung dua, sedangkan tangan pergi dan kembali secara bersambung dihitung satu, karena kebiasaan kaki diam. Gerakan ringan seperti menggerakkan jari pada tasbih, kelopak mata, atau lidah tidak membatalkan selama bukan main-main. Gerakan karena uzur, seperti dalam shalat khauf yang sangat, dikecualikan. Satu gerakan keji seperti melompat juga membatalkan. Memenuhi panggilan Nabi saw. wajib dan tidak membatalkan, yang ia sebut kekhususan beliau.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [100001030, 100001031, 100001034, 100001036, 100001037, 100001040],
+        "soal": {
+          "tanya": "Mengapa langkah kaki yang pergi lalu kembali dihitung dua gerakan menurut penulis?",
+          "jawab": "Karena kebiasaan kaki adalah diam, berbeda dengan tangan."
+        }
+      },
+      {
+        "judul": "Ucapan sedikit karena lupa atau tidak tahu dimaafkan, menurut penulis",
+        "isi": "Penulis menyebut shalat batal dengan ucapan manusia dua huruf walau tidak dipahami, atau satu huruf yang dipahami. Ucapan sedikit dimaafkan bila karena lupa sedang shalat, lidah terselip, atau tidak tahu haramnya karena baru masuk Islam atau jauh dari ulama, sedangkan yang lama Islam di dekat ulama tidak dimaafkan. Sedikit menurut kebiasaan adalah enam kata atau kurang; lebih dari itu membatalkan secara mutlak. Berdehem yang tidak memunculkan dua huruf tidak berpengaruh, dan yang memunculkannya dimaafkan bila karena terpaksa dan sedikit. Ia juga menyebut memenuhi panggilan orang tua dalam shalat fardu haram, sedangkan dalam shalat sunah lebih utama bila tidak menjawab memberatkan mereka.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [100001041, 100001046, 100001047, 100001049, 100001052, 100001053],
+        "soal": {
+          "tanya": "Berapa batas ucapan sedikit yang dimaafkan dalam shalat menurut penulis?",
+          "jawab": "Enam kata menurut kebiasaan atau kurang dari itu."
+        }
+      },
+      {
+        "judul": "Makan sedikit pun membatalkan shalat kecuali karena lupa, menurut penulis",
+        "isi": "Penulis menyebut setiap yang membatalkan puasa membatalkan shalat, termasuk menelan sisa makanan yang terbawa ludah, kecuali sisa di sela gigi yang tidak mampu dibedakan dan dibuang lalu turun tanpa kehendaknya. Makan membatalkan walau sedikit dan tanpa gerakan karena menunjukkan berpaling dari shalat, kecuali sedikit karena lupa atau tidak tahu haramnya pada orang yang baru masuk Islam atau jauh dari ulama; yang banyak membatalkan secara mutlak. Menambah rukun fi'li dengan sengaja tanpa uzur membatalkan, tetapi tidak bila untuk mengikuti imam. Menganggap suatu fardu tertentu sebagai sunah juga membatalkan karena mempermainkan shalat.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [100001054, 100001055, 100001056, 100001057, 100001059],
+        "soal": {
+          "tanya": "Mengapa makan sedikit tanpa gerakan tetap membatalkan shalat menurut penulis?",
+          "jawab": "Karena makan sangat bertentangan dengan shalat dan menunjukkan berpaling darinya."
+        }
+      },
+      {
+        "judul": "Najis yang mengenai badan harus disingkirkan seketika, kata penulis",
+        "isi": "Menurut penulis, pembatal lainnya adalah hadats walau tanpa sengaja, ragu dalam niat atau syarat yang berlangsung seukuran satu rukun, terbukanya aurat padahal mampu menutupnya kecuali tersingkap angin lalu segera ditutup, berpaling dari kiblat walau dipaksa, termasuk karena didorong orang yang lewat menurut pendapat muktamad, dan murtad. Najis yang mengenai badan atau pakaian membatalkan kecuali segera disingkirkan tanpa membawanya. Bila di masjid dan membuangnya akan mengotori masjid, ia memutus shalat bila waktunya lapang, dan bila sempit ia mendahulukan shalat. Mushaf dan bagian dalam Ka'bah harus dijaga walau waktunya sempit.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [100001062, 100001064, 100001067, 100001068, 100001071, 100001072],
+        "soal": {
+          "tanya": "Apa yang dilakukan orang shalat di masjid yang terkena najis basah bila waktunya masih lapang menurut penulis?",
+          "jawab": "Ia memutus shalat dan membuang najis itu di luar masjid."
+        }
+      },
+      {
+        "judul": "Mengubah fardu menjadi sunah untuk berjamaah disunahkan dengan enam syarat, menurut penulis",
+        "isi": "Penulis menyebut orang yang shalat sendiri lalu melihat jamaah yang disyariatkan disunahkan mengubah fardunya menjadi sunah mutlak dan salam dari dua rakaat, dengan enam syarat: yakin dapat menyelesaikannya dalam waktu bila diulang, shalatnya tiga atau empat rakaat, belum memulai rakaat ketiga, tidak ada jamaah lain, imamnya tidak berbeda mazhab dan bukan pelaku bid'ah, dan jamaah dituntut dalam shalat itu. Bila syarat pertama tidak terpenuhi, mengubahnya haram; pada empat syarat berikutnya, mengubahnya boleh tetapi tidak disunahkan. Ia menyimpulkan bahwa mengubah niat ini kadang sunah, wajib, haram, atau boleh, tetapi tidak pernah makruh.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [100001087, 100001088, 100001089, 100001091, 100001092, 100001093],
+        "soal": {
+          "tanya": "Hukum apa yang tidak pernah berlaku pada mengubah fardu menjadi sunah menurut penulis?",
+          "jawab": "Hukum makruh tidak pernah berlaku padanya."
+        }
+      }
+    ],
+    "kutipan": [
+      {
+        "gagasan": 6,
+        "passage_id": 100001093,
+        "char_start": 51,
+        "char_end": 141,
+        "terjemahan": "Maka diketahui bahwa mengubah niat itu kadang sunah, kadang wajib, kadang haram, dan kadang boleh, dan hukum makruh tidak pernah berlaku padanya."
+      }
+    ],
+    "istilah": []
+  }
+}

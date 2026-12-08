@@ -1,0 +1,150 @@
+{
+  "format": "surau-konten/1",
+  "edition_id": 11,
+  "section_id": 1100014,
+  "lang": "id",
+  "versi": 1,
+  "menggantikan": null,
+  "status": "draf",
+  "asal": {
+    "pembuat": "claude-code",
+    "model": "claude-opus-5-5",
+    "plugin": "surau-redaksi@0.2.3",
+    "skill": "intisari-bab@1",
+    "operator": "agen",
+    "dibuat": "2026-11-28T03:30:00+07:00"
+  },
+  "periksa": {
+    "mandiri": [
+      {
+        "ke": 1,
+        "nilai": "benar",
+        "catatan": "p179: penafsiran Ali ra. (mendidik dan mengajari), sabda memuliakan anak dan satu sha' sedekah, komentar Ibnu Abi Jamrah sesuai teks; isi ayat tidak diparafrasekan."
+      },
+      {
+        "ke": 2,
+        "nilai": "benar",
+        "catatan": "p179-p180: pertanyaan ar-Razi (pengingkaran, mencela Nasrani), jawaban Ahlus Sunnah dan jawaban lain, keterangan ayah ar-Razi tentang dua sifat sesuai teks."
+      },
+      {
+        "ke": 3,
+        "nilai": "benar",
+        "catatan": "p180-p181: adab Ibrahim dan Nabi saw., kisah Nuh dari al-Buni, kisah kumbang, faedah ad-Damiri dan pengamatan penulis sesuai teks."
+      },
+      {
+        "ke": 4,
+        "nilai": "benar",
+        "catatan": "p182: nasihat pemimpin penyihir yang buta, tujuh puluh ribu atau tujuh puluh, Harun lebih tua tiga tahun, ucapan Fakhruddin tentang keutamaan ilmu sesuai teks."
+      },
+      {
+        "ke": 5,
+        "nilai": "benar",
+        "catatan": "p182-p183: ucapan ar-Rudzbari, as-Sari, terusir karena meninggalkan adab, masalah gugurnya sifat adil, kisah Abu Yazid sesuai teks."
+      },
+      {
+        "ke": 6,
+        "nilai": "benar",
+        "catatan": "p183-p184: ancaman meludah ke kiblat, majelis termulia menghadap kiblat, kisah dari ayah penulis (hafal setahun lebih dulu), jawaban Imam Malik, masalah buang hajat (dua pertiga hasta, tiga hasta) sesuai teks."
+      },
+      {
+        "ke": 7,
+        "nilai": "benar",
+        "catatan": "p184-p186: ucapan Ibnu al-Mubarak berjenjang, klaim kaum tasawuf tentang cinta dan adab dinukil, jawaban al-Abbas, syair akal dan adab sesuai teks."
+      }
+    ],
+    "independen": null,
+    "kode": {
+      "aturan": "konten@1",
+      "lolos": true,
+      "sumber_sha256": "3da17165d027c5d6742097f9b762db02b09a357bc53781d7ff5c0c6a10242a91",
+      "draf_sha256": "85848b78fdf2e529f61bf8f13f7e979fba66021634f6e5902221b167e3f1606f",
+      "waktu": "2026-11-27T20:51:58.588Z"
+    }
+  },
+  "jenis": "intisari-bab",
+  "isi": {
+    "inti": "Menurut nukilan ash-Shafuri, adab kepada Allah, kepada Nabi saw., kepada kiblat, dan kepada sesama menjadi jalan seorang hamba sampai kepada Tuhannya, dan meremehkannya berujung pada kehilangan yang lebih besar.",
+    "ringkasan": "Penulis membuka dengan dalil mendidik anak lalu menukil jawaban ar-Razi atas beberapa pertanyaan tentang dialog Nabi Isa as. Ia menyebut adab para nabi kepada Allah, kisah orang yang mencela kumbang, dan kisah para penyihir Firaun yang beruntung karena beradab kepada Nabi Musa as. Sesudahnya ia menukil ucapan kaum sufi tentang adab, larangan meludah ke arah kiblat, keutamaan menghadap kiblat, masalah fikih buang hajat, klaim sebagian sufi bahwa cinta menggugurkan adab, adab al-Abbas ra., dan syair tentang akal dan adab.",
+    "gagasan": [
+      {
+        "judul": "Mendidik anak lebih tinggi daripada sedekah, menurut riwayat yang dinukil penulis",
+        "isi": "Penulis berdalil dengan ayat tentang menjaga diri dan keluarga, yang menurut Ali ra. bermakna mendidik dan mengajari mereka. Ia menukil sabda agar memuliakan anak dan memperbagus adab mereka, dan sabda bahwa seseorang mendidik anaknya lebih baik baginya daripada bersedekah satu sha' makanan. Menurut Ibnu Abi Jamrah dalam syarah al-Bukhari yang dinukil penulis, riwayat itu menjadikan pendidikan anak lebih tinggi daripada sedekah.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [110000179],
+        "soal": {
+          "tanya": "Dengan sedekah berapa banyak mendidik anak dibandingkan dalam sabda yang dinukil penulis?",
+          "jawab": "Dengan sedekah satu sha' makanan, dan mendidik anak disebut lebih baik."
+        }
+      },
+      {
+        "judul": "Ar-Razi menjawab pertanyaan seputar dialog Nabi Isa, menurut nukilan penulis",
+        "isi": "Penulis menukil beberapa pertanyaan ar-Razi tentang dialog Allah dengan Nabi Isa as. Bentuk pertanyaan itu bermakna pengingkaran, bukan bertanya karena tidak tahu, dan tujuannya mencela kaum Nasrani yang menuhankan Isa. Tentang permohonan ampun Isa bagi kaumnya, ia menukil jawaban Ahlus Sunnah bahwa Allah tidak ditanya atas perbuatan-Nya, juga jawaban lain bahwa Isa menduga sebagian mereka bertobat. Dari ayah ar-Razi ia menukil bahwa penyebutan sifat Mahaperkasa dan Mahabijaksana di sana lebih dalam maknanya daripada sifat Maha Pengampun dan Maha Penyayang.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [110000179, 110000180],
+        "soal": {
+          "tanya": "Apa makna bentuk pertanyaan Allah kepada Nabi Isa as. menurut ar-Razi yang dinukil penulis?",
+          "jawab": "Pertanyaan itu bermakna pengingkaran untuk mencela kaum Nasrani, bukan karena Allah tidak tahu."
+        }
+      },
+      {
+        "judul": "Mencela ciptaan Allah adalah buruk adab, menurut kisah-kisah yang dinukil penulis",
+        "isi": "Penulis menyebut adab Nabi Ibrahim as. yang tidak menisbatkan sakit kepada Tuhannya, dan Nabi saw. yang mendahulukan nama Allah atas nama beliau. Ia menukil dari al-Buni bahwa Nabi Nuh as. dinamai demikian karena terus meratap sesudah merasa jijik pada bangkai anjing lalu ditegur. Ia juga menyebut kisah orang yang mencela kumbang, lalu diuji dengan luka yang hanya sembuh oleh abu kumbang, disertai faedah kumbang dan kalajengking yang ia nukil dari kitab ad-Damiri dan pengamatannya sendiri.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [110000180, 110000181],
+        "soal": {
+          "tanya": "Apa yang menyembuhkan luka orang yang mencela kumbang dalam kisah yang dinukil penulis?",
+          "jawab": "Abu kumbang yang dibakar lalu ditaburkan pada lukanya oleh seorang tabib."
+        }
+      },
+      {
+        "judul": "Adab para penyihir kepada Nabi Musa menjadi sebab kebahagiaan mereka, menurut kisah yang dinukil",
+        "isi": "Penulis menyebut kisah pemimpin para penyihir Firaun, seorang buta, yang menyarankan agar mereka menghormati Nabi Musa as. dengan meminta izin lebih dulu; adab itu menjadi sebab kebahagiaan mereka hingga mereka sujud dan beriman. Ia menukil bahwa jumlah mereka tujuh puluh ribu, atau menurut pendapat lain tujuh puluh. Ia menjelaskan bahwa Harun as. disebut lebih dulu karena lebih tua tiga tahun, dan menukil Fakhruddin bahwa sujud para penyihir termasuk dalil terbesar keutamaan ilmu, karena mereka tahu sihir sampai puncaknya.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [110000182],
+        "soal": {
+          "tanya": "Mengapa Harun as. disebut lebih dulu daripada Musa as. menurut keterangan dalam kisah yang dinukil penulis?",
+          "jawab": "Karena Harun as. lebih tua tiga tahun, sehingga disebut lebih dulu sebagai penghormatan."
+        }
+      },
+      {
+        "judul": "Hamba sampai kepada Tuhannya dengan adab, menurut kaum sufi yang dinukil penulis",
+        "isi": "Penulis menukil ucapan Abu Ali ar-Rudzbari bahwa hamba sampai kepada Tuhannya dengan adabnya dan sampai ke surga dengan ketaatannya, kisah as-Sari as-Saqathi yang ditegur karena menjulurkan kaki di mihrab, dan ucapan bahwa meninggalkan adab menyebabkan terusir. Dalam satu masalah ia menyebut bahwa orang yang berulang kali menjulurkan kaki terbuka di tengah orang banyak tanpa uzur gugur sifat adilnya dan ditolak kesaksiannya. Ia juga menyebut Abu Yazid al-Busthami yang membatalkan kunjungan kepada seorang ahli ibadah karena melihatnya meludah ke arah kiblat.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [110000182, 110000183],
+        "soal": {
+          "tanya": "Mengapa Abu Yazid al-Busthami membatalkan kunjungannya kepada seorang ahli ibadah dalam kisah yang dinukil penulis?",
+          "jawab": "Karena ahli ibadah itu meludah ke arah kiblat, sehingga ia dianggap tidak bisa dipercaya menjaga adab syariat."
+        }
+      },
+      {
+        "judul": "Menghadap kiblat adalah kemuliaan majelis, menurut riwayat yang dinukil penulis",
+        "isi": "Penulis menukil riwayat ancaman bagi orang yang meludah ke arah kiblat dan sabda bahwa majelis yang paling mulia adalah yang menghadap kiblat. Dari ayahnya ia menuturkan seorang guru yang mengajari dua anak Al-Qur'an secara sama; yang membaca sambil menghadap kiblat hafal setahun lebih dulu. Ia menukil jawaban Imam Malik kepada khalifah agar menghadap Nabi saw. ketika berdoa di masjid beliau. Dalam masalah fikih ia menyebut haramnya menghadap atau membelakangi kiblat saat buang hajat kecuali ada penghalang setinggi dua pertiga hasta atau lebih dengan jarak tiga hasta atau kurang.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [110000183, 110000184],
+        "soal": {
+          "tanya": "Berapa lebih cepat anak yang membaca sambil menghadap kiblat menghafal Al-Qur'an dalam kisah yang dituturkan penulis dari ayahnya?",
+          "jawab": "Ia hafal Al-Qur'an setahun lebih dulu daripada temannya."
+        }
+      },
+      {
+        "judul": "Al-Abbas ra. menjaga adab kepada Nabi, menurut kisah yang dinukil penulis",
+        "isi": "Penulis menukil ucapan Abdullah bin al-Mubarak bahwa meremehkan adab dihukum dengan terhalang dari sunah, meremehkan sunah dengan terhalang dari fardu, dan meremehkan fardu dengan terhalang dari makrifat. Ia menukil pula pendapat kaum tasawuf bahwa bila cinta telah sahih adab gugur, dengan kisah burung layang-layang di istana Nabi Sulaiman as. Ia menyebut al-Abbas ra. yang ketika ditanya siapa yang lebih tua menjawab bahwa Nabi saw. lebih besar darinya meski ia lahir lebih dulu, lalu menutup dengan syair bahwa tidak ada karunia yang lebih utama daripada akal dan adab.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [110000184, 110000185, 110000186],
+        "soal": {
+          "tanya": "Bagaimana al-Abbas ra. menjawab pertanyaan siapa yang lebih tua antara dirinya dan Nabi saw. dalam kisah yang dinukil penulis?",
+          "jawab": "Nabi saw. lebih besar darinya, walaupun ia lahir lebih dulu daripada beliau."
+        }
+      }
+    ],
+    "kutipan": [],
+    "istilah": []
+  }
+}

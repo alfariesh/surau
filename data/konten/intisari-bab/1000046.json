@@ -1,0 +1,149 @@
+{
+  "format": "surau-konten/1",
+  "edition_id": 10,
+  "section_id": 1000046,
+  "lang": "id",
+  "versi": 1,
+  "menggantikan": null,
+  "status": "draf",
+  "asal": {
+    "pembuat": "claude-code",
+    "model": "claude-opus-5-5",
+    "plugin": "surau-redaksi@0.2.3",
+    "skill": "intisari-bab@1",
+    "operator": "agen",
+    "dibuat": "2026-11-28T03:39:43+07:00"
+  },
+  "periksa": {
+    "mandiri": [
+      {
+        "ke": 1,
+        "nilai": "benar",
+        "catatan": "p2608-p2614: definisi dan pembedaan dari dakwaan, kesaksian, riwayat, putusan, fatwa, empat rukun, serta syarat pengikrar dan contoh yang terikat dan tidak sesuai teks."
+      },
+      {
+        "ke": 2,
+        "nilai": "benar",
+        "catatan": "p2615-p2616: lafaz utang dan barang, titipan sebagai tingkat terendah, serta jawaban ya, membenarkan, minta dibebaskan, melunasi, dan minta tempo sebagai ikrar sesuai teks."
+      },
+      {
+        "ke": 3,
+        "nilai": "benar",
+        "catatan": "p2618-p2621: syarat pihak yang diakui, contoh salah satu dari tiga dan penduduk negeri, syarat sesuatu yang diakui, dan budak yang dibeli sesudah diakui merdeka sesuai teks."
+      },
+      {
+        "ke": 4,
+        "nilai": "benar",
+        "catatan": "p2622-p2625: ikrar orang sakit untuk ahli waris dan alasannya, kesetaraan utang, kewajiban menafsirkan, dan perbedaan al-Baghawi dengan al-Qadhi Husain lewat Kifayat al-Akhyar sesuai teks."
+      },
+      {
+        "ke": 5,
+        "nilai": "benar",
+        "catatan": "p2625-p2630: lima syarat pengakuan nasab, termasuk bukti atau sumpah yang dikembalikan, anak zina, wala', dan alasan pengakuan perempuan ditolak sesuai teks."
+      },
+      {
+        "ke": 6,
+        "nilai": "benar",
+        "catatan": "p2630-p2632: klaim rusak sesudah ikrar dengan hak meminta sumpah, syarat pengecualian, hitungan sembilan dan lima, serta tiga puluh dikurangi dua puluh lima sesuai teks."
+      }
+    ],
+    "independen": null,
+    "kode": {
+      "aturan": "konten@1",
+      "lolos": true,
+      "sumber_sha256": "de9752cb39299d3c028fa0debdb57c24ff28d3b6383e257533b51e57065ffa0a",
+      "draf_sha256": "2dbf493d9c9de031f209b16bf0b673b17781494772dea51e7c88e062034d711d",
+      "waktu": "2026-11-27T20:44:11.656Z"
+    }
+  },
+  "jenis": "intisari-bab",
+  "isi": {
+    "inti": "Menurut Syaikh Nawawi, ikrar adalah pemberitaan khusus tentang hak orang lain atas diri pengikrar, yang mengikat bila pengikrar mukalaf, memilih sendiri, dan tidak dihajr, dengan empat rukun.",
+    "ringkasan": "Penulis membedakan ikrar dari dakwaan, kesaksian, riwayat, putusan, dan fatwa, lalu menguraikan empat rukunnya: pengikrar, sighat untuk utang dan barang, pihak yang diakui haknya, dan sesuatu yang diakui. Ia menjelaskan ikrar orang sakit menjelang wafat, ikrar atas sesuatu yang samar dan cara menafsirkannya, serta pengakuan nasab dengan lima syarat. Sesudah itu ia membahas klaim rusaknya akad sesudah ikrar, kaidah pengecualian dalam ikrar, dan menutup dengan teka-teki hitungan ikrar yang saling bergantung beserta tiga cara menghitungnya.",
+    "gagasan": [
+      {
+        "judul": "Ikrar berbeda dari dakwaan, kesaksian, dan fatwa, menurut penulis",
+        "isi": "Penulis mendefinisikan ikrar sebagai pemberitaan khusus tentang hak orang lain yang sudah ada atas diri pemberita atau di tangannya. Bila pemberitaan itu tentang haknya atas orang lain, ia dakwaan; bila tentang hak orang lain atas orang lain, ia kesaksian. Pemberitaan umum tentang hal yang terindra adalah riwayat, dan tentang perkara syariat adalah putusan bila mengikat, atau fatwa bila tidak. Rukun ikrar empat. Pengikrar harus mukalaf, memilih sendiri, dan tidak dihajr, walau kafir atau fasik; orang mabuk yang sengaja mabuk tetap terikat, sedangkan anak kecil, orang gila, dan orang yang dipaksa tidak.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [100002608, 100002609, 100002610, 100002612, 100002613],
+        "soal": {
+          "tanya": "Apa beda ikrar dan kesaksian menurut penulis?",
+          "jawab": "Ikrar memberitakan hak orang lain atas diri pemberita, sedangkan kesaksian memberitakan hak orang lain atas orang lain."
+        }
+      },
+      {
+        "judul": "Jawaban ya atas tuntutan utang dihitung ikrar, menurut penulis",
+        "isi": "Menurut penulis, ikrar butuh lafaz yang menunjukkan kesanggupan, atau tulisan dengan niat dan isyarat orang bisu. Lafaz atas tanggungannya atau dalam tanggungannya menunjukkan utang, sedangkan lafaz di sisinya atau bersamanya menunjukkan barang, dan bila mutlak dibawa kepada titipan karena itu tingkat terendah. Jawaban berupa ya, membenarkan, meminta dibebaskan darinya, atau menyatakan sudah melunasinya atas pertanyaan bukankah penanya punya seribu atasnya dihitung ikrar, tanpa beda antara ahli nahwu dan lainnya. Begitu juga jawaban meminta tempo atau menunggu sampai kuncinya ditemukan.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [100002615, 100002616],
+        "soal": {
+          "tanya": "Bila pengikrar berkata di sisiku ada seribu untuk Zaid tanpa penjelasan, dibawa kepada apa menurut penulis?",
+          "jawab": "Dibawa kepada titipan, karena titipan adalah tingkat terendah."
+        }
+      },
+      {
+        "judul": "Ikrar atas sesuatu yang disebut milik pengikrar sendiri tidak sah, menurut penulis",
+        "isi": "Penulis mensyaratkan pihak yang diakui haknya tertentu sehingga bisa menuntut, layak memiliki, dan tidak mendustakan pengikrar. Ikrar untuk salah satu dari tiga orang ini sah, berbeda dengan untuk salah seorang penduduk negeri, dan ikrar untuk hewan tidak sah. Sesuatu yang diakui harus bisa dituntut dan lafaznya tidak menunjukkan bahwa ia milik pengikrar. Bila seseorang mengakui merdekanya budak tertentu milik orang lain lalu membelinya untuk dirinya, budak itu dihukumi merdeka sesudah masa khiyar penjual habis, kecuali ia membelinya untuk orang yang mewakilkannya.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [100002618, 100002619, 100002620, 100002621],
+        "soal": {
+          "tanya": "Apa akibat bila seseorang mengakui budak orang lain merdeka lalu membelinya untuk dirinya, menurut penulis?",
+          "jawab": "Budak itu dihukumi merdeka sesudah masa khiyar penjual habis."
+        }
+      },
+      {
+        "judul": "Ikrar orang sakit menjelang wafat sah walau untuk ahli waris, menurut penulis",
+        "isi": "Menurut penulis, ikrar orang yang sakit menjelang wafat sah, walau untuk ahli waris dan didustakan ahli waris lain, karena pada keadaan itu pendusta pun berkata jujur dan pendosa bertobat. Utang yang diakui saat sehat tidak didahulukan atas yang diakui saat sakit; keduanya setara. Ikrar atas sesuatu yang samar sah dan pengikrar wajib menafsirkannya, bahkan ditahan bila menolak. Ucapan ia punya sesuatu atasku diterima bila ditafsirkan dengan harta walau sedikit; ucapan ia punya hak atasku diterima bila ditafsirkan dengan menjenguk orang sakit dan menjawab salam menurut al-Baghawi, berbeda dengan al-Qadhi Husain, sebagaimana dinukil dari Kifayat al-Akhyar.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [100002622, 100002624, 100002625],
+        "soal": {
+          "tanya": "Mengapa ikrar orang sakit menjelang wafat untuk ahli waris diterima, menurut penulis?",
+          "jawab": "Karena pada keadaan itu pendusta pun berkata jujur dan pendosa bertobat, sehingga lahirnya ia benar."
+        }
+      },
+      {
+        "judul": "Pengakuan nasab anak butuh lima syarat, menurut penulis",
+        "isi": "Penulis menyebut pengakuan nasab seseorang kepada dirinya sah dengan lima syarat. Pertama, mungkin secara kenyataan, sehingga usia dan keadaan pengaku memungkinkan. Kedua, dibenarkan oleh yang diakui bila ia baligh, berakal, dan hidup; bila ia mendustakan atau diam, nasab hanya tetap dengan bukti atau sumpah yang dikembalikan. Ketiga, nasab yang diakui tidak diketahui milik orang lain, sehingga anak zina tidak bisa diakui. Keempat, yang diakui merdeka tanpa hak wala' orang lain. Kelima, pengaku laki-laki, mukalaf, dan memilih sendiri; pengakuan perempuan tidak menetapkan nasab, karena kelahiran bisa dibuktikan dengan saksi.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [100002625, 100002626, 100002627, 100002628, 100002630],
+        "soal": {
+          "tanya": "Mengapa pengakuan nasab dari seorang perempuan tidak menetapkan nasab, menurut penulis?",
+          "jawab": "Karena kelahiran bisa dibuktikan dengan saksi."
+        }
+      },
+      {
+        "judul": "Pengecualian dari penetapan berarti penafian dalam ikrar, menurut penulis",
+        "isi": "Menurut penulis, orang yang mengakui jual beli atau hibah beserta serah terimanya lalu mengklaim akadnya rusak tidak diterima, tetapi boleh meminta pihak lain bersumpah. Pengecualian dalam ikrar diterima bila bersambung, diniatkan sebelum ikrar selesai, tidak menghabiskan seluruhnya, dan didengar orang di dekatnya; pengecualian dari penafian adalah penetapan, dan dari penetapan adalah penafian. Karena itu sepuluh kecuali sembilan kecuali delapan mewajibkan sembilan, dan bila diteruskan sampai satu mewajibkan lima. Caranya, jumlahkan yang ditetapkan, tiga puluh, dan yang dinafikan, dua puluh lima, lalu kurangkan.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [100002630, 100002631, 100002632],
+        "soal": {
+          "tanya": "Berapa yang wajib bila seseorang mengakui sepuluh kecuali sembilan kecuali delapan, menurut penulis?",
+          "jawab": "Sembilan, karena delapan yang ditetapkan ditambahkan kepada satu sisa dari sepuluh."
+        }
+      }
+    ],
+    "kutipan": [
+      {
+        "gagasan": 1,
+        "passage_id": 100002608,
+        "char_start": 0,
+        "char_end": 137,
+        "terjemahan": "Ikrar adalah pemberitaan khusus tentang hak orang lain yang sudah ada atas diri pemberita atau di tangannya; bila pemberitaan itu tentang haknya atas orang lain, ia dakwaan, dan bila tentang hak orang lain atas orang lain, ia kesaksian."
+      },
+      {
+        "gagasan": 4,
+        "passage_id": 100002622,
+        "char_start": 130,
+        "char_end": 229,
+        "terjemahan": "Karena lahirnya ia benar, ditambah lagi ia telah sampai pada keadaan ketika pendusta pun berkata jujur dan pendosa bertobat."
+      }
+    ],
+    "istilah": []
+  }
+}

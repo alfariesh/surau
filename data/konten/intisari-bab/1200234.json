@@ -1,0 +1,50 @@
+{
+  "format": "surau-konten/1",
+  "jenis": "intisari-bab",
+  "lang": "id",
+  "edition_id": 12,
+  "section_id": 1200234,
+  "versi": 1,
+  "menggantikan": null,
+  "status": "draf",
+  "isi": {
+    "inti": "Menurut al-Ghazali, alasan hukum dapat dipahami dari penyandaran hukum kepada sifat yang sesuai, walau alasan itu tidak diucapkan.",
+    "ringkasan": "Macam ketiga makna di luar bunyi lafaz adalah memahami 'illat dari penyandaran hukum kepada sifat yang sesuai. Al-Ghazali menjelaskan bahwa dari ayat hukuman pencuri dan pezina dipahami pula bahwa mencuri dan berzina menjadi alasan hukumannya. Hal serupa berlaku pada pujian, celaan, dorongan, dan ancaman. Ia menyebut nama-namanya, yaitu ima', isyarat, fahwa, dan lahn, tanpa mempersoalkan istilah.",
+    "gagasan": [
+      {
+        "judul": "Sifat yang disebut bersama hukum dipahami sebagai alasannya, menurut al-Ghazali",
+        "isi": "Al-Ghazali menjelaskan bahwa ketika hukuman disebut atas pencuri dan pezina, yang diucapkan adalah kewajiban hukuman, tetapi dari kandungan ucapan langsung dipahami pula bahwa mencuri dan berzina adalah 'illat hukumnya, walau tidak diucapkan. Begitu pula setiap ucapan yang berbentuk celaan, pujian, dorongan, dan ancaman, serta perintah seperti mencela orang durhaka, memuji orang taat, dan memuliakan orang berilmu. Ia menyebut bahwa hal ini dinamai ima', isyarat, fahwa, atau lahn, dan nama mana pun boleh dipilih sesudah hakikatnya dipahami.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [120002206],
+        "soal": {
+          "tanya": "Apa yang dipahami dari penyebutan hukuman atas pencuri selain kewajiban hukumannya, menurut al-Ghazali?",
+          "jawab": "Bahwa mencuri adalah alasan hukuman itu, walau tidak diucapkan."
+        }
+      }
+    ],
+    "kutipan": [
+      {
+        "gagasan": 1,
+        "passage_id": 120002206,
+        "char_start": 681,
+        "char_end": 835,
+        "terjemahan": "Demikian pula bila seseorang berkata: celalah orang durhaka, pujilah orang taat, dan muliakanlah orang berilmu; dari semua itu dipahami alasan hukum tanpa diucapkan."
+      }
+    ],
+    "istilah": []
+  },
+  "asal": {
+    "pembuat": "claude-code",
+    "model": "claude-opus-5-5",
+    "plugin": "surau-redaksi@0.2.3",
+    "skill": "intisari-bab@1",
+    "operator": "agen",
+    "dibuat": "2026-11-28T03:49:39+07:00"
+  },
+  "periksa": {
+    "mandiri": [],
+    "independen": null,
+    "kode": null
+  }
+}

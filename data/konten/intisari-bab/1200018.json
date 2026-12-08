@@ -1,0 +1,165 @@
+{
+  "format": "surau-konten/1",
+  "jenis": "intisari-bab",
+  "lang": "id",
+  "edition_id": 12,
+  "section_id": 1200018,
+  "versi": 1,
+  "menggantikan": null,
+  "status": "draf",
+  "isi": {
+    "inti": "Menurut al-Ghazali, burhan yang menghasilkan keyakinan membutuhkan susunan yang benar menurut lima jenis bentuknya dan premis yang diambil dari lima sumber keyakinan yang sah.",
+    "ringkasan": "Fasal pertama membahas bentuk burhan: pola iqtirani dengan tiga susunannya, syarat-syarat tiap susunan, dan padanannya dalam istilah fuqaha, lalu pola talazum dan pola ta'anud; dalil yang tidak kembali ke salah satunya tidak menghasilkan kesimpulan. Fasal kedua membahas bahan burhan: tiga keadaan jiwa dalam membenarkan, yaitu yakin, keyakinan teguh, dan zhann, lalu tujuh sumber keyakinan teguh, lima di antaranya layak menjadi premis burhan, sedangkan wahmiyyat dan masyhurat tidak.",
+    "gagasan": [
+      {
+        "judul": "Bentuk qiyas sama, yang membedakan burhan, jadali, dan fiqhi adalah premisnya, menurut al-Ghazali",
+        "isi": "Al-Ghazali mendefinisikan burhan sebagai dua premis yang diketahui dan disusun dengan cara serta syarat tertentu sehingga lahir kesimpulan, dan polanya kembali ke tiga macam. Contoh susunan pertama: setiap nabidz memabukkan, setiap yang memabukkan haram, maka setiap nabidz haram. Bila premisnya pasti, disebut burhan; bila diterima lawan, qiyas jadali; bila dugaan, qiyas fiqhi. Ucapan fuqaha bahwa nabidz haram karena diqiyaskan kepada khamar baru tuntas bila dikembalikan ke susunan ini, dan penamaannya qiyas adalah kiasan.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [120000209, 120000210, 120000211],
+        "soal": {
+          "tanya": "Kapan susunan qiyas yang sama disebut qiyas fiqhi, menurut al-Ghazali?",
+          "jawab": "Bila premis-premisnya bersifat dugaan, bukan pasti dan bukan sekadar diterima lawan."
+        }
+      },
+      {
+        "judul": "Susunan pertama sah dengan premis pertama positif dan premis kedua umum, menurut penulis",
+        "isi": "Penulis menjelaskan bahwa tiap premis punya subjek dan predikat, sehingga burhan memuat empat bagian yang menyusut menjadi tiga karena satu bagian berulang; bagian yang berulang ia sebut 'illah, yaitu jawaban atas pertanyaan mengapa. Bila premis diterima, kesimpulan tidak mungkin diragukan, karena hukum atas sifat adalah hukum atas yang disifati. Syaratnya: premis pertama harus positif, sebab menafikan memabukkan dari cuka tidak menghasilkan apa pun; dan premis kedua harus umum, sebab sebagian makanan ribawi tidak menetapkan buah safarjal ribawi.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [120000212, 120000213, 120000215, 120000216, 120000217],
+        "soal": {
+          "tanya": "Mengapa premis bahwa sebagian makanan ribawi tidak bisa menetapkan safarjal sebagai ribawi, menurut penulis?",
+          "jawab": "Karena premis kedua harus umum, sedangkan hukum atas sebagian makanan belum tentu mencakup safarjal."
+        }
+      },
+      {
+        "judul": "Susunan kedua hanya menghasilkan penafian dan susunan ketiga hanya kesimpulan khusus, menurut al-Ghazali",
+        "isi": "Dalam susunan kedua, 'illah menjadi predikat di kedua premis, seperti Allah tidak tersusun dan setiap jisim tersusun, maka Allah bukan jisim; fuqaha menyebutnya farq. Susunan ini hanya menghasilkan kesimpulan negatif, dan kedua premisnya harus berbeda positif dan negatif, sebab hitam dan putih sama-sama warna tidak berarti hitam adalah putih. Dalam susunan ketiga, 'illah menjadi subjek di kedua premis, yang disebut fuqaha naqdh; ia hanya menghasilkan kesimpulan khusus, seperti setiap gandum makanan dan setiap gandum ribawi, maka sebagian makanan ribawi.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [120000217, 120000218, 120000219, 120000220, 120000221, 120000222],
+        "soal": {
+          "tanya": "Apa yang disebut fuqaha sebagai farq dalam pembagian susunan qiyas, menurut al-Ghazali?",
+          "jawab": "Susunan kedua, yang 'illahnya menjadi predikat di kedua premis dan hanya menghasilkan penafian."
+        }
+      },
+      {
+        "judul": "Pola talazum menghasilkan dua dari empat penerimaan, menurut penulis",
+        "isi": "Pola kedua, talazum, terdiri dari premis bersyarat dan premis yang menerima salah satu bagiannya, seperti bila alam baru maka ada yang membuatnya, dan alam memang baru. Menurut penulis, menetapkan muqaddam menghasilkan lazim, dan menafikan lazim menghasilkan penafian muqaddam, seperti bila shalat sah maka orangnya suci, sedangkan ia tidak suci, maka shalatnya tidak sah. Menetapkan lazim atau menafikan muqaddam tidak menghasilkan apa pun, sebab shalat bisa batal karena sebab lain. Bila lazim setara dengan muqaddam, seperti zina muhshan dan wajibnya rajam, keempat penerimaan menghasilkan kesimpulan.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [120000223, 120000224, 120000225, 120000227, 120000229, 120000230],
+        "soal": {
+          "tanya": "Mengapa menetapkan bahwa orang yang shalat itu suci tidak menghasilkan sahnya shalat, menurut penulis?",
+          "jawab": "Karena shalat bisa batal karena sebab lain walaupun orangnya suci."
+        }
+      },
+      {
+        "judul": "Pola ta'anud hanya sah bila pembagiannya lengkap, menurut al-Ghazali",
+        "isi": "Pola ketiga, ta'anud, yang disebut ahli kalam sabr wa taqsim, seperti alam itu qadim atau baru: menetapkan satu menafikan yang lain, dan menafikan satu menetapkan yang lain. Syaratnya pembagian itu mencakup semua kemungkinan, walau lebih dari dua, seperti bilangan sama, kurang, atau lebih. Bila tidak lengkap, seperti Zaid di Irak atau di Hijaz, menafikan satu tidak menetapkan yang lain. Menurutnya, argumen yang menetapkan ru'yah karena wujud hampir tidak lengkap, kecuali semua kemungkinan lain dinafikan. Dalil yang tidak kembali ke salah satu dari lima jenis ini tidak menghasilkan apa pun.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [120000231, 120000232, 120000233, 120000234, 120000235],
+        "soal": {
+          "tanya": "Mengapa ucapan Zaid di Irak atau di Hijaz tidak bisa menghasilkan kesimpulan dari penafian salah satunya?",
+          "jawab": "Pembagiannya tidak lengkap, karena Zaid mungkin berada di negeri lain."
+        }
+      },
+      {
+        "judul": "Yakin sejati berbeda dari keyakinan teguh dan zhann, menurut penulis",
+        "isi": "Penulis menyebut bahan burhan adalah premis, yang harus yakin bila yang dicari yakin. Jiwa yang membenarkan punya tiga keadaan. Pertama, yakin disertai keyakinan kedua bahwa yakinnya tidak mungkin salah, sehingga kabar tentang nabi yang menyelisihinya pun dianggap dusta. Kedua, keyakinan teguh yang goyah bila mendengar kebalikannya dari orang yang paling ia percayai; ini keadaan kebanyakan orang awam dan kebanyakan ahli kalam dalam membela mazhabnya. Ketiga, zhann yang bertingkat sampai menjadi ilmu pada batas mutawatir. Menurutnya, yakin hanyalah yang pertama, sedangkan yang kedua tempat kekeliruan.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [120000237, 120000239, 120000241, 120000242, 120000243, 120000245],
+        "soal": {
+          "tanya": "Mengapa keadaan kedua, yaitu keyakinan teguh, tidak disebut yakin oleh penulis?",
+          "jawab": "Karena ia goyah bila mendengar kebalikannya dari orang yang paling dipercaya, sehingga menjadi tempat kekeliruan."
+        }
+      },
+      {
+        "judul": "Wahmiyyat dan masyhurat tidak layak menjadi premis burhan, menurut al-Ghazali",
+        "isi": "Al-Ghazali menyebut tujuh sumber keyakinan teguh. Lima layak menjadi premis burhan: awwaliyyat seperti dua lebih banyak dari satu, pengalaman batin seperti lapar, inderawi lahir yang bisa keliru karena jarak atau lemah mata, tajribiyyat seperti api membakar, dan mutawatirat seperti adanya Makkah. Wahmiyyat, seperti anggapan setiap yang ada mesti di suatu arah, terasa sama kuat dengan awwaliyyat tetapi dusta, dan hanya tersingkap dengan dalil akal. Masyhurat, seperti dusta itu buruk, bisa benar dan bisa salah, sehingga hanya layak untuk fikih yang zhanni dan qiyas jadali.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [120000246, 120000250, 120000254, 120000256, 120000261, 120000265],
+        "soal": {
+          "tanya": "Untuk apa masyhurat masih layak dipakai, menurut al-Ghazali?",
+          "jawab": "Untuk perkara fikih yang bersifat dugaan dan qiyas jadali, bukan untuk menghasilkan keyakinan."
+        }
+      }
+    ],
+    "kutipan": [
+      {
+        "gagasan": 6,
+        "passage_id": 120000245,
+        "char_start": 353,
+        "char_end": 428,
+        "terjemahan": "Yang benar, yakin adalah keadaan pertama, sedangkan keadaan kedua adalah tempat yang rawan kekeliruan."
+      },
+      {
+        "gagasan": 7,
+        "passage_id": 120000265,
+        "char_start": 84,
+        "char_end": 419,
+        "terjemahan": "Yang diperoleh dari lima sumber, sesudah menghindari tempat-tempat kekeliruannya, layak untuk menyusun burhan; yang diperoleh dari kekeliruan wahm sama sekali tidak layak; dan masyhurat layak untuk perkara fikih yang bersifat dugaan dan qiyas jadali, tetapi sama sekali tidak layak menghasilkan keyakinan."
+      }
+    ],
+    "istilah": []
+  },
+  "asal": {
+    "pembuat": "claude-code",
+    "model": "claude-opus-5-5",
+    "plugin": "surau-redaksi@0.2.3",
+    "skill": "intisari-bab@1",
+    "operator": "agen",
+    "dibuat": "2026-11-28T03:45:17+07:00"
+  },
+  "periksa": {
+    "mandiri": [
+      {
+        "ke": 1,
+        "nilai": "benar",
+        "catatan": "p209-p211: definisi burhan, contoh nabidz, burhan, jadali, fiqhi menurut jenis premis, dan penamaan qiyas sebagai kiasan sesuai teks."
+      },
+      {
+        "ke": 2,
+        "nilai": "benar",
+        "catatan": "p212-p217: empat bagian menyusut tiga, 'illah sebagai jawaban mengapa, dua syarat susunan pertama dengan contoh cuka dan safarjal sesuai teks."
+      },
+      {
+        "ke": 3,
+        "nilai": "benar",
+        "catatan": "p217-p222: susunan kedua (farq, hanya negatif, premis berbeda) dan ketiga (naqdh, kesimpulan khusus, gandum) dinisbahkan sesuai teks."
+      },
+      {
+        "ke": 4,
+        "nilai": "benar",
+        "catatan": "p223-p230: pola talazum, dua penerimaan menghasilkan dan dua tidak, contoh shalat-suci, dan kasus lazim setara (zina muhshan-rajam) sesuai teks."
+      },
+      {
+        "ke": 5,
+        "nilai": "benar",
+        "catatan": "p231-p235: ta'anud, syarat lengkap, contoh Zaid, penilaian argumen ru'yah karena wujud, dan lima jenis bentuk sesuai teks."
+      },
+      {
+        "ke": 6,
+        "nilai": "benar",
+        "catatan": "p237-p245: tiga keadaan jiwa, contoh kabar tentang nabi, keadaan kedua pada orang awam dan banyak ahli kalam, zhann sampai mutawatir sesuai teks; kutipan tepat."
+      },
+      {
+        "ke": 7,
+        "nilai": "benar",
+        "catatan": "p246-p265: tujuh sumber, lima layak dan dua tidak, contoh arah dan dusta buruk, kegunaan masyhurat untuk fikih dan jadal sesuai teks; kutipan tepat."
+      }
+    ],
+    "independen": null,
+    "kode": {
+      "aturan": "konten@1",
+      "lolos": true,
+      "sumber_sha256": "8e339bf05518fc65cf918a41db86ab42e8b469ba81bea61f4180412c8866b2c1",
+      "draf_sha256": "dcf086886e3b49f00a727d2f9e21556af8d988d46a5445657ab1f1c40533b57e",
+      "waktu": "2026-11-27T20:45:33.286Z"
+    }
+  }
+}

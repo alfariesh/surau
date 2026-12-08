@@ -1,0 +1,165 @@
+{
+  "format": "surau-konten/1",
+  "jenis": "intisari-bab",
+  "lang": "id",
+  "edition_id": 12,
+  "section_id": 1200098,
+  "versi": 1,
+  "menggantikan": null,
+  "status": "draf",
+  "isi": {
+    "inti": "Menurut al-Ghazali, kabar ahad tidak menghasilkan ilmu, tetapi wajib diamalkan berdasarkan ijmak sahabat dan pengiriman utusan oleh Nabi saw., sedangkan keberatan para penentangnya tertolak.",
+    "ringkasan": "Al-Ghazali menetapkan bahwa kabar ahad, yaitu yang tidak sampai mutawatir, tidak menghasilkan ilmu, tetapi wajib diamalkan dengan dalil pasti. Ia membantah orang yang menganggapnya mustahil menurut akal dan orang yang menganggap akal mewajibkannya. Lalu ia menetapkan bahwa ibadah dengan kabar ahad terjadi menurut wahyu, dengan bukti ijmak sahabat, pengiriman utusan perorangan, kias dengan mufti, dan catatan atas dalil ayat. Bab ditutup dengan bantahan atas dua syubhat penentang: kisah sahabat yang menolak kabar ahad dan ayat larangan mengikuti apa yang tidak diketahui.",
+    "gagasan": [
+      {
+        "judul": "Kabar ahad tidak menghasilkan ilmu, tetapi wajib diamalkan, menurut al-Ghazali",
+        "isi": "Al-Ghazali menjelaskan bahwa kabar ahad di sini ialah setiap kabar yang tidak sampai ke batas mutawatir, misalnya yang dinukil lima atau enam orang. Kabar seperti itu tidak menghasilkan ilmu, dan hal ini diketahui secara pasti, sebab tidak setiap yang didengar dibenarkan. Ucapan sebagian ahli hadits bahwa kabar ahad mewajibkan ilmu ia pahami sebagai ilmu tentang wajibnya beramal, karena dugaan kadang disebut ilmu. Kewajiban beramal dengan kabar ahad sendiri diketahui dengan dalil pasti yang mewajibkan amal ketika ada dugaan benar, seperti memutus perkara dengan dua saksi.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [120000976],
+        "soal": {
+          "tanya": "Bagaimana al-Ghazali memahami ucapan ahli hadits bahwa kabar ahad mewajibkan ilmu?",
+          "jawab": "Yang dimaksud ilmu tentang wajibnya beramal, karena dugaan kadang disebut ilmu."
+        }
+      },
+      {
+        "judul": "Pembebanan amal dengan kabar ahad tidak mustahil menurut akal, bantah al-Ghazali kepada pengingkarnya",
+        "isi": "Sebagian orang mengingkari bolehnya beribadah dengan kabar ahad bahkan menurut akal, dengan alasan perawi bisa berdusta sehingga darah ditumpahkan atau hubungan suami-istri dihalalkan atas dasar dugaan. Al-Ghazali membantah: tidak ada kemustahilan bila Allah menjadikan dugaan sebagai tanda wajibnya amal, sebagaimana tergelincirnya matahari dijadikan tanda wajibnya shalat. Yang dibebankan adalah beramal ketika menduga perawi, saksi, atau orang bersumpah itu jujur, bukan mengetahui kejujurannya. Syarat dugaan benar bagi kabar orang fasik yang dikemukakan sebagian kaum ia nilai rusak; menurutnya ucapan orang fasik pun boleh saja dijadikan tanda, sebab beban amal dan benar-tidaknya kabar adalah dua hal berbeda.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [120000978, 120000979, 120000981, 120000982, 120000984, 120000985],
+        "soal": {
+          "tanya": "Apa yang dijadikan tanda wajibnya amal dalam kabar ahad, menurut bantahan al-Ghazali?",
+          "jawab": "Dugaan bahwa perawi jujur, sebagaimana tergelincirnya matahari menjadi tanda wajibnya shalat."
+        }
+      },
+      {
+        "judul": "Akal mewajibkan amal dengan kabar ahad, menurut sebagian kaum, tetapi al-Ghazali melemahkannya",
+        "isi": "Sebagian kaum berpendapat akal, bukan dalil wahyu, menunjukkan wajibnya beramal dengan kabar ahad. Dalil pertama mereka, tanpa kabar ahad hukum akan terhenti dan Nabi saw. tidak mampu mengirim utusan sebanyak bilangan mutawatir. Al-Ghazali menilainya lemah: mufti yang tidak menemukan dalil pasti kembali kepada bebas tanggungan asal, dan Nabi saw. cukup menyampaikan kepada yang terjangkau. Dalil kedua, bahwa kejujuran perawi mungkin sehingga berhati-hati dengan mengamalkannya, ia batalkan dari tiga segi, antara lain bahwa kedustaannya juga mungkin dan bahwa kabar orang kafir pun akan wajib diamalkan.",
+        "sikap": "refuted",
+        "jenis": "idea",
+        "dasar": [120000987, 120000988, 120000989, 120000991, 120000992],
+        "soal": {
+          "tanya": "Mengapa al-Ghazali menolak dalil bahwa hukum akan terhenti tanpa kabar ahad?",
+          "jawab": "Mufti yang tidak menemukan dalil pasti kembali kepada bebas tanggungan asal dan istishhab."
+        }
+      },
+      {
+        "judul": "Ijmak sahabat atas penerimaan kabar ahad membatalkan pendapat Qadariyah, menurut al-Ghazali",
+        "isi": "Al-Ghazali menyatakan pendapat yang benar, dipegang mayoritas sahabat, tabiin, fuqaha', dan mutakallimin, bahwa beribadah dengan kabar ahad tidak mustahil dan tidak wajib menurut akal, tetapi benar-benar terjadi menurut wahyu; mayoritas Qadariyah dan sebagian ahli zahir seperti al-Qasyani mengharamkannya. Bukti pertamanya amal para sahabat dalam banyak peristiwa, seperti Umar ra. dalam perkara janin dan Majusi, rujuknya mereka kepada kabar Aisyah ra., dan diikuti tabiin tanpa ada yang mengingkari. Bantahan bahwa mereka beramal karena qarinah lain ia tolak, sebab mereka berkata seandainya tidak mendengar kabar itu tentu memutus dengan selainnya.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [120000993, 120000996, 120000997, 120001003, 120001005, 120001006],
+        "soal": {
+          "tanya": "Siapa yang mengharamkan beramal dengan kabar ahad menurut wahyu, sebagaimana disebut al-Ghazali?",
+          "jawab": "Mayoritas Qadariyah dan pengikut mereka dari ahli zahir seperti al-Qasyani."
+        }
+      },
+      {
+        "judul": "Utusan perorangan yang dikirim Nabi saw. menjadi bukti kedua, menurut penulis",
+        "isi": "Bukti kedua, menurut penulis, adalah kabar mutawatir bahwa Nabi saw. mengirim para amir, hakim, utusan, dan petugas zakat seorang-seorang ke berbagai negeri, dan mewajibkan penduduknya menerima ucapan mereka. Seandainya setiap utusan harus disertai bilangan mutawatir, seluruh sahabat tidak akan cukup dan Madinah akan kosong. Keberatan bahwa rincian zakat sudah diketahui secara mutawatir ia jawab: mereka tetap dipercaya ketika mengaku telah menerima zakat dan juga diutus untuk mengajar agama. Pokok kerasulan tidak diterima dari utusan, tetapi tugas syariat sesudah dakwah tersebar diterima.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [120001008, 120001010, 120001011, 120001013],
+        "soal": {
+          "tanya": "Mengapa pokok kerasulan tidak diterima dari utusan perorangan, menurut penulis?",
+          "jawab": "Orang yang belum mengenal kerasulan Nabi tidak bisa diwajibkan membenarkannya lewat ucapan utusannya."
+        }
+      },
+      {
+        "judul": "Kias mufti menguatkan kabar ahad, sedangkan dalil ayat diberi catatan, menurut al-Ghazali",
+        "isi": "Bukti ketiga, orang awam berdasarkan ijmak wajib mengikuti mufti padahal mufti bisa mengabarkan dugaannya sendiri, maka perawi yang mengabarkan apa yang ia dengar lebih layak dibenarkan. Keberatan bahwa ini hanya kias yang menghasilkan dugaan ia jawab: awam tidak terpaksa, bisa kembali kepada bebas tanggungan asal, dan perbandingan ini pasti semakna karena yang berbeda hanya yang dikabarkan: mufti mengabarkan dugaannya, perawi mengabarkan ucapan orang lain. Adapun berdalil dengan ayat tentang segolongan orang yang memberi peringatan, menurutnya perlu ditinjau, sebab bila pasti pun ia hanya menunjuk wajibnya memberi peringatan, bukan wajibnya beramal atas yang diperingatkan.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [120001014, 120001015, 120001016, 120001017, 120001018],
+        "soal": {
+          "tanya": "Apa catatan al-Ghazali atas dalil ayat tentang segolongan orang yang memberi peringatan?",
+          "jawab": "Ayat itu hanya menunjuk wajibnya memberi peringatan, bukan wajibnya pendengar beramal dengan peringatan seorang diri."
+        }
+      },
+      {
+        "judul": "Penolakan sebagian sahabat atas kabar ahad punya sebab khusus, bantah al-Ghazali kepada penentang",
+        "isi": "Para penentang berdalih bahwa setiap sahabat pernah menolak kabar ahad, seperti Nabi saw. yang menunggu dalam perkara Dzul Yadain, Abu Bakar ra. dengan kabar al-Mughirah, dan Umar ra. dengan kabar Abu Musa. Al-Ghazali menjawab bahwa amal mereka pasti, sedangkan penolakan itu karena sebab yang datang kemudian, seperti dugaan keliru, menuntut tambahan kepastian, kekerabatan, atau perawi yang tidak dikenal keadilannya. Ayat-ayat larangan mengikuti apa yang tidak diketahui juga ia bantah dari lima segi, antara lain bahwa wajibnya beramal diketahui dengan ijmak, dan bila ayat itu menolak kabar ahad, kesaksian dua orang pun tertolak.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [120001020, 120001021, 120001023, 120001027, 120001030, 120001033],
+        "soal": {
+          "tanya": "Mengapa penolakan Abu Bakar ra. atas kabar al-Mughirah tidak membatalkan kabar ahad, menurut al-Ghazali?",
+          "jawab": "Ia harus dibawa kepada sebab khusus, karena Abu Bakar ra. pasti menerima kabar ahad di tempat lain."
+        }
+      }
+    ],
+    "kutipan": [
+      {
+        "gagasan": 2,
+        "passage_id": 120000985,
+        "char_start": 182,
+        "char_end": 288,
+        "terjemahan": "Pembebanan amal ketika ada kabar adalah satu hal, dan benar atau dustanya kabar itu adalah hal lain."
+      },
+      {
+        "gagasan": 7,
+        "passage_id": 120001023,
+        "char_start": 56,
+        "char_end": 205,
+        "terjemahan": "Apa yang kami riwayatkan pasti tentang amal mereka, sedangkan yang kalian sebutkan adalah penolakan karena sebab-sebab yang datang kemudian yang menuntut penolakan, dan tidak menunjukkan batalnya pokok."
+      }
+    ],
+    "istilah": []
+  },
+  "asal": {
+    "pembuat": "claude-code",
+    "model": "claude-opus-5-5",
+    "plugin": "surau-redaksi@0.2.3",
+    "skill": "intisari-bab@1",
+    "operator": "agen",
+    "dibuat": "2026-11-28T03:35:00+07:00"
+  },
+  "periksa": {
+    "mandiri": [
+      {
+        "ke": 1,
+        "nilai": "benar",
+        "catatan": "p976: batas kabar ahad (lima atau enam), tidak menghasilkan ilmu, tafsiran ucapan ahli hadits, dan wajib amal dengan dalil pasti sesuai teks; isi ayat tidak disebut."
+      },
+      {
+        "ke": 2,
+        "nilai": "benar",
+        "catatan": "p978-p985: pengingkar kebolehan menurut akal dan alasan mafsadahnya, jawaban dugaan sebagai tanda, serta penilaian syarat dugaan benar bagi kabar fasik sebagai rusak sesuai teks; tesisnya milik penulis."
+      },
+      {
+        "ke": 3,
+        "nilai": "benar",
+        "catatan": "p987-p992: dua dalil kaum yang mewajibkan menurut akal dan bantahan penulis (bara'ah asliyah, tiga segi) setia; sikap refuted tepat."
+      },
+      {
+        "ke": 4,
+        "nilai": "benar",
+        "catatan": "p993-p1006: pendapat jumhur (tidak mustahil, tidak wajib menurut akal, terjadi menurut wahyu), Qadariyah dan al-Qasyani, contoh sahabat, dan jawaban soal qarinah sesuai teks."
+      },
+      {
+        "ke": 5,
+        "nilai": "benar",
+        "catatan": "p1008-p1013: pengiriman utusan perorangan, tidak cukupnya bilangan mutawatir, jawaban soal zakat, dan beda pokok kerasulan dengan tugas syariat sesuai teks."
+      },
+      {
+        "ke": 6,
+        "nilai": "benar",
+        "catatan": "p1014-p1018: kias mufti, jawaban bahwa awam bisa kembali ke bara'ah asliyah dan perbandingannya pasti, serta catatan atas dalil ayat sesuai teks tanpa isi ayat."
+      },
+      {
+        "ke": 7,
+        "nilai": "benar",
+        "catatan": "p1020-p1039: syubhat penolakan sahabat dan jawaban sebab-sebab khusus, serta lima segi bantahan atas dalil ayat, setia; kutipan p1023 tepat."
+      }
+    ],
+    "independen": null,
+    "kode": {
+      "aturan": "konten@1",
+      "lolos": true,
+      "sumber_sha256": "73d2c6f81010ac71f59d25a1d03726d70d2c6cbb0f8ced324e5e74bb74345a2d",
+      "draf_sha256": "501c8e75c297948bb062809c0725405b86aad608211d8b4150bc5c9c03b586c2",
+      "waktu": "2026-11-27T20:35:13.813Z"
+    }
+  }
+}

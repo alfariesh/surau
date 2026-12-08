@@ -1,0 +1,158 @@
+{
+  "format": "surau-konten/1",
+  "edition_id": 10,
+  "section_id": 1000052,
+  "lang": "id",
+  "versi": 1,
+  "menggantikan": null,
+  "status": "draf",
+  "asal": {
+    "pembuat": "claude-code",
+    "model": "claude-opus-5-5",
+    "plugin": "surau-redaksi@0.2.3",
+    "skill": "intisari-bab@1",
+    "operator": "agen",
+    "dibuat": "2026-11-28T16:00:00+07:00"
+  },
+  "periksa": {
+    "mandiri": [
+      {
+        "ke": 1,
+        "nilai": "benar",
+        "catatan": "p844: fatwa az-Ziyadi akad batal dinukil, sikap reported tepat."
+      },
+      {
+        "ke": 2,
+        "nilai": "benar",
+        "catatan": "p845: nikah batal bila disangka mahram, beda dengan jual beli dan istri orang hilang sesuai."
+      },
+      {
+        "ke": 3,
+        "nilai": "benar",
+        "catatan": "p846-p847: dua rumusan, al-Isfarayini dan al-Baghdadi yang dipilih mushannif karena ringkas sesuai."
+      },
+      {
+        "ke": 4,
+        "nilai": "benar",
+        "catatan": "p847: pendapat mu'tamad ar-Ramli tentang jin dinisbahkan kepadanya, sikap reported."
+      },
+      {
+        "ke": 5,
+        "nilai": "benar",
+        "catatan": "p848-p849: sembilan tahun hijriah perkiraan, dua tahun, lima susuan yakin, pembuktian sesuai; hadits tanpa status."
+      },
+      {
+        "ke": 6,
+        "nilai": "benar",
+        "catatan": "p850: istri ayah dan anak walau belum digauli, ibu istri, anak istri bila digauli, alasan berbicara dengan ibu sesuai."
+      },
+      {
+        "ke": 7,
+        "nilai": "benar",
+        "catatan": "p851: milk yamin dan syubhat menimbulkan keharaman, akibat syubhat per pihak, zina tidak menimbulkan keharaman sesuai."
+      }
+    ],
+    "independen": null,
+    "kode": {
+      "aturan": "konten@1",
+      "lolos": true,
+      "sumber_sha256": "dc7bd172c5c1d5fd361c8b4bf2fe8e2833be79e1f76a1eb643f36c8e54f8312d",
+      "draf_sha256": "2b40bbcc3eb6121ce7aaf7cdd555e28e4bddfa94177771553a7d21ac77c5f8cf",
+      "waktu": "2026-11-27T20:47:49.643Z"
+    }
+  },
+  "jenis": "intisari-bab",
+  "isi": {
+    "inti": "Menurut Syaikh Nawawi, calon istri harus jelas dan bukan mahram, sedangkan kemahraman lahir dari tiga sebab: nasab, persusuan dengan syarat-syaratnya, dan hubungan perkawinan.",
+    "ringkasan": "Penulis membuka dengan fatwa az-Ziyadi tentang akad dengan perempuan yang bukan pinangan, lalu syarat calon istri bukan mahram beserta perbedaannya dengan kasus jual beli. Ia menyebut tiga sebab kemahraman: nasab dengan dua rumusan ulama, persusuan beserta syarat, jumlah susuan, dan cara pembuktiannya, serta hubungan perkawinan yang mengharamkan istri ayah, istri anak, ibu istri, dan anak istri yang sudah digauli. Ia juga menukil pendapat ar-Ramli tentang nikah dengan jin, lalu menutup dengan pengaruh persetubuhan karena kepemilikan dan syubhat, dan bahwa zina tidak menimbulkan keharaman perkawinan.",
+    "gagasan": [
+      {
+        "judul": "Akad batal bila perempuan yang dihadirkan bukan yang dipinang, menurut fatwa az-Ziyadi",
+        "isi": "Penulis menukil bahwa az-Ziyadi pernah ditanya tentang seorang laki-laki yang meminang seorang perempuan dan berakad, lalu yang dibawa kepadanya perempuan lain yang bukan pinangannya. Az-Ziyadi menjawab bahwa akad itu batal, karena akad tidak terjadi dengan perempuan yang dihadirkan itu.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [100002844],
+        "soal": {
+          "tanya": "Mengapa az-Ziyadi menilai akad itu batal menurut nukilan penulis?",
+          "jawab": "Karena akad tidak terjadi dengan perempuan yang kemudian dihadirkan kepadanya."
+        }
+      },
+      {
+        "judul": "Nikah batal bila menikahi yang disangka mahram lalu ternyata bukan, menurut penulis",
+        "isi": "Menurut penulis, salah satu syarat calon istri adalah bukan mahram. Bila seseorang menikahi perempuan yang ia sangka mahram lalu ternyata bukan, nikahnya batal, berbeda dengan menjual harta ayah yang disangka masih hidup lalu ternyata sudah wafat, yang jualnya sah. Alasannya, nikah lebih menuntut kehati-hatian, dan keraguan di sana pada perwalian, sedangkan di sini pada perempuan yang diakadkan. Berbeda pula dengan istri orang hilang yang dinikahkan sebelum kematiannya terbukti lalu ternyata ia wafat sebelum itu seukuran masa idah: nikahnya sah, karena dalam akad yang dinilai adalah lahir dan kenyataannya sekaligus.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [100002845],
+        "soal": {
+          "tanya": "Mengapa jual beli harta ayah yang disangka hidup tetap sah, sedangkan nikah dalam kasus mahram batal menurut penulis?",
+          "jawab": "Karena nikah lebih menuntut kehati-hatian, dan keraguannya pada perempuan yang diakadkan, bukan pada perwalian."
+        }
+      },
+      {
+        "judul": "Rumusan mahram karena nasab dipilih mushannif karena ringkas, menurut penulis",
+        "isi": "Penulis menyebut tiga sebab kemahraman, yang pertama nasab, dengan dua rumusan. Rumusan Abu Ishaq al-Isfarayini: haram bagi laki-laki asal-usulnya, keturunannya, keturunan asal pertamanya, dan keturunan pertama dari setiap asal selain asal pertama, yaitu ibu, anak perempuan, saudari, anak saudara, bibi dari ayah dan ibu; keturunan kedua, yaitu anak bibi, tidak haram. Rumusan muridnya, Abu Manshur al-Baghdadi, dipilih mushannif karena ringkas: haram semua perempuan kerabat selain yang termasuk anak paman dan bibi dari pihak ayah maupun ibu.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [100002846, 100002847],
+        "soal": {
+          "tanya": "Mengapa mushannif memilih rumusan Abu Manshur al-Baghdadi tentang mahram karena nasab menurut penulis?",
+          "jawab": "Karena rumusan itu ringkas."
+        }
+      },
+      {
+        "judul": "Nikah manusia dengan jin dibolehkan menurut pendapat mu'tamad ar-Ramli",
+        "isi": "Penulis menukil bahwa yang mu'tamad menurut ar-Ramli, manusia boleh menikahi jin perempuan dan sebaliknya. Menggaulinya boleh bila ia kuat menduga bahwa makhluk itu istrinya, walaupun tampak dalam rupa misalnya keledai. Hukum-hukum nikah berlaku bagi pihak manusia di antara keduanya, sehingga wudunya batal karena menyentuhnya, ia wajib mandi karena menggaulinya, dan hukum lain semisalnya.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [100002847],
+        "soal": {
+          "tanya": "Menurut pendapat ar-Ramli yang dinukil penulis, kapan manusia boleh menggauli istrinya dari kalangan jin?",
+          "jawab": "Bila ia kuat menduga bahwa makhluk itu memang istrinya."
+        }
+      },
+      {
+        "judul": "Persusuan mengharamkan seperti nasab dengan syarat yang dirinci penulis",
+        "isi": "Penulis menyebut persusuan mengharamkan siapa yang diharamkan nasab, dengan berdalil pada sabda Nabi saw., lalu merinci ibu, anak, saudari, bibi, dan keponakan karena susuan, serta empat perempuan yang tidak haram karena susuan. Keharaman hanya tetap bila susu berasal dari perempuan yang mencapai sembilan tahun hijriah secara perkiraan, sampai ke rongga perut atau otak lewat lubang terbuka selain kemaluan, bayi belum mencapai dua tahun secara pasti, susuan terjadi saat perempuan itu hidup, dan sebanyak lima kali susuan secara yakin menurut kebiasaan. Persusuan terbukti dengan dua laki-laki, satu laki-laki dan dua perempuan, atau empat perempuan.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [100002848, 100002849],
+        "soal": {
+          "tanya": "Berapa kali susuan yang menetapkan keharaman karena persusuan menurut penulis?",
+          "jawab": "Lima kali susuan secara yakin menurut kebiasaan, walaupun tidak mengenyangkan."
+        }
+      },
+      {
+        "judul": "Ibu istri haram karena akad, anaknya baru haram sesudah digauli, menurut penulis",
+        "isi": "Menurut penulis, hubungan perkawinan mengharamkan istri asal (ayah ke atas) dan istri keturunan (anak ke bawah) walaupun belum digauli, serta ibu istri baik istrinya sudah digauli maupun belum. Anak perempuan istri haram bila istri itu sudah digauli semasa hidupnya, termasuk memasukkan mani suami yang terhormat; bila belum digauli, anaknya tidak haram kecuali anak itu dinafikan dengan li'an. Ia menjelaskan bedanya: laki-laki biasanya perlu berbicara dengan ibu istrinya sesudah akad untuk mengatur urusannya, sehingga ibu haram karena akad agar hal itu mudah, berbeda dengan anaknya. Istri anak tiri dan istri ayah tiri tidak termasuk.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [100002850],
+        "soal": {
+          "tanya": "Mengapa ibu istri sudah haram sejak akad menurut penjelasan penulis?",
+          "jawab": "Karena suami biasanya perlu berbicara dengan ibu istrinya sesudah akad untuk mengatur urusannya."
+        }
+      },
+      {
+        "judul": "Zina tidak menimbulkan keharaman karena perkawinan, menurut penulis",
+        "isi": "Penulis menyebut orang yang menggauli budaknya karena kepemilikan semasa hidupnya haram atas ibu dan anak budak itu, dan budak itu haram atas ayahnya selamanya menurut ijmak; demikian pula perempuan yang digauli karena syubhat. Syubhat dari pihak laki-laki saja menimbulkan nasab dan idah tanpa mahar, dari pihak perempuan saja menimbulkan mahar saja, dan dari keduanya menimbulkan semuanya, tetapi syubhat tidak menimbulkan kemahraman. Adapun zina tidak menimbulkan keharaman perkawinan, sehingga pezina boleh menikahi ibu dan anak perempuan yang ia zinai, karena zina tidak menetapkan nasab dan idah.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [100002851],
+        "soal": {
+          "tanya": "Apakah pezina boleh menikahi ibu perempuan yang ia zinai menurut penulis?",
+          "jawab": "Boleh, karena zina tidak menimbulkan keharaman perkawinan dan tidak menetapkan nasab maupun idah."
+        }
+      }
+    ],
+    "kutipan": [
+      {
+        "gagasan": 6,
+        "passage_id": 100002850,
+        "char_start": 1400,
+        "char_end": 1594,
+        "terjemahan": "Karena menggauli para ibu mengharamkan anak-anak perempuan, sedangkan akad atas anak-anak perempuan mengharamkan para ibu; bedanya, laki-laki biasanya harus berbicara dengan sang ibu sesudah akad untuk mengatur urusannya, maka ia diharamkan karena akad agar hal itu mudah, berbeda dengan anaknya."
+      }
+    ],
+    "istilah": []
+  }
+}

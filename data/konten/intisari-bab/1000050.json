@@ -1,0 +1,110 @@
+{
+  "format": "surau-konten/1",
+  "edition_id": 10,
+  "section_id": 1000050,
+  "lang": "id",
+  "versi": 1,
+  "menggantikan": null,
+  "status": "draf",
+  "asal": {
+    "pembuat": "claude-code",
+    "model": "claude-opus-5-5",
+    "plugin": "surau-redaksi@0.2.3",
+    "skill": "intisari-bab@1",
+    "operator": "agen",
+    "dibuat": "2026-11-28T16:00:00+07:00"
+  },
+  "periksa": {
+    "mandiri": [
+      {
+        "ke": 1,
+        "nilai": "benar",
+        "catatan": "p802-p803: tiga anak, bagian tiga terbagi, keduanya dari enam sesuai teks."
+      },
+      {
+        "ke": 2,
+        "nilai": "benar",
+        "catatan": "p803-p804: lima anak menjadi tiga puluh, enam anak sepadan sepertiga menjadi dua belas sesuai."
+      },
+      {
+        "ke": 3,
+        "nilai": "benar",
+        "catatan": "p804: tujuh puluh dua, dua ratus enam belas, diringkas seratus delapan sesuai; angka akhir yang tampak janggal tidak dikutip."
+      },
+      {
+        "ke": 4,
+        "nilai": "benar",
+        "catatan": "p805: dua belas, 25, 33 sepertiga, 25 ditambah 16 dua pertiga, dan alasan cara termudah sesuai."
+      }
+    ],
+    "independen": null,
+    "kode": {
+      "aturan": "konten@1",
+      "lolos": true,
+      "sumber_sha256": "e8b067906c146acecc8cdf3c724ff3a26a0791a122c0cb709c4081d51936a43f",
+      "draf_sha256": "bb58f591e1f8029bcaa483198ae4aa637c41c65a8d7f00925793d5e6265b4063",
+      "waktu": "2026-11-27T20:47:49.638Z"
+    }
+  },
+  "jenis": "intisari-bab",
+  "isi": {
+    "inti": "Menurut Syaikh Nawawi, bila seorang ahli waris wafat sebelum tirkah dibagi, bagian si mayit kedua dicocokkan dengan masalahnya sendiri: cukup dengan tashih pertama bila terbagi, selain itu dikalikan dengan masalah kedua atau wafqnya.",
+    "ringkasan": "Penulis membahas munasakhah, yaitu ahli waris yang wafat sebelum tirkah orang pertama dibagi. Bila bagian mayit kedua terbagi rata atas masalahnya, tashih pertama sudah mencukupi. Bila tidak, masalah kedua dikalikan ke masalah pertama bila keduanya mubayanah, atau wafqnya bila muwafaqah, dengan contoh suami, ibu, dan paman. Untuk kematian ketiga dan seterusnya, semua tashih sebelum yang terakhir dianggap tashih pertama. Ia menutup dengan cara membagi tirkah lewat nisbah saham setiap ahli waris terhadap masalah, yang ia sebut cara paling mudah dan paling umum.",
+    "gagasan": [
+      {
+        "judul": "Tashih pertama sudah mencukupi bila bagian mayit kedua terbagi rata, menurut penulis",
+        "isi": "Penulis menjelaskan bahwa bila seseorang wafat lalu ahli warisnya wafat sebelum tirkah dibagi, dan bagian mayit kedua terbagi rata atas masalahnya, tashih pertama mencukupi dari tashih kedua. Contohnya seorang perempuan wafat meninggalkan suami, ibu, dan paman, lalu suami wafat meninggalkan tiga anak laki-laki: masalah pertama dari enam, masalah kedua dari tiga, dan bagian suami tiga terbagi atas masalahnya, sehingga keduanya sah dari enam.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [100002802, 100002803],
+        "soal": {
+          "tanya": "Kapan tashih pertama mencukupi dalam kasus ahli waris yang wafat sebelum tirkah dibagi menurut penulis?",
+          "jawab": "Bila bagian mayit kedua dari masalah pertama terbagi rata atas masalahnya sendiri."
+        }
+      },
+      {
+        "judul": "Menurut penulis, bila tidak terbagi, masalah kedua atau wafqnya dikalikan ke masalah pertama",
+        "isi": "Bila bagian mayit kedua tidak terbagi atas masalahnya, menurut penulis masalah kedua dikalikan ke masalah pertama bila bagiannya mubayanah dengan masalah itu, atau wafq masalah kedua bila muwafaqah. Contoh mubayanah: suami wafat meninggalkan lima anak laki-laki, bagiannya tiga berbeda dengan lima, sehingga keduanya sah dari tiga puluh. Contoh muwafaqah: suami meninggalkan enam anak laki-laki, tiga dan enam sepadan pada sepertiga, sehingga sah dari dua belas. Yang punya bagian di masalah pertama dikalikan dengan masalah kedua atau wafqnya, dan yang di masalah kedua dikalikan dengan saham pewarisnya atau wafqnya.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [100002803, 100002804],
+        "soal": {
+          "tanya": "Dari berapa kedua masalah itu sah bila suami wafat meninggalkan lima anak laki-laki menurut contoh penulis?",
+          "jawab": "Dari tiga puluh, karena bagian suami tiga mubayanah dengan masalahnya yang lima."
+        }
+      },
+      {
+        "judul": "Pada kematian ketiga, semua tashih sebelum yang terakhir dianggap tashih pertama, menurut penulis",
+        "isi": "Penulis menyebut bahwa bila mayit ketiga atau lebih wafat, semua tashih selain yang terakhir dijadikan seperti tashih pertama, dan tashih masalah terakhir dijadikan seperti yang kedua, lalu dikerjakan dengan cara yang sama. Ia memberi contoh seorang istri dengan tiga anak laki-laki dan tiga anak perempuan, lalu seorang anak laki-laki wafat, kemudian seorang anak perempuan: masalah pertama dari tujuh puluh dua, kedua masalah awal sah dari dua ratus enam belas, lalu diringkas menjadi seratus delapan sebelum masalah ketiga dimasukkan.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [100002804],
+        "soal": {
+          "tanya": "Bagaimana penulis memperlakukan tashih-tashih sebelumnya bila mayit ketiga wafat sebelum pembagian?",
+          "jawab": "Semua tashih sebelum yang terakhir dianggap tashih pertama, dan tashih terakhir dianggap yang kedua."
+        }
+      },
+      {
+        "judul": "Membagi tirkah lewat nisbah saham adalah cara termudah dan terluas, menurut penulis",
+        "isi": "Penulis menyebut beberapa cara membagi tirkah, di antaranya menisbahkan saham setiap ahli waris terhadap masalah lalu mengambil dari tirkah dengan nisbah itu. Contohnya seseorang wafat meninggalkan istri, ibu, dan paman serta seratus dinar: masalahnya dari dua belas, istri tiga atau seperempat sehingga mendapat dua puluh lima, ibu empat atau sepertiga sehingga mendapat tiga puluh tiga sepertiga, dan paman lima atau seperempat ditambah seperenam sehingga mendapat dua puluh lima ditambah enam belas dua pertiga. Ia menilai cara ini paling mudah dan paling umum karena berlaku pada barang yang dihitung, ditimbang, dan ditakar.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [100002805],
+        "soal": {
+          "tanya": "Mengapa penulis menilai cara nisbah saham sebagai cara pembagian tirkah yang paling umum?",
+          "jawab": "Karena cara itu berlaku pada barang yang dihitung, ditimbang, dan ditakar."
+        }
+      }
+    ],
+    "kutipan": [
+      {
+        "gagasan": 4,
+        "passage_id": 100002805,
+        "char_start": 603,
+        "char_end": 696,
+        "terjemahan": "Cara ini adalah cara yang paling mudah dan paling umum, karena ia berlaku pada barang yang dihitung, yang ditimbang, dan yang ditakar."
+      }
+    ],
+    "istilah": []
+  }
+}

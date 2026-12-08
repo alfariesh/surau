@@ -1,0 +1,126 @@
+{
+  "format": "surau-konten/1",
+  "edition_id": 10,
+  "section_id": 1000070,
+  "lang": "id",
+  "versi": 1,
+  "menggantikan": null,
+  "status": "draf",
+  "asal": {
+    "pembuat": "claude-code",
+    "model": "claude-opus-5-5",
+    "plugin": "surau-redaksi@0.2.3",
+    "skill": "intisari-bab@1",
+    "operator": "agen",
+    "dibuat": "2026-11-28T03:55:00+07:00"
+  },
+  "periksa": {
+    "mandiri": [
+      {
+        "ke": 1,
+        "nilai": "benar",
+        "catatan": "p3325-p3338: pengakuan tanpa putusan, diam seperti mengingkari lalu menolak sumpah, syarat putusan nukul, tiga kali tawaran, dan kewajiban memberi tahu sesuai teks dan kutipan."
+      },
+      {
+        "ke": 2,
+        "nilai": "benar",
+        "catatan": "p3328-p3332: tidak juga sebagiannya, nikah dengan lima puluh, gugatan bersebab cukup tidak berhak, dan jawaban gugatan titipan sesuai teks."
+      },
+      {
+        "ke": 3,
+        "nilai": "benar",
+        "catatan": "p3339-p3343: dua bukti gugur di tangan orang ketiga, milik berdua, bukti pemegang didahulukan sesudah bukti pihak luar, tambahan pengetahuan, dan bukti budak atas merdeka sesuai teks."
+      },
+      {
+        "ke": 4,
+        "nilai": "benar",
+        "catatan": "p3344-p3349: tanggal lebih dahulu dan sewa sejak tanggal itu, dua saksi atas satu saksi dan sumpah, tawatur, bukti bertanggal, dan pembebasan utang sesuai teks."
+      },
+      {
+        "ke": 5,
+        "nilai": "benar",
+        "catatan": "p3351-p3353: pengakuan dan sumpah orang ketiga, dua pembeli dengan tanggal berbeda atau sama dan kedua harga, dan ahli waris yang bersumpah sesuai teks."
+      }
+    ],
+    "independen": null,
+    "kode": {
+      "aturan": "konten@1",
+      "lolos": true,
+      "sumber_sha256": "c943b50ea2f8ea6a4881168b81d06644cd27e3b187a2367c496cecf6598e0bbe",
+      "draf_sha256": "9a55b46afe69146c2e4ba18d94f86a6ece75ac4faad5002783f0485e3c143365",
+      "waktu": "2026-11-27T20:37:35.477Z"
+    }
+  },
+  "jenis": "intisari-bab",
+  "isi": {
+    "inti": "Menurut Syaikh Nawawi, jawaban tergugat harus sepadan dengan gugatan, diam yang terus-menerus dihukumi nukul, dan dua bukti yang bertentangan ditimbang dengan tangan, tanggal yang lebih dahulu, dan jenis saksi.",
+    "ringkasan": "Syaikh Nawawi menjelaskan jawaban tergugat: pengakuan menetapkan hak, diam diperintah menjawab lalu dihukumi seperti mengingkari dan kemudian menolak sumpah, dan bentuk-bentuk nukul. Ia lalu menerangkan bahwa pengingkaran dan sumpah harus meliputi seluruh dan sebagian gugatan, serta jawaban atas gugatan yang bersebab dan gugatan titipan. Sesudah itu ia membahas dua orang yang menggugat satu barang dengan bukti masing-masing, baik barang itu di tangan orang ketiga, di tangan keduanya, atau di tangan salah satunya, perkara yang menguatkan dan yang tidak menguatkan bukti, dan ahli waris yang sebagian bersumpah bersama satu saksi.",
+    "gagasan": [
+      {
+        "judul": "Diam yang dipertahankan tergugat dihukumi menolak sumpah, menurut penulis",
+        "isi": "Menurut penulis, pengakuan tergugat menetapkan hak tanpa putusan hakim, sedangkan bila ia diam hakim boleh memerintahnya menjawab. Bila ia terus diam, ia diperlakukan seperti orang yang mengingkari, lalu bila tetap diam sesudah sumpah ditawarkan, ia menjadi orang yang menolak sumpah dan sumpah dikembalikan kepada penggugat. Ia baru menjadi penolak bila hakim memutuskannya atau menyuruh penggugat bersumpah. Hakim disunahkan menawarkan sumpah tiga kali, dan wajib memberi tahu akibat nukul bila tergugat tampak tidak tahu atau diamnya karena bingung; bila hakim memutus tanpa memberi tahu, putusannya tetap berlaku, sedangkan tidak memberi tahu itu disebut dosa.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [100003325, 100003326, 100003327, 100003333, 100003336, 100003338],
+        "soal": {
+          "tanya": "Berapa kali hakim disunahkan menawarkan sumpah kepada tergugat menurut penulis?",
+          "jawab": "Tiga kali, dan tawaran kepada tergugat yang diam lebih ditekankan."
+        }
+      },
+      {
+        "judul": "Pengingkaran tergugat harus meliputi sebagian gugatan, menurut penulis",
+        "isi": "Penulis menjelaskan bahwa atas gugatan sepuluh, tergugat tidak cukup berkata sepuluh itu tidak wajib atasnya sampai ia menambah bahwa sebagiannya pun tidak, dan sumpahnya juga begitu; bila hanya menafikan sepuluh, ia dianggap menolak sumpah atas yang kurang dari sepuluh. Bila gugatan bersandar pada akad, seperti nikah dengan mahar lima puluh, cukup menafikan akad itu. Atas gugatan bersebab seperti utang, cukup menjawab bahwa penggugat tidak berhak apa pun atasnya, karena mungkin ada pelunasan atau pembebasan yang sulit ia buktikan. Atas gugatan titipan, jawaban bahwa ia tidak wajib menyerahkan tidak cukup, karena yang wajib hanya membiarkan pemilik mengambilnya.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [100003328, 100003329, 100003330, 100003331, 100003332],
+        "soal": {
+          "tanya": "Mengapa jawaban tidak wajib menyerahkan tidak cukup dalam gugatan titipan menurut penulis?",
+          "jawab": "Karena penerima titipan tidak wajib menyerahkan, hanya wajib membiarkan pemilik mengambilnya."
+        }
+      },
+      {
+        "judul": "Bukti orang yang memegang barang didahulukan, menurut penulis",
+        "isi": "Penulis menjelaskan bila dua orang menggugat barang di tangan orang ketiga dan masing-masing membawa bukti yang setara, kedua bukti gugur dan orang ketiga bersumpah untuk masing-masing, kecuali ia mengakui barang itu milik salah satunya. Bila barang di tangan keduanya atau tidak di tangan siapa pun, barang itu milik keduanya berdasarkan bukti. Bila di tangan salah satunya, bukti orang yang memegang didahulukan tanpa sumpah walau tanggalnya belakangan atau hanya satu saksi dengan sumpah, asalkan diajukan sesudah bukti pihak luar, kecuali bukti pihak luar memuat tambahan pengetahuan, seperti bahwa ia membeli barang itu dari pemegangnya. Bukti status budak didahulukan atas bukti merdeka.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [100003339, 100003341, 100003342, 100003343],
+        "soal": {
+          "tanya": "Kapan bukti pihak luar didahulukan atas bukti pemegang barang menurut penulis?",
+          "jawab": "Bila bukti pihak luar memuat tambahan pengetahuan, seperti ia membeli barang itu dari pemegangnya."
+        }
+      },
+      {
+        "judul": "Tanggal lebih dahulu menguatkan bukti, tetapi jumlah saksi tidak, menurut penulis",
+        "isi": "Menurut penulis, bukti yang tanggal kepemilikannya lebih dahulu dikuatkan, karena kedua bukti hanya bertentangan pada masa yang belakangan, dan pemiliknya berhak atas sewa dan tambahan sejak tanggal itu. Bukti dua saksi, satu saksi dan dua perempuan, atau empat perempuan dikuatkan atas satu saksi dengan sumpah. Bukti tidak dikuatkan karena tambahan sifat atau jumlah saksi kecuali mencapai tawatur, tidak karena bukti wakaf atas bukti milik, dan tidak karena bukti bertanggal atas bukti tanpa tanggal. Bila satu bukti menetapkan utang dan yang lain pembebasan sebesar itu, bukti pembebasan dikuatkan.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [100003344, 100003346, 100003347, 100003348, 100003349],
+        "soal": {
+          "tanya": "Kapan tambahan jumlah saksi menguatkan suatu bukti menurut penulis?",
+          "jawab": "Hanya bila jumlahnya mencapai tawatur, karena itu memberi pengetahuan pasti."
+        }
+      },
+      {
+        "judul": "Dua pembeli dari orang ketiga dimenangkan yang tanggalnya lebih dahulu, menurut penulis",
+        "isi": "Penulis menjelaskan bila orang ketiga mengakui barang untuk salah satu dari dua penggugat, barang diserahkan kepadanya dan yang lain boleh menyumpahnya; bila ia mengingkari keduanya tanpa bukti, ia bersumpah untuk masing-masing dan barang tetap di tangannya. Bila masing-masing membawa bukti bahwa ia membeli barang itu dari orang ketiga, yang tanggalnya lebih dahulu dimenangkan; bila tanggalnya sama atau tidak disebut, kedua bukti gugur, orang ketiga bersumpah, tetapi kedua harga tetap wajib ia kembalikan. Ahli waris yang membawa satu saksi atas harta pewaris lalu sebagian bersumpah, yang bersumpah mengambil bagiannya tanpa dibagi kepada yang tidak bersumpah.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [100003351, 100003352, 100003353],
+        "soal": {
+          "tanya": "Apa akibatnya bila dua bukti pembelian dari orang ketiga bertanggal sama menurut penulis?",
+          "jawab": "Kedua bukti gugur, orang ketiga bersumpah, tetapi kedua harga tetap wajib ia kembalikan."
+        }
+      }
+    ],
+    "kutipan": [
+      {
+        "gagasan": 1,
+        "passage_id": 100003333,
+        "char_start": 0,
+        "char_end": 156,
+        "terjemahan": "Ketahuilah bahwa nukul terjadi karena beberapa hal, di antaranya ia berkata sesudah sumpah ditawarkan kepadanya: aku menolak; atau hakim berkata kepadanya: bersumpahlah, lalu ia berkata: aku tidak bersumpah, atau hanya: tidak."
+      }
+    ],
+    "istilah": []
+  }
+}

@@ -1,0 +1,149 @@
+{
+  "format": "surau-konten/1",
+  "edition_id": 10,
+  "section_id": 1000038,
+  "lang": "id",
+  "versi": 1,
+  "menggantikan": null,
+  "status": "draf",
+  "asal": {
+    "pembuat": "claude-code",
+    "model": "claude-opus-5-5",
+    "plugin": "surau-redaksi@0.2.3",
+    "skill": "intisari-bab@1",
+    "operator": "agen",
+    "dibuat": "2026-11-28T03:34:07+07:00"
+  },
+  "periksa": {
+    "mandiri": [
+      {
+        "ke": 1,
+        "nilai": "benar",
+        "catatan": "p2477-p2478: definisi, empat rukun, syarat seperti penjual dan pembeli, sewa muslim oleh kafir yang makruh dan dipaksa dilepas, serta safih menyewakan diri sesuai teks."
+      },
+      {
+        "ke": 2,
+        "nilai": "benar",
+        "catatan": "p2479-p2483: lafaz sharih dan kinayah dengan niat, ijab dari penyewa pada ijarah dzimmah karena salam, dan hukum upah seperti harga sesuai teks."
+      },
+      {
+        "ke": 3,
+        "nilai": "benar",
+        "catatan": "p2484-p2486: manfaat murni dan bernilai, contoh yang tidak sah, pengecualian pukulan ahli, dan pengukuran ganda yang batal menurut az-Ziyadi dan al-Hishni sesuai teks."
+      },
+      {
+        "ke": 4,
+        "nilai": "benar",
+        "catatan": "p2487-p2489: manfaat sampai kepada penyewa, lilin, sewa menyusui karena nash tanpa isi ayat, dan air susu sebagai ikutan sesuai teks."
+      },
+      {
+        "ke": 5,
+        "nilai": "benar",
+        "catatan": "p2491-p2496: kunci dan perbaikan dengan khiyar, sampah, amanah penyewa dan orang upahan, ukuran kebiasaan, serta nukilan Kifayat al-Akhyar sesuai teks."
+      },
+      {
+        "ke": 6,
+        "nilai": "benar",
+        "catatan": "p2498-p2503: tanpa upah bagi merdeka mukalaf, tetapnya upah, batal untuk masa depan, pembagian menurut upah sepadan, dan penggantian penumpang sesuai teks."
+      }
+    ],
+    "independen": null,
+    "kode": {
+      "aturan": "konten@1",
+      "lolos": true,
+      "sumber_sha256": "c88c7d1c5379ffebc90681d9160aa5ee2eb72783d6da0a7033a25fb39e956608",
+      "draf_sha256": "93002eb4618c60a129a9a8414b5f789a8dac532677ac93c4b15d1af3d259d131",
+      "waktu": "2026-11-27T20:44:11.647Z"
+    }
+  },
+  "jenis": "intisari-bab",
+  "isi": {
+    "inti": "Menurut Syaikh Nawawi, ijarah adalah akad atas manfaat tertentu dengan upah tertentu, dan penyewa maupun orang upahan berstatus orang kepercayaan yang hanya menanggung bila lalai atau melampaui batas.",
+    "ringkasan": "Penulis mendefinisikan ijarah dan menguraikan empat rukunnya: dua pihak yang berakad, sighat yang sharih dan kinayah, upah yang diketahui beserta hukumnya seperti harga, serta manfaat dengan syarat-syaratnya: murni, bernilai, diketahui ukurannya, sampai kepada penyewa, dan tidak menghabiskan barang kecuali menyusui. Sesudah itu ia membahas kewajiban yang menyewakan menyerahkan kunci dan memperbaiki rumah, kewajiban penyewa membersihkan sampah, status penyewa dan orang upahan sebagai orang kepercayaan, pekerjaan tanpa syarat upah, tetapnya upah dengan berlalunya masa, dan batalnya ijarah karena rusaknya barang tertentu yang diambil manfaatnya.",
+    "gagasan": [
+      {
+        "judul": "Orang kafir sah menyewa muslim tetapi dipaksa melepaskannya, menurut penulis",
+        "isi": "Penulis mendefinisikan ijarah sebagai akad atas manfaat yang dimaksud, diketahui, boleh diserahkan dan dibolehkan, dengan imbalan yang diketahui. Rukunnya empat, dan syarat dua pihak seperti penjual dan pembeli: cakap dan tidak dipaksa tanpa hak. Orang kafir sah menyewa seorang muslim, tetapi ijarah atas diri muslim itu makruh dan si kafir dipaksa menyewakannya kepada muslim lain. Orang safih sah menyewakan dirinya untuk pekerjaan yang bukan tujuan usahanya, seperti haji, bila ia cukup dengan hartanya.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [100002477, 100002478],
+        "soal": {
+          "tanya": "Apa yang harus dilakukan orang kafir yang menyewa diri seorang muslim, menurut penulis?",
+          "jawab": "Ia dipaksa menyewakan muslim itu kepada orang muslim lain untuk melepaskan kekuasaannya."
+        }
+      },
+      {
+        "judul": "Upah dalam tanggungan berhukum seperti harga dalam tanggungan, menurut penulis",
+        "isi": "Menurut penulis, ijarah sah dengan ijab yang sharih, seperti lafaz menyewakan atau menyerahkan kepemilikan manfaat barang ini setahun dengan sekian, atau yang kinayah dengan niat, termasuk tulisan, lalu kabul yang bersambung dan sesuai maknanya. Ijarah dzimmah punya lafaz sendiri, dan ucapan penyewa di sana dihitung ijab karena ia salam dalam manfaat. Upah harus disebut dan diketahui jenis, kadar, dan sifatnya bila dalam tanggungan; bila tertentu, cukup dilihat. Upah dalam tanggungan berhukum seperti harga dalam tanggungan, misalnya boleh diganti dan dihawalahkan, sedangkan upah tertentu tidak boleh ditangguhkan.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [100002479, 100002481, 100002482, 100002483],
+        "soal": {
+          "tanya": "Mengapa ucapan penyewa dihitung ijab dalam ijarah dzimmah, menurut penulis?",
+          "jawab": "Karena ijarah dzimmah adalah salam dalam manfaat, dan ijab salam datang dari pihak pemesan."
+        }
+      },
+      {
+        "judul": "Manfaat yang disewa harus bernilai dan diketahui ukurannya, menurut penulis",
+        "isi": "Penulis mensyaratkan manfaat yang murni dan segera, sehingga tidak sah menyewa kebun untuk buahnya, kambing untuk susu, bulu, atau anaknya, atau keledai kecil. Manfaat harus bernilai, seperti wewangian untuk dicium, sehingga sewa alat musik yang ia sebut haram tidak sah, begitu juga sewa makanan untuk menghias toko dan sewa penjaja untuk satu kata yang tidak melelahkan, kecuali pukulan ahli yang meluruskan pedang. Manfaat diukur dengan masa atau pekerjaan; bila diukur dengan keduanya sekaligus, seperti menjahit baju ini hari ini, akadnya tidak sah, sebagaimana dipegang az-Ziyadi dan Abu Bakar al-Hishni, berbeda dengan sebagian ulama.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [100002484, 100002485, 100002486],
+        "soal": {
+          "tanya": "Mengapa menyewa penjahit untuk menjahit baju tertentu pada hari tertentu tidak sah, menurut penulis?",
+          "jawab": "Karena manfaat diukur dengan masa dan pekerjaan sekaligus, sebagaimana dipegang az-Ziyadi dan Abu Bakar al-Hishni."
+        }
+      },
+      {
+        "judul": "Menyusui sah disewa karena air susu hanya ikutan, menurut pendapat yang dipilih penulis",
+        "isi": "Menurut penulis, manfaat yang disewa harus sampai kepada penyewa, wakilnya, atau orang di bawah perwaliannya, sehingga ibadah yang tidak bisa diwakilkan seperti shalat tidak bisa disewakan. Ijarah juga tidak sah atas sesuatu yang sengaja menghabiskan barang, seperti menyewa lilin untuk dinyalakan. Barang kadang masuk sebagai ikutan, seperti menyewa perempuan untuk menyusui, yang boleh karena ada nash. Pendapat yang lebih sahih, yang diakadkan adalah mengurus bayi, menaruhnya di pangkuan, menyuapkan puting, dan memerasnya seperlunya; air susu didapat sebagai ikutan.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [100002487, 100002488, 100002489],
+        "soal": {
+          "tanya": "Apa yang sebenarnya diakadkan dalam sewa menyusui menurut pendapat yang lebih sahih?",
+          "jawab": "Perbuatan mengurus dan menyusui bayi, sedangkan air susu didapat sebagai ikutan."
+        }
+      },
+      {
+        "judul": "Penyewa tidak menanggung kerusakan kecuali lalai, menurut penulis",
+        "isi": "Penulis menyebut yang menyewakan rumah harus menyerahkan kunci dan memperbaikinya; bila tidak segera, penyewa punya hak khiyar bila manfaatnya berkurang, sedangkan penyewa membersihkan sampah yang terjadi selama masa sewa. Penyewa adalah orang kepercayaan selama masa sewa dan sesudahnya bila tidak memakai barang itu, seperti orang upahan atas barang yang ia kerjakan, sehingga tidak menanggung kecuali lalai, misalnya pembuat roti berlebihan menyalakan api. Ukuran pelanggaran kembali kepada kebiasaan. Tentang kandang yang roboh menimpa hewan, ia menukil dari Kifayat al-Akhyar bahwa al-Ghazali menyebut penyewa menanggung, sedangkan ulama lain membedakan menurut waktu robohnya.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [100002491, 100002492, 100002493, 100002494, 100002496],
+        "soal": {
+          "tanya": "Kepada apa penulis mengembalikan ukuran pelanggaran penyewa?",
+          "jawab": "Kepada kebiasaan yang berlaku."
+        }
+      },
+      {
+        "judul": "Upah tetap dengan berlalunya masa walau manfaat tidak diambil, menurut penulis",
+        "isi": "Menurut penulis, pekerjaan seperti mencukur atau menjahit tanpa syarat upah tidak berhak upah bila pelakunya merdeka, mukalaf, dan bebas bertindak, berbeda dengan budak atau orang yang dihajr. Bila penyewa telah menerima barang, upah tetap dengan berlalunya masa sewa walau ia tidak memanfaatkannya, bahkan karena takut atau sakit. Ijarah batal bila barang tertentu yang diambil manfaatnya rusak, seperti hewan tertentu mati, untuk masa yang akan datang saja, dan upah masa lalu dibagi menurut upah sepadan, bukan menurut lama masa. Penyewa boleh mengganti penumpang atau barang muatan dengan yang setara.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [100002498, 100002499, 100002501, 100002503],
+        "soal": {
+          "tanya": "Bagaimana upah masa lalu dihitung bila ijarah batal di tengah masa, menurut penulis?",
+          "jawab": "Dibagi menurut perbandingan upah sepadan kedua masa, bukan menurut lamanya masa."
+        }
+      }
+    ],
+    "kutipan": [
+      {
+        "gagasan": 1,
+        "passage_id": 100002477,
+        "char_start": 36,
+        "char_end": 124,
+        "terjemahan": "Ijarah adalah akad atas manfaat yang dimaksud, diketahui, boleh diserahkan dan dibolehkan, dengan imbalan yang diketahui."
+      },
+      {
+        "gagasan": 5,
+        "passage_id": 100002494,
+        "char_start": 0,
+        "char_end": 46,
+        "terjemahan": "Ketahuilah bahwa ukuran pelanggaran kembali kepada kebiasaan."
+      }
+    ],
+    "istilah": []
+  }
+}

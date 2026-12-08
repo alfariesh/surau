@@ -1,0 +1,158 @@
+{
+  "format": "surau-konten/1",
+  "edition_id": 10,
+  "section_id": 1000025,
+  "lang": "id",
+  "versi": 1,
+  "menggantikan": null,
+  "status": "draf",
+  "asal": {
+    "pembuat": "claude-code",
+    "model": "claude-opus-5-5",
+    "plugin": "surau-redaksi@0.2.3",
+    "skill": "intisari-bab@1",
+    "operator": "agen",
+    "dibuat": "2026-11-28T10:30:00+07:00"
+  },
+  "periksa": {
+    "mandiri": [
+      {
+        "ke": 1,
+        "nilai": "benar",
+        "catatan": "p170-p177: tiga kelompok larangan, pengecualian rujuk, wewangian bukan makanan atau obat, penutup kepala menurut kebiasaan, sarung tangan bagi perempuan sesuai."
+      },
+      {
+        "ke": 2,
+        "nilai": "benar",
+        "catatan": "p178-p179: fidyah kecuali akad nikah, dosa kecil kecuali buruan dan jima' merusak, syarat jima' yang merusak, dua dari tiga untuk tahallul awal sesuai."
+      },
+      {
+        "ke": 3,
+        "nilai": "benar",
+        "catatan": "p180-p188: dua puluh satu dam, delapan sebab dam pilihan, tebusan kambing, tiga sha' untuk enam miskin, atau puasa tiga hari, dan tiga mud untuk tiga waktu sesuai."
+      },
+      {
+        "ke": 4,
+        "nilai": "benar",
+        "catatan": "p190-p207: makna tartib, sembilan sebab, puasa tiga dan tujuh hari, uzur penggembala dan siqayah sesuai."
+      },
+      {
+        "ke": 5,
+        "nilai": "benar",
+        "catatan": "p214-p221: ihshar dan jima' merusak, urutan unta, sapi, tujuh kambing, makanan, puasa per mud, wajib melanjutkan dan qadha segera, beda fasid dan batil sesuai."
+      },
+      {
+        "ke": 6,
+        "nilai": "benar",
+        "catatan": "p222-p226: buruan dan pohon tanah haram, pohon pindahan mengikuti asal, tanaman budidaya, rumput kering tidak untuk dijual sesuai."
+      },
+      {
+        "ke": 7,
+        "nilai": "benar",
+        "catatan": "p227-p240: ziarah sebagai ibadah agung, tiga hasta, nukilan as-Subki dan Imam Malik, salam kepada Abu Bakar dan Umar, delapan tiang, pamitan sesuai; ayat di p232 tidak dikutip."
+      }
+    ],
+    "independen": null,
+    "kode": {
+      "aturan": "konten@1",
+      "lolos": true,
+      "sumber_sha256": "0f043fe264a262b7ef8b0912dc5984c7f0328eb0ba4ecc07deadd987ab3fc226",
+      "draf_sha256": "5127aa76e23c24a531f08f4d2435211f7ba4281563282b2161b084e10cd5f70f",
+      "waktu": "2026-11-27T20:40:40.724Z"
+    }
+  },
+  "jenis": "intisari-bab",
+  "isi": {
+    "inti": "Menurut Syaikh Nawawi, larangan ihram terbagi untuk laki-laki dan perempuan, laki-laki saja, dan perempuan saja, sedangkan dam haji dan umrah berjumlah dua puluh satu dalam empat kelompok.",
+    "ringkasan": "Syaikh Nawawi membuka dengan larangan ihram yang berlaku bagi laki-laki dan perempuan, yang khusus laki-laki, dan yang khusus perempuan, lalu menjelaskan fidyahnya, dosa kecil dan besar, jima' yang merusak haji, dua tahallul, serta larangan di tanah haram. Ia kemudian membagi dua puluh satu dam ke empat kelompok: pilihan dan ukuran tetap, berurutan dan ukuran tetap, berurutan dan penilaian harga, serta pilihan dan penilaian harga, beserta sebab dan waktu masing-masing. Bab ditutup dengan adab ziarah ke makam Rasulullah saw., salam kepada Abu Bakar dan Umar ra., tiang-tiang masjid Nabi yang utama, dan pamitan.",
+    "gagasan": [
+      {
+        "judul": "Larangan ihram terbagi tiga kelompok, menurut penulis",
+        "isi": "Penulis membagi larangan ihram menjadi tiga. Bagi laki-laki dan perempuan: bersetubuh dan pendahuluannya dengan syahwat, onani, akad nikah (bukan rujuk), memakai wewangian yang dimaksudkan baunya (bukan makanan atau obat yang harum seperti apel dan cengkih), meminyaki rambut kepala dan wajah, menghilangkan rambut, memotong kuku, dan mengganggu buruan darat liar yang dimakan. Khusus laki-laki: menutup sebagian kepala dengan sesuatu yang menurut kebiasaan disebut penutup, dan memakai pakaian yang meliputi badan. Khusus perempuan: menutup sebagian wajah kecuali karena kebutuhan dengan fidyah; ia boleh memakai pakaian yang meliputi badan kecuali sarung tangan.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [100002170, 100002171, 100002173, 100002174, 100002175, 100002177],
+        "soal": {
+          "tanya": "Apa yang tidak boleh dipakai perempuan saat ihram selain penutup wajah menurut penulis?",
+          "jawab": "Sarung tangan; pakaian lain yang meliputi badan boleh ia pakai."
+        }
+      },
+      {
+        "judul": "Haji hanya rusak karena jima' sebelum tahallul awal, menurut penulis",
+        "isi": "Menurut penulis, semua larangan itu mewajibkan fidyah kecuali akad nikah, karena akadnya tidak sah sehingga seperti tidak ada. Semuanya dosa kecil kecuali membunuh buruan dan jima' yang merusak, yang termasuk dosa besar. Haji tidak rusak oleh larangan apa pun kecuali jima', walau tanpa keluar mani, oleh orang yang mumayyiz, sengaja, tahu, dan atas pilihannya sendiri, sebelum tahallul awal. Tahallul awal tercapai dengan dua dari tiga: melempar jumrah Aqabah, menghilangkan rambut, dan thawaf ifadhah yang diikuti sa'i; sesudahnya semua larangan halal kecuali yang berkaitan dengan perempuan.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [100002178, 100002179],
+        "soal": {
+          "tanya": "Dengan apa tahallul awal tercapai menurut penulis?",
+          "jawab": "Dengan dua dari tiga: melempar jumrah Aqabah, menghilangkan rambut, dan thawaf ifadhah yang diikuti sa'i."
+        }
+      },
+      {
+        "judul": "Delapan pelanggaran ditebus dengan pilihan kambing, sedekah, atau puasa, menurut penulis",
+        "isi": "Penulis menyebut dam haji dan umrah ada dua puluh satu dalam empat kelompok. Kelompok pertama dam pilihan dan ukuran tetap, karena delapan sebab: menghilangkan tiga helai rambut atau lebih dalam satu waktu dan tempat, memotong kuku, memakai pakaian terlarang, meminyaki rambut kepala atau janggut, memakai wewangian dengan cara biasa, pendahuluan jima', jima' sesudah jima' yang merusak, dan jima' di antara dua tahallul. Tebusannya memilih antara menyembelih kambing yang sah untuk kurban, bersedekah tiga sha' kepada enam orang miskin masing-masing setengah sha', atau puasa tiga hari. Tiga helai di tiga waktu berbeda bernilai tiga mud.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [100002180, 100002181, 100002183, 100002185, 100002188],
+        "soal": {
+          "tanya": "Apa tebusan bagi delapan sebab dam pilihan menurut penulis?",
+          "jawab": "Menyembelih kambing, atau bersedekah tiga sha' untuk enam orang miskin, atau puasa tiga hari."
+        }
+      },
+      {
+        "judul": "Sembilan sebab dam berurutan diganti puasa sepuluh hari, menurut penulis",
+        "isi": "Kelompok kedua, menurut penulis, dam berurutan dan ukuran tetap, artinya baru boleh berpindah ke pengganti bila tidak mampu yang pertama. Sebabnya sembilan: melewati miqat tanpa ihram, tidak bermalam di Muzdalifah, tidak bermalam di Mina sebagian besar malam tasyrik, meninggalkan tiga kerikil atau lebih, meninggalkan thawaf wada', tamattu' dengan empat syarat, qiran dengan dua syarat, luput wukuf, dan menyalahi nazar. Wajibnya menyembelih; bila tidak mampu, puasa sepuluh hari, tiga di masa haji sebelum hari nahr dan tujuh di negerinya. Orang yang punya uzur, seperti penggembala dan petugas siqayah, tidak terkena dam karena tidak bermalam.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [100002190, 100002191, 100002195, 100002200, 100002204, 100002207],
+        "soal": {
+          "tanya": "Bagaimana puasa pengganti dam berurutan dibagi menurut penulis?",
+          "jawab": "Sepuluh hari: tiga hari di masa haji sebelum hari nahr dan tujuh hari di negerinya."
+        }
+      },
+      {
+        "judul": "Haji yang rusak tetap dilanjutkan, sedangkan yang batal tidak, menurut penulis",
+        "isi": "Kelompok ketiga, menurut penulis, dam berurutan dan penilaian harga, untuk dua sebab. Pertama terhalang (ihshar) oleh musuh atau penahanan zalim; ia bertahalul dengan menyembelih kambing lalu mencukur dengan niat tahallul, atau mencukur saja bila tidak mendapat dam. Kedua jima' yang merusak nusuk: wajib unta, bila tidak mampu sapi, lalu tujuh kambing, lalu nilainya dengan harga Makkah dibelikan makanan untuk fakir miskin tanah haram, lalu puasa sehari untuk setiap mud. Yang merusak nusuk wajib melanjutkannya dan mengqadha segera walau nusuknya sunah. Haji batal karena murtad dan tidak dilanjutkan; dalam haji fasid dan batil berbeda, tidak seperti ibadah lain.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [100002214, 100002216, 100002219, 100002220, 100002221],
+        "soal": {
+          "tanya": "Apa tebusan jima' yang merusak nusuk menurut penulis?",
+          "jawab": "Unta, bila tidak mampu sapi, lalu tujuh kambing, lalu makanan senilai, lalu puasa sehari per mud."
+        }
+      },
+      {
+        "judul": "Buruan darat dan pohon tanah haram ditebus dengan pilihan dan penilaian, menurut penulis",
+        "isi": "Kelompok keempat, menurut penulis, dam pilihan dan penilaian harga untuk dua sebab: buruan darat liar yang dimakan, walau pelakunya lupa, tidak tahu, keliru, atau dipaksa, asal mumayyiz; dan mencabut atau memotong pohon tanah haram yang basah dan tidak mengganggu. Pohon yang dipindah dari tanah halal ke tanah haram atau sebaliknya mengikuti asalnya. Tanaman yang biasa ditanam manusia, seperti gandum dan jagung, boleh diambil walau tumbuh sendiri, sedangkan yang biasanya tumbuh sendiri tidak boleh walau ditanam. Rumput kering yang mati boleh dipotong dan dicabut, selama tidak untuk dijual, dan ternak boleh digembalakan di rumput tanah haram.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [100002222, 100002223, 100002224, 100002225, 100002226],
+        "soal": {
+          "tanya": "Apakah tanaman gandum yang tumbuh sendiri di tanah haram boleh diambil menurut penulis?",
+          "jawab": "Boleh, karena gandum termasuk tanaman yang biasa ditanam manusia."
+        }
+      },
+      {
+        "judul": "Ziarah ke makam Rasulullah saw. sangat dianjurkan, menurut penulis, dengan adab tertentu",
+        "isi": "Penulis menutup bab dengan anjuran kuat menziarahi Rasulullah saw. yang ia sebut termasuk ibadah paling agung. Peziarah menuju masjid dengan tenang, shalat tahiyat masjid di tempat berdiri beliau di Raudhah, lalu berdiri sekitar tiga hasta dari dinding makam dengan menunduk dan mengucap salam. Ia menukil as-Subki bahwa riwayat salaf sangat ringkas dalam salam, seperti Imam Malik. Peziarah lalu bergeser sehasta ke kanan untuk salam kepada Abu Bakar ra., lalu sehasta lagi kepada Umar ra. Ia juga menyebut delapan tiang masjid yang punya keutamaan khusus, dan pamitan dengan shalat dua rakaat serta doa sebelum pulang.",
+        "sikap": "author",
+        "jenis": "advice",
+        "dasar": [100002227, 100002228, 100002229, 100002230, 100002234, 100002240],
+        "soal": {
+          "tanya": "Berapa jarak berdiri peziarah dari dinding makam Nabi saw. menurut penulis?",
+          "jawab": "Sekitar tiga hasta dari dinding, sambil menunduk dan menahan pandangan."
+        }
+      }
+    ],
+    "kutipan": [
+      {
+        "gagasan": 5,
+        "passage_id": 100002221,
+        "char_start": 0,
+        "char_end": 258,
+        "terjemahan": "Haji batal karena murtad, semoga Allah melindungi, dan tidak boleh dilanjutkan karena ia keluar darinya dengan batalnya. Maka dalam haji dibedakan antara yang rusak dan yang batal, berbeda dengan ibadah lainnya: di sana tidak ada perbedaan antara rusak dan batal, bahkan keduanya sinonim."
+      }
+    ],
+    "istilah": []
+  }
+}

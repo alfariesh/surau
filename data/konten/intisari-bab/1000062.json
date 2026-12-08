@@ -1,0 +1,134 @@
+{
+  "format": "surau-konten/1",
+  "edition_id": 10,
+  "section_id": 1000062,
+  "lang": "id",
+  "versi": 1,
+  "menggantikan": null,
+  "status": "draf",
+  "asal": {
+    "pembuat": "claude-code",
+    "model": "claude-opus-5-5",
+    "plugin": "surau-redaksi@0.2.3",
+    "skill": "intisari-bab@1",
+    "operator": "agen",
+    "dibuat": "2026-11-28T16:00:00+07:00"
+  },
+  "periksa": {
+    "mandiri": [
+      {
+        "ke": 1,
+        "nilai": "benar",
+        "catatan": "p1000-p1003: definisi, rukun tiga, talak sebab, syarat suami yang merujuk sesuai."
+      },
+      {
+        "ke": 2,
+        "nilai": "benar",
+        "catatan": "p1004-p1007: empat syarat istri, ragu dalam idah sah, bersamaan selesai idah tidak sah sesuai."
+      },
+      {
+        "ke": 3,
+        "nilai": "benar",
+        "catatan": "p1008-p1010: bisa halal, tertentu, rujuk hati-hati sah, beda dengan ibadah sesuai."
+      },
+      {
+        "ke": 4,
+        "nilai": "benar",
+        "catatan": "p1011: lima lafaz sharih, penyandaran, kinayah butuh niat, saksi dianjurkan, nukilan asy-Syabramallisi sesuai."
+      },
+      {
+        "ke": 5,
+        "nilai": "benar",
+        "catatan": "p1011: haram bersenang-senang, tanpa had karena pendapat lemah, takzir bagi yang meyakini haram sesuai."
+      },
+      {
+        "ke": 6,
+        "nilai": "benar",
+        "catatan": "p1012: kembali dengan sisa talak, dalil ulama Syafi'i, alasan, pendapat Abu Hanifah sesuai."
+      }
+    ],
+    "independen": null,
+    "kode": {
+      "aturan": "konten@1",
+      "lolos": true,
+      "sumber_sha256": "eb00c0af19d68bd2048c36db6cf4af4082dcb63342130dd391d8da52853f705b",
+      "draf_sha256": "3c81be8d69693104ca1296ab86b7eb166c7e1a1d05ae3f9ae9418f3720c66c62",
+      "waktu": "2026-11-27T20:47:49.654Z"
+    }
+  },
+  "jenis": "intisari-bab",
+  "isi": {
+    "inti": "Menurut Syaikh Nawawi, rujuk adalah mengembalikan istri yang ditalak tidak bain kepada halalnya nikah selama idah, dengan syarat pada suami, istri, dan lafaznya, tanpa wajib saksi.",
+    "ringkasan": "Penulis membuka fasal rujuk dengan definisi bahasa dan syarak, lalu tiga rukunnya: istri, suami yang merujuk, dan lafaz, sedangkan talak hanya sebab. Ia merinci syarat suami yang merujuk dan enam syarat pada istri, dari belum habisnya bilangan talak sampai istri itu tertentu. Sesudah itu ia menjelaskan lafaz sharih dan kinayah rujuk, tidak wajibnya saksi, haramnya bersenang-senang dengan istri yang ditalak raj'i beserta takzirnya, dan bahwa istri yang dinikahi lagi kembali dengan sisa talaknya, berbeda dengan pendapat Abu Hanifah.",
+    "gagasan": [
+      {
+        "judul": "Talak adalah sebab rujuk, bukan rukunnya, menurut penulis",
+        "isi": "Penulis mendefinisikan rujuk menurut syarak sebagai suami, atau yang menggantikannya seperti wakil dan wali, mengembalikan istrinya kepada akibat nikah, yaitu halal, selama idah dari talak yang tidak bain. Rukunnya tiga: istri, suami yang merujuk, dan lafaz; talak hanya sebab, bukan rukun. Rujuk sah bagi perempuan yang dipisah dengan talak kurang dari jumlah maksimal, tanpa tebusan, sesudah digauli, dan sebelum idahnya selesai, sehingga fasakh, zihar, dan persetubuhan syubhat tidak termasuk. Suami yang merujuk disyaratkan atas pilihannya sendiri dan layak menikah sendiri, sehingga rujuk orang mabuk, budak, safih, dan orang ihram sah, sedangkan rujuk orang murtad, anak kecil, orang gila, dan yang dipaksa tidak sah.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [100003000, 100003001, 100003002, 100003003],
+        "soal": {
+          "tanya": "Rujuk siapa saja yang tidak sah menurut penulis?",
+          "jawab": "Rujuk orang murtad, anak kecil, orang gila, dan orang yang dipaksa."
+        }
+      },
+      {
+        "judul": "Empat syarat pertama pada istri yang dirujuk disebut penulis, termasuk masih dalam idah",
+        "isi": "Menurut penulis, syarat pertama pada istri adalah bilangan talaknya belum habis, walaupun talaknya dijatuhkan kadi atas suami yang ila'. Kedua, ia sudah digauli walaupun di dubur dan walaupun keperawanannya tidak hilang, dan memasukkan mani yang terhormat sama dengan persetubuhan. Ketiga, ia ditalak tanpa tebusan darinya atau dari orang lain. Keempat, ia masih dalam idah atau belum mulai idah, misalnya ditalak saat haid. Bila suami ragu apakah ia merujuk di dalam idah atau sesudahnya, rujuknya sah karena asalnya idah masih ada, tetapi bila rujuk bersamaan dengan selesainya idah, tidak sah.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [100003004, 100003005, 100003006, 100003007],
+        "soal": {
+          "tanya": "Bagaimana hukum rujuk yang bersamaan dengan selesainya idah menurut penulis?",
+          "jawab": "Rujuk itu tidak sah."
+        }
+      },
+      {
+        "judul": "Istri yang dirujuk harus bisa halal bagi suaminya dan tertentu, menurut penulis",
+        "isi": "Syarat kelima menurut penulis adalah istri itu bisa halal bagi suami yang merujuk, sehingga rujuk tidak sah bila istri kafir masuk Islam sedangkan suaminya tetap kafir, atau saat istri atau suami murtad; patokannya salah satu pasangan pindah ke agama yang mencegah langgengnya nikah. Keenam, istri itu tertentu: bila ia menalak salah satu dari dua istrinya tanpa ditentukan lalu merujuk yang ditalak, rujuknya tidak sah. Bila ia ragu apakah talak jatuh lalu merujuk untuk berhati-hati, kemudian jelas talaknya jatuh, rujuknya sah, karena dalam akad yang dinilai adalah kenyataannya, berbeda dengan ibadah.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [100003008, 100003009, 100003010],
+        "soal": {
+          "tanya": "Mengapa rujuk untuk berhati-hati tetap sah bila kemudian talak ternyata jatuh menurut penulis?",
+          "jawab": "Karena dalam akad yang dinilai adalah apa yang ada pada kenyataannya."
+        }
+      },
+      {
+        "judul": "Lafaz sharih rujuk ada lima dan saksi hanya dianjurkan, menurut penulis",
+        "isi": "Menurut penulis, lafaz rujuk disyaratkan menunjukkan maksud, langsung, dan tanpa batas waktu. Lafaz sharihnya lima kata yang bermakna merujuk, mengembalikan, dan menahan istri, serta turunannya dan terjemahannya; lafaz yang bermakna mengembalikan harus disandarkan kepada suami atau nikahnya agar sharih, dan semua lafaz harus disandarkan kepada istri. Lafaz kinayah, seperti mengembalikan halalnya, mengangkat keharamannya, atau menyatakan bahwa ia istrinya, butuh niat. Saksi tidak disyaratkan karena rujuk seperti melanjutkan nikah, sehingga tidak butuh wali maupun kerelaan istri, tetapi dianjurkan; ia menukil asy-Syabramallisi bahwa suami dibenarkan tentang niatnya.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [100003011],
+        "soal": {
+          "tanya": "Mengapa rujuk tidak membutuhkan saksi, wali, dan kerelaan istri menurut penulis?",
+          "jawab": "Karena rujuk dihukumi seperti melanjutkan nikah yang sudah ada."
+        }
+      },
+      {
+        "judul": "Bersenang-senang dengan istri yang ditalak raj'i haram dan pelakunya ditakzir, menurut penulis",
+        "isi": "Penulis menyebut bersenang-senang dengan istri yang ditalak raj'i haram walaupun sekadar memandang, karena nikah yang membolehkannya dan talak adalah lawannya. Bila suami menggaulinya, ia tidak dikenai had walaupun meyakini haramnya, karena ada pendapat lemah yang membolehkannya dan menganggap rujuk terjadi dengan persetubuhan. Ia ditakzir atas persetubuhan dan pendahuluannya, sampai memandang, bila ia meyakini haramnya, berbeda dengan orang yang meyakini halalnya dan orang yang tidak tahu keharamannya.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [100003011],
+        "soal": {
+          "tanya": "Mengapa suami yang menggauli istri yang ditalak raj'i tidak dikenai had menurut penulis?",
+          "jawab": "Karena ada pendapat lemah yang membolehkannya dan menganggap rujuk terjadi dengan persetubuhan itu."
+        }
+      },
+      {
+        "judul": "Nikah ulang mengembalikan istri dengan sisa talaknya, berbeda dengan Abu Hanifah menurut penulis",
+        "isi": "Menurut penulis, bila seseorang menikahi lagi bekas istrinya yang ia talak kurang dari tiga bagi orang merdeka atau kurang dari dua bagi budak, walaupun sesudah suami lain, istri kembali dengan sisa talaknya, dan suami kedua tidak menghapus talak yang sudah jatuh. Para ulama mazhab Syafi'i berdalil dengan riwayat dari Umar ra. dan sahabat lain, serta pendapat beberapa tabiin. Alasannya, satu atau dua talak tidak menimbulkan keharaman yang butuh suami lain, sehingga nikah kedua tidak menghapusnya. Ia menyebut Abu Hanifah berpendapat sebaliknya, bahwa nikah kedua menghapus talak sebelumnya sehingga istri kembali dengan tiga talak.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [100003012],
+        "soal": {
+          "tanya": "Apa pendapat Abu Hanifah yang disebut penulis tentang talak sebelum nikah kedua?",
+          "jawab": "Nikah dengan suami kedua menghapus talak sebelumnya, sehingga istri kembali dengan bilangan talak penuh."
+        }
+      }
+    ],
+    "kutipan": [],
+    "istilah": []
+  }
+}

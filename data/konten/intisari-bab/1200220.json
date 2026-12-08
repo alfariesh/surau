@@ -1,0 +1,165 @@
+{
+  "format": "surau-konten/1",
+  "jenis": "intisari-bab",
+  "lang": "id",
+  "edition_id": 12,
+  "section_id": 1200220,
+  "versi": 1,
+  "menggantikan": null,
+  "status": "draf",
+  "isi": {
+    "inti": "Menurut al-Ghazali, keumuman syariat dapat dikhususkan oleh tujuh macam dalil, dan bila khabar ahad atau qiyas berhadapan dengan keumuman, yang didahulukan adalah yang lebih kuat dugaannya.",
+    "ringkasan": "Al-Ghazali menyatakan hampir semua keumuman syariat telah dikhususkan, lalu menyebut sepuluh macam dalil pengkhusus: indra, akal, ijmak, nash khusus, mafhum, perbuatan Nabi saw., dan persetujuan beliau, serta tiga yang disangka pengkhusus padahal bukan, yaitu kebiasaan orang yang diseru, mazhab sahabat atau perawi, dan sebab khusus. Ia lalu membahas dua masalah: khabar ahad yang mengkhususkan keumuman Al-Qur'an, yang menurutnya didahulukan, dan qiyas yang berhadapan dengan keumuman, yang menurutnya bergantung pada mana yang lebih kuat. Ia menilai perselisihan ini termasuk masalah ijtihad.",
+    "gagasan": [
+      {
+        "judul": "Akal dapat mengkhususkan keumuman walau datang lebih dahulu, menurut al-Ghazali",
+        "isi": "Al-Ghazali menyebut tidak ada perselisihan di antara pendukung keumuman bahwa lafaz umum boleh dikhususkan dalil, dan jarang ada lafaz umum syariat yang tidak dikhususkan. Pengkhusus pertama adalah indra, kedua akal, seperti keluarnya anak kecil dan orang gila dari kewajiban haji karena mustahil membebani orang yang tidak paham. Kepada yang berkeberatan bahwa akal lebih dahulu dan yang mustahil tidak tercakup lafaz, ia menjawab bahwa itu sengketa istilah: dalil hanya memperkenalkan maksud pembicara, dan yang mustahil tetap tercakup lafaz secara bahasa tetapi tidak tercakup kehendak.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [120002048, 120002049, 120002050, 120002051],
+        "soal": {
+          "tanya": "Bagaimana al-Ghazali menjawab keberatan bahwa akal tidak bisa mengkhususkan karena datang lebih dahulu?",
+          "jawab": "Dalil hanya memperkenalkan maksud pembicara, dan akal disebut pengkhusus sesudah lafaz turun."
+        }
+      },
+      {
+        "judul": "Nash khusus didahulukan atas yang umum tanpa menduga nasakh, menurut al-Ghazali, berbeda dengan al-Qadhi",
+        "isi": "Ijmak mengkhususkan keumuman karena ijmak pasti dan tidak bisa dinasakh. Nash khusus juga mengkhususkan, seperti batas nisab zakat hasil bumi dan batas nilai barang curian. Sebagian kaum, yang pendapatnya dipilih al-Qadhi, menganggap yang khusus dan yang umum saling bertentangan, sehingga yang datang kemudian mungkin menasakh yang lain. Al-Ghazali menilai lebih sahih mendahulukan yang khusus: menduga nasakh berarti menetapkan masuknya lalu keluarnya sesuatu dari lafaz hanya dengan dugaan, padahal memaksudkan yang khusus dengan lafaz umum adalah kebiasaan yang paling banyak, sedangkan nasakh jarang. Para sahabat dan tabi'in pun segera mendahulukan yang khusus tanpa mencari urutan waktunya.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [120002052, 120002053, 120002054, 120002055],
+        "soal": {
+          "tanya": "Mengapa al-Ghazali menolak menduga nasakh ketika nash khusus berhadapan dengan nash umum?",
+          "jawab": "Karena memaksudkan yang khusus dengan lafaz umum adalah kebiasaan yang paling banyak, sedangkan nasakh jarang."
+        }
+      },
+      {
+        "judul": "Mafhum, perbuatan, dan persetujuan Nabi saw. bisa mengkhususkan keumuman, menurut penulis",
+        "isi": "Penulis menyebut mafhum muwafaqah, seperti haramnya memukul ayah, sebagai pengkhusus yang pasti seperti nash; mafhum mukhalafah pun menjadi pengkhusus bagi yang menerimanya. Perbuatan Nabi saw. menjadi dalil bila diketahui dimaksudkan sebagai penjelasan; bila tidak, perbuatan yang menyelisihi larangannya tidak menghapus hukum, tetapi bisa menunjukkan kekhususan. Ia memberi tiga contoh: puasa wishal, menghadap arah kiblat saat buang hajat di balik penutup, dan menyingkap paha, yang tidak menghapus larangan karena banyak kemungkinan. Persetujuan Nabi atas seseorang yang menyelisihi keumuman juga mengkhususkan, seperti diamnya beliau atas para sahabat yang tidak menzakati kuda.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [120002056, 120002057, 120002058, 120002060, 120002061, 120002063],
+        "soal": {
+          "tanya": "Kapan perbuatan Nabi saw. menjadi dalil pengkhusus, menurut penulis?",
+          "jawab": "Bila diketahui dari ucapannya bahwa perbuatan itu dimaksudkan sebagai penjelasan hukum, atau bila menunjukkan kekhususan."
+        }
+      },
+      {
+        "judul": "Kebiasaan, mazhab perawi, dan sebab khusus tidak mengkhususkan keumuman, menurut al-Ghazali",
+        "isi": "Al-Ghazali menyebut tiga hal yang disangka pengkhusus padahal bukan. Kebiasaan orang yang diseru tidak membatasi lafaz pembuat syariat, sehingga larangan makan mencakup makanan yang tidak biasa mereka makan; berbeda dengan kebiasaan bahasa yang mengkhususkan nama, seperti dabbah untuk hewan berkaki empat. Mazhab sahabat atau perawi yang menyelisihi keumuman juga bukan pengkhusus, karena hujah ada pada hadits dan penyelisihannya mungkin hasil ijtihad; bahkan pilihan perawi atas salah satu kemungkinan tidak wajib diikuti kecuali ia menyatakan mengetahuinya dari Nabi. Sebab khusus pun tidak ia terima sebagai pengkhusus.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [120002064, 120002065, 120002066, 120002067, 120002068],
+        "soal": {
+          "tanya": "Mengapa mazhab perawi yang menyelisihi riwayatnya tidak mengkhususkan keumuman, menurut al-Ghazali?",
+          "jawab": "Karena hujah ada pada hadits, sedangkan penyelisihan perawi mungkin berasal dari ijtihad yang tidak diterima."
+        }
+      },
+      {
+        "judul": "Khabar ahad dari orang adil didahulukan atas keumuman Al-Qur'an, menurut al-Ghazali",
+        "isi": "Al-Ghazali menukil empat pendapat: mendahulukan keumuman, mendahulukan khabar, tawaqquf, dan pembedaan Isa bin Aban antara keumuman yang sudah dikhususkan dan yang belum. Ia membantah dalil pendukung keumuman: masuknya bagian yang dikhususkan ke dalam lafaz umum hanya dugaan lemah, kewajiban beramal dengan khabar ahad pasti dengan ijmak, dan khabar ahad termasuk penjelasan yang boleh terlambat. Dalil bahwa para sahabat mendahulukan khabar ia nilai tidak pasti karena mungkin ada qarinah. Al-Qadhi memilih tawaqquf, sedangkan al-Ghazali memilih khabar orang adil lebih utama, karena hati tenang kepada satu perawi adil dalam riwayat seperti kepada dua saksi.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [120002070, 120002072, 120002074, 120002076, 120002079, 120002080],
+        "soal": {
+          "tanya": "Apa alasan al-Ghazali mendahulukan khabar orang adil atas keumuman Al-Qur'an?",
+          "jawab": "Hati tenang kepada satu perawi adil dalam riwayat, seperti ketenangan kepada dua saksi adil."
+        }
+      },
+      {
+        "judul": "Dalil yang mendahulukan keumuman atau qiyas secara mutlak sama-sama lemah, menurut al-Ghazali",
+        "isi": "Tentang qiyas yang berhadapan dengan keumuman, al-Ghazali menukil lima pendapat: Malik, asy-Syafi'i, Abu Hanifah, dan al-Asy'ari mendahulukan qiyas; al-Jubba'i dan putranya mendahulukan keumuman; al-Qadhi tawaqquf; sebagian membedakan qiyas jali dan khafi; dan Isa bin Aban membedakan keumuman yang sudah dikhususkan. Ia membantah dalil pendahulu keumuman: qiyas adalah cabang nash lain, bukan cabang nash yang dikhususkan, dan berada di dalam Al-Qur'an pun diragukan selama keumumannya diragukan. Ia juga membantah pendahulu qiyas: kemungkinan salah dalam qiyas tidak lebih sedikit, malah lebih banyak, dan mengkhususkan berarti mengangkat keumuman, bukan menggabungkan.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [120002082, 120002086, 120002089, 120002092, 120002094, 120002095],
+        "soal": {
+          "tanya": "Mengapa al-Ghazali menilai kemungkinan salah dalam qiyas lebih banyak daripada dalam keumuman?",
+          "jawab": "Qiyas bisa berasal dari khabar ahad, digali orang yang bukan ahli, atau keliru menetapkan 'illat dan menyamakan cabang."
+        }
+      },
+      {
+        "judul": "Yang lebih kuat dugaannya didahulukan antara qiyas dan keumuman, menurut al-Ghazali",
+        "isi": "Al-Ghazali memilih bahwa keumuman dan qiyas sama-sama memberi dugaan, sehingga mujtahid wajib mengikuti yang lebih kuat dalam dirinya. Keumuman melemah bila maksud meratakannya tidak tampak karena banyak yang dikeluarkan darinya, seperti ayat penghalalan jual beli, sehingga qiyas dari larangan menukar gandum lebih kuat. Ia tidak membatasinya pada keumuman yang sudah dikhususkan seperti Isa bin Aban. Bila keduanya seimbang, wajib tawaqquf sebagaimana kata al-Qadhi, sehingga mazhab al-Qadhi benar dengan syarat itu. Berbeda dengan kesan dari ucapan al-Qadhi, ia memandang masalah ini lebih tepat digolongkan masalah ijtihad, bukan masalah pasti.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [120002097, 120002098, 120002099, 120002100, 120002101],
+        "soal": {
+          "tanya": "Kapan tawaqquf wajib ketika qiyas berhadapan dengan keumuman, menurut al-Ghazali?",
+          "jawab": "Bila keduanya seimbang kekuatannya dalam dugaan mujtahid."
+        }
+      }
+    ],
+    "kutipan": [
+      {
+        "gagasan": 5,
+        "passage_id": 120002080,
+        "char_start": 335,
+        "char_end": 506,
+        "terjemahan": "Yang dipilih adalah bahwa khabar orang adil lebih utama, karena tenangnya jiwa kepada satu orang adil dalam riwayat tentang sesuatu yang berupa nash sama seperti tenangnya kepada dua orang adil dalam kesaksian."
+      },
+      {
+        "gagasan": 7,
+        "passage_id": 120002101,
+        "char_start": 377,
+        "char_end": 536,
+        "terjemahan": "Menurutku, menggolongkan masalah ini ke dalam masalah ijtihad lebih utama, sebab dalil-dalil dari semua sisi di dalamnya saling berdekatan dan tidak mencapai derajat pasti."
+      }
+    ],
+    "istilah": []
+  },
+  "asal": {
+    "pembuat": "claude-code",
+    "model": "claude-opus-5-5",
+    "plugin": "surau-redaksi@0.2.3",
+    "skill": "intisari-bab@1",
+    "operator": "agen",
+    "dibuat": "2026-11-28T03:54:23+07:00"
+  },
+  "periksa": {
+    "mandiri": [
+      {
+        "ke": 1,
+        "nilai": "benar",
+        "catatan": "p2048-p2051 dibaca ulang: tidak ada perselisihan soal bolehnya pengkhususan, indra dan akal, serta jawaban atas keberatan (sengketa istilah, tercakup lafaz tetapi bukan kehendak) sesuai teks."
+      },
+      {
+        "ke": 2,
+        "nilai": "benar",
+        "catatan": "p2052-p2055: ijmak dan nash khusus, pendapat kaum yang dipilih al-Qadhi, dan al-asahh 'indana mendahulukan yang khusus beserta alasannya sesuai teks."
+      },
+      {
+        "ke": 3,
+        "nilai": "benar",
+        "catatan": "p2056-p2063: mafhum, perbuatan Nabi dengan tiga contoh dan syaratnya, serta persetujuan atas tidak menzakati kuda setia; tidak ada isi ayat."
+      },
+      {
+        "ke": 4,
+        "nilai": "benar",
+        "catatan": "p2064-p2068: tiga yang disangka pengkhusus (kebiasaan, mazhab sahabat atau perawi, sebab khusus) ditolak penulis sesuai teks; contoh dabbah tepat."
+      },
+      {
+        "ke": 5,
+        "nilai": "benar",
+        "catatan": "p2070-p2080: empat pendapat dan Isa bin Aban, bantahan atas pendukung keumuman, tawaqquf al-Qadhi, dan al-mukhtar khabar adil lebih utama sesuai teks; status riwayat tidak dinilai."
+      },
+      {
+        "ke": 6,
+        "nilai": "benar",
+        "catatan": "p2082-p2095: lima pendapat dengan pemiliknya, bantahan atas kedua pihak sesuai teks; pendapat kelima (Isa bin Aban) tercantum di p2083."
+      },
+      {
+        "ke": 7,
+        "nilai": "benar",
+        "catatan": "p2097-p2101: al-mukhtar mengikuti yang lebih kuat, contoh jual beli, tawaqquf bila seimbang sesuai al-Qadhi dengan syarat itu, dan 'indi masalah ijtihad sesuai teks."
+      }
+    ],
+    "independen": null,
+    "kode": {
+      "aturan": "konten@1",
+      "lolos": true,
+      "sumber_sha256": "6119cb1d1500598999d368e2c3bcf18538173bcf09e0801cff09b93d4f767194",
+      "draf_sha256": "0991adcae596b8294033a51afca1be5d08db95a30b7eb2f5befe0c159377f6d4",
+      "waktu": "2026-11-27T20:54:23.822Z"
+    }
+  }
+}

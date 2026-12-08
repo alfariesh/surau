@@ -1,0 +1,142 @@
+{
+  "format": "surau-konten/1",
+  "jenis": "intisari-bab",
+  "lang": "id",
+  "edition_id": 12,
+  "section_id": 1200093,
+  "versi": 1,
+  "menggantikan": null,
+  "status": "draf",
+  "isi": {
+    "inti": "Menurut al-Ghazali, khabar terbagi tiga: yang wajib dibenarkan, yang diketahui dusta, dan yang wajib ditangguhkan, yaitu kebanyakan khabar hukum yang diamalkan karena dugaan benar tanpa dipastikan.",
+    "ringkasan": "Al-Ghazali membagi khabar menjadi tiga. Tujuh macam wajib dibenarkan, di antaranya kabar mutawatir, kabar dari Allah, Rasul, dan umat, serta kabar yang didiamkan Rasul atau orang banyak. Empat macam diketahui dusta, termasuk kabar besar yang tidak dinukil orang banyak padahal mereka menyaksikannya; ia lalu menjawab sejumlah kasus yang dianggap menyalahi kaidah ini. Sisanya, yaitu kebanyakan khabar hukum, ditangguhkan: tidak dipastikan benar atau dusta, tetapi diamalkan karena dugaan kuat.",
+    "gagasan": [
+      {
+        "judul": "Tujuh macam khabar wajib dibenarkan, menurut al-Ghazali, dengan mutawatir di urutan pertama",
+        "isi": "Menurut al-Ghazali, khabar yang wajib dibenarkan ada tujuh: kabar mutawatir, satu-satunya yang diketahui benar hanya karena dikabarkan; kabar dari Allah, karena mustahil Dia berdusta; kabar Rasul saw., yang benarnya ditunjukkan mukjizat; kabar umat dan orang yang disebut jujur oleh Allah atau Rasul-Nya; kabar yang sesuai dengan kabar-kabar itu atau dengan akal; kabar urusan agama yang diucapkan di hadapan Rasul saw. lalu beliau diamkan; dan kabar di hadapan orang banyak yang diam padahal kebiasaan menuntut mereka membantahnya.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [120000938, 120000939, 120000942, 120000943, 120000946, 120000947],
+        "soal": {
+          "tanya": "Khabar apa satu-satunya yang diketahui benar hanya karena dikabarkan, menurut al-Ghazali?",
+          "jawab": "Kabar mutawatir; selainnya diketahui benar lewat dalil lain di luar khabar itu sendiri."
+        }
+      },
+      {
+        "judul": "Khabar ahad yang diamalkan umat tidak mesti dipastikan benar, menurut penulis",
+        "isi": "Penulis menjelaskan bahwa klaim seseorang di hadapan orang banyak yang diam hanya terbukti benar bila bersandar pada penyaksian dan mereka tidak mungkin dikumpulkan satu pendorong, bukan pada perkara ijtihad. Al-Qadhi menolak menyimpulkan kebenaran lewat menelaah keadaan pengabar; menurut penulis hal itu konsekuensi madzhabnya yang mengabaikan qarinah. Khabar ahad yang diamalkan umat juga tidak mesti benar, karena mereka mungkin beramal dengan dalil lain, atau diperintah mengamalkan kabar yang diduga benar. Mereka tidak keliru walau perawinya dusta, seperti hakim yang memutus dengan dua saksi adil.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [120000948, 120000949, 120000950],
+        "soal": {
+          "tanya": "Mengapa umat tidak dinilai keliru bila khabar ahad yang mereka amalkan ternyata dusta, menurut penulis?",
+          "jawab": "Mereka hanya dibebani mengamalkan kabar yang diduga kuat benar, seperti hakim yang memutus dengan dua saksi adil."
+        }
+      },
+      {
+        "judul": "Kabar peristiwa besar yang tak dinukil orang banyak dipastikan dusta, menurut al-Ghazali",
+        "isi": "Menurut al-Ghazali, ada empat macam khabar yang diketahui dusta: yang menyalahi pengetahuan dari akal, indra, atau tawatur, seperti kabar berkumpulnya dua hal yang berlawanan; yang menyalahi nas pasti, sunah mutawatir, atau ijmak; yang didustakan orang banyak yang hadir bersama pengabar; dan peristiwa yang disaksikan orang banyak tetapi tidak mereka bicarakan padahal pendorongnya kuat, seperti kabar amir dibunuh di pasar. Dengan cara inilah diketahui dustanya klaim adanya tandingan Al-Qur'an, nas tentang nabi sesudah beliau, atau kewajiban puasa Syawal.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [120000953, 120000954, 120000955, 120000956, 120000957],
+        "soal": {
+          "tanya": "Bagaimana dustanya kabar bahwa amir dibunuh di pasar diketahui, menurut al-Ghazali?",
+          "jawab": "Orang di pasar tidak membicarakannya, padahal pendorong untuk menukilnya sangat kuat bila kabar itu benar."
+        }
+      },
+      {
+        "judul": "Kabar haji ifrad dan terbelahnya bulan tidak menyalahi kaidah itu, menurut penulis",
+        "isi": "Ada yang berkeberatan bahwa sebagian perkara besar hanya dinukil sedikit orang, seperti ifrad atau qiran Nabi saw., salat beliau di Kakbah, masuknya ke Makkah, dan terbelahnya bulan. Penulis menjawab: niat ifrad atau qiran hanya diketahui orang yang diberi tahu, padahal pengajaran keduanya tersebar; salat di Kakbah bisa terjadi bersama satu dua orang dan bukan pokok agama; masuk Makkah dengan senjata dan pemberian jaminan aman tidak diperselisihkan. Terbelahnya bulan terjadi sesaat di malam hari saat orang tidur, dan yang tidak diberi tahu mungkin mengira itu awan.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [120000958, 120000959, 120000960, 120000961],
+        "soal": {
+          "tanya": "Mengapa peristiwa terbelahnya bulan tidak dinukil secara mutawatir, menurut penulis?",
+          "jawab": "Peristiwa itu terjadi sesaat di malam hari ketika orang tidur, dan yang melihat tanpa diberi tahu mungkin mengira awan."
+        }
+      },
+      {
+        "judul": "Ibnu Mas'ud ra. tidak mengingkari al-Mu'awwidzatain sebagai Al-Qur'an, menurut al-Ghazali",
+        "isi": "Al-Ghazali menjelaskan bahwa Al-Qur'an dinukil lebih luas daripada mukjizat lain karena kenabian sudah tegak dengannya dan Nabi saw. mengulanginya sepanjang hidup serta memerintahkan menghafalnya. Al-Mu'awwidzatain dinukil luas; Ibnu Mas'ud ra. hanya menolak menuliskannya di mushaf karena tidak mendengar perintah menuliskannya, dan itu takwil, bukan pengingkaran. Ucapan Isa as. di buaian mungkin hanya didengar sedikit orang sekali, Syu'aib as. tidak membawa syariat sendiri, dan kabar tentang menyentuh kemaluan boleh jadi disampaikan kepada sedikit orang.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [120000962, 120000963, 120000964, 120000965],
+        "soal": {
+          "tanya": "Apa yang sebenarnya diingkari Ibnu Mas'ud ra. tentang al-Mu'awwidzatain menurut al-Ghazali?",
+          "jawab": "Penulisannya di mushaf, karena ia tidak mendengar perintah Nabi saw. untuk menuliskannya, bukan statusnya sebagai Al-Qur'an."
+        }
+      },
+      {
+        "judul": "Khabar hukum yang tak pasti benar atau dustanya diamalkan karena dugaan, menurut penulis",
+        "isi": "Menurut penulis, kebanyakan khabar tentang hukum syariat dan ibadah tidak diketahui benar atau dustanya, sehingga wajib ditangguhkan. Ia menolak anggapan bahwa tiadanya dalil benar menunjukkan dusta, karena anggapan itu bisa dibalik dan berakibat setiap saksi, hakim, dan qiyas yang tidak pasti harus dianggap batal. Berbeda dengan pengaku nabi tanpa mukjizat yang pasti dusta, khabar ahad dan kesaksian tidak dibebani pembenaran, melainkan pengamalan ketika diduga benar. Syariat boleh membagi beban menjadi yang menuntut ilmu dan amal, dan yang hanya menuntut amal.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [120000967, 120000968, 120000969, 120000971, 120000972],
+        "soal": {
+          "tanya": "Mengapa orang yang mengaku nabi tanpa mukjizat dipastikan dusta, sedangkan khabar ahad tidak, menurut penulis?",
+          "jawab": "Membenarkan nabi memang dibebankan dan mustahil tanpa dalil, sedangkan khabar ahad hanya dibebani pengamalan saat diduga benar."
+        }
+      }
+    ],
+    "kutipan": [
+      {
+        "gagasan": 6,
+        "passage_id": 120000969,
+        "char_start": 362,
+        "char_end": 582,
+        "terjemahan": "Adapun khabar satu orang dan kesaksian dua orang, kita tidak dibebani membenarkannya, tetapi mengamalkannya ketika diduga benar; dugaan itu ada, amal itu mungkin, dan kita benar walaupun ia berdusta."
+      }
+    ],
+    "istilah": []
+  },
+  "asal": {
+    "pembuat": "claude-code",
+    "model": "claude-opus-5-5",
+    "plugin": "surau-redaksi@0.2.3",
+    "skill": "intisari-bab@1",
+    "operator": "agen",
+    "dibuat": "2026-11-28T12:40:00+07:00"
+  },
+  "periksa": {
+    "mandiri": [
+      {
+        "ke": 1,
+        "nilai": "benar",
+        "catatan": "p938-p947: tujuh macam khabar wajib dibenarkan beserta alasannya sesuai teks, mutawatir satu-satunya yang benar karena dirinya sendiri."
+      },
+      {
+        "ke": 2,
+        "nilai": "benar",
+        "catatan": "p948-p950: syarat diamnya orang banyak, pendapat al-Qadhi dan penilaian penulis soal qarinah, khabar ahad yang diamalkan umat, contoh hakim sesuai teks."
+      },
+      {
+        "ke": 3,
+        "nilai": "benar",
+        "catatan": "p953-p957: empat macam khabar dusta dan contoh amir di pasar serta klaim yang disebut sesuai teks."
+      },
+      {
+        "ke": 4,
+        "nilai": "benar",
+        "catatan": "p958-p961: keberatan dan jawaban penulis (ifrad/qiran, Kakbah, Makkah, hilal, terbelahnya bulan) sesuai teks."
+      },
+      {
+        "ke": 5,
+        "nilai": "benar",
+        "catatan": "p962-p965: alasan Al-Qur'an dinukil luas, takwil Ibnu Mas'ud, Isa di buaian, Syu'aib, dan kabar menyentuh sesuai teks."
+      },
+      {
+        "ke": 6,
+        "nilai": "benar",
+        "catatan": "p967-p972: penangguhan, bantahan atas anggapan tiada dalil berarti dusta, beda dengan pengaku nabi, pembagian beban ilmu dan amal sesuai teks; kutipan tepat."
+      }
+    ],
+    "independen": null,
+    "kode": {
+      "aturan": "konten@1",
+      "lolos": true,
+      "sumber_sha256": "aa28cc5970dceb95a160a632edf9b6f296277199677f5492a64bf7f97212f9de",
+      "draf_sha256": "ef91ac354a52256689eaad8854c93453fdaa6d94b538ba121f79ce28f214d128",
+      "waktu": "2026-11-27T20:40:58.595Z"
+    }
+  }
+}

@@ -1,0 +1,117 @@
+{
+  "format": "surau-konten/1",
+  "edition_id": 10,
+  "section_id": 1000056,
+  "lang": "id",
+  "versi": 1,
+  "menggantikan": null,
+  "status": "draf",
+  "asal": {
+    "pembuat": "claude-code",
+    "model": "claude-opus-5-5",
+    "plugin": "surau-redaksi@0.2.3",
+    "skill": "intisari-bab@1",
+    "operator": "agen",
+    "dibuat": "2026-11-28T16:00:00+07:00"
+  },
+  "periksa": {
+    "mandiri": [
+      {
+        "ke": 1,
+        "nilai": "benar",
+        "catatan": "p907-p908: larangan menikahi budak milik sendiri, alasan pertentangan hukum, nikah batal bila memiliki istri, kasus budak ayah dan anak sesuai."
+      },
+      {
+        "ke": 2,
+        "nilai": "benar",
+        "catatan": "p908-p910: syarat pertama, kasus permintaan tuan melebihi mahar mitsil, ukuran kebiasaan sesuai."
+      },
+      {
+        "ke": 3,
+        "nilai": "benar",
+        "catatan": "p911-p914: takut zina, tidak ada istri layak dan alasannya, wakaf dan wasiat manfaat, muslimah sesuai; ayat tidak diparafrasekan."
+      },
+      {
+        "ke": 4,
+        "nilai": "benar",
+        "catatan": "p915: nikah majusi dan penyembah berhala, bolehnya menggauli kitabiyah karena milik, pendapat mu'tamad tentang Shafiyyah dan Raihanah sesuai."
+      }
+    ],
+    "independen": null,
+    "kode": {
+      "aturan": "konten@1",
+      "lolos": true,
+      "sumber_sha256": "c43af960cee4d1071450eb13c9257a7762c03338a8d1a13f3a470f29153c8df7",
+      "draf_sha256": "e7327f13f1a031122e076b142c4df1cccf07debab03641055ebf653630f07e77",
+      "waktu": "2026-11-27T20:47:49.647Z"
+    }
+  },
+  "jenis": "intisari-bab",
+  "isi": {
+    "inti": "Menurut Syaikh Nawawi, seseorang tidak menikahi budak miliknya sendiri, dan laki-laki merdeka hanya boleh menikahi budak perempuan orang lain dengan lima syarat yang ia rinci.",
+    "ringkasan": "Penulis membuka fasal tentang menikahi perempuan yang berstatus budak dengan larangan menikahi budak milik sendiri, baik bagi laki-laki maupun perempuan, karena hukum kepemilikan dan pernikahan saling bertentangan. Ia lalu merinci lima syarat bagi laki-laki merdeka yang hendak menikahi budak perempuan orang lain: tidak mampu menikahi perempuan yang layak, takut berzina, tidak punya istri yang layak, budak itu tidak terkait haknya dengan dirinya, dan budak itu muslimah. Bagian ditutup dengan pernikahan budak di kalangan non-muslim dan bolehnya muslim menggauli budak kitabiyah karena kepemilikan.",
+    "gagasan": [
+      {
+        "judul": "Pemilik tidak menikahi budak miliknya karena hukum milik dan nikah bertentangan, menurut penulis",
+        "isi": "Menurut penulis, laki-laki tidak menikahi perempuan yang ia miliki seluruh atau sebagiannya, walaupun budak itu ummu walad atau mukatabah, karena akadnya rusak; menggaulinya boleh tanpa akad. Alasannya, hukum kepemilikan dan pernikahan bertentangan: kepemilikan tidak menuntut pembagian giliran dan talak, sedangkan pernikahan menuntutnya. Bila suami memiliki istrinya secara penuh, nikahnya batal karena nikah lebih lemah. Perempuan juga tidak menikahi budak miliknya, tetapi boleh menikahi budak ayah atau anaknya, dan anak boleh menikahi budak perempuan ayahnya.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [100002907, 100002908],
+        "soal": {
+          "tanya": "Apa yang terjadi pada nikah seorang suami yang kemudian memiliki istrinya secara penuh menurut penulis?",
+          "jawab": "Nikahnya batal, karena nikah lebih lemah daripada kepemilikan."
+        }
+      },
+      {
+        "judul": "Syarat pertama nikah dengan budak adalah tidak mampu menikahi perempuan yang layak, menurut penulis",
+        "isi": "Penulis menyebut laki-laki merdeka haram menikahi budak perempuan orang lain kecuali dengan lima syarat. Yang pertama, ia tidak mampu menikahi perempuan yang layak untuk bersenang-senang, merdeka atau budak, walaupun kitabiyah, misalnya hartanya tidak cukup untuk mahar mitsil yang diminta, atau perempuan itu hanya mau dengan tambahan walaupun sedikit. Namun bila tuan budak meminta lebih dari mahar mitsil perempuan merdeka, lalu perempuan merdeka itu hanya mau dengan jumlah yang diminta tuan, budak itu tidak halal baginya. Kelayakan dinilai menurut kebiasaan, bukan selera pribadinya.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [100002908, 100002909, 100002910],
+        "soal": {
+          "tanya": "Dengan ukuran apa kelayakan perempuan untuk bersenang-senang dinilai menurut penulis?",
+          "jawab": "Menurut kebiasaan yang berlaku, bukan menurut kecenderungan tabiat laki-laki itu."
+        }
+      },
+      {
+        "judul": "Empat syarat lain menikahi budak dirinci penulis, mulai dari takut berzina",
+        "isi": "Syarat kedua menurut penulis adalah takut berzina, walaupun ia dikebiri, yaitu syahwatnya mengalahkan takwanya, dan ia berdalil dengan ayat tentang hal ini. Ketiga, tidak ada istri yang layak di bawah tanggungannya; syarat ini tidak tercakup syarat sebelumnya karena banyak orang yang punya istri layak tetapi tetap takut berzina. Keempat, budak itu tidak diwakafkan kepadanya, tidak diwasiatkan manfaat atau pelayanannya untuknya selamanya, dan bukan milik mukatab atau anaknya. Kelima, budak itu muslimah; syarat ini khusus bagi laki-laki muslim, berlaku bagi orang merdeka dan lainnya.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [100002911, 100002912, 100002913, 100002914],
+        "soal": {
+          "tanya": "Mengapa syarat tidak punya istri yang layak tidak tercakup syarat sebelumnya menurut penulis?",
+          "jawab": "Karena banyak laki-laki yang punya istri layak tetapi tetap takut berzina."
+        }
+      },
+      {
+        "judul": "Muslim boleh menggauli budak kitabiyah karena kepemilikan, menurut al-mu'tamad yang dipilih penulis",
+        "isi": "Menurut penulis, pernikahan laki-laki merdeka majusi atau penyembah berhala dengan budak majusi atau penyembah berhala sama dengan pernikahan ahli kitab dengan kitabiyah, yaitu halal; gambaran masalahnya bila mereka memintanya kepada kadi muslim, sebab selain itu nikah orang kafir dihukumi sah. Muslim boleh menggauli budak kitabiyah karena kepemilikan, tetapi tidak budak penyembah berhala dan majusi. Ia menyebut ada yang mengatakan Nabi saw. menggauli Shafiyyah dan Raihanah sebelum keduanya masuk Islam, tetapi pendapat yang mu'tamad menurutnya beliau tidak menggauli keduanya kecuali sesudah masuk Islam.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [100002915],
+        "soal": {
+          "tanya": "Bagaimana pendapat mu'tamad yang dipegang penulis tentang Shafiyyah dan Raihanah?",
+          "jawab": "Nabi saw. tidak menggauli keduanya kecuali sesudah keduanya masuk Islam."
+        }
+      }
+    ],
+    "kutipan": [
+      {
+        "gagasan": 1,
+        "passage_id": 100002907,
+        "char_start": 193,
+        "char_end": 290,
+        "terjemahan": "Karena hukum-hukum kepemilikan dan pernikahan saling bertentangan, sebab kepemilikan tidak menuntut hal seperti pembagian giliran dan talak, sedangkan status suami istri menuntut keduanya."
+      },
+      {
+        "gagasan": 2,
+        "passage_id": 100002910,
+        "char_start": 157,
+        "char_end": 231,
+        "terjemahan": "Yang dimaksud dengan kelayakannya untuk bersenang-senang adalah menurut kebiasaan, bukan menurut kecenderungan tabiatnya."
+      }
+    ],
+    "istilah": []
+  }
+}

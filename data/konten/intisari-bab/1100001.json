@@ -1,0 +1,94 @@
+{
+  "format": "surau-konten/1",
+  "jenis": "intisari-bab",
+  "lang": "id",
+  "edition_id": 11,
+  "section_id": 1100001,
+  "versi": 1,
+  "menggantikan": null,
+  "status": "draf",
+  "isi": {
+    "inti": "Menurut ash-Shafuri, jiwa senang pada kisah orang saleh, sehingga ia menghimpun kisah, nasihat, masalah fikih, dan faedah pengobatan dalam kitab yang ia beri nama Nuzhat al-Majalis.",
+    "ringkasan": "Ash-Shafuri membuka dengan pujian kepada Allah Swt., syahadat, dan shalawat atas Nabi saw. beserta keluarga dan sahabatnya. Ia lalu menyebut alasan menulis: jiwa senang pada kisah yang indah dan berita orang saleh, maka ia memenuhinya dengan harapan pahala. Ia menukil ucapan al-Junaid bahwa kisah orang saleh adalah salah satu bala tentara Allah, beserta dalilnya. Sesudah itu ia menjelaskan isi kitab, susunannya dalam bab dan pasal, nama kitab, dan penutupnya dengan pembahasan surga.",
+    "gagasan": [
+      {
+        "judul": "Jiwa senang pada kisah orang saleh, menurut alasan penulis menyusun kitab",
+        "isi": "Sesudah pujian, syahadat, dan shalawat, ash-Shafuri menyebut bahwa jiwa merasa lapang dengan kisah yang indah dan berita orang-orang saleh. Ia memenuhi keinginan jiwa itu dengan harapan pahala dari Tuhannya, dengan syarat berpaling dari tujuan yang rusak. Ia meminta doa yang baik dari saudara yang membaca kitabnya, memohon pertolongan dan taufik Allah, serta mendoakan kedua orang tua, kerabat, guru, dan orang-orang yang ia cintai.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [110000002],
+        "soal": {
+          "tanya": "Apa alasan yang disebut ash-Shafuri ketika ia mulai menghimpun kisah-kisah dalam kitabnya?",
+          "jawab": "Jiwa merasa lapang dengan kisah yang indah dan berita orang saleh, lalu ia memenuhinya dengan harapan pahala."
+        }
+      },
+      {
+        "judul": "Kisah orang saleh adalah bala tentara Allah, menurut al-Junaid yang dinukil penulis",
+        "isi": "Sebelum masuk ke pokok bahasan, ash-Shafuri mendahulukan ucapan Abu al-Qasim al-Junaid yang dinukil lebih dari satu orang. Saat ditanya tentang kisah orang-orang saleh, al-Junaid menyebutnya salah satu bala tentara Allah: dengannya keadaan para murid tegak, rahasia orang arif hidup, hati para pecinta tergerak, dan air mata orang yang rindu mengalir. Ketika ditanya dalilnya, al-Junaid berdalil dengan ayat tentang kisah para rasul yang diceritakan kepada Nabi saw.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [110000002, 110000003],
+        "soal": {
+          "tanya": "Disebut apa kisah orang-orang saleh oleh al-Junaid dalam ucapan yang dinukil penulis?",
+          "jawab": "Salah satu bala tentara Allah yang menguatkan murid dan menggerakkan hati para pecinta."
+        }
+      },
+      {
+        "judul": "Kitab dihimpun dari kisah, nasihat, fikih, dan pengobatan, menurut uraian penulis",
+        "isi": "Ash-Shafuri menyebut ia memenuhi sabda yang ia nukil bahwa rahmat turun ketika orang saleh disebut, dengan menghimpun berita mereka dan ibadah mereka siang dan malam. Ia menghiasinya dengan faedah halus, nasihat pencegah jiwa yang sesat, masalah fikih, manfaat pengobatan, dan sedikit keutamaan Nabi saw., istri-istri, sahabat, dan umatnya. Ia menyusunnya dalam bab dan pasal, menamainya Nuzhat al-Majalis wa Muntakhab an-Nafa'is, dan menutupnya dengan pembahasan surga.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [110000003],
+        "soal": {
+          "tanya": "Dengan pembahasan apa ash-Shafuri menutup kitab Nuzhat al-Majalis menurut mukadimahnya?",
+          "jawab": "Ia menutupnya dengan pembahasan surga, dengan harapan kembali ke sana berkat karunia Allah."
+        }
+      }
+    ],
+    "kutipan": [
+      {
+        "gagasan": 1,
+        "passage_id": 110000002,
+        "char_start": 553,
+        "char_end": 683,
+        "terjemahan": "Sesungguhnya jiwa merasa lapang dengan kisah-kisah yang indah dan berita orang-orang saleh, maka aku memenuhi keinginannya karena mengharap pahala dari Tuhan yang disembahnya, dengan syarat berpaling dari tujuan-tujuan yang rusak."
+      }
+    ],
+    "istilah": []
+  },
+  "asal": {
+    "pembuat": "claude-code",
+    "model": "claude-opus-5-5",
+    "plugin": "surau-redaksi@0.2.3",
+    "skill": "intisari-bab@1",
+    "operator": "agen",
+    "dibuat": "2026-11-28T03:31:40+07:00"
+  },
+  "periksa": {
+    "mandiri": [
+      {
+        "ke": 1,
+        "nilai": "benar",
+        "catatan": "p110000002: alasan menulis (jiwa lapang dengan kisah indah dan berita orang saleh), harapan pahala, syarat berpaling dari tujuan rusak, permintaan doa, dan doa bagi orang tua, kerabat, guru, dan kekasih sesuai teks; sikap penulis. Kutipan p110000002 553-683 adalah kalimat penulis sendiri dan terjemahannya sesuai rentang itu."
+      },
+      {
+        "ke": 2,
+        "nilai": "benar",
+        "catatan": "p110000002-p110000003: ucapan al-Junaid yang dinukil lebih dari satu orang, empat fungsi kisah, dan dalilnya dengan ayat tentang kisah para rasul disebut tanpa isi ayat; sikap dinukil tepat."
+      },
+      {
+        "ke": 3,
+        "nilai": "benar",
+        "catatan": "p110000003: alasan dari sabda tentang turunnya rahmat saat orang saleh disebut (tanpa status), isi kitab (faedah, nasihat, fikih, pengobatan, keutamaan Nabi saw. dan sahabat), susunan bab dan pasal, nama, dan penutup surga sesuai teks."
+      }
+    ],
+    "independen": null,
+    "kode": {
+      "aturan": "konten@1",
+      "lolos": true,
+      "sumber_sha256": "af4a1d77e3b6a1d916de379195808d9c3063ceb3fc083586349e9c51dfabc2d4",
+      "draf_sha256": "21f268acbc521ef23399e03ad2a7113787060a96e89e49c78e380d4d65f653a7",
+      "waktu": "2026-11-27T20:39:08.404Z"
+    }
+  }
+}

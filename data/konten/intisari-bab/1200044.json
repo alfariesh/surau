@@ -1,0 +1,165 @@
+{
+  "format": "surau-konten/1",
+  "jenis": "intisari-bab",
+  "lang": "id",
+  "edition_id": 12,
+  "section_id": 1200044,
+  "versi": 1,
+  "menggantikan": null,
+  "status": "draf",
+  "isi": {
+    "inti": "Menurut al-Ghazali, hukum punya empat rukun, yaitu hukum, pembuat hukum, mukallaf, dan perbuatan, dan pembebanan hanya sah atas orang yang paham dengan perbuatan yang mungkin dan diketahui.",
+    "ringkasan": "Al-Ghazali menguraikan rukun hukum: pembuat hukum yang perintahnya berlaku hanya Allah Swt., mukallaf yang harus berakal dan paham, serta perbuatan yang dibebankan beserta syaratnya. Ia menjelaskan kedudukan anak kecil, orang lalai, orang mabuk, dan yang belum ada, lalu membantah bolehnya pembebanan yang mustahil. Sesudahnya ia membahas orang yang berada di ladang rampasan, apa yang dituntut oleh larangan, perbuatan orang yang dipaksa, dan apakah orang kafir dibebani cabang syariat, dengan menjawab berbagai keberatan.",
+    "gagasan": [
+      {
+        "judul": "Hanya perintah Allah Swt. yang wajib ditaati dengan sendirinya, menurut al-Ghazali",
+        "isi": "Al-Ghazali menyebut rukun hukum empat: pembuat hukum, mukallaf, perbuatan, dan hukum itu sendiri. Bentuk hukum cukup lahir dari siapa saja yang berbicara, tetapi hak berlakunya hanya milik Pencipta yang empunya ciptaan dan perintah. Perintah Nabi saw., penguasa, tuan, ayah, dan suami menjadi wajib karena Allah mewajibkan taat kepada mereka. Atas keberatan bahwa siapa pun yang mampu mengancam hukuman layak mewajibkan, ia menjawab bahwa kata wajib lazim dikhususkan untuk bahaya di akhirat; bila diperluas ke bahaya dunia, manusia bisa disebut mewajibkan karena kemampuannya diduga.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [120000485, 120000487, 120000488, 120000489],
+        "soal": {
+          "tanya": "Mengapa perintah penguasa, ayah, atau suami menjadi wajib ditaati, menurut al-Ghazali?",
+          "jawab": "Karena Allah mewajibkan taat kepada mereka, bukan karena perintah mereka sendiri."
+        }
+      },
+      {
+        "judul": "Mukallaf harus berakal dan memahami khithab, sehingga anak kecil belum dibebani, menurut al-Ghazali",
+        "isi": "Menurut al-Ghazali, syarat mukallaf adalah berakal dan memahami khithab, sebab pembebanan menuntut niat menaati, dan niat butuh pemahaman. Benda mati, binatang, orang gila, dan anak yang belum mumayiz tidak dibebani. Zakat dan ganti rugi atas harta anak bukan pembebanan, tetapi sebab yang mengarahkan khithab kepada walinya sekarang dan kepada anak sesudah balig; kelayakan menanggung hukum datang dari kemanusiaannya. Anak mumayiz disuruh shalat oleh walinya. Al-Qadhi menilai tidak dibebaninya anak yang hampir balig menunjukkan akalnya kurang; al-Ghazali menolak dan menyebutnya keringanan karena akal tumbuh bertahap.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [120000490, 120000491, 120000492, 120000493, 120000494, 120000495],
+        "soal": {
+          "tanya": "Mengapa anak yang hampir balig belum dibebani syariat, menurut al-Ghazali?",
+          "jawab": "Sebagai keringanan, karena akal tumbuh bertahap sehingga syariat memasang tanda lahir berupa balig."
+        }
+      },
+      {
+        "judul": "Orang mabuk mustahil dibebani, tetapi yang belum ada diperintah secara andaian, menurut penulis",
+        "isi": "Penulis menilai pembebanan orang lupa, lalai, dan mabuk yang hilang akal mustahil, walau talak dan ganti rugi tetap berlaku sebagai hukum yang diikat pada sebab. Ayat tentang larangan mendekati shalat dalam keadaan mabuk ia takwilkan dengan dua cara. Atas keberatan bahwa Allah memerintah hamba sebelum mereka diciptakan, ia menjelaskan bahwa yang belum ada diperintah dengan andaian ia ada, seperti ayah yang berwasiat kepada anak yang belum lahir. Tuntutan itu belum disebut khithab, tetapi menurut pendapat yang benar sudah disebut perintah.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [120000497, 120000498, 120000499, 120000503, 120000504, 120000505],
+        "soal": {
+          "tanya": "Dalam arti apa yang belum ada disebut diperintah, menurut penulis?",
+          "jawab": "Ia diperintah dengan andaian ia ada, bukan diperintah ketika masih tiada."
+        }
+      },
+      {
+        "judul": "Pembebanan yang mustahil itu mustahil karena maknanya, menurut pilihan al-Ghazali",
+        "isi": "Perbuatan yang dibebankan disyaratkan mungkin terjadi, dapat diupayakan hamba, dan diketahui. Sebagian kaum, yang dinisbahkan kepada al-Asy'ari, membolehkan pembebanan yang tak tertanggung, berdalil dengan doa dalam ayat, kasus Abu Jahal, dan tidak adanya sebab kemustahilan. Al-Ghazali menilai dalil-dalil itu lemah: Abu Jahal mampu beriman, dan ilmu Allah tidak mengubah yang diketahui. Pilihannya, pembebanan yang mustahil itu mustahil bukan karena buruk, mafsadat, atau bentuk katanya, tetapi karena tuntutan butuh sesuatu yang dituntut yang dapat dipahami.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [120000508, 120000511, 120000517, 120000518, 120000520, 120000523],
+        "soal": {
+          "tanya": "Mengapa pembebanan yang mustahil itu mustahil, menurut pilihan al-Ghazali?",
+          "jawab": "Karena tuntutan membutuhkan sesuatu yang dituntut yang dapat dipahami dan ada dalam akal."
+        }
+      },
+      {
+        "judul": "Orang di ladang rampasan diperintah keluar sebagai bahaya teringan, menurut al-Ghazali",
+        "isi": "Al-Ghazali menegaskan tidak boleh dilarang bergerak sekaligus diam. Orang di tengah ladang rampasan tidak dilarang tinggal sekaligus keluar, tetapi diperintah keluar dengan niat tobat, sebab keluar mengurangi kerusakan dan bahaya yang lebih ringan menjadi wajib dibanding yang lebih berat. Ganti rugi tetap wajib karena tidak menuntut adanya kezaliman. Ia menolak pendapat Abu Hasyim bahwa orang itu bermaksiat baik tinggal maupun keluar. Untuk orang yang jatuh di atas anak kecil di tengah anak-anak lain, ia menyebut tiga kemungkinan: tetap diam, bebas memilih, atau tidak ada hukum Allah padanya.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [120000529, 120000530, 120000531, 120000532, 120000533],
+        "soal": {
+          "tanya": "Mengapa orang di tengah ladang rampasan diperintah keluar, menurut al-Ghazali?",
+          "jawab": "Karena keluar mengurangi kerusakan, dan bahaya yang lebih ringan menjadi wajib dibanding yang lebih berat."
+        }
+      },
+      {
+        "judul": "Larangan zina tidak selalu menuntut perbuatan menahan diri, menurut pendapat yang dipilih penulis",
+        "isi": "Kebanyakan ahli kalam berpendapat yang dituntut oleh pembebanan selalu perbuatan, yaitu melakukan atau menahan diri, sehingga yang menjauhi zina diberi pahala atas meninggalkannya. Sebagian Mu'tazilah berpendapat larangan kadang hanya menuntut tidak berbuat. Penulis memilih perincian: dalam puasa, menahan diri memang dituju sehingga disyaratkan niat; adapun zina dan minum khamar dilarang dilakukan, dan orang yang tidak melakukannya tidak dihukum dan tidak diberi pahala, kecuali bila ia sengaja menahan syahwat padahal mampu.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [120000536],
+        "soal": {
+          "tanya": "Kapan orang yang tidak berzina diberi pahala, menurut penulis?",
+          "jawab": "Bila ia sengaja menahan syahwatnya dari zina padahal ia mampu melakukannya."
+        }
+      },
+      {
+        "judul": "Orang dipaksa dan orang kafir tetap dapat dibebani, menurut al-Ghazali",
+        "isi": "Menurut al-Ghazali, perbuatan orang yang dipaksa bisa dibebankan karena ia paham dan mampu meninggalkannya, sehingga wajib menolak paksaan membunuh muslim. Mu'tazilah menyebutnya mustahil, dan ia membantahnya; ia menambahkan bahwa perbuatan itu menjadi ketaatan hanya bila didorong perintah syariat, bukan paksaan. Orang kafir juga boleh dibebani cabang syariat dengan syarat beriman lebih dulu, seperti orang berhadas dengan shalat. Ashab ar-Ra'yi mengingkarinya. Ia berdalil dengan ayat-ayat tentang azab mereka dan ijmak, dan menilai alasan fuqaha' soal qadha orang murtad lemah.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [120000539, 120000540, 120000542, 120000545, 120000552, 120000554],
+        "soal": {
+          "tanya": "Kapan perbuatan orang yang dipaksa tetap terhitung ketaatan, menurut al-Ghazali?",
+          "jawab": "Bila ia terdorong oleh perintah syariat, sehingga tetap akan melakukannya walau tidak dipaksa."
+        }
+      }
+    ],
+    "kutipan": [
+      {
+        "gagasan": 1,
+        "passage_id": 120000487,
+        "char_start": 766,
+        "char_end": 860,
+        "terjemahan": "Jadi, yang wajib adalah taat kepada Allah Swt. dan taat kepada orang yang Allah Swt. wajibkan untuk ditaati."
+      },
+      {
+        "gagasan": 4,
+        "passage_id": 120000523,
+        "char_start": 200,
+        "char_end": 321,
+        "terjemahan": "Yang dipilih adalah mustahilnya pembebanan dengan yang mustahil, bukan karena buruknya, bukan karena kerusakan yang timbul darinya, dan bukan karena bentuk katanya."
+      }
+    ],
+    "istilah": []
+  },
+  "asal": {
+    "pembuat": "claude-code",
+    "model": "claude-opus-5-5",
+    "plugin": "surau-redaksi@0.2.3",
+    "skill": "intisari-bab@1",
+    "operator": "agen",
+    "dibuat": "2026-11-28T03:36:24+07:00"
+  },
+  "periksa": {
+    "mandiri": [
+      {
+        "ke": 1,
+        "nilai": "benar",
+        "catatan": "p485-p489: empat rukun, hanya perintah Allah yang berlaku, keberatan soal ancaman dan jawaban tentang bahaya akhirat sesuai teks."
+      },
+      {
+        "ke": 2,
+        "nilai": "benar",
+        "catatan": "p490-p495: syarat paham, zakat anak sebagai sebab, anak mumayiz disuruh wali, pendapat al-Qadhi ditolak al-Ghazali sebagai keringanan; atribusi tepat."
+      },
+      {
+        "ke": 3,
+        "nilai": "benar",
+        "catatan": "p497-p505: orang lalai dan mabuk, dua takwil ayat (isi ayat tidak ditulis), yang belum ada diperintah secara andaian, disebut perintah bukan khithab sesuai teks."
+      },
+      {
+        "ke": 4,
+        "nilai": "benar",
+        "catatan": "p508-p523: syarat perbuatan, pendapat yang dinisbahkan kepada al-Asy'ari dan tiga dalilnya dinilai lemah, pilihan penulis mustahil karena maknanya; kutipan tepat."
+      },
+      {
+        "ke": 5,
+        "nilai": "benar",
+        "catatan": "p529-p533: perintah keluar dengan niat tobat, ganti rugi tanpa kezaliman, penolakan Abu Hasyim, tiga kemungkinan kasus anak sesuai teks."
+      },
+      {
+        "ke": 6,
+        "nilai": "benar",
+        "catatan": "p536: kebanyakan ahli kalam, sebagian Mu'tazilah, dan perincian yang dinilai benar (puasa vs zina) dinisbahkan tepat."
+      },
+      {
+        "ke": 7,
+        "nilai": "kurang",
+        "catatan": "p539-p554: inti mukrah dan kafir tepat, tetapi dua masalah digabung sehingga jawaban rinci atas keberatan (azab karena meninggalkan shalat, murtad) diringkas sekali."
+      }
+    ],
+    "independen": null,
+    "kode": {
+      "aturan": "konten@1",
+      "lolos": true,
+      "sumber_sha256": "839aa3d791643a06e3ea9c0b1f402f4263ec6b45f138e5948700f2ae263e5583",
+      "draf_sha256": "6968845cdebdf907aa6fb6bb5680db7e06049a47c00ca4921ca8d433b8314457",
+      "waktu": "2026-11-27T20:43:09.000Z"
+    }
+  }
+}

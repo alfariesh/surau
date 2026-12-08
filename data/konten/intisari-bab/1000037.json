@@ -1,0 +1,78 @@
+{
+  "format": "surau-konten/1",
+  "edition_id": 10,
+  "section_id": 1000037,
+  "lang": "id",
+  "versi": 1,
+  "menggantikan": null,
+  "status": "draf",
+  "asal": {
+    "pembuat": "claude-code",
+    "model": "claude-opus-5-5",
+    "plugin": "surau-redaksi@0.2.3",
+    "skill": "intisari-bab@1",
+    "operator": "agen",
+    "dibuat": "2026-11-28T03:33:07+07:00"
+  },
+  "periksa": {
+    "mandiri": [
+      {
+        "ke": 1,
+        "nilai": "benar",
+        "catatan": "p2469-p2473: definisi, dua macam mudarat, batas sekutu pemilik tanah, ikutan, dan perbedaan asy-Syabramallisi dengan Ibnu Hajar soal buah sesuai teks."
+      },
+      {
+        "ke": 2,
+        "nilai": "benar",
+        "catatan": "p2474-p2475: tiga rukun, mukatab dan masjid, pengecualian tetangga dan penerima wakaf, syarat sebab kepemilikan, dan sighat sebagai syarat sesuai teks."
+      }
+    ],
+    "independen": null,
+    "kode": {
+      "aturan": "konten@1",
+      "lolos": true,
+      "sumber_sha256": "10c25ebaf43dc4f99e2b9f850d0ae795f0156931146356f3aab3a425eeb060f3",
+      "draf_sha256": "8d96166aac9ebd1a8816fa1aed6e6dd13536ae0fa69bfae06a6eadb5b7656c8b",
+      "waktu": "2026-11-27T20:44:11.646Z"
+    }
+  },
+  "jenis": "intisari-bab",
+  "isi": {
+    "inti": "Menurut Syaikh Nawawi, syuf'ah adalah hak memiliki secara paksa bagi sekutu lama atas bagian sekutu baru pada tanah beserta ikutannya, untuk menolak mudarat pembagian dan buruknya persekutuan.",
+    "ringkasan": "Penulis mendefinisikan syuf'ah dan tujuannya, yaitu menolak mudarat biaya pembagian, pembuatan fasilitas baru, atau buruknya persekutuan. Ia membatasinya pada sekutu pemilik dalam penjualan tanah beserta ikutannya, seperti bangunan, pohon, dan buah yang belum diserbuki bila disyaratkan masuk, dengan perbedaan asy-Syabramallisi dan Ibnu Hajar. Lalu ia merangkum tiga rukunnya beserta syarat masing-masing, mengecualikan tetangga dan penerima wakaf, dan menjelaskan bahwa sighat bukan rukun melainkan syarat kepemilikan.",
+    "gagasan": [
+      {
+        "judul": "Syuf'ah hanya untuk sekutu pada tanah beserta ikutannya, menurut penulis",
+        "isi": "Penulis mendefinisikan syuf'ah sebagai hak memiliki secara paksa yang tetap bagi sekutu lama atas sekutu baru pada barang yang dimiliki dengan imbalan, dengan harga yang dipakai untuk memilikinya. Tujuannya menolak mudarat biaya pembagian dan pembuatan fasilitas baru, atau mudarat buruknya persekutuan. Syuf'ah hanya tetap bagi sekutu yang memiliki pokok tanah, dalam penjualan tanah beserta ikutannya seperti bangunan, pintu terpasang, pohon, dan tanaman yang dipotong berulang. Buah yang belum diserbuki ikut bila disyaratkan masuk, sebagaimana diterangkan asy-Syabramallisi, berbeda dengan Ibnu Hajar.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [100002469, 100002470, 100002471, 100002473],
+        "soal": {
+          "tanya": "Apa mudarat yang hendak ditolak syuf'ah menurut penulis?",
+          "jawab": "Mudarat biaya pembagian dan pembuatan fasilitas baru, atau mudarat buruknya persekutuan."
+        }
+      },
+      {
+        "judul": "Tetangga tidak berhak syuf'ah karena bukan sekutu, menurut penulis",
+        "isi": "Menurut penulis, rukun syuf'ah tiga. Pengambil, yaitu sekutu lama yang memiliki bagian, walau mukatab atau masjid yang punya bagian bukan wakaf, yang diambilkan oleh nazirnya; tetangga dan penerima wakaf tidak berhak. Yang diambil, yaitu tanah beserta ikutannya. Yang diambil darinya, dengan syarat sebab kepemilikannya datang sesudah sebab kepemilikan pengambil. Sighat tidak dihitung rukun, karena hanya wajib saat pemilikan, sehingga ia syarat kepemilikan.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [100002474, 100002475],
+        "soal": {
+          "tanya": "Mengapa sighat tidak dihitung rukun syuf'ah menurut penulis?",
+          "jawab": "Karena sighat hanya wajib saat pemilikan, sehingga ia syarat kepemilikan, bukan rukun."
+        }
+      }
+    ],
+    "kutipan": [
+      {
+        "gagasan": 1,
+        "passage_id": 100002469,
+        "char_start": 6,
+        "char_end": 102,
+        "terjemahan": "Hak memiliki secara paksa yang tetap bagi sekutu lama atas sekutu baru pada barang yang dimiliki dengan imbalan, dengan harga yang dipakai untuk memilikinya, untuk menolak mudarat."
+      }
+    ],
+    "istilah": []
+  }
+}

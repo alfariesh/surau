@@ -1,0 +1,78 @@
+{
+  "format": "surau-konten/1",
+  "edition_id": 10,
+  "section_id": 1000042,
+  "lang": "id",
+  "versi": 1,
+  "menggantikan": null,
+  "status": "draf",
+  "asal": {
+    "pembuat": "claude-code",
+    "model": "claude-opus-5-5",
+    "plugin": "surau-redaksi@0.2.3",
+    "skill": "intisari-bab@1",
+    "operator": "agen",
+    "dibuat": "2026-11-28T03:35:26+07:00"
+  },
+  "periksa": {
+    "mandiri": [
+      {
+        "ke": 1,
+        "nilai": "benar",
+        "catatan": "p2527-p2530: definisi termasuk hak khusus, dosa besar, dalil disebut tanpa isi ayat, dan kewajiban segera mengembalikan walau remeh sesuai teks."
+      },
+      {
+        "ke": 2,
+        "nilai": "benar",
+        "catatan": "p2531-p2533: nilai tertinggi sejak ghasab sampai rusak dan alasannya, mata uang, ganti mitsli, air di padang pasir, batasan mitsli, dan pendapat ar-Ramli sesuai teks."
+      }
+    ],
+    "independen": null,
+    "kode": {
+      "aturan": "konten@1",
+      "lolos": true,
+      "sumber_sha256": "a2d45f116ce7bf8d7ef3799d7e42aa83bdfa33bf962002aeea2b50d1a829849c",
+      "draf_sha256": "3a55674bb197799c769a38c3bc3bad480095dc9f71936ece5e855e2de9dbd890",
+      "waktu": "2026-11-27T20:44:11.651Z"
+    }
+  },
+  "jenis": "intisari-bab",
+  "isi": {
+    "inti": "Menurut Syaikh Nawawi, ghasab adalah menguasai hak orang lain secara zalim, termasuk dosa besar, dan peng-ghasab wajib segera mengembalikan atau mengganti dengan nilai tertinggi atau barang serupa.",
+    "ringkasan": "Penulis mendefinisikan ghasab, memasukkan hak khusus dan manfaat ke dalamnya, menyebutnya dosa besar, dan menyebut dalil keharamannya dari ayat dan riwayat. Ia lalu menjelaskan kewajiban peng-ghasab mengembalikan barang dengan segera walau biayanya besar, ganti rugi barang mutaqawwim dengan nilai tertinggi sejak ghasab sampai rusak, mata uang yang dipakai, ganti rugi budak dan hewan buruan, ganti rugi barang mitsli dengan barang serupa, pengecualian air di padang pasir, dan batasan barang mitsli beserta pendapat ar-Ramli tentang cuka kurma.",
+    "gagasan": [
+      {
+        "judul": "Peng-ghasab wajib segera mengembalikan walau barangnya remeh, menurut penulis",
+        "isi": "Penulis mendefinisikan ghasab sebagai menguasai hak orang lain dengan cara zalim, termasuk hak khusus dan manfaat, seperti anjing buruan, kulit bangkai, hak membatasi tanah, dan hak orang yang duduk di pasar, masjid, atau jalan. Ia menyebut ghasab termasuk dosa besar dan berdalil dengan ayat dan riwayat. Peng-ghasab wajib segera mengembalikan barang bergerak saat mampu, walau biayanya besar, walau barang itu tidak bernilai harta seperti sebutir gandum, dan walau pemiliknya tidak meminta; pada tanah dan bangunan, ia wajib keluar dengan niat tidak kembali dan memberi pemilik kuasa atasnya.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [100002527, 100002528, 100002530],
+        "soal": {
+          "tanya": "Apakah peng-ghasab tetap wajib mengembalikan sebutir gandum, menurut penulis?",
+          "jawab": "Ya, ia wajib segera mengembalikannya walau tidak bernilai harta dan pemiliknya tidak meminta."
+        }
+      },
+      {
+        "judul": "Barang mutaqawwim diganti dengan nilai tertinggi selama di-ghasab, menurut penulis",
+        "isi": "Menurut penulis, barang mutaqawwim yang rusak, seperti pakaian dan hewan, diganti dengan nilai tertingginya sejak di-ghasab sampai rusak, karena selama nilainya naik ia tetap dituntut mengembalikan. Nilainya memakai mata uang negeri tempat rusak, atau negeri yang nilainya lebih tinggi bila barang dipindahkan. Barang mitsli diganti dengan barang serupa kecuali keduanya rela dengan nilainya; bila barang serupa tidak lagi bernilai, seperti air yang dirusak di padang pasir, wajib nilainya di tempat perusakan. Barang mitsli adalah yang boleh dipesan dan bisa diukur dengan takaran atau timbangan, dan al-mu'tamad menurut ar-Ramli, cuka kurma termasuk mitsli.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [100002531, 100002532, 100002533],
+        "soal": {
+          "tanya": "Mengapa peng-ghasab menanggung nilai tertinggi barang menurut penulis?",
+          "jawab": "Karena selama nilainya naik ia tetap peng-ghasab yang dituntut mengembalikan, lalu tidak mengembalikannya."
+        }
+      }
+    ],
+    "kutipan": [
+      {
+        "gagasan": 1,
+        "passage_id": 100002527,
+        "char_start": 0,
+        "char_end": 55,
+        "terjemahan": "Ghasab adalah menguasai hak orang lain dengan cara zalim."
+      }
+    ],
+    "istilah": []
+  }
+}

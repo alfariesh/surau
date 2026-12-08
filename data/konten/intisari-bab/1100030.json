@@ -1,0 +1,118 @@
+{
+  "format": "surau-konten/1",
+  "jenis": "intisari-bab",
+  "lang": "id",
+  "edition_id": 11,
+  "section_id": 1100030,
+  "versi": 1,
+  "menggantikan": null,
+  "status": "draf",
+  "isi": {
+    "inti": "Ash-Shafuri menukil riwayat dan ucapan ulama tentang keutamaan lapar dan bahaya kenyang, lalu menjawab sendiri mengapa Nabi Musa as. tidak lapar dalam satu perjalanan tetapi lapar dalam perjalanan lain.",
+    "ringkasan": "Penulis membuka dengan larangan berlebihan dan masalah fikih tentang budak mukatab, lalu menukil sabda-sabda tentang keutamaan lapar dan celaan kenyang serta keterangan kitab kedokteran tentang bahaya makan berlebihan. Ia menyebut adab dan doa makan, keutamaan adas, dan kisah Nabi Isa as. yang munajatnya terputus karena teringat roti. Sesudahnya ia menukil bahwa kenyang termasuk perkara yang dibenci dan pembagian bid'ah menurut Ibnu Abd as-Salam, lalu menjawab persoalan lapar Nabi Musa as. dengan jawaban para ulama dan jawabannya sendiri.",
+    "gagasan": [
+      {
+        "judul": "Lapar lebih utama dan kenyang tercela, menurut riwayat yang dinukil penulis",
+        "isi": "Penulis menukil masalah fikih bahwa berlapang dalam makanan dan pakaian dibolehkan kecuali bagi budak mukatab, beserta keterangan Abu Muhammad al-Juwaini tentang akad kitabah. Lalu ia menukil sabda-sabda yang memuji lapar: berjihad melawan diri dengan lapar dan haus berpahala seperti mujahid, yang paling tinggi kedudukannya adalah yang paling lama lapar dan berpikir, makan dua kali sehari termasuk berlebihan, dan yang paling kenyang di dunia paling lama lapar di akhirat. Ia juga menukil al-Ghazali dalam Ihya bahwa makan dalam keadaan kenyang mewariskan penyakit belang.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [110000397],
+        "soal": {
+          "tanya": "Siapa yang dikecualikan dari bolehnya berlapang dalam makanan dan pakaian menurut masalah fikih yang dinukil penulis?",
+          "jawab": "Budak mukatab yang sedang mencicil kemerdekaannya."
+        }
+      },
+      {
+        "judul": "Makan berlebihan merusak badan, menurut kitab kedokteran yang dinukil penulis",
+        "isi": "Penulis menukil dari Zad al-Musafir, yang ia sebut kitab kedokteran yang baik, bahwa kekenyangan karena banyak makan termasuk bahaya terbesar bagi badan. Perubahan makanan dalam perut punya beberapa sebab: makanan terlalu banyak sampai panas lambung padam seperti api kecil yang padam oleh kayu bakar yang banyak, watak orang itu, dan kekuatan anggota badannya. Bila tanda lemah seluruh badan muncul, ia dianjurkan muntah, dibantu minum air hangat. Ia menukil pula doa bagi orang yang sering sakit, adab makan berjamaah, dan basmalah bertahap pada tiga suapan pertama.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [110000397, 110000398],
+        "soal": {
+          "tanya": "Dengan perumpamaan apa kitab kedokteran yang dinukil penulis menjelaskan makanan terlalu banyak bagi lambung?",
+          "jawab": "Seperti api kecil yang padam karena kayu bakar yang terlalu banyak."
+        }
+      },
+      {
+        "judul": "Munajat Nabi Isa terputus karena teringat roti, dalam kisah yang dinukil penulis",
+        "isi": "Penulis menukil al-Halimi bahwa adas dengan minyak zaitun adalah makanan orang saleh karena badan tidak menjadi berat sehingga ringan untuk ibadah, lalu menukil faedah pengobatan adas dan ketumbar. Ia menyebut kisah Nabi Isa as. yang bermunajat enam puluh pagi tanpa terlintas keinginan makan roti; ketika keinginan itu terlintas, munajatnya terputus dan ia menangis. Seorang tua yang dimintai doa berkata, bila sejak mengenal Allah ia pernah teringat roti, janganlah Allah mengampuninya. Ia juga menukil tafsir bahwa Yusuf as. diam-diam memakan roti saudaranya dan menyedekahkan rotinya sendiri.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [110000398, 110000399],
+        "soal": {
+          "tanya": "Berapa lama Nabi Isa bermunajat tanpa teringat roti menurut kisah yang dinukil penulis?",
+          "jawab": "Ia bermunajat selama enam puluh pagi."
+        }
+      },
+      {
+        "judul": "Kenyang termasuk bid'ah pertama sesudah Nabi saw., menurut sebagian ulama yang dinukil penulis",
+        "isi": "Penulis menukil al-Qurthubi bahwa tidak ada yang Allah bolehkan tetapi Ia benci kecuali talak dan kenyang, dan ulama lain yang menyebut kenyang sebagai bid'ah pertama sesudah Nabi saw. Lalu ia menukil pembagian bid'ah menurut Ibnu Abd as-Salam: wajib seperti ilmu nahwu untuk membaca hadits dan membantah Qadariyah serta Mujassimah, haram seperti mazhab kedua golongan itu, sunah seperti tarawih dan membangun madrasah, makruh seperti menghias masjid dan mushaf, serta mubah seperti berjabat tangan sesudah shalat.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [110000399, 110000400],
+        "soal": {
+          "tanya": "Ke dalam berapa bagian Ibnu Abd as-Salam membagi bid'ah menurut nukilan penulis?",
+          "jawab": "Lima bagian: wajib, haram, sunah, makruh, dan mubah."
+        }
+      },
+      {
+        "judul": "Lapar Nabi Musa mengikuti kesesuaian dua kedudukan, menurut jawaban ash-Shafuri sendiri",
+        "isi": "Ash-Shafuri mengangkat persoalan mengapa Nabi Musa as. berjalan empat puluh hari ke Thur tanpa lapar, tetapi lapar dalam perjalanan singkat menemui Khidhir. Ia menukil beberapa jawaban: perjalanan pertama adalah perjalanan rindu menuju munajat yang dibangun di atas puasa, sedangkan yang kedua perjalanan adab, atau yang pertama untuk mengajar. Lalu ia memberi jawabannya sendiri: kedudukan munajat sesuai dengan meninggalkan makan dan minum karena Tuhannya bersifat demikian, sedangkan kedudukan Musa dan Khidhir dalam hal makan sama, sehingga ia merasakan lapar. Ia menutup dengan ucapan Ibrahim bin Adham bahwa maksiat jauh dari orang lapar dan dekat dengan orang kenyang.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [110000399, 110000400],
+        "soal": {
+          "tanya": "Apa jawaban ash-Shafuri sendiri tentang mengapa Nabi Musa tidak lapar saat menuju munajat di Thur?",
+          "jawab": "Kedudukan munajat sesuai dengan meninggalkan makan dan minum, karena Tuhannya bersifat demikian."
+        }
+      }
+    ],
+    "kutipan": [],
+    "istilah": []
+  },
+  "asal": {
+    "pembuat": "claude-code",
+    "model": "claude-opus-5-5",
+    "plugin": "surau-redaksi@0.2.3",
+    "skill": "intisari-bab@1",
+    "operator": "agen",
+    "dibuat": "2026-11-28T03:45:05+07:00"
+  },
+  "periksa": {
+    "mandiri": [
+      {
+        "ke": 1,
+        "nilai": "benar",
+        "catatan": "p397: mukatab dikecualikan, sabda-sabda tentang lapar, makan dua kali sehari termasuk berlebihan, dan nukilan al-Ghazali dalam Ihya tentang belang sesuai teks; al-Ghazali hanya sebagai yang dinukil."
+      },
+      {
+        "ke": 2,
+        "nilai": "benar",
+        "catatan": "p397-p398: Zad al-Musafir, tiga sebab perubahan makanan, perumpamaan api dan kayu, anjuran muntah dan air hangat, doa bagi orang sakit, dan basmalah bertahap sesuai teks."
+      },
+      {
+        "ke": 3,
+        "nilai": "benar",
+        "catatan": "p398-p399: al-Halimi tentang adas, kisah Nabi Isa enam puluh pagi, ucapan orang tua, dan tafsir roti Yusuf sesuai teks."
+      },
+      {
+        "ke": 4,
+        "nilai": "benar",
+        "catatan": "p399-p400: al-Qurthubi talak dan kenyang, bid'ah pertama, lima bagian bid'ah Ibnu Abd as-Salam dengan contoh-contohnya sesuai teks."
+      },
+      {
+        "ke": 5,
+        "nilai": "benar",
+        "catatan": "p399-p400: persoalan lapar Musa, jawaban-jawaban yang dinukil, dan jawaban penulis sendiri (qala mu'allifuhu ... wa 'indi jawab akhar) tentang kesesuaian dua kedudukan sesuai teks; sikap author tepat."
+      }
+    ],
+    "independen": null,
+    "kode": {
+      "aturan": "konten@1",
+      "lolos": true,
+      "sumber_sha256": "f4257a16e97e9153da64ce97591735e1960a14f0c1b47f2e2e3554bccb2af61d",
+      "draf_sha256": "8362cad3d35f22a23ebb8ec0e2c85e24221b1e51d3ee7775fd17173831086ad9",
+      "waktu": "2026-11-27T20:51:10.918Z"
+    }
+  }
+}

@@ -1,0 +1,150 @@
+{
+  "format": "surau-konten/1",
+  "jenis": "intisari-bab",
+  "lang": "id",
+  "edition_id": 11,
+  "section_id": 1100023,
+  "versi": 1,
+  "menggantikan": null,
+  "status": "draf",
+  "isi": {
+    "inti": "Ash-Shafuri menukil riwayat tentang keutamaan menyayangi anak yatim dan ancaman memakan hartanya, lalu meluas ke larangan memata-matai, namimah, dan hasad, disertai masalah fikih dan kisah-kisah.",
+    "ringkasan": "Penulis membuka dengan ayat dan sabda tentang memuliakan anak yatim, kisah pendosa yang selamat karena memberi pakaian kepada yatim, dan masalah fikih tentang yatim dan larangan memisahkan anak dari ibunya. Ia menukil ancaman bagi pemakan harta yatim, kisah Umar ra. dengan orang yang minum khamr, dan keutamaan menutup aib. Pembahasan lalu beralih ke namimah: berita pengadu domba tidak diterima kecuali dalam sepuluh masalah, ancaman hasad, dua penghuni kubur, masalah istinja, serta kisah serigala dengan Nabi Ya'qub as. dan kisah Nabi Musa as. meminta hujan.",
+    "gagasan": [
+      {
+        "judul": "Menyayangi anak yatim melunakkan hati, menurut riwayat yang dinukil penulis",
+        "isi": "Ash-Shafuri menukil penjelasan ats-Tsa'labi bahwa menghardik yatim berarti menekan dan mendorongnya dari haknya. Ia menukil sabda bahwa Allah tidak mengazab orang yang menyayangi yatim dan melembutkan tutur kata kepadanya, bahwa rumah terbaik kaum muslimin adalah rumah yang di dalamnya ada yatim yang diperlakukan baik, dan nasihat kepada Abu ad-Darda' ra. yang mengeluhkan kerasnya hati agar menyayangi yatim, mengusap kepalanya, dan memberinya makan. Ia juga menukil bahwa setiap helai rambut yang diusap karena Allah bernilai sepuluh kebaikan, dan orang yang berbuat baik kepada yatim bersama Nabi saw. di surga seperti dua jari.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [110000336],
+        "soal": {
+          "tanya": "Apa nasihat yang diberikan kepada Abu ad-Darda' ra. ketika ia mengeluhkan kerasnya hati, dalam riwayat yang dinukil penulis?",
+          "jawab": "Menyayangi anak yatim, mengusap kepalanya, dan memberinya makan dari makanannya sendiri."
+        }
+      },
+      {
+        "judul": "Tangis anak yatim dan harta yatim membawa akibat besar, menurut riwayat yang dinukil penulis",
+        "isi": "Penulis menyebut kisah seorang lelaki yang banyak bermaksiat lalu memberi pakaian kepada seorang yatim; dalam mimpinya ia digiring ke neraka, lalu yatim itu memintanya dilepaskan dan terdengar seruan agar ia dilepas sebagai penghormatan kepada yatim. Ia menukil riwayat bahwa tangis yatim mengguncang Arasy dan orang yang mendiamkan serta menyenangkannya akan diridhai pada hari kiamat. Menurut as-Suddi yang ia nukil, pemakan harta yatim secara zalim akan mengeluarkan api dari seluruh lubang tubuhnya pada hari kiamat.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [110000336],
+        "soal": {
+          "tanya": "Apa yang terjadi pada pemakan harta yatim secara zalim pada hari kiamat menurut as-Suddi yang dinukil penulis?",
+          "jawab": "Api keluar dari seluruh lubang tubuhnya pada hari kiamat."
+        }
+      },
+      {
+        "judul": "Anak tidak boleh dipisahkan dari ibunya sebelum mumayyiz, menurut ar-Raudhah yang dinukil penulis",
+        "isi": "Penulis menukil dari ar-Raudhah bahwa orang yang bernazar memberi pakaian kepada anak yatim tidak cukup memberikannya kepada yatim dzimmi. Yatim pada manusia ialah anak kecil yang tidak berayah, sedangkan pada hewan ialah yang tidak beribu. Haram memisahkan hewan dari anaknya tanpa penyembelihan sebelum anak itu tidak lagi butuh susunya, dan memisahkan anak manusia dari ibunya sebelum mumayyiz tanpa pembebasan atau wasiat. Nenek, ketika ibu tiada, seperti ibu, demikian pula ayah menurut pendapat yang lebih kuat.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [110000336],
+        "soal": {
+          "tanya": "Kapan anak manusia boleh dipisahkan dari ibunya menurut masalah yang dinukil penulis dari ar-Raudhah?",
+          "jawab": "Sesudah anak itu mumayyiz; sebelum itu haram tanpa pembebasan atau wasiat."
+        }
+      },
+      {
+        "judul": "Umar memaafkan orang yang menegurnya karena memata-matai, dalam kisah yang dinukil penulis",
+        "isi": "Ash-Shafuri menyebut kisah Umar bin al-Khaththab ra. yang berkeliling Madinah pada malam hari, melihat seorang tua minum khamr, lalu memanjat dinding rumahnya. Orang itu berkata bahwa ia bermaksiat dalam satu perkara, sedangkan Umar dalam tiga, dan berdalil dengan tiga ayat tentang memata-matai, masuk rumah dari pintunya, dan meminta izin serta memberi salam. Umar memaafkannya dan keluar sambil mencela dirinya sendiri bila Allah tidak mengampuninya. Penulis lalu menukil sabda tentang keutamaan menutup aib saudara dan ancaman bagi yang membukanya.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [110000337],
+        "soal": {
+          "tanya": "Dalam berapa perkara orang tua itu menyebut Umar bermaksiat dalam kisah yang dinukil penulis?",
+          "jawab": "Dalam tiga perkara, sedangkan ia sendiri dalam satu perkara."
+        }
+      },
+      {
+        "judul": "Berita pengadu domba tidak diterima kecuali dalam sepuluh masalah, menurut para ulama yang dinukil",
+        "isi": "Penulis menukil para ulama bahwa orang yang dibawakan namimah wajib tidak membenarkannya, karena pembawanya fasik dan beritanya tidak diterima, kecuali dalam sepuluh masalah yang dihimpun Ibnu al-'Imad dan ditambah al-Asnawi, di antaranya imam yang memberi tahu makmum bahwa ia musafir, azan, perempuan yang mengabarkan selesainya iddah, dan pengakuan atas diri sendiri. Ia menukil kisah Umar bin Abdul Aziz yang menjawab seorang pembawa berita dengan dua kemungkinan sampai orang itu bertaubat, dan kisah Nabi Musa as. yang melihat seseorang di naungan Arasy karena tidak dengki, tidak durhaka kepada orang tua, dan tidak berbuat namimah.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [110000337, 110000338],
+        "soal": {
+          "tanya": "Mengapa berita pembawa namimah tidak diterima menurut para ulama yang dinukil penulis?",
+          "jawab": "Karena pembawanya fasik, kecuali dalam sepuluh masalah yang disebutkan."
+        }
+      },
+      {
+        "judul": "Hasad memakan kebaikan dan namimah menyebabkan azab kubur, menurut riwayat yang dinukil penulis",
+        "isi": "Penulis menukil sabda bahwa hasad memakan kebaikan seperti api memakan kayu bakar, dan dari Hadi al-Qulub ath-Thahirah bahwa pendengki hanya mendapat celaan di majelis, laknat dari malaikat, dan kesulitan saat sakaratul maut. Ia menukil kisah Abu Hurairah ra. tentang dua penghuni kubur yang diazab karena dosa yang dianggap ringan: yang satu tidak bersuci dari kencing dan yang lain berbuat namimah. Ia lalu menyebut beberapa masalah istinja, misalnya bahwa memadukan air dan batu lebih utama dan bila memilih salah satunya air lebih utama.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [110000338, 110000339],
+        "soal": {
+          "tanya": "Karena dosa apa dua penghuni kubur itu diazab dalam kisah Abu Hurairah ra. yang dinukil penulis?",
+          "jawab": "Yang satu tidak bersuci dari kencing, dan yang lain menyakiti manusia dengan lisannya serta berbuat namimah."
+        }
+      },
+      {
+        "judul": "Serigala dan Bani Israil enggan berbuat namimah, menurut kisah-kisah yang dinukil penulis",
+        "isi": "Ash-Shafuri menyebut kisah serigala yang datang memberi ucapan selamat ketika Nabi Ya'qub as. berkumpul kembali dengan Nabi Yusuf as.; ditanya mengapa tidak mengabarkannya, serigala menjawab bahwa ia takut berbuat namimah. Ia juga menukil dari Ka'ab al-Ahbar bahwa doa minta hujan Nabi Musa as. tidak dikabulkan karena ada seorang pengadu domba, dan ketika Musa meminta orang itu ditunjukkan, disebutkan bahwa Allah melarang namimah sehingga tidak akan menjadi pengadu domba; mereka pun bertaubat lalu hujan turun.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [110000339, 110000340, 110000341],
+        "soal": {
+          "tanya": "Mengapa doa minta hujan Nabi Musa as. tidak dikabulkan dalam kisah dari Ka'ab al-Ahbar yang dinukil penulis?",
+          "jawab": "Karena di tengah Bani Israil ada seorang pengadu domba."
+        }
+      }
+    ],
+    "kutipan": [],
+    "istilah": []
+  },
+  "asal": {
+    "pembuat": "claude-code",
+    "model": "claude-opus-5-5",
+    "plugin": "surau-redaksi@0.2.3",
+    "skill": "intisari-bab@1",
+    "operator": "agen",
+    "dibuat": "2026-11-28T04:15:00+07:00"
+  },
+  "periksa": {
+    "mandiri": [
+      {
+        "ke": 1,
+        "nilai": "benar",
+        "catatan": "p336: ats-Tsa'labi, sabda tentang menyayangi yatim, rumah terbaik, nasihat kepada Abu ad-Darda', sepuluh kebaikan per helai rambut, dan dua jari di surga sesuai teks."
+      },
+      {
+        "ke": 2,
+        "nilai": "benar",
+        "catatan": "p336: kisah pendosa yang memberi pakaian, tangis yatim mengguncang Arasy, dan as-Suddi tentang api dari lubang tubuh sesuai teks."
+      },
+      {
+        "ke": 3,
+        "nilai": "benar",
+        "catatan": "p336: masalah dari ar-Raudhah (nazar pakaian, definisi yatim, larangan memisahkan, nenek dan ayah) sesuai teks."
+      },
+      {
+        "ke": 4,
+        "nilai": "benar",
+        "catatan": "p337: kisah Umar dan orang tua (satu vs tiga perkara, tiga ayat disebut temanya saja) dan faedah menutup aib sesuai teks."
+      },
+      {
+        "ke": 5,
+        "nilai": "benar",
+        "catatan": "p337-p338: berita pengadu domba tidak diterima kecuali sepuluh masalah (Ibnu al-'Imad, al-Asnawi), Umar bin Abdul Aziz, dan Musa di naungan Arasy sesuai teks."
+      },
+      {
+        "ke": 6,
+        "nilai": "benar",
+        "catatan": "p338-p339: hasad memakan kebaikan, Hadi al-Qulub, kisah dua kubur (kencing dan namimah), dan masalah istinja sesuai teks."
+      },
+      {
+        "ke": 7,
+        "nilai": "benar",
+        "catatan": "p339-p341: kisah serigala dengan Ya'qub (takut namimah) dan kisah Musa meminta hujan dari Ka'ab al-Ahbar sesuai teks."
+      }
+    ],
+    "independen": null,
+    "kode": {
+      "aturan": "konten@1",
+      "lolos": true,
+      "sumber_sha256": "fb4b606a9410a270b9ad89a382d037bceec98ceced9ce91ea8d150cdb76a9462",
+      "draf_sha256": "3e4759a4bdfbf83979f2e8164bc8f5716b545f2462ac5bc11766943e447c94b6",
+      "waktu": "2026-11-27T20:53:34.527Z"
+    }
+  }
+}

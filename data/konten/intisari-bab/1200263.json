@@ -1,0 +1,94 @@
+{
+  "format": "surau-konten/1",
+  "jenis": "intisari-bab",
+  "lang": "id",
+  "edition_id": 12,
+  "section_id": 1200263,
+  "versi": 1,
+  "menggantikan": null,
+  "status": "draf",
+  "isi": {
+    "inti": "Menurut al-Ghazali, cabang qiyas punya lima syarat, antara lain illat pokok ada padanya walau hanya diduga, hukumnya sama jenis dan kadarnya, dan cabang itu tidak dinash.",
+    "ringkasan": "Al-Ghazali menyebut lima syarat cabang. Illat pokok harus ada pada cabang, dan menurutnya cukup bila adanya diduga, berbeda dengan suatu kaum. Syarat bahwa cabang tidak lebih dahulu dari pokok ia rinci antara jalan dalalah dan jalan ta'lil. Hukum cabang tidak boleh berbeda jenis, lebih, atau kurang dari hukum pokok. Syarat Abu Hasyim bahwa hukum cabang harus sudah ada secara garis besar dalam nash ia tolak, dan cabang tidak boleh sudah dinash.",
+    "gagasan": [
+      {
+        "judul": "Illat pokok cukup diduga ada pada cabang, menurut al-Ghazali",
+        "isi": "Syarat pertama cabang adalah illat pokok ada padanya. Menurut al-Ghazali, bila adanya tidak pasti tetapi diduga, hukumnya tetap sah. Suatu kaum menolak karena keikutsertaan cabang dalam illat tidak diketahui; penulis menilainya lemah. Contohnya, bila najis adalah illat batalnya jual beli kulit bangkai, anjing diqiyaskan kepadanya bila najisnya tetap dengan dalil zhanni. Begitu pula air banyak yang berubah karena najis lalu diberi tanah: bila tanah hanya menutupi seperti za'faran, najisnya tidak hilang, sedangkan bila menghilangkan seperti tiupan angin, najisnya hilang. Dalam perkara ini zhan sama dengan ilmu.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [120002728],
+        "soal": {
+          "tanya": "Mengapa al-Ghazali menilai lemah pendapat yang menolak illat yang hanya diduga ada pada cabang?",
+          "jawab": "Karena dalam perkara ini zhan sama dengan ilmu, seperti najisnya anjing yang tetap dengan dalil zhanni."
+        }
+      },
+      {
+        "judul": "Cabang yang lebih dahulu dari pokok tetap bisa diqiyaskan lewat jalan dalalah, menurut al-Ghazali",
+        "isi": "Syarat kedua yang disebut adalah cabang tidak lebih dahulu tetap daripada pokok, seperti mengqiyaskan wudhu kepada tayamum dalam niat padahal tayamum disyariatkan belakangan. Al-Ghazali meragukan syarat ini. Bila lewat jalan dalalah, dalil boleh datang sesudah yang ditunjukkannya, sebagaimana barunya alam menunjukkan Pencipta yang qadim. Bila lewat jalan ta'lil, memang tidak lurus karena hukum muncul bersama munculnya illat. Namun bisa berpindah ke jalan istidlal: syariat menetapkan hukum tayamum sesuai illat itu menunjukkan illat itu diperhitungkan, kecuali bila ada dalil lain bagi illat wudhu.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [120002729, 120002730],
+        "soal": {
+          "tanya": "Mengapa al-Ghazali meragukan syarat bahwa cabang tidak boleh lebih dahulu dari pokok?",
+          "jawab": "Dalam jalan dalalah, dalil boleh datang sesudah yang ditunjukkannya, seperti barunya alam menunjukkan Pencipta yang qadim."
+        }
+      },
+      {
+        "judul": "Hukum cabang tidak boleh berbeda jenis atau kadar dari hukum pokok, menurut al-Ghazali",
+        "isi": "Syarat ketiga: hukum cabang tidak berbeda dari hukum pokok dalam jenis, tambahan, atau kekurangan, sebab qiyas adalah memindahkan hukum dari satu tempat ke tempat lain, dan menurut al-Ghazali tidak mungkin berubah karena dipindahkan. Karena itu ucapan bahwa modal sudah mencapai tingkat tertinggi benda, maka barang salam harus mencapai tingkat tertinggi utang, dengan mengqiyaskan satu imbalan kepada imbalan lain, bukan bentuk qiyas. Itu menyamakan cabang dengan pokok untuk menetapkan hukum yang justru berbeda.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [120002731],
+        "soal": {
+          "tanya": "Mengapa memindahkan hukum lewat qiyas tidak boleh mengubah jenis atau kadarnya menurut al-Ghazali?",
+          "jawab": "Karena qiyas hanyalah memindahkan hukum dari satu tempat ke tempat lain tanpa mengubahnya."
+        }
+      },
+      {
+        "judul": "Syarat Abu Hasyim bahwa hukum cabang harus ada secara garis besar dalam nash ditolak al-Ghazali",
+        "isi": "Abu Hasyim mensyaratkan hukum cabang sudah tetap secara garis besar dengan nash walau rinciannya belum. Alasannya, seandainya syariat tidak menyebut warisan kakek secara garis besar, para sahabat tidak akan membahas warisan kakek bersama saudara. Al-Ghazali menilai syarat ini rusak, karena para sahabat mengqiyaskan ucapan engkau haram bagiku kepada zhihar, talak, dan sumpah, padahal tidak ada hukum tentangnya, baik umum maupun khusus. Menurutnya, hukum yang tetap pada pokok dengan suatu illat ikut berpindah bersama illat itu bagaimana pun keadaannya.",
+        "sikap": "refuted",
+        "jenis": "idea",
+        "dasar": [120002732, 120002733],
+        "soal": {
+          "tanya": "Apa bantahan al-Ghazali atas syarat yang diajukan Abu Hasyim?",
+          "jawab": "Para sahabat mengqiyaskan ucapan engkau haram bagiku kepada zhihar, talak, dan sumpah tanpa nash garis besar."
+        }
+      },
+      {
+        "judul": "Cabang yang sudah dinash tidak dicari hukumnya dengan qiyas, menurut al-Ghazali",
+        "isi": "Syarat kelima: cabang tidak dinash, karena hukum dicari lewat qiyas hanya bila tidak ada nash. Ditanyakan mengapa kafarat zhihar diqiyaskan kepada kafarat pembunuhan dalam syarat budak beriman, padahal zhihar juga dinash dan kata budak mencakup yang kafir. Al-Ghazali menjawab bahwa kata budak bukan nash tentang cukupnya budak kafir, hanya zhahir, seperti pada budak yang cacat. Illat syarat iman pada kafarat pembunuhan mengkhususkan keumuman ayat zhihar, sehingga cukupnya budak kafir tidak lagi dinash dan hukumnya dicari dengan qiyas.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [120002734],
+        "soal": {
+          "tanya": "Mengapa qiyas kafarat zhihar kepada kafarat pembunuhan tidak melanggar syarat kelima menurut al-Ghazali?",
+          "jawab": "Kata budak hanya zhahir, bukan nash, tentang cukupnya budak kafir, sehingga hukumnya boleh dicari dengan qiyas."
+        }
+      }
+    ],
+    "kutipan": [
+      {
+        "gagasan": 4,
+        "passage_id": 120002733,
+        "char_start": 198,
+        "char_end": 295,
+        "terjemahan": "Bahkan hukum, bila sudah tetap pada pokok dengan suatu illat, ikut berpindah bersama berpindahnya illat itu bagaimana pun keadaannya."
+      }
+    ],
+    "istilah": []
+  },
+  "asal": {
+    "pembuat": "claude-code",
+    "model": "claude-opus-5-5",
+    "plugin": "surau-redaksi@0.2.3",
+    "skill": "intisari-bab@1",
+    "operator": "agen",
+    "dibuat": "2026-11-28T03:56:09+07:00"
+  },
+  "periksa": {
+    "mandiri": [],
+    "independen": null,
+    "kode": null
+  }
+}

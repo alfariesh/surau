@@ -1,0 +1,86 @@
+{
+  "format": "surau-konten/1",
+  "jenis": "intisari-bab",
+  "lang": "id",
+  "edition_id": 11,
+  "section_id": 1100042,
+  "versi": 1,
+  "menggantikan": null,
+  "status": "draf",
+  "isi": {
+    "inti": "Ash-Shafuri menukil makna tawakal, kisah-kisah tentang rezeki yang Allah antarkan kepada orang yang bersandar kepada-Nya, lalu membedakan tawakal, taslim, dan tafwidh.",
+    "ringkasan": "Ash-Shafuri membuka pasal dengan ayat dan sabda tentang tawakal, serta ucapan al-Hasan al-Bashri bahwa tawakal ialah rida terhadap perbuatan Allah. Ia menukil kisah orang berutang yang mengadukan perkaranya hanya kepada Allah, dua malaikat dan harta karun, semut Nabi Sulaiman as. yang membawa rezeki ulat di dasar laut, burung buta, dan gagak yang memberi makan orang yang diikat perampok. Ia menukil kisah kucing yang memberi makan kucing buta, kisah Nabi Isa as. dan para hawari, satu jawaban tentang matahari yang dikembalikan, lalu menutup dengan beda tawakal, taslim, dan tafwidh.",
+    "gagasan": [
+      {
+        "judul": "Allah mengantarkan rezeki kepada orang yang bersandar kepada-Nya, menurut kisah yang dinukil penulis",
+        "isi": "Ash-Shafuri menukil kisah orang Basrah yang berutang seribu dinar lalu mengadukan perkaranya kepada Allah di masjid Kufah, kemudian didatangi orang yang membawa tiga ribu dinar karena mimpi; ia menolak mengadukan perkaranya kecuali kepada Yang mengutus orang itu. Ia menukil kisah dua malaikat: satu menenggelamkan harta seorang lelaki, yang lain memindahkan harta itu ke rumah orang fakir, lalu keduanya dibalas istana karena yang kehilangan rida dan yang mendapat tidak bergembira dengan harta. Ia juga menukil kisah semut yang membawa rezeki ulat di dalam batu di laut, dan gagak yang memberi makan orang yang diikat perampok.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [110000519],
+        "soal": {
+          "tanya": "Mengapa pemilik harta dan orang fakir sama-sama diberi istana dalam kisah dua malaikat yang dinukil penulis?",
+          "jawab": "Pemilik harta rida dengan takdir saat hartanya hilang, dan orang fakir tidak bergembira dengan harta itu."
+        }
+      },
+      {
+        "judul": "Orang terbaik makan dari hasil tangannya, menurut kisah Nabi Isa as. yang dinukil penulis",
+        "isi": "Penulis menukil kisah dari Ibnu Khallikan tentang kucing yang lima kali mengambil suapan untuk kucing buta di rumah rusak, hingga Abu al-Hasan memutus diri kepada Allah dan meninggalkan usaha. Ia lalu menukil dari tafsir ar-Razi kisah para hawari yang meninggalkan pekerjaan menangkap ikan untuk mengikuti Nabi Isa as., diberi roti dan air, lalu bertanya siapa yang lebih utama dari mereka; Nabi Isa menjawab orang yang makan dari hasil tangannya sendiri. Ia juga menukil penafsiran Umar ra. bahwa beratnya bala ialah sedikit harta dan banyak tanggungan.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [110000520, 110000521],
+        "soal": {
+          "tanya": "Siapa yang disebut lebih utama oleh Nabi Isa as. ketika para hawari bertanya dalam kisah yang dinukil penulis?",
+          "jawab": "Orang yang makan dari hasil usaha tangannya sendiri."
+        }
+      },
+      {
+        "judul": "Tawakal, taslim, dan tafwidh punya makna berbeda, menurut jawaban penulis",
+        "isi": "Ash-Shafuri menukil ucapan al-Hasan al-Bashri bahwa tawakal ialah rida terhadap perbuatan Allah, yang ia jelaskan sebagai bersandarnya hati kepada Allah. Di akhir pasal ia menjawab pertanyaan tentang beda tiga istilah: tawakal ialah merasa tenang dengan janji Allah, taslim ialah merasa cukup dengan ilmu Allah, dan tafwidh ialah rida dengan ketetapan Allah. Sebelumnya ia juga menjawab mengapa matahari disebut dikembalikan untuk Nabi Sulaiman as. tetapi tidak untuk Nabi saw. saat tertidur, dengan jawaban yang ia nilai lebih baik bahwa Nabi saw. menguasai waktu sehingga shalat qadha sah.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [110000518, 110000519, 110000521, 110000523],
+        "soal": {
+          "tanya": "Apa makna tafwidh menurut jawaban penulis di akhir pasal tawakal?",
+          "jawab": "Tafwidh ialah rida dengan ketetapan Allah."
+        }
+      }
+    ],
+    "kutipan": [],
+    "istilah": []
+  },
+  "asal": {
+    "pembuat": "claude-code",
+    "model": "claude-opus-5-5",
+    "plugin": "surau-redaksi@0.2.3",
+    "skill": "intisari-bab@1",
+    "operator": "agen",
+    "dibuat": "2026-11-28T15:20:00+07:00"
+  },
+  "periksa": {
+    "mandiri": [
+      {
+        "ke": 1,
+        "nilai": "benar",
+        "catatan": "p519: orang Basrah berutang seribu dinar diberi tiga ribu, dua malaikat dan harta karun beserta alasan balasannya, semut dan ulat, serta gagak yang memberi makan orang terikat sesuai teks."
+      },
+      {
+        "ke": 2,
+        "nilai": "benar",
+        "catatan": "p520-p521: kucing dan kucing buta, Abu al-Hasan meninggalkan usaha, hawari dan jawaban Nabi Isa, serta tafsir Umar tentang beratnya bala sesuai teks."
+      },
+      {
+        "ke": 3,
+        "nilai": "benar",
+        "catatan": "p518-p519, p521, p523: definisi al-Hasan al-Bashri, jawaban penulis tentang matahari (jawaban kedua yang ia sebut lebih baik), dan beda tawakal, taslim, tafwidh sesuai teks."
+      }
+    ],
+    "independen": null,
+    "kode": {
+      "aturan": "konten@1",
+      "lolos": true,
+      "sumber_sha256": "f98813cd5698ad337260bd4b6407621b43f036b36f2b56e14d6e0028da8be6fd",
+      "draf_sha256": "c0b2555b41f326cb4df58f4e39ff36ef8c8af13594132d935ddff7764b4a878e",
+      "waktu": "2026-11-27T20:51:10.988Z"
+    }
+  }
+}

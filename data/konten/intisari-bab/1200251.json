@@ -1,0 +1,94 @@
+{
+  "format": "surau-konten/1",
+  "jenis": "intisari-bab",
+  "lang": "id",
+  "edition_id": 12,
+  "section_id": 1200251,
+  "versi": 1,
+  "menggantikan": null,
+  "status": "draf",
+  "isi": {
+    "inti": "Menurut al-Ghazali, illat bisa ditetapkan dari nash lewat tiga jalan: lafaz illat yang tegas, isyarat dan peringatan, serta penyusunan hukum atas sebab dengan syarat atau huruf fa'.",
+    "ringkasan": "Al-Ghazali membagi penetapan illat menjadi tiga, dan bagian pertama adalah dalil naqli. Jalan pertama lafaz illat yang tegas; ia tidak setuju dengan al-Qadhi yang menganggap tergelincirnya matahari bukan illat. Jalan kedua isyarat dan peringatan, seperti sifat yang disebut sebelum hukum atau jawaban dengan contoh serupa. Jalan ketiga penyusunan hukum atas sebab dengan syarat dan fa', termasuk susunan perawi. Ia lalu menjelaskan bahwa jalan-jalan ini pasti menunjukkan sifat itu diperhitungkan, tetapi bentuk keterkaitannya sering hanya zhahir.",
+    "gagasan": [
+      {
+        "judul": "Lafaz illat yang tegas menunjukkan illat kecuali ada dalil sebaliknya, menurut al-Ghazali",
+        "isi": "Jalan pertama adalah lafaz yang tegas menunjukkan alasan, seperti karena ini, demi ini, atau supaya tidak terjadi itu, dalam ayat dan hadits. Lafaz ini menjadi majaz bila ada dalil bahwa alasan tidak dimaksud. Al-Qadhi menilai perintah shalat karena tergelincirnya matahari termasuk majaz, karena tergelincirnya matahari tidak layak menjadi illat dan maknanya hanya waktu. Al-Ghazali meragukan pendapat itu: syariat bisa menjadikan tergelincir dan terbenamnya matahari sebagai tanda wajib, dan illat syariat tidak lain adalah tanda yang dipasang; para fuqaha juga menyebut waktu sebagai sebab.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [120002551, 120002553, 120002554],
+        "soal": {
+          "tanya": "Mengapa al-Ghazali tidak menerima pendapat al-Qadhi tentang tergelincirnya matahari?",
+          "jawab": "Syariat bisa menjadikannya tanda wajib, dan illat syariat hanyalah tanda yang dipasang syariat."
+        }
+      },
+      {
+        "judul": "Sifat yang disebut dalam jawaban Nabi mengisyaratkan illat, menurut al-Ghazali",
+        "isi": "Jalan kedua adalah isyarat dan peringatan. Contohnya jawaban Nabi saw. tentang kucing bahwa ia termasuk yang sering berkeliling; bila sifat itu bukan illat, menyebutnya tidak berguna. Sifat yang disebut sebelum hukum juga illat, sehingga larangan mendekati istri karena haid dipahami berlaku pula pada tempat yang bukan tempat bersenggama, tetapi tidak pada istihadhah yang hanya penyakit sementara. Pertanyaan apakah kurma basah berkurang bila kering memberi isyarat illat dari tiga segi: sifat itu tidak perlu disebut kecuali sebagai illat, kata idzan, dan huruf fa'.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [120002555, 120002556, 120002557, 120002558, 120002559, 120002560],
+        "soal": {
+          "tanya": "Dari berapa segi pertanyaan tentang kurma basah mengisyaratkan illat, menurut al-Ghazali?",
+          "jawab": "Dari tiga segi: penyebutan sifatnya, kata idzan, dan huruf fa'."
+        }
+      },
+      {
+        "judul": "Jawaban dengan contoh serupa dan pembedaan dengan sifat juga mengisyaratkan illat, menurut penulis",
+        "isi": "Termasuk isyarat adalah menjawab pertanyaan dengan menyebut perkara serupa, seperti berkumur saat puasa atau membayar utang ayah, karena menyinggung hal lain tidak tersusun kecuali sebagai alasan. Termasuk pula membedakan dua golongan dengan satu sifat lalu mengkhususkannya dengan hukum, seperti pembunuh tidak mewarisi; ini bukan karena kesesuaian, sebab seandainya disebut orang tinggi tidak mewarisi pun dipahami sebagai tanda. Penulis menegaskan bahwa bentuk isyarat tidak terbatas, dan ia sudah merincinya dalam kitab Syifa' al-Ghalil.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [120002561, 120002562, 120002563],
+        "soal": {
+          "tanya": "Mengapa ucapan pembunuh tidak mewarisi dipahami sebagai illat, menurut penulis?",
+          "jawab": "Karena sifat itu memisahkan pembunuh dari ahli waris lain dan dijadikan tanda hukum, bukan karena kesesuaian."
+        }
+      },
+      {
+        "judul": "Hukum yang disusun dengan syarat atau fa' menunjukkan sebabnya walau tidak sesuai, menurut al-Ghazali",
+        "isi": "Jalan ketiga adalah peringatan atas sebab dengan menyusun hukum di atasnya lewat syarat dan jawaban atau huruf fa', seperti siapa menghidupkan tanah mati maka tanah itu miliknya. Susunan perawi juga termasuk, seperti Ma'iz berzina lalu dirajam atau Nabi lupa lalu sujud. Semua ini menunjukkan sebab walau tidak ada kesesuaian, seperti wudhu karena menyentuh kemaluan. Bahkan setiap hukum yang muncul sesudah sifat baru, seperti haramnya perasan buah ketika menjadi keras, bisa dikatakan bersebab sifat itu karena tidak ada hal baru lain.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [120002564, 120002565],
+        "soal": {
+          "tanya": "Apa contoh susunan perawi yang menunjukkan sebab menurut al-Ghazali?",
+          "jawab": "Ma'iz berzina lalu dirajam, dan Nabi lupa lalu sujud."
+        }
+      },
+      {
+        "judul": "Jalan naqli memastikan sifat diperhitungkan tetapi bentuk keterkaitannya hanya zhahir, menurut al-Ghazali",
+        "isi": "Al-Ghazali menjawab pertanyaan apakah jalan-jalan ini pasti atau zhanni. Susunan dengan fa' dan syarat tegas bahwa sifat itu diperhitungkan, tetapi apakah ia illat, sebab yang memuat illat, syarat, berdiri sendiri, atau perlu sifat lain, tidak tegas; kadang zhahir dan kadang ragu. Contohnya larangan hakim memutus saat marah: marah bisa ternyata bukan illat karena dirinya, tetapi karena kebingungan yang dimuatnya, sehingga orang lapar dan menahan buang air ikut. Kafarat bersenggama di siang Ramadhan zhahirnya karena senggama itu, dan yang memindahkannya kepada rusaknya puasa butuh dalil.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [120002566, 120002567, 120002568, 120002569, 120002570],
+        "soal": {
+          "tanya": "Mengapa larangan memutus perkara saat marah juga mencakup orang yang lapar, menurut al-Ghazali?",
+          "jawab": "Karena marah menjadi manath bukan karena dirinya, tetapi karena kebingungan yang menghalangi pikiran sempurna."
+        }
+      }
+    ],
+    "kutipan": [
+      {
+        "gagasan": 5,
+        "passage_id": 120002567,
+        "char_start": 86,
+        "char_end": 210,
+        "terjemahan": "Yang tetap dengan isyarat dan peringatan hanyalah bahwa sifat yang disebut itu diperhitungkan, sehingga tidak boleh diabaikan."
+      }
+    ],
+    "istilah": []
+  },
+  "asal": {
+    "pembuat": "claude-code",
+    "model": "claude-opus-5-5",
+    "plugin": "surau-redaksi@0.2.3",
+    "skill": "intisari-bab@1",
+    "operator": "agen",
+    "dibuat": "2026-11-28T03:50:39+07:00"
+  },
+  "periksa": {
+    "mandiri": [],
+    "independen": null,
+    "kode": null
+  }
+}

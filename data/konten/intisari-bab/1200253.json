@@ -1,0 +1,105 @@
+{
+  "format": "surau-konten/1",
+  "jenis": "intisari-bab",
+  "lang": "id",
+  "edition_id": 12,
+  "section_id": 1200253,
+  "versi": 1,
+  "menggantikan": null,
+  "status": "draf",
+  "isi": {
+    "inti": "Menurut al-Ghazali, illat bisa digali dengan sabr dan taqsim atau dengan kesesuaian, dan munasib yang gharib pun boleh dipakai mujtahid bila menimbulkan zhan, tidak pasti batal.",
+    "ringkasan": "Al-Ghazali membahas dua jalan istinbath illat. Pertama sabr dan taqsim, yang sah bila terbukti hukum butuh tanda, penelusurannya menyeluruh, dan illat lain dibatalkan. Kedua kesesuaian: munasib terbagi muatstsir, mula'im, dan gharib. Ia menolak pembatasan qiyas pada muatstsir oleh Abu Zaid ad-Dabusi, lalu membela gharib dari tuduhan sekadar waham dengan perbandingan kebiasaan para penguasa. Akhirnya ia membagi makna menjadi empat menurut kecocokan dan kesaksian pokok tertentu.",
+    "gagasan": [
+      {
+        "judul": "Sabr dan taqsim adalah dalil sah bila tiga hal dibuktikan, menurut al-Ghazali",
+        "isi": "Sabr dan taqsim berarti menyatakan hukum ini berillat, illatnya hanya ini atau itu, satu sudah batal maka yang lain tertentu. Bila lurus, menurut al-Ghazali tidak perlu kesesuaian, seperti menetapkan illat riba gandum pada makanan sesudah membatalkan bahan pokok dan takaran. Tiga hal wajib dibuktikan. Pertama, hukum butuh tanda, sebab bila gandum menjadi tepung dan roti namanya hilang tetapi hukum riba tetap. Kedua, penelusurannya menyeluruh: mujtahid menelusuri sekuat tenaga, munazhir cukup menyatakan batas kemampuannya dan lawan wajib menyebut illat lain bila tahu; menyembunyikannya adalah pembangkangan yang haram. Ketiga, illat lain dibatalkan dengan menunjukkan hukum tetap tanpanya atau hilang walau ia ada.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [120002581, 120002582, 120002583],
+        "soal": {
+          "tanya": "Apa hukum lawan debat yang tahu illat lain tetapi enggan menyebutnya, menurut al-Ghazali?",
+          "jawab": "Itu pembangkangan yang haram; pelakunya pendusta atau fasik karena menyembunyikan hukum yang dibutuhkan."
+        }
+      },
+      {
+        "judul": "Munasib terbagi muatstsir, mula'im, dan gharib, menurut penjelasan al-Ghazali",
+        "isi": "Munasib adalah sifat yang sejalan dengan maslahat, seperti khamar diharamkan karena menghilangkan akal, bukan karena berbuih. Al-Ghazali membaginya tiga. Muatstsir adalah sifat yang pengaruhnya pada hukum tampak lewat nash atau ijmak, seperti usia kecil untuk perwalian. Mula'im adalah sifat yang jenisnya berpengaruh pada jenis hukum, seperti gugurnya qadha shalat perempuan haid karena beratnya pengulangan, atau haramnya sedikit nabidz karena mengundang yang banyak, mirip haramnya khalwat. Gharib adalah sifat sesuai yang tidak tampak pengaruh maupun kecocokannya dengan jenis tindakan syariat, seperti menghukum lawan maksud orang yang menceraikan istri saat sakit menjelang wafat.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [120002585, 120002586, 120002588, 120002589, 120002590],
+        "soal": {
+          "tanya": "Apa beda mula'im dan gharib menurut al-Ghazali?",
+          "jawab": "Mula'im jenisnya tampak berpengaruh pada jenis hukum; gharib tidak tampak pengaruhnya maupun kecocokannya dengan tindakan syariat."
+        }
+      },
+      {
+        "judul": "Qiyas tidak boleh dibatasi pada muatstsir seperti pendapat Abu Zaid ad-Dabusi, menurut al-Ghazali",
+        "isi": "Muatstsir diterima semua penganut qiyas. Abu Zaid ad-Dabusi membatasi qiyas padanya, tetapi menurut al-Ghazali contoh-contohnya menunjukkan ia juga menerima mula'im dengan menamainya muatstsir. Penulis menolak pembatasan itu karena yang dicari adalah dugaan kuat, dan siapa yang menelusuri qiyas para sahabat tahu mereka tidak mensyaratkan illat diketahui dari nash atau ijmak. Adapun munasib gharib berada di wilayah ijtihad: menurut penulis tidak jauh bila ia menimbulkan dugaan kuat bagi sebagian mujtahid, dan tidak ada dalil pasti yang membatalkan ijtihad itu.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [120002590, 120002591, 120002592],
+        "soal": {
+          "tanya": "Mengapa al-Ghazali menolak pembatasan qiyas pada illat muatstsir?",
+          "jawab": "Yang dicari adalah dugaan kuat, dan para sahabat tidak mensyaratkan illat diketahui dari nash atau ijmak."
+        }
+      },
+      {
+        "judul": "Tuduhan bahwa illat gharib sekadar waham ditolak al-Ghazali",
+        "isi": "Penentang berkata: haramnya khamar bisa saja ta'abbudi seperti haramnya babi, atau karena makna lain yang belum tampak, sehingga memilih kemabukan adalah sewenang-wenang dan hanya waham. Al-Ghazali menjawab bahwa kemungkinan ta'abbudi ditolak dengan dalil yang sama yang membantah pengingkar qiyas, yaitu para sahabat mengikuti illat. Kemungkinan makna lain yang belum tampak juga ada pada muatstsir dan pada lafaz umum, dan bila dibuka tidak ada qiyas yang lurus. Ia membedakan waham sebagai condongnya jiwa tanpa sebab yang menguatkan, sedangkan zhan adalah condong karena sebab; yang bertindak dengan zhan dimaafkan.",
+        "sikap": "refuted",
+        "jenis": "idea",
+        "dasar": [120002593, 120002596, 120002597, 120002598, 120002599, 120002602],
+        "soal": {
+          "tanya": "Apa beda waham dan zhan menurut al-Ghazali?",
+          "jawab": "Waham adalah condongnya jiwa tanpa sebab yang menguatkan, sedangkan zhan adalah condong karena suatu sebab."
+        }
+      },
+      {
+        "judul": "Kebiasaan syariat mengikuti maslahat membuat illat gharib tetap menimbulkan zhan, menurut al-Ghazali",
+        "isi": "Al-Ghazali memakai perumpamaan orang yang melihat penguasa memukul pencacinya atau membunuh mata-mata. Ada tiga tingkat: bila diketahui kebiasaannya memaafkan, alasan itu tertolak, sebanding dengan munasib yang dibuang syariat; bila diketahui kebiasaannya menghukum, alasan itu diterima, sebanding dengan mula'im; bila tidak diketahui kebiasaannya, orang berakal tetap menduga ia membalas kejahatan. Kebiasaan syariat yang dominan di luar ibadah adalah mengikuti maslahat, bukan ketentuan beku. Makna lain yang tidak ditemukan sesudah berusaha dianggap tidak ada bagi mujtahid, sebagaimana tampak dari qiyas Nabi saw. tentang berkumur saat puasa.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [120002605, 120002607, 120002608, 120002609, 120002610, 120002611],
+        "soal": {
+          "tanya": "Apa kebiasaan dominan syariat di luar ibadah menurut al-Ghazali?",
+          "jawab": "Mengikuti kesesuaian dan maslahat, bukan ketentuan beku yang tidak bisa dinalar."
+        }
+      },
+      {
+        "judul": "Makna terbagi empat menurut kecocokan dan kesaksian pokok tertentu, menurut al-Ghazali",
+        "isi": "Zhan dalam qiyas bertingkat: paling kuat muatstsir, lalu mula'im, lalu munasib yang tidak cocok, yang juga bertingkat dan tidak bisa dibatasi; setiap masalah punya rasa tersendiri bagi mujtahid. Mafhum pun menurut penulis bisa masuk wilayah ijtihad. Al-Ghazali menyimpulkan empat bagian: mula'im yang disaksikan pokok tertentu diterima pasti oleh penganut qiyas; munasib yang tidak cocok dan tanpa pokok ditolak pasti karena itu istihsan dan membuat syariat dengan pendapat; munasib yang disaksikan pokok tetapi tidak cocok, dan mula'im tanpa pokok tertentu yaitu istidlal mursal, keduanya di wilayah ijtihad.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [120002611, 120002612, 120002613, 120002614],
+        "soal": {
+          "tanya": "Makna seperti apa yang ditolak pasti oleh penganut qiyas menurut al-Ghazali?",
+          "jawab": "Munasib yang tidak cocok dengan tindakan syariat dan tidak disaksikan pokok tertentu."
+        }
+      }
+    ],
+    "kutipan": [
+      {
+        "gagasan": 4,
+        "passage_id": 120002602,
+        "char_start": 561,
+        "char_end": 676,
+        "terjemahan": "Waham adalah condongnya jiwa tanpa sebab yang menguatkan, sedangkan zhan adalah condong karena suatu sebab."
+      }
+    ],
+    "istilah": []
+  },
+  "asal": {
+    "pembuat": "claude-code",
+    "model": "claude-opus-5-5",
+    "plugin": "surau-redaksi@0.2.3",
+    "skill": "intisari-bab@1",
+    "operator": "agen",
+    "dibuat": "2026-11-28T03:51:54+07:00"
+  },
+  "periksa": {
+    "mandiri": [],
+    "independen": null,
+    "kode": null
+  }
+}

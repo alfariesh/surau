@@ -1,0 +1,94 @@
+{
+  "format": "surau-konten/1",
+  "jenis": "intisari-bab",
+  "lang": "id",
+  "edition_id": 12,
+  "section_id": 1200244,
+  "versi": 1,
+  "menggantikan": null,
+  "status": "draf",
+  "isi": {
+    "inti": "Menurut al-Ghazali, ijtihad dalam illat ada tiga: tahqiq al-manath yang disepakati umat, tanqih al-manath yang diakui kebanyakan penolak qiyas, dan takhrij al-manath, yakni qiyas yang paling diperselisihkan.",
+    "ringkasan": "Al-Ghazali menjelaskan bahwa illat dalam syariat adalah manath hukum, lalu membagi ijtihad dalam illat menjadi tiga. Tahqiq al-manath memastikan wujud manath yang sudah diketahui dari nash, seperti kadar nafkah dan arah kiblat; ini tidak diperselisihkan dan bukan qiyas. Tanqih al-manath membuang sifat yang tidak berpengaruh dari sebab yang disebut nash, seperti kasus orang Arab badui yang menggauli istrinya di siang Ramadan. Takhrij al-manath menggali illat yang tidak disebut nash, dan inilah qiyas yang ditolak kaum Zhahiriyah, sebagian Mu'tazilah Baghdad, dan seluruh Syiah.",
+    "gagasan": [
+      {
+        "judul": "Illat syar'i adalah manath hukum yang dijadikan syariat sebagai tanda, menurut al-Ghazali",
+        "isi": "Al-Ghazali menegaskan bahwa yang ia maksud dengan illat dalam perkara syariat adalah manath hukum, yaitu sesuatu yang kepadanya syariat menyandarkan dan menggantungkan hukum serta menjadikannya tanda bagi hukum itu. Ijtihad dalam illat lalu ia bagi menjadi tiga: dalam tahqiq al-manath, dalam tanqih al-manath, dan dalam takhrij al-manath atau penggaliannya. Pembagian ini menjadi dasar pembahasan bab-bab qiyas sesudahnya.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [120002338],
+        "soal": {
+          "tanya": "Apa yang dimaksud al-Ghazali dengan illat dalam perkara syariat?",
+          "jawab": "Manath hukum, yaitu sesuatu yang kepadanya syariat menyandarkan hukum dan menjadikannya tanda bagi hukum itu."
+        }
+      },
+      {
+        "judul": "Tahqiq al-manath tidak diperselisihkan dan bukan termasuk qiyas, menurut al-Ghazali",
+        "isi": "Menurut al-Ghazali, tidak ada perselisihan umat tentang bolehnya ijtihad dalam tahqiq al-manath. Manathnya sudah diketahui dari nash atau ijmak, tetapi wujudnya pada kasus tertentu hanya bisa diduga: kecukupan dalam nafkah kerabat sudah ditetapkan, tetapi apakah satu rithl mencukupi orang ini diketahui dengan ijtihad. Contoh lain adalah kesepadanan dalam denda buruan, nilai barang yang dirusak, arah kiblat, dan keadilan saksi. Ijtihad ini keharusan setiap syariat karena mustahil menashkan keadilan dan kecukupan setiap orang, sehingga ia bukan qiyas yang diperselisihkan.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [120002339, 120002340, 120002341, 120002342],
+        "soal": {
+          "tanya": "Mengapa tahqiq al-manath disebut keharusan setiap syariat, menurut al-Ghazali?",
+          "jawab": "Karena mustahil menashkan keadilan setiap orang dan kadar kecukupan setiap orang."
+        }
+      },
+      {
+        "judul": "Tanqih al-manath membuang sifat yang tidak berpengaruh, dan diakui kebanyakan penolak qiyas, menurut al-Ghazali",
+        "isi": "Tanqih al-manath terjadi bila syariat menggantungkan hukum pada suatu sebab yang disertai sifat-sifat tanpa pengaruh, lalu sifat itu dibuang agar hukum meluas. Contohnya kewajiban memerdekakan budak bagi orang Arab badui yang menggauli istrinya di siang Ramadan: hukum itu diberlakukan pula bagi orang Turki dan non-Arab, bagi Ramadan lain, dan bagi yang menggauli budaknya, karena manathnya pelanggaran kehormatan Ramadan oleh orang mukalaf. Kadang pembuangan sifat hanya dugaan sehingga muncul perselisihan, seperti apakah kafarat juga wajib karena makan dan minum.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [120002344, 120002345, 120002346],
+        "soal": {
+          "tanya": "Mengapa hukum kafarat badui itu juga berlaku bagi orang Turki dan non-Arab, menurut al-Ghazali?",
+          "jawab": "Karena yang menjadi manath adalah persetubuhan oleh orang mukalaf, bukan oleh orang Arab badui."
+        }
+      },
+      {
+        "judul": "Penolak tanqih al-manath dari kalangan Zhahiriyah jelas keliru, menurut al-Ghazali",
+        "isi": "Al-Ghazali menegaskan bahwa tanqih al-manath dilakukan sesudah manath diketahui dari nash, bukan dari penggalian, karena itu kebanyakan penolak qiyas mengakuinya. Abu Hanifah yang berkata tidak ada qiyas dalam kafarat pun menerima cara ini dan menamainya istidlal. Siapa pun dari penolak qiyas dan kaum Zhahiriyah yang mengingkari jenis ijtihad ini, menurutnya kerusakan ucapannya tidak tersembunyi.",
+        "sikap": "refuted",
+        "jenis": "idea",
+        "dasar": [120002347, 120002351],
+        "soal": {
+          "tanya": "Apa nama yang diberikan Abu Hanifah untuk cara tanqih al-manath, menurut penuturan al-Ghazali?",
+          "jawab": "Abu Hanifah menamainya istidlal, walaupun ia berkata tidak ada qiyas dalam kafarat."
+        }
+      },
+      {
+        "judul": "Takhrij al-manath adalah qiyas paling diperselisihkan dan illatnya butuh dalil, menurut al-Ghazali",
+        "isi": "Takhrij al-manath adalah menggali illat yang tidak disebut nash, misalnya keharaman khamar karena memabukkan lalu nabidz disamakan, dan riba pada gandum karena makanan lalu beras disamakan. Al-Ghazali menyebut inilah ijtihad qiyasi yang sangat diperselisihkan: ditolak kaum Zhahiriyah, sebagian Mu'tazilah Baghdad, dan seluruh Syiah. Menurut mazhabnya, illat hasil penggalian pun tidak boleh ditetapkan sewenang-wenang, tetapi diketahui lewat isyarat nash, lewat sabr ketika dua dari tiga kemungkinan gugur, atau lewat ijmak atas pengaruh sifatnya, seperti kecilnya usia dalam perwalian harta yang diberlakukan pula pada pernikahan.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [120002348, 120002349, 120002350],
+        "soal": {
+          "tanya": "Siapa saja yang menolak ijtihad takhrij al-manath, menurut penuturan al-Ghazali?",
+          "jawab": "Kaum Zhahiriyah, sebagian Mu'tazilah Baghdad, dan seluruh Syiah."
+        }
+      }
+    ],
+    "kutipan": [
+      {
+        "gagasan": 1,
+        "passage_id": 120002338,
+        "char_start": 78,
+        "char_end": 238,
+        "terjemahan": "Kami maksudkan dengan illat dalam perkara syariat adalah manath hukum, yakni sesuatu yang kepadanya syariat menyandarkan hukum, menggantungkannya, dan menjadikannya tanda baginya."
+      }
+    ],
+    "istilah": []
+  },
+  "asal": {
+    "pembuat": "claude-code",
+    "model": "claude-opus-5-5",
+    "plugin": "surau-redaksi@0.2.3",
+    "skill": "intisari-bab@1",
+    "operator": "agen",
+    "dibuat": "2026-11-28T03:51:15+07:00"
+  },
+  "periksa": {
+    "mandiri": [],
+    "independen": null,
+    "kode": null
+  }
+}

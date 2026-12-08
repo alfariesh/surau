@@ -1,0 +1,110 @@
+{
+  "format": "surau-konten/1",
+  "edition_id": 10,
+  "section_id": 1000035,
+  "lang": "id",
+  "versi": 1,
+  "menggantikan": null,
+  "status": "draf",
+  "asal": {
+    "pembuat": "claude-code",
+    "model": "claude-opus-5-5",
+    "plugin": "surau-redaksi@0.2.3",
+    "skill": "intisari-bab@1",
+    "operator": "agen",
+    "dibuat": "2026-11-28T03:29:37+07:00"
+  },
+  "periksa": {
+    "mandiri": [
+      {
+        "ke": 1,
+        "nilai": "benar",
+        "catatan": "p2412-p2413: definisi, sunah menerima pada orang mampu yang mau membayar, dan tujuh rukun sesuai teks."
+      },
+      {
+        "ke": 2,
+        "nilai": "benar",
+        "catatan": "p2414: sighat, lafaz sharih menurut ar-Ramli berbeda dengan Ibnu Hajar, dan alasan rela dua pihak serta tidak disyaratkannya rela pihak ketiga sesuai teks."
+      },
+      {
+        "ke": 3,
+        "nilai": "benar",
+        "catatan": "p2414-p2415: dua tanggungan bebas, pailit atau ingkar dengan sumpah tidak membolehkan kembali, dan alasannya sesuai teks."
+      },
+      {
+        "ke": 4,
+        "nilai": "benar",
+        "catatan": "p2416: orang berutang dibenarkan bila lafaz mungkin wakalah, pemberi utang bila hanya hiwalah, dan pengingkar hiwalah bila berselisih lafaz sesuai teks."
+      }
+    ],
+    "independen": null,
+    "kode": {
+      "aturan": "konten@1",
+      "lolos": true,
+      "sumber_sha256": "1a581c8e9e66c8715e03d744a12828723feb5394ac98cf17aee8f9f2a143d0da",
+      "draf_sha256": "f7287dba8e73714df5d97fd42d32feff6464e51380c18ac8573ad3fa56b14721",
+      "waktu": "2026-11-27T20:44:11.643Z"
+    }
+  },
+  "jenis": "intisari-bab",
+  "isi": {
+    "inti": "Menurut Syaikh Nawawi, hiwalah memindahkan utang dari satu tanggungan ke tanggungan lain, sah dengan ijab kabul serta rela pemindah dan penerima, lalu tidak bisa ditarik kembali.",
+    "ringkasan": "Penulis mendefinisikan hiwalah, menyebut sunahnya menerima pemindahan kepada orang mampu yang mau membayar, dan menghitung tujuh rukunnya. Ia lalu menjelaskan sighat ijab dan kabul, perbedaan ar-Ramli dan Ibnu Hajar tentang lafaz yang sharih, syarat rela pemindah dan penerima tanpa rela pihak yang dipindahi, serta akibatnya: kedua tanggungan bebas. Penerima tidak kembali kepada pemindah walau pihak yang dipindahi pailit atau mengingkari. Fasal ditutup dengan perselisihan apakah yang terjadi wakalah atau hiwalah, dan siapa yang dibenarkan dengan sumpahnya.",
+    "gagasan": [
+      {
+        "judul": "Hiwalah punya tujuh rukun, menurut penulis",
+        "isi": "Penulis mendefinisikan hiwalah sebagai akad yang menghendaki berpindahnya utang dari satu tanggungan ke tanggungan lain, dan kadang nama itu dipakai untuk perpindahan itu sendiri. Disunahkan menerimanya bila dipindahkan kepada orang mampu yang mau membayar dan hartanya tidak syubhat. Rukunnya tujuh: pemindah (muhil), penerima (muhtal), pihak yang dipindahi (muhal 'alaih), utang pemindah atas pihak yang dipindahi, utang penerima atas pemindah, ijab, dan kabul.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [100002412, 100002413],
+        "soal": {
+          "tanya": "Berapa jumlah rukun hiwalah menurut penulis?",
+          "jawab": "Tujuh, yaitu tiga pihak, dua utang, ijab, dan kabul."
+        }
+      },
+      {
+        "judul": "Rela pihak yang dipindahi tidak disyaratkan dalam hiwalah, menurut penulis",
+        "isi": "Menurut penulis, hiwalah sah dengan sighat berupa ijab pemindah dan kabul penerima, dan tidak harus memakai kata hiwalah; ungkapan semakna seperti memindahkan hak sudah cukup. Ucapan memindahkan kepada seseorang dengan jumlah tertentu sudah sharih walau tidak menyebut utangnya, sebagaimana dikatakan ar-Ramli, berbeda dengan Ibnu Hajar. Rela pemindah disyaratkan karena ia boleh melunasi dari mana saja, dan rela penerima karena haknya di tanggungan pemindah. Rela pihak yang dipindahi tidak disyaratkan, karena ia tempat hak itu.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [100002414],
+        "soal": {
+          "tanya": "Mengapa rela pihak yang dipindahi tidak disyaratkan dalam hiwalah, menurut penulis?",
+          "jawab": "Karena ia hanya tempat hak, dan hak itu milik pemindah yang boleh menagihnya lewat orang lain."
+        }
+      },
+      {
+        "judul": "Penerima hiwalah tidak kembali kepada pemindah walau tagihan gagal, menurut penulis",
+        "isi": "Penulis menyebut dengan hiwalah pemindah bebas dari utang penerima, dan pihak yang dipindahi bebas dari utang pemindah, karena itulah faedah hiwalah. Bila penerima gagal mengambil haknya karena pihak yang dipindahi pailit, baik sesudah atau bersamaan dengan hiwalah, wafat dalam keadaan pailit, atau mengingkari lalu bersumpah, penerima tidak kembali menagih pemindah. Alasannya, hiwalah berkedudukan seperti serah terima, dan menerimanya berarti mengakui syarat-syaratnya, sehingga ia akad yang mengikat.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [100002414, 100002415],
+        "soal": {
+          "tanya": "Apakah penerima hiwalah boleh kembali kepada pemindah bila pihak yang dipindahi pailit, menurut penulis?",
+          "jawab": "Tidak, karena hiwalah berkedudukan seperti serah terima dan merupakan akad yang mengikat."
+        }
+      },
+      {
+        "judul": "Perselisihan wakalah atau hiwalah diputus menurut lafaz yang dipakai, kata penulis",
+        "isi": "Bila orang berutang mengizinkan pemberi utangnya menagih dari debiturnya, lalu keduanya berselisih apakah itu wakalah atau hiwalah, penulis menyebut orang berutang dibenarkan dengan sumpahnya bila lafaznya mengandung kemungkinan wakalah, karena ia lebih tahu niatnya. Bila lafaznya hanya mungkin hiwalah, seperti menyebut seratus yang menjadi utangnya, pemberi utang yang dibenarkan. Bila keduanya berselisih tentang lafaz yang diucapkan, yang dibenarkan dengan sumpah adalah yang mengingkari hiwalah, karena asalnya hak tetap di tanggungan orang berutang.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [100002416],
+        "soal": {
+          "tanya": "Siapa yang dibenarkan bila keduanya berselisih tentang lafaz yang diucapkan, menurut penulis?",
+          "jawab": "Yang mengingkari hiwalah, dengan sumpahnya, karena asalnya hak tetap di tanggungan orang berutang."
+        }
+      }
+    ],
+    "kutipan": [
+      {
+        "gagasan": 1,
+        "passage_id": 100002412,
+        "char_start": 16,
+        "char_end": 65,
+        "terjemahan": "Hiwalah adalah akad yang menghendaki berpindahnya utang dari satu tanggungan ke tanggungan lain."
+      }
+    ],
+    "istilah": []
+  }
+}

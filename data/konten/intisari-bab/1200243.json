@@ -1,0 +1,72 @@
+{
+  "format": "surau-konten/1",
+  "jenis": "intisari-bab",
+  "lang": "id",
+  "edition_id": 12,
+  "section_id": 1200243,
+  "versi": 1,
+  "menggantikan": null,
+  "status": "draf",
+  "isi": {
+    "inti": "Menurut al-Ghazali, qiyas adalah membawa satu hal yang diketahui kepada hal lain dalam menetapkan atau meniadakan hukum karena suatu unsur penghubung, bukan sekadar ijtihad atau susunan dua premis.",
+    "ringkasan": "Al-Ghazali membuka fann ketiga tentang qiyas dengan dua mukadimah dan empat bab: penetapan qiyas, cara menetapkan illat, qiyas syabah, dan rukun qiyas. Ia lalu mendefinisikan qiyas dan menjelaskan pilihan kata dalam definisinya, misalnya memakai kata yang diketahui agar mencakup yang tiada. Sesudah itu ia menolak definisi lain: dalil yang mengantar kepada kebenaran, pemakaian para filsuf untuk susunan dua premis, dan pendapat sebagian fuqaha bahwa qiyas adalah ijtihad.",
+    "gagasan": [
+      {
+        "judul": "Qiyas adalah membawa yang diketahui kepada yang diketahui karena unsur penghubung, menurut al-Ghazali",
+        "isi": "Al-Ghazali mendefinisikan qiyas sebagai membawa satu hal yang diketahui kepada hal lain dalam menetapkan hukum bagi keduanya atau meniadakannya, karena unsur penghubung berupa hukum atau sifat, baik ditetapkan maupun ditiadakan. Bila penghubung itu memang mengharuskan kesamaan hukum, qiyasnya sahih; bila tidak, rusak, dan nama qiyas secara bahasa mencakup keduanya. Setiap qiyas butuh far', ashl, illat, dan hukum. Ia memilih kata yang diketahui, bukan sesuatu atau far' dan ashl, karena yang tiada bukan sesuatu menurut mazhabnya, padahal peniadaan boleh menjadi hukum maupun illat.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [120002334],
+        "soal": {
+          "tanya": "Mengapa al-Ghazali memakai kata yang diketahui, bukan sesuatu, dalam definisi qiyas?",
+          "jawab": "Karena yang tiada bukan sesuatu menurut mazhabnya, padahal qiyas bisa berdalil dari ketiadaan kepada ketiadaan."
+        }
+      },
+      {
+        "judul": "Qiyas tidak sama dengan susunan dua premis seperti dipahami para filsuf, menurut penulis",
+        "isi": "Penulis menolak definisi qiyas sebagai dalil yang mengantar kepada kebenaran, ilmu yang lahir dari penalaran, atau mengembalikan yang gaib kepada yang tampak, karena sebagian lebih umum dan sebagian lebih khusus daripada qiyas. Lebih jauh lagi pemakaian para filsuf untuk susunan dua premis yang melahirkan kesimpulan. Ia tidak mengingkari bahwa kesimpulan itu memang lahir dari premisnya, tetapi qiyas menurut bahasa Arab menuntut dua hal yang disandingkan dengan semacam kesetaraan, sehingga ia adalah makna relasional di antara dua hal.",
+        "sikap": "refuted",
+        "jenis": "idea",
+        "dasar": [120002334, 120002335],
+        "soal": {
+          "tanya": "Apa yang menurut penulis dituntut oleh kata qiyas dalam bahasa Arab?",
+          "jawab": "Dua hal yang disandingkan satu dengan yang lain dengan semacam kesetaraan."
+        }
+      },
+      {
+        "judul": "Menyamakan qiyas dengan ijtihad adalah keliru, menurut al-Ghazali",
+        "isi": "Sebagian fuqaha berkata qiyas adalah ijtihad. Al-Ghazali menilainya keliru karena ijtihad lebih umum daripada qiyas: ijtihad bisa berupa penelitian atas lafaz umum, kehalusan lafaz, dan jalan dalil lain selain qiyas. Lagi pula, dalam kebiasaan ulama kata ijtihad hanya menunjuk pengerahan seluruh kemampuan mujtahid dalam mencari hukum, sehingga orang yang mengangkat sebiji sawi tidak disebut berijtihad. Kata itu hanya menunjuk kesungguhan yang menyertai qiyas, bukan makna khusus qiyas.",
+        "sikap": "refuted",
+        "jenis": "idea",
+        "dasar": [120002335, 120002336],
+        "soal": {
+          "tanya": "Mengapa al-Ghazali menolak pendapat bahwa qiyas adalah ijtihad?",
+          "jawab": "Ijtihad lebih umum daripada qiyas dan hanya menunjuk kesungguhan, bukan makna khusus qiyas."
+        }
+      }
+    ],
+    "kutipan": [
+      {
+        "gagasan": 1,
+        "passage_id": 120002334,
+        "char_start": 401,
+        "char_end": 592,
+        "terjemahan": "Definisinya adalah membawa sesuatu yang diketahui kepada sesuatu yang diketahui dalam menetapkan hukum bagi keduanya atau meniadakannya dari keduanya, karena suatu unsur penghubung di antara keduanya berupa penetapan hukum atau sifat, atau peniadaan keduanya dari keduanya."
+      }
+    ],
+    "istilah": []
+  },
+  "asal": {
+    "pembuat": "claude-code",
+    "model": "claude-opus-5-5",
+    "plugin": "surau-redaksi@0.2.3",
+    "skill": "intisari-bab@1",
+    "operator": "agen",
+    "dibuat": "2026-11-28T03:49:30+07:00"
+  },
+  "periksa": {
+    "mandiri": [],
+    "independen": null,
+    "kode": null
+  }
+}

@@ -1,0 +1,142 @@
+{
+  "format": "surau-konten/1",
+  "jenis": "intisari-bab",
+  "lang": "id",
+  "edition_id": 12,
+  "section_id": 1200040,
+  "versi": 1,
+  "menggantikan": null,
+  "status": "draf",
+  "isi": {
+    "inti": "Menurut al-Ghazali, sunah termasuk yang diperintahkan, dan satu perbuatan boleh dituntut dari satu sisi sekaligus dibenci dari sisi lain, seperti shalat di tanah rampasan.",
+    "ringkasan": "Al-Ghazali menetapkan bahwa sunah diperintahkan, berbeda dengan kaum yang menolaknya, lalu menjawab keberatan bahwa perintah tidak memberi pilihan. Ia menjelaskan bahwa haram berlawanan dengan wajib, tetapi satu jenis perbuatan seperti sujud bisa terbagi menjadi wajib dan haram, berbeda dengan sebagian Mu'tazilah. Untuk satu perbuatan tertentu, seperti shalat di rumah rampasan, ia menolak alasan al-Qadhi Abu Bakar dan menetapkan dua sisi perbuatan. Ia menjawab keberatan tentang niat taqarrub dan menyatakan masalah ini qath'i, termasuk terhadap pendapat Ahmad bin Hanbal.",
+    "gagasan": [
+      {
+        "judul": "Sunah termasuk yang diperintahkan, berbeda dengan pendapat suatu kaum, menurut al-Ghazali",
+        "isi": "Menurut al-Ghazali, mubah tidak diperintahkan karena tidak dituntut, sedangkan sunah dituntut dengan gugurnya celaan atas yang meninggalkan, dan wajib dituntut dengan celaan atas yang meninggalkannya. Suatu kaum berkata sunah tidak masuk ke dalam perintah. Ia menilainya rusak dari dua sisi: ulama lazim membagi perintah menjadi perintah wajib dan perintah sunah, tidak menjadi perintah mubah; dan mengerjakan sunah adalah ketaatan menurut kesepakatan, dan sifat taat itu, menurutnya, bukan karena dikehendaki, karena ada, atau karena diberi pahala.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [120000439, 120000440, 120000441],
+        "soal": {
+          "tanya": "Apa dua alasan al-Ghazali menolak pendapat bahwa sunah tidak masuk ke dalam perintah?",
+          "jawab": "Ulama membagi perintah menjadi wajib dan sunah, dan mengerjakan sunah adalah ketaatan menurut kesepakatan."
+        }
+      },
+      {
+        "judul": "Keberatan bahwa sunah memberi pilihan sehingga bukan perintah ditolak penulis",
+        "isi": "Penulis menukil keberatan: perintah adalah tuntutan tegas tanpa pilihan, sedangkan sunah disertai bolehnya meninggalkan, dan yang meninggalkannya tidak disebut durhaka. Ia menjawab bahwa sunah juga tuntutan tegas tanpa pilihan, sebab pilihan berarti kesetaraan, dan kesetaraan hilang ketika sisi berbuat diunggulkan dengan pahala. Syariat menuntut sesuatu demi kemaslahatan hamba; bagi Allah berbuat dan meninggalkan sama, tetapi bagi hamba tidak. Yang meninggalkan sunah tidak disebut durhaka karena durhaka adalah nama celaan yang telah digugurkan, tetapi ia disebut menyelisihi.",
+        "sikap": "refuted",
+        "jenis": "idea",
+        "dasar": [120000442, 120000443],
+        "soal": {
+          "tanya": "Mengapa orang yang meninggalkan sunah tidak disebut durhaka, menurut penulis?",
+          "jawab": "Durhaka adalah nama celaan, dan celaan telah digugurkan darinya, walau ia tetap disebut menyelisihi."
+        }
+      },
+      {
+        "judul": "Sujud kepada Allah wajib dan sujud kepada berhala haram tanpa pertentangan, menurut al-Ghazali",
+        "isi": "Al-Ghazali menegaskan satu hal mustahil sekaligus wajib dan haram, tetapi yang satu ada dua: satu jenis dan satu bilangan. Satu jenis, seperti sujud, bisa terbagi menjadi wajib dan haram menurut sifat dan sandarannya: sujud kepada Allah wajib dan kepada berhala haram. Sebagian Mu'tazilah menganggapnya bertentangan dan berkata orang yang sujud kepada berhala berdosa karena niat mengagungkan berhala, bukan karena sujudnya. Ia menyebutnya kekeliruan besar, karena perbedaan sandaran membuat keduanya berbeda, dan ijmak menyatakan orang yang sujud kepada matahari berdosa karena sujud dan niatnya sekaligus.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [120000445, 120000446, 120000447, 120000448],
+        "soal": {
+          "tanya": "Mengapa sebagian Mu'tazilah dinilai keliru dalam masalah sujud kepada berhala, menurut al-Ghazali?",
+          "jawab": "Perbedaan sandaran membuat sujud kepada berhala berbeda dari sujud kepada Allah, sehingga tidak ada pertentangan."
+        }
+      },
+      {
+        "judul": "Satu perbuatan bisa dituntut dari satu sisi dan dibenci dari sisi lain, menurut al-Ghazali",
+        "isi": "Untuk satu perbuatan tertentu, seperti shalat di rumah rampasan, sebagian orang menyatakan shalatnya tidak sah, lalu dijawab dengan ijmak salaf yang tidak menyuruh orang zalim mengqadha shalat di rumah rampasan. Al-Qadhi Abu Bakar berkata kewajiban gugur bersamaan dengan shalat itu, bukan karenanya, dan shalat itu tidak terjadi sebagai wajib. Al-Ghazali tidak meridai alasan ini: perbuatan yang satu bisa punya dua sisi, dituntut sebagai shalat dan dibenci sebagai perampasan. Contohnya budak yang menjahit dan shalat di rumah terlarang, dan anak panah yang menembus kepada muslim dan kafir.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [120000450, 120000451, 120000452],
+        "soal": {
+          "tanya": "Bagaimana al-Ghazali menilai alasan al-Qadhi Abu Bakar tentang shalat di rumah rampasan?",
+          "jawab": "Ia tidak meridainya, karena satu perbuatan bisa dituntut dari satu sisi dan dibenci dari sisi lain."
+        }
+      },
+      {
+        "judul": "Niat taqarrub dalam shalat di rumah rampasan tetap mungkin, jawab penulis",
+        "isi": "Penulis menukil keberatan: niat taqarrub syarat shalat, dan taqarrub dengan maksiat mustahil. Jawaban pertama: bila ijmak menetapkan shalat itu sah, niat taqarrub bukan syarat atau memang mungkin; Abu Hasyim al-Jubba'i dan yang menyelisihi didahului ijmak tidak membebani orang zalim mengqadha shalat. Jawaban kedua, yang paling sahih: ia berniat taqarrub dengan shalat dan berdosa dengan perampasan, karena keduanya terpisah; ia tetap perampas walau diam atau tidur. Jawaban ketiga: mereka tidak berhak mengingkari al-Qadhi, sebab perintah tidak menunjukkan sah dan larangan tidak menunjukkan tidak sah.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [120000453, 120000455, 120000457, 120000458, 120000459, 120000460],
+        "soal": {
+          "tanya": "Apa jawaban yang dinilai paling sahih oleh penulis atas keberatan tentang niat taqarrub?",
+          "jawab": "Ia berniat taqarrub dengan shalat dan berdosa dengan perampasan, karena keduanya dua sisi yang terpisah."
+        }
+      },
+      {
+        "judul": "Sahnya shalat di rumah rampasan masalah qath'i, juga terhadap Ahmad bin Hanbal, menurut al-Ghazali",
+        "isi": "Al-Ghazali menyatakan masalah ini qath'i dan yang benar hanya satu, karena yang mengesahkan berpegang pada ijmak, sedangkan yang membatalkan berpegang pada dalil akal tentang pertentangan taqarrub dan maksiat. Terhadap keberatan bahwa Ahmad bin Hanbal membatalkan shalat itu dan setiap akad terlarang, ia menjawab ijmak menjadi hujah atasnya, sebab orang zalim tidak pernah diperintah mengqadha. Bila diingkari, akibatnya lebih jelas: istri tidak halal bagi suami yang menanggung satu daniq kezaliman, dan jual beli serta shalatnya tidak sah, yang berujung pada haramnya kebanyakan perempuan.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [120000461, 120000462],
+        "soal": {
+          "tanya": "Apa akibat yang ditunjukkan al-Ghazali bila ijmak tentang orang zalim diingkari?",
+          "jawab": "Istri tidak halal bagi suami yang menanggung kezaliman sekecil satu daniq, sehingga kebanyakan perempuan menjadi haram."
+        }
+      }
+    ],
+    "kutipan": [
+      {
+        "gagasan": 4,
+        "passage_id": 120000451,
+        "char_start": 557,
+        "char_end": 738,
+        "terjemahan": "Bahkan kami berkata: perbuatan, walaupun satu pada dirinya, bila memiliki dua sisi yang berbeda, boleh dituntut dari salah satu sisi dan dibenci dari sisi yang lain."
+      }
+    ],
+    "istilah": []
+  },
+  "asal": {
+    "pembuat": "claude-code",
+    "model": "claude-opus-5-5",
+    "plugin": "surau-redaksi@0.2.3",
+    "skill": "intisari-bab@1",
+    "operator": "agen",
+    "dibuat": "2026-11-28T03:40:29+07:00"
+  },
+  "periksa": {
+    "mandiri": [
+      {
+        "ke": 1,
+        "nilai": "benar",
+        "catatan": "p439-p441: sunah dituntut dengan gugurnya celaan, pendapat qawm dan dua alasan penolakan (pembagian ulama, ketaatan) setia; isi ayat tidak ditulis."
+      },
+      {
+        "ke": 2,
+        "nilai": "benar",
+        "catatan": "p442-p443: keberatan fa in qila dan jawaban (sunah tuntutan tegas, pilihan = kesetaraan, durhaka nama celaan, disebut menyelisihi) sesuai teks."
+      },
+      {
+        "ke": 3,
+        "nilai": "benar",
+        "catatan": "p445-p448: satu jenis vs satu bilangan, sujud kepada Allah dan berhala, pendapat sebagian Mu'tazilah dinilai kekeliruan besar, ijmak sujud kepada matahari tepat."
+      },
+      {
+        "ke": 4,
+        "nilai": "benar",
+        "catatan": "p450-p452: pendapat yang membatalkan, ijmak salaf, alasan al-Qadhi (gugur bersama, bukan karenanya) yang tidak diridai, dua sisi perbuatan, contoh budak dan anak panah sesuai teks; kutipan tepat."
+      },
+      {
+        "ke": 5,
+        "nilai": "benar",
+        "catatan": "p453-p460: tiga jawaban atas keberatan niat taqarrub, Abu Hasyim didahului ijmak, jawaban kedua paling sahih, jawaban ketiga tentang al-Qadhi setia; tesis penulis, sikap author."
+      },
+      {
+        "ke": 6,
+        "nilai": "benar",
+        "catatan": "p461-p462: masalah qath'i, keberatan tentang Ahmad bin Hanbal dan akibat satu daniq kezaliman sesuai teks."
+      }
+    ],
+    "independen": null,
+    "kode": {
+      "aturan": "konten@1",
+      "lolos": true,
+      "sumber_sha256": "838dce6434dcdebb30e474eaced7c14d998966ee15f9a3ff8e9f7d8795d73fde",
+      "draf_sha256": "3f6d487df5b03a525327b92802d6988c61a499d75ce48ae40ef406e3e4760a6e",
+      "waktu": "2026-11-27T20:40:48.971Z"
+    }
+  }
+}

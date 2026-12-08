@@ -1,0 +1,165 @@
+{
+  "format": "surau-konten/1",
+  "jenis": "intisari-bab",
+  "lang": "id",
+  "edition_id": 12,
+  "section_id": 1200146,
+  "versi": 1,
+  "menggantikan": null,
+  "status": "draf",
+  "isi": {
+    "inti": "Menurut al-Ghazali, istishlah bukan dalil kelima: maslahat yang sah adalah penjagaan tujuan syariat yang dikenal dari Kitab, Sunnah, dan ijmak, sedangkan maslahat asing yang menyalahinya batal.",
+    "ringkasan": "Al-Ghazali membagi maslahat menjadi tiga: yang diakui syariat (kembali kepada qiyas), yang dibatalkan syariat, dan yang tidak diakui maupun dibatalkan. Ia menetapkan maslahat sebagai penjagaan lima tujuan syariat, lalu menyusun tiga tingkatnya: dharuriyat, hajiyat, dan tahsiniyat. Dua tingkat terakhir tidak boleh menjadi dasar hukum tanpa asal yang mendukung, sedangkan dharuriyat yang pasti dan menyeluruh boleh dipakai mujtahid, seperti dalam kasus tameng tawanan. Ia menjawab berbagai keberatan, dari memukul tertuduh sampai pajak bagi tentara, lalu menegaskan bahwa istishlah termasuk dalil yang disangka, bukan dalil kelima.",
+    "gagasan": [
+      {
+        "judul": "Maslahat yang dibatalkan syariat tidak boleh diikuti, menurut al-Ghazali",
+        "isi": "Menurut al-Ghazali, maslahat dilihat dari kesaksian syariat ada tiga macam: yang diakui, yang dibatalkan, dan yang tidak diakui maupun dibatalkan. Yang diakui adalah hujah dan kembali kepada qiyas, seperti mengharamkan semua yang memabukkan karena khamr diharamkan untuk menjaga akal. Yang dibatalkan dicontohkan dengan seorang ulama yang mewajibkan raja berpuasa dua bulan karena berhubungan di siang Ramadan, sebab memerdekakan budak terlalu ringan baginya. Penulis menilai pendapat itu batil karena menyalahi nash dan membuka pintu perubahan seluruh batas syariat.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [120001493, 120001494, 120001495, 120001496],
+        "soal": {
+          "tanya": "Mengapa fatwa puasa dua bulan bagi raja itu dinilai batil oleh al-Ghazali?",
+          "jawab": "Ia menyalahi nash dengan alasan maslahat dan membuka pintu perubahan seluruh batas syariat."
+        }
+      },
+      {
+        "judul": "Maslahat berarti menjaga lima tujuan syariat, bukan sekadar meraih manfaat, menurut penulis",
+        "isi": "Penulis menjelaskan bahwa maslahat pada asalnya berarti meraih manfaat atau menolak mudarat, tetapi bukan itu yang ia maksud, sebab itu tujuan makhluk. Yang ia maksud adalah menjaga tujuan syariat atas makhluk yang berjumlah lima: agama, jiwa, akal, keturunan, dan harta. Penjagaan kelimanya berada pada tingkat dharuriyat, tingkat terkuat, seperti hukuman qishash, had minum, had zina, dan hukuman pencuri. Tidak ada syariat yang tidak mengharamkan perusakan kelimanya, sedangkan pelengkapnya, seperti kesetaraan dalam qishash, lebih rendah dan diperselisihkan.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [120001497, 120001498, 120001499, 120001500],
+        "soal": {
+          "tanya": "Apa lima tujuan syariat yang penjagaannya disebut maslahat oleh penulis?",
+          "jawab": "Menjaga agama, jiwa, akal, keturunan, dan harta manusia."
+        }
+      },
+      {
+        "judul": "Hajiyat dan tahsiniyat berada di bawah dharuriyat, menurut penjelasan penulis",
+        "isi": "Tingkat kedua, hajiyat, dicontohkan penulis dengan wewenang wali menikahkan anak kecil: tidak darurat, tetapi dibutuhkan untuk meraih maslahat seperti calon yang sekufu; pelengkapnya, nikah dengan yang sekufu dan mahar mitsil, diperselisihkan ulama. Tingkat ketiga, tahsiniyat, berupa memperindah adat dan muamalah, seperti mencabut kelayakan budak menjadi saksi walau fatwa dan riwayatnya diterima. Penulis juga memasukkan larangan perempuan melangsungkan akad sendiri dan syarat saksi nikah ke tingkat tahsiniyat bila tidak bisa dijelaskan dengan alasan kebutuhan.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [120001501, 120001503, 120001506, 120001507, 120001508, 120001509],
+        "soal": {
+          "tanya": "Contoh apa yang dipakai penulis untuk tingkat tahsiniyat dalam maslahat?",
+          "jawab": "Dicabutnya kelayakan budak menjadi saksi, walaupun fatwa dan riwayatnya tetap diterima."
+        }
+      },
+      {
+        "judul": "Kebutuhan darurat yang pasti dan menyeluruh bisa dicapai ijtihad, menurut al-Ghazali",
+        "isi": "Menurut al-Ghazali, maslahat pada tingkat hajiyat dan tahsiniyat tidak boleh dijadikan dasar hukum tanpa didukung asal. Maslahat dharuriyat tidak jauh untuk dicapai ijtihad mujtahid walau tanpa asal tertentu, seperti orang kafir yang berlindung di balik tawanan muslim sehingga seluruh umat terancam bila tidak diserang. Maslahat itu dianggap karena tiga sifat: darurat, pasti, dan menyeluruh. Karena itu benteng yang tidak darurat, orang di kapal yang jumlahnya terbatas, dan kelaparan yang diundi tidak termasuk; memotong tangan yang membusuk boleh karena untuk kebaikan orang itu sendiri.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [120001510, 120001511, 120001512, 120001513],
+        "soal": {
+          "tanya": "Apa tiga sifat maslahat yang membuatnya dianggap dalam kasus tameng tawanan, menurut al-Ghazali?",
+          "jawab": "Maslahat itu darurat, pasti, dan menyeluruh bagi kaum muslim."
+        }
+      },
+      {
+        "judul": "Hukuman tidak boleh didasarkan pada maslahat yang berbenturan atau sekadar dugaan, menurut penulis",
+        "isi": "Ketika ditanya tentang memukul tertuduh agar mengaku mencuri, penulis menjawab bahwa Malik berpendapat demikian, tetapi ia sendiri tidak, karena maslahat itu berbenturan dengan maslahat orang yang mungkin tidak bersalah. Zindiq yang bertobat masuk wilayah ijtihad dan tidak jauh bila ia tetap dibunuh, karena itu hanya mengkhususkan keumuman dengan maslahat. Perusak yang belum melakukan kejahatan yang mewajibkan hukuman mati tidak dibunuh bila penjara cukup; kekhawatiran ia lepas hanyalah dugaan. Namun bila bahayanya menyeluruh dan diketahui dari wataknya, menurut penulis ijtihad bisa sampai membunuhnya.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [120001514, 120001516, 120001519, 120001520, 120001522, 120001525],
+        "soal": {
+          "tanya": "Mengapa penulis tidak mengikuti pendapat Malik tentang memukul tertuduh agar mengaku?",
+          "jawab": "Maslahat itu berbenturan dengan maslahat orang yang dipukul, yang mungkin tidak bersalah."
+        }
+      },
+      {
+        "judul": "Imam boleh menarik pungutan dari orang kaya untuk tentara saat kas kosong, menurut al-Ghazali",
+        "isi": "Al-Ghazali membolehkan imam menetapkan pungutan pada orang kaya sebesar kecukupan tentara, tetapi hanya bila kas maslahat tidak mencukupi dan bubarnya tentara dikhawatirkan membuka jalan bagi musuh atau fitnah; bila harta masih banyak di tangan tentara, tidak boleh. Alasannya, syariat menolak mudarat yang lebih berat, dan ada asal pendukungnya seperti wali anak yang membayar biaya pengobatan. Ia juga menjelaskan bahwa sahabat menaikkan hukuman peminum menjadi delapan puluh karena hukumannya ta'zir, dan mereka menganalogikannya dengan qadzaf, bukan menyalahi nash.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [120001527, 120001528, 120001529, 120001530],
+        "soal": {
+          "tanya": "Kapan imam boleh menarik pungutan dari orang kaya untuk tentara, menurut al-Ghazali?",
+          "jawab": "Ketika kas tidak mencukupi dan bubarnya tentara dikhawatirkan membuka jalan bagi musuh atau fitnah."
+        }
+      },
+      {
+        "judul": "Istishlah bukan dalil kelima karena maslahat kembali kepada tujuan syariat, tegas al-Ghazali",
+        "isi": "Masalah istri orang hilang dan dua wali dinilai penulis sebagai wilayah ijtihad, sedangkan haid yang lama berhenti tidak membolehkan pengkhususan nash. Lalu ia menegaskan bahwa istishlah termasuk dalil yang disangka. Maslahat yang tidak kembali kepada tujuan yang dipahami dari Kitab, Sunnah, dan ijmak adalah batil, dan yang memakainya berarti membuat syariat. Maslahat yang kembali kepadanya tidak keluar dari dalil-dalil itu dan disebut maslahat mursalah, yang menurutnya pasti merupakan hujah. Perselisihan hanya muncul saat dua maslahat berbenturan, sehingga yang terkuat didahulukan.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [120001532, 120001535, 120001536, 120001537, 120001538, 120001540],
+        "soal": {
+          "tanya": "Mengapa maslahat mursalah tidak dianggap dalil kelima oleh penulis?",
+          "jawab": "Karena maslahat itu kembali kepada penjagaan tujuan syariat yang dikenal dari Kitab, Sunnah, dan ijmak."
+        }
+      }
+    ],
+    "kutipan": [
+      {
+        "gagasan": 2,
+        "passage_id": 120001497,
+        "char_start": 444,
+        "char_end": 657,
+        "terjemahan": "Tetapi yang kami maksud dengan maslahat adalah menjaga tujuan syariat. Tujuan syariat atas makhluk ada lima: menjaga agama, jiwa, akal, keturunan, dan harta mereka."
+      },
+      {
+        "gagasan": 7,
+        "passage_id": 120001536,
+        "char_start": 540,
+        "char_end": 797,
+        "terjemahan": "Setiap maslahat yang tidak kembali kepada penjagaan tujuan yang dipahami dari Kitab, Sunnah, dan ijmak, dan termasuk maslahat asing yang tidak sesuai dengan cara kerja syariat, adalah batil dan dibuang; siapa yang memakainya berarti telah membuat syariat."
+      }
+    ],
+    "istilah": []
+  },
+  "asal": {
+    "pembuat": "claude-code",
+    "model": "claude-opus-5-5",
+    "plugin": "surau-redaksi@0.2.3",
+    "skill": "intisari-bab@1",
+    "operator": "agen",
+    "dibuat": "2026-11-28T03:36:08+07:00"
+  },
+  "periksa": {
+    "mandiri": [
+      {
+        "ke": 1,
+        "nilai": "benar",
+        "catatan": "p1493-p1496 dibaca ulang: tiga macam maslahat, contoh khamr dan fatwa puasa raja yang dinilai batil karena menyalahi nash sesuai teks."
+      },
+      {
+        "ke": 2,
+        "nilai": "benar",
+        "catatan": "p1497-p1500: makna maslahat sebagai penjagaan lima tujuan, contoh dharuriyat, dan pelengkap yang diperselisihkan setia; kutipan tepat."
+      },
+      {
+        "ke": 3,
+        "nilai": "benar",
+        "catatan": "p1501-p1509: contoh hajiyat (wali menikahkan anak kecil) dan tahsiniyat (kesaksian budak, akad perempuan, saksi nikah) sesuai teks beserta syarat bila tidak bisa dijelaskan dengan kebutuhan."
+      },
+      {
+        "ke": 4,
+        "nilai": "benar",
+        "catatan": "p1510-p1513: dua tingkat terakhir butuh asal, dharuriyat tidak jauh dicapai ijtihad, tiga sifat dan pengecualian benteng, kapal, kelaparan, tangan membusuk sesuai teks; kata boleh dilunakkan menjadi tidak jauh."
+      },
+      {
+        "ke": 5,
+        "nilai": "benar",
+        "catatan": "p1514-p1525: Malik berpendapat memukul tertuduh dan penulis tidak, zindiq dan perusak sesuai teks; status dibunuh dilunakkan agar mengikuti ungkapan tidak jauh."
+      },
+      {
+        "ke": 6,
+        "nilai": "benar",
+        "catatan": "p1527-p1530: syarat pungutan (kas kosong, ancaman musuh atau fitnah) dan hukuman delapan puluh sebagai ta'zir yang dianalogikan dengan qadzaf sesuai teks."
+      },
+      {
+        "ke": 7,
+        "nilai": "benar",
+        "catatan": "p1532-p1540: masalah orang hilang, dua wali, haid, lalu penegasan istishlah bukan dalil kelima dan perselisihan hanya saat benturan maslahat sesuai teks; kutipan tepat."
+      }
+    ],
+    "independen": null,
+    "kode": {
+      "aturan": "konten@1",
+      "lolos": true,
+      "sumber_sha256": "1d29b11ef442bdcff20c17219e4c383fe845cb97acad5c72ebd15cf64d554de8",
+      "draf_sha256": "41392d671db2a595b11ea2af4b700807b6f2092b79fb50bd512aa1727f21f4d0",
+      "waktu": "2026-11-27T20:36:09.069Z"
+    }
+  }
+}

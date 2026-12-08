@@ -5,7 +5,7 @@
 
 - Sumber: Shamela `book/297/6297.db`, sha256 `fb39324f5ccdfbe6a97102a7ff8e985cf09d92740c5235d212668255ba3e9b95`
 - Patch daftar isi: `data/patches/al-waraqat-6297.yaml` · peta ID: `data/ids/al-waraqat-6297.json`
-- Korpus: `kitab-v11` · NORM_VERSION 2
+- Korpus: `kitab-v12` · NORM_VERSION 2
 
 ## Invarian (ingest gagal bila ada yang ✗)
 

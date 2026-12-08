@@ -1,0 +1,150 @@
+{
+  "format": "surau-konten/1",
+  "jenis": "intisari-bab",
+  "lang": "id",
+  "edition_id": 11,
+  "section_id": 1100036,
+  "versi": 1,
+  "menggantikan": null,
+  "status": "draf",
+  "isi": {
+    "inti": "Ash-Shafuri menghimpun riwayat dan kisah yang memuji kedermawanan, mendahulukan orang lain, memuliakan tamu, dan memberi salam, sambil mencela kikir sebagai sifat yang menjauhkan dari Allah.",
+    "ringkasan": "Ash-Shafuri membuka bab dengan ayat tentang mendahulukan orang lain, kisah air di perang Yarmuk, dan riwayat kedermawanan Nabi saw. Ia lalu menukil celaan terhadap kikir, keutamaan bershalawat, memberi tangguh kepada orang yang kesulitan membayar utang, dan riwayat tentang rezeki yang mengikuti nafkah. Ia menyisipkan jawabannya sendiri tentang doa Nabi saw. atas istri yang menolak membebaskan utang suaminya. Bagian akhir berisi keutamaan menjamu tamu, kisah Nabi Ibrahim as., keutamaan salam, serta aneka faedah tentang garam, ayam jantan, dan merpati.",
+    "gagasan": [
+      {
+        "judul": "Nabi saw. paling dermawan dan sahabat mendahulukan orang lain, menurut riwayat yang dinukil",
+        "isi": "Ash-Shafuri menukil kisah di perang Yarmuk: seorang sahabat membawa air untuk sepupunya, tetapi setiap orang yang ditawari menunjuk orang lain yang mengeluh haus, hingga semuanya wafat. Ia menukil riwayat bahwa Nabi saw. paling dermawan dan tidak pernah menolak peminta, lalu keterangan an-Nawawi bahwa beliau tidak berkata tidak karena enggan memberi, hanya saat meminta maaf karena tidak punya. Penulis membedakan kedermawanan tanpa diminta dan kemurahan sesudah diminta, dan menukil kisah Nabi saw. memberikan kemeja terbaiknya kepada seorang Yahudi agar ia tertarik kepada Islam.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [110000459],
+        "soal": {
+          "tanya": "Menurut penulis, apa beda kedermawanan dengan kemurahan sehingga Nabi saw. disebut paling dermawan?",
+          "jawab": "Kedermawanan adalah memberi tanpa diminta, sedangkan kemurahan memberi sesudah diminta, dan yang pertama lebih tinggi."
+        }
+      },
+      {
+        "judul": "Kikir mendekatkan kepada api, menurut riwayat dan kisah yang dinukil penulis",
+        "isi": "Penulis menukil riwayat tentang seorang lelaki kaya di sekitar Kakbah yang merasa peminta datang membawa bara api, lalu Nabi saw. menyebut kikir sebagai kekufuran. Ia menukil pula riwayat bahwa iman dikuatkan dengan akhlak baik dan kekufuran dengan kikir, serta kisah seorang perempuan yang tangannya kering sesudah bermimpi melihat ibunya di neraka karena kikir, sementara ayahnya di kalangan orang dermawan. Ia menambah kisah Abu Dujanah yang membuang kurma tetangga yang jatuh ke rumahnya agar anak-anaknya tidak memakannya, dan pohon kurma itu dalam kisah tersebut berpindah ke rumah Abu Dujanah.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [110000459, 110000460],
+        "soal": {
+          "tanya": "Mengapa ibu perempuan itu berada di neraka dalam kisah mimpi yang dinukil penulis?",
+          "jawab": "Karena ia kikir, walaupun taat kepada Allah dan kepada suaminya."
+        }
+      },
+      {
+        "judul": "Memberi tangguh kepada orang yang kesulitan membayar utang dipuji, menurut riwayat yang dinukil penulis",
+        "isi": "Ash-Shafuri menukil riwayat bahwa orang yang beranjak dari shalat tanpa berdoa dianggap merasa cukup tanpa Allah, lalu riwayat tentang keutamaan shalawat atas Nabi saw. dan bahwa orang kikir ialah yang tidak bershalawat saat nama beliau disebut. Ia menukil sabda bahwa orang yang memberi tangguh atau meringankan utang orang yang kesulitan akan dinaungi Allah pada hari kiamat, bahwa Allah bersama orang berutang selama utangnya bukan untuk hal yang dibenci, serta riwayat tentang keutamaan mendatangi pemberi utang untuk melunasi haknya dan doa agar dicukupkan dengan yang halal.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [110000461, 110000462],
+        "soal": {
+          "tanya": "Apa balasan bagi orang yang memberi tangguh kepada orang yang kesulitan membayar utang dalam sabda yang dinukil penulis?",
+          "jawab": "Allah menaunginya di bawah naungan Arasy pada hari kiamat."
+        }
+      },
+      {
+        "judul": "Rezeki mengikuti nafkah dan tawakal, menurut riwayat dan kisah yang dinukil penulis",
+        "isi": "Penulis menukil riwayat panjang kepada az-Zubair bahwa pintu rezeki terbuka dan rezeki diturunkan sesuai niat, pemberian, dan nafkah seseorang, serta bahwa dermawan lahir dari keyakinan dan kikir dari keraguan. Ia menyebut kisah lelaki yang mengusir peminta lalu jatuh miskin dan kelak menjadi peminta di rumah mantan istrinya, kisah Ali dan Fatimah ra. yang memberikan roti mereka tiga hari berturut-turut kepada orang miskin, anak yatim, dan tawanan, serta kisah istri saleh yang memotong satu-satunya kambing untuk tamu lalu diganti kambing yang lebih baik. Ia juga menukil kisah semut Nabi Sulaiman as. yang menyimpan separuh rezekinya.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [110000462, 110000464, 110000465, 110000474],
+        "soal": {
+          "tanya": "Kepada siapa saja Ali dan Fatimah ra. memberikan roti mereka selama tiga hari dalam kisah yang dinukil penulis?",
+          "jawab": "Kepada seorang miskin, seorang anak yatim, dan seorang tawanan."
+        }
+      },
+      {
+        "judul": "Doa Nabi saw. atas istri yang menolak membebaskan utang punya empat alasan, menurut penulis",
+        "isi": "Ash-Shafuri menukil kisah jenazah yang tidak bisa diangkat karena suaminya masih berutang empat dirham mahar, dan istrinya menolak membebaskannya walau dijanjikan empat istana di surga. Nabi saw. menyuruh Ali menjual selendang beliau untuk melunasinya lalu mendoakan agar uang itu tidak berkah. Penulis lalu menjawab sendiri mengapa Nabi saw. berdoa demikian: perempuan itu memilih dunia atas akhirat, hatinya keras karena tidak mengasihi seorang muslim, ia menyelisihi perintah Nabi saw., dan mungkin doa itu dijalankan Allah di lisan beliau karena ketetapan celaka yang telah mendahuluinya.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [110000465, 110000466],
+        "soal": {
+          "tanya": "Apa alasan pertama yang disebut ash-Shafuri tentang doa Nabi saw. atas perempuan itu?",
+          "jawab": "Perempuan itu memilih dunia atas akhirat ketika menolak membebaskan utang suaminya."
+        }
+      },
+      {
+        "judul": "Tamu membawa rezeki dan berkah bagi tuan rumah, menurut riwayat yang dinukil penulis",
+        "isi": "Penulis menukil riwayat bahwa orang dermawan dekat dengan Allah, manusia, dan surga, sedangkan orang kikir jauh darinya, serta riwayat tentang malaikat yang membawa kabar gembira kepada keluarga yang akan kedatangan tamu. Ia menyebut kisah Nabi Ibrahim as. yang memberikan seluruh miliknya kepada Jibril dan Mikail demi mendengar tasbih mereka, dan kisah orang Majusi yang diberi makan Ibrahim. Ia menukil bahwa tamu datang membawa rezekinya dan pergi membawa dosa penghuni rumah, keutamaan memberi makan dan minum, serta kisah Abdullah bin al-Mubarak yang menyembelih kudanya untuk tamu.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [110000467, 110000468, 110000469, 110000470],
+        "soal": {
+          "tanya": "Apa yang dibawa tamu ketika datang dan ketika pergi menurut sabda yang dinukil penulis?",
+          "jawab": "Ia datang membawa rezekinya dan pergi membawa dosa-dosa penghuni rumah."
+        }
+      },
+      {
+        "judul": "Salam berpahala bertingkat dan menjawabnya lebih kuat, menurut riwayat yang dinukil penulis",
+        "isi": "Ash-Shafuri menukil riwayat bahwa ucapan salam pendek diganjar sepuluh kebaikan, dengan tambahan rahmat dua puluh, dan dengan tambahan berkah tiga puluh, serta bahwa orang yang paling dekat kepada Allah ialah yang memulai salam. Untuk pertanyaan mengapa memulai salam sunah sedangkan menjawabnya wajib, ia menjawab dengan kisah pena yang memberi salam kepada Nabi saw. lalu dijawab Allah. Ia juga menukil kisah Ali ra. yang membiarkan Abu Bakar ra. memulai salam karena ingin mendahulukannya, serta ucapan Salman al-Farisi ra. bahwa salam adalah hadiah terbaik.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [110000470, 110000471, 110000472],
+        "soal": {
+          "tanya": "Berapa kebaikan bagi yang mengucapkan salam lengkap dengan rahmat dan berkah menurut riwayat yang dinukil penulis?",
+          "jawab": "Ia mendapat tiga puluh kebaikan."
+        }
+      }
+    ],
+    "kutipan": [],
+    "istilah": []
+  },
+  "asal": {
+    "pembuat": "claude-code",
+    "model": "claude-opus-5-5",
+    "plugin": "surau-redaksi@0.2.3",
+    "skill": "intisari-bab@1",
+    "operator": "agen",
+    "dibuat": "2026-11-28T15:10:00+07:00"
+  },
+  "periksa": {
+    "mandiri": [
+      {
+        "ke": 1,
+        "nilai": "benar",
+        "catatan": "p459: kisah air di Yarmuk (kata terluka yang tidak ada di teks dihapus), Nabi tidak menolak peminta, keterangan an-Nawawi, beda jud dan karam, serta kemeja untuk Yahudi sesuai teks."
+      },
+      {
+        "ke": 2,
+        "nilai": "benar",
+        "catatan": "p459-p460: lelaki kaya di Kakbah, kikir sebagai kekufuran, mimpi ibu yang kikir di neraka dan ayah di kalangan dermawan, serta kisah Abu Dujanah dan pohon yang berpindah sesuai teks."
+      },
+      {
+        "ke": 3,
+        "nilai": "benar",
+        "catatan": "p461-p462: berpaling tanpa doa menurut al-Ghunyah, shalawat, orang kikir, memberi tangguh dan naungan, Allah bersama orang berutang, melunasi utang dan doanya sesuai teks; tanpa status hadits."
+      },
+      {
+        "ke": 4,
+        "nilai": "benar",
+        "catatan": "p462, p464-p465, p474: riwayat az-Zubair tentang rezeki dan nafkah, kisah peminta yang diusir, Ali dan Fatimah tiga hari (miskin, yatim, tawanan), kambing pengganti, dan semut Sulaiman sesuai teks."
+      },
+      {
+        "ke": 5,
+        "nilai": "benar",
+        "catatan": "p465-p466: empat dirham mahar, empat istana, selendang dijual Ali, dan empat jawaban penulis (memilih dunia, hati keras, menyelisihi Nabi, ketetapan celaka) sesuai teks; sikap penulis tepat karena didahului ucapan pengarang."
+      },
+      {
+        "ke": 6,
+        "nilai": "benar",
+        "catatan": "p467-p470: dermawan dekat dan kikir jauh, malaikat pembawa kabar tamu, Ibrahim menyerahkan miliknya kepada Jibril dan Mikail, Majusi, tamu membawa rezeki dan dosa, serta kuda Ibnu al-Mubarak sesuai teks."
+      },
+      {
+        "ke": 7,
+        "nilai": "benar",
+        "catatan": "p470-p472: sepuluh, dua puluh, tiga puluh kebaikan, yang memulai salam paling dekat, jawaban dengan kisah pena, Ali mendahulukan Abu Bakar, dan ucapan Salman sesuai teks."
+      }
+    ],
+    "independen": null,
+    "kode": {
+      "aturan": "konten@1",
+      "lolos": true,
+      "sumber_sha256": "f536ae1e17891a8721ff7f4688b498da30942c8b754a1a36e793b1c92c45d284",
+      "draf_sha256": "9746f9f47d0b70b2e2d1b18e257013f922d0b29993f721a6e0db378f3c03ff20",
+      "waktu": "2026-11-27T20:51:10.983Z"
+    }
+  }
+}

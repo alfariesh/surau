@@ -1,0 +1,94 @@
+{
+  "format": "surau-konten/1",
+  "jenis": "intisari-bab",
+  "lang": "id",
+  "edition_id": 12,
+  "section_id": 1200067,
+  "versi": 1,
+  "menggantikan": null,
+  "status": "draf",
+  "isi": {
+    "inti": "Menurut al-Ghazali, naskh boleh menurut akal dan benar-benar terjadi dalam syariat, dibuktikan oleh ijmak umat dan nash, sehingga pengingkarnya menyalahi ijmak.",
+    "ringkasan": "Al-Ghazali membantah orang yang mengingkari naskh, baik kebolehannya menurut akal maupun terjadinya menurut dalil. Menurut akal, naskh tidak mustahil pada zatnya dan tidak mustahil karena mafsadat. Menurut dalil, umat sepakat bahwa syariat Nabi Muhammad saw. menaskh syariat sebelumnya, dan ia juga berdalil dengan beberapa ayat serta contoh naskh yang masyhur. Ia menjawab takwil para pengingkar yang menurutnya dipaksakan, termasuk anggapan bahwa naskh hanya berarti menyalin dari Lauh Mahfuzh.",
+    "gagasan": [
+      {
+        "judul": "Naskh tidak mustahil menurut akal, baik pada zatnya maupun karena mafsadat, menurut al-Ghazali",
+        "isi": "Menurut al-Ghazali, orang yang mengingkari naskh bisa mengingkari kebolehannya menurut akal atau terjadinya menurut dalil. Menurut akal, naskh tidak mustahil pada zatnya, karena makna pengangkatan sudah ia jelaskan dan keberatan atasnya sudah ia tolak. Naskh juga tidak mustahil karena membawa mafsadat, sebab kaidah itu sudah ia batalkan; seandainya pun diterima, mungkin saja Allah mengetahui maslahat hamba dalam perintah mutlak agar mereka bersiap dan menahan diri dari maksiat, lalu diringankan.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [120000694, 120000695],
+        "soal": {
+          "tanya": "Apa maslahat yang mungkin ada pada perintah yang kemudian dinaskh, menurut al-Ghazali?",
+          "jawab": "Hamba bersiap dan menahan diri dari maksiat karena tekadnya, lalu Allah meringankan beban mereka."
+        }
+      },
+      {
+        "judul": "Ijmak bahwa syariat Nabi Muhammad saw. menaskh syariat sebelumnya membuktikan naskh, menurut al-Ghazali",
+        "isi": "Al-Ghazali berdalil dengan ijmak: seluruh umat sepakat bahwa syariat Nabi Muhammad saw. menaskh syariat sebelumnya, seluruhnya atau pada bagian yang berbeda, sehingga pengingkarnya menyalahi ijmak. Segelintir muslim yang mengingkari naskh didahului ijmak ini, sehingga ijmak menjadi hujah atas mereka, walau bukan atas kaum Yahudi. Ia juga berdalil dengan ayat tentang penggantian ayat, dan menolak takwil bahwa yang diganti adalah yang belum diturunkan, karena penggantian menuntut adanya yang diganti; ia menyebut takwil itu dipaksakan.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [120000695, 120000696, 120000697],
+        "soal": {
+          "tanya": "Mengapa ijmak menjadi hujah atas muslim yang mengingkari naskh, menurut al-Ghazali?",
+          "jawab": "Karena mereka didahului oleh kesepakatan umat bahwa syariat Nabi Muhammad saw. menaskh syariat sebelumnya."
+        }
+      },
+      {
+        "judul": "Naskh bukan takhshish dan bukan menyalin dari Lauh Mahfuzh, menurut al-Ghazali",
+        "isi": "Al-Ghazali menambah dalil dari ayat lain dan contoh yang masyhur dalam syariat, seperti naskh masa tunggu wafat setahun menjadi empat bulan sepuluh hari dan perpindahan kiblat dari Baitul Maqdis ke Ka'bah. Atas anggapan bahwa yang dimaksud takhshish, ia menjawab bahwa keduanya sudah dibedakan dan takhshish tidak menuntut pengganti. Atas anggapan bahwa naskh berarti menyalin isi Lauh Mahfuzh ke lembaran para rasul, ia menjawab bahwa itu berarti syariat Islam juga mansukh, ucapan yang disepakati kekufurannya.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [120000698, 120000699, 120000700],
+        "soal": {
+          "tanya": "Apa akibat bila naskh hanya diartikan menyalin dari Lauh Mahfuzh, menurut al-Ghazali?",
+          "jawab": "Syariat Islam juga harus disebut mansukh, dan ucapan itu disepakati sebagai kekufuran."
+        }
+      }
+    ],
+    "kutipan": [
+      {
+        "gagasan": 2,
+        "passage_id": 120000695,
+        "char_start": 412,
+        "char_end": 688,
+        "terjemahan": "Adapun ijmak, yaitu kesepakatan seluruh umat bahwa syariat Muhammad saw. menaskh syariat sebelumnya, seluruhnya atau pada bagian yang berbeda darinya; ini disepakati, sehingga orang yang mengingkarinya menyalahi ijmak."
+      }
+    ],
+    "istilah": []
+  },
+  "asal": {
+    "pembuat": "claude-code",
+    "model": "claude-opus-5-5",
+    "plugin": "surau-redaksi@0.2.3",
+    "skill": "intisari-bab@1",
+    "operator": "agen",
+    "dibuat": "2026-11-28T03:42:24+07:00"
+  },
+  "periksa": {
+    "mandiri": [
+      {
+        "ke": 1,
+        "nilai": "benar",
+        "catatan": "p694-p695: kebolehan akal, tidak mustahil pada zat dan karena mafsadat, maslahat perintah mutlak sesuai teks."
+      },
+      {
+        "ke": 2,
+        "nilai": "benar",
+        "catatan": "p695-p697: ijmak, segelintir pengingkar, dalil penggantian ayat dan penolakan takwil sesuai teks; kutipan tepat."
+      },
+      {
+        "ke": 3,
+        "nilai": "benar",
+        "catatan": "p698-p700: contoh naskh masyhur, jawaban takhshish dan Lauh Mahfuzh sesuai teks; isi ayat tidak ditulis."
+      }
+    ],
+    "independen": null,
+    "kode": {
+      "aturan": "konten@1",
+      "lolos": true,
+      "sumber_sha256": "b3a34a278560a91591ffd339a713f8b403164da7ea874d17b537f12afdc09aa2",
+      "draf_sha256": "86ecdd526079d7e5d7414c6a492830e4f31f003345b36d52641e08facd85e6eb",
+      "waktu": "2026-11-27T20:43:09.008Z"
+    }
+  }
+}

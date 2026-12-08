@@ -1,0 +1,165 @@
+{
+  "format": "surau-konten/1",
+  "jenis": "intisari-bab",
+  "lang": "id",
+  "edition_id": 12,
+  "section_id": 1200198,
+  "versi": 1,
+  "menggantikan": null,
+  "status": "draf",
+  "isi": {
+    "inti": "Menurut al-Ghazali, keumuman hanya milik lafaz yang memang dibuat untuk mencakup, sehingga perbuatan, makna tersirat, mafhum, lafaz musytarak, dan riwayat sahabat tidak bisa diklaim umum.",
+    "ringkasan": "Bab ini memilah lafaz yang bisa diklaim umum dari yang tidak, dalam dua puluh satu masalah. Al-Ghazali menjelaskan jawaban atas pertanyaan dan lafaz umum yang turun karena sebab khusus, lalu menyatakan bahwa makna tersirat, mafhum, perbuatan Nabi saw., dan riwayat sahabat tentang larangan atau putusan Nabi tidak berlaku umum. Ia menolak keumuman lafaz musytarak, berbeda dengan al-Qadhi dan asy-Syafi'i, lalu membahas siapa yang tercakup seruan umum, bentuk yang lebih dekat kepada mujmal, isim tunggal yang bermakna umum, dan jumlah paling sedikit bentuk jamak.",
+    "gagasan": [
+      {
+        "judul": "Lafaz umum tetap umum walau datang sebagai jawaban atau karena sebab khusus, menurut al-Ghazali",
+        "isi": "Al-Ghazali menjelaskan bahwa jawaban yang berdiri sendiri tetap umum. Jawaban yang tidak berdiri sendiri mengikuti pertanyaannya: bila pertanyaan khusus tentang satu orang, jawabannya tidak umum dan berlaku bagi orang lain hanya lewat dalil baru seperti qiyas, dengan syarat keadaannya sama. Ia menolak anggapan bahwa tidak dirincinya keadaan menunjukkan keumuman, yang dinisbahkan kepada asy-Syafi'i, karena Nabi saw. mungkin sudah tahu keadaan khususnya. Lafaz umum yang turun karena sebab khusus tetap umum, karena hujahnya pada lafaz pembuat syariat, dan ia menjawab tiga syubhat yang menolaknya. Menurutnya Abu Hanifah keliru mengeluarkan budak perempuan yang digauli dari keumuman sabda tentang nasab anak karena sebabnya tidak sampai kepadanya.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [120001963, 120001965, 120001966, 120001969, 120001970, 120001971],
+        "soal": {
+          "tanya": "Mengapa lafaz umum yang turun karena sebab khusus tetap berlaku umum, menurut al-Ghazali?",
+          "jawab": "Karena hujah terletak pada lafaz pembuat syariat, bukan pada pertanyaan atau sebabnya."
+        }
+      },
+      {
+        "judul": "Makna tersirat dan mafhum tidak umum, tetapi objek kata kerja menyerupai umum, kata al-Ghazali",
+        "isi": "Al-Ghazali menegaskan bahwa keumuman milik lafaz, bukan makna. Penafian puasa tanpa niat malam hanya menafikan hukum secara tersirat, sehingga keliru menganggapnya umum mencakup sah dan sempurna sekaligus. Tentang kata kerja yang membutuhkan objek, ia menukil sahabat Abu Hanifah yang menolak keumumannya karena menganggapnya makna tersirat, dan sahabat asy-Syafi'i yang membolehkan niat sebagian objek. Menurutnya objek ditunjuk oleh bentuk kata itu sendiri, jadi lebih mirip umum, dan yang lebih kuat baginya niat sebagian objek itu sah. Mafhum juga tidak umum karena bersandar pada diam, bukan lafaz, dan dirangkai dengan lafaz umum tidak membuat lafaz lain umum.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [120001975, 120001976, 120001979, 120001980, 120002003, 120002006],
+        "soal": {
+          "tanya": "Mengapa mafhum tidak bisa diklaim umum, menurut al-Ghazali?",
+          "jawab": "Karena yang berpegang pada mafhum bersandar pada diamnya teks, bukan pada lafaz, sedangkan keumuman milik lafaz."
+        }
+      },
+      {
+        "judul": "Perbuatan Nabi saw. dan seruan khusus kepadanya tidak berlaku umum, menurut al-Ghazali",
+        "isi": "Al-Ghazali menjelaskan bahwa perbuatan hanya terjadi dengan satu cara tertentu, sehingga tidak bisa dibawa kepada semua kemungkinannya; perbuatan itu seperti lafaz mujmal. Contohnya, shalat Nabi saw. di Ka'bah tidak bisa dijadikan dalil bolehnya shalat fardhu di sana dengan alasan shalat mencakup fardhu dan sunah, sebab yang umum adalah lafaz shalat, bukan perbuatannya. Perbuatan Nabi juga khusus baginya kecuali ia menyatakan maksudnya sebagai penjelasan bagi umat. Seruan yang khusus ditujukan kepadanya pun khusus baginya, dan orang lain ikut hanya dengan dalil lain. Ia menolak pendapat sebagian kaum bahwa yang tetap bagi Nabi tetap bagi orang lain kecuali ada dalil kekhususan.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [120001984, 120001985, 120001986, 120001989, 120001990],
+        "soal": {
+          "tanya": "Mengapa perbuatan Nabi saw. tidak bisa diklaim umum, menurut al-Ghazali?",
+          "jawab": "Karena perbuatan hanya terjadi dengan satu cara tertentu, seperti lafaz mujmal yang ragu di antara beberapa makna."
+        }
+      },
+      {
+        "judul": "Ucapan sahabat bahwa Nabi melarang atau memutuskan sesuatu tidak berlaku umum, menurut penulis",
+        "isi": "Penulis menyatakan bahwa ucapan sahabat bahwa Nabi saw. melarang suatu jual beli tidak umum, karena hujahnya pada yang diceritakan, bukan pada kata pencerita. Yang diceritakan mungkin perbuatan, lafaz khusus, atau lafaz umum, sehingga keumuman tidak bisa ditetapkan dengan dugaan. Begitu pula riwayat bahwa Nabi memutuskan dengan saksi dan sumpah atau syuf'ah bagi tetangga, kecuali Nabi sendiri berkata dengan susunan yang lebih jelas menunjuk ketetapan hukum. Putusan untuk orang tertentu yang disertai alasan, seperti orang ihram yang meninggal, juga tidak umum bila alasannya mungkin khusus. Asy-Syafi'i meratakannya karena melihat alasannya, sedangkan al-Qadhi memilih sebaliknya; penulis menilai keduanya mungkin dan menetapkan yang lebih cepat dipahami masih perlu ditinjau.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [120001992, 120001993, 120001996, 120001999, 120002000],
+        "soal": {
+          "tanya": "Mengapa ucapan sahabat bahwa Nabi melarang sesuatu tidak bisa diklaim umum, menurut penulis?",
+          "jawab": "Karena hujahnya pada yang diceritakan, yang bisa berupa perbuatan, lafaz khusus, atau lafaz umum."
+        }
+      },
+      {
+        "judul": "Lafaz musytarak tidak bisa dibawa kepada semua maknanya sekaligus, menurut al-Ghazali, berbeda dengan al-Qadhi",
+        "isi": "Al-Ghazali berpendapat, berbeda dengan al-Qadhi dan asy-Syafi'i, bahwa lafaz musytarak seperti quru' (suci dan haid) tidak bisa diklaim umum, karena orang Arab membuatnya untuk dipakai pada maknanya secara bergantian, bukan sekaligus. Al-Qadhi berdalil bahwa bila lafaz boleh diucapkan dua kali dengan dua makna, boleh pula sekali dengan kedua makna. Al-Ghazali menjawab bahwa itu mungkin, tetapi menyalahi peletakan bahasa. Lafaz hakikat dan majaz seperti nikah dan lams menurutnya serupa musytarak walau sedikit lebih dekat kepada keumuman, karena kedua maknanya berkaitan. Shalawat Allah dan malaikat ia jelaskan sebagai satu makna bersama, yaitu perhatian karena kemuliaan.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [120002008, 120002009, 120002010],
+        "soal": {
+          "tanya": "Apa alasan al-Ghazali menolak keumuman lafaz musytarak seperti quru'?",
+          "jawab": "Orang Arab membuatnya untuk dipakai pada maknanya secara bergantian, bukan sekaligus."
+        }
+      },
+      {
+        "judul": "Budak dan kafir tercakup seruan umum, perempuan tidak tercakup jamak laki-laki, menurut penulis",
+        "isi": "Al-Ghazali menolak pendapat sebagian kaum bahwa budak, orang kafir, dan Nabi saw. tidak tercakup seruan umum; keluarnya mereka dari sebagian hukum seperti orang sakit, haid, dan musafir tidak menghapus keumuman. Bentuk jamak laki-laki seperti orang-orang mukmin tidak mencakup perempuan, sesuai pilihan al-Qadhi yang ia nilai lebih kuat, kecuali lewat dalil lain. Seruan langsung hanya mengenai yang hadir dan dituju; berlakunya bagi generasi sesudahnya diketahui dari dalil tambahan dan qarinah yang dipahami para sahabat. Pembicara juga tercakup seruannya yang umum, dan ia menolak kaum yang mengeluarkannya.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [120002012, 120002014, 120002016, 120002020, 120002023, 120002024],
+        "soal": {
+          "tanya": "Menurut al-Ghazali, dari mana diketahui bahwa seruan kepada orang yang hadir berlaku bagi generasi sesudahnya?",
+          "jawab": "Dari dalil tambahan dan banyak qarinah yang dipahami para sahabat, bukan dari lafaz seruan semata."
+        }
+      },
+      {
+        "judul": "Jamak bisa dipakai untuk dua secara hakikat, menurut al-Ghazali yang mendukung al-Qadhi",
+        "isi": "Al-Ghazali menyebut lafaz seperti kebaikan, jalan, dan kesetaraan lebih dekat kepada mujmal, sehingga berdalil dengan keumumannya lemah; tetapi kalimat bersyarat tentang zakat hasil tanaman tetap umum. Isim tunggal bermakna umum di tiga tempat, termasuk nakirah dalam penafian dan perintah memerdekakan seorang budak. Mengalihkan umum kepada sebagian dibolehkan, asal tidak kurang dari jumlah jamak paling sedikit, yang diperselisihkan: dua menurut Umar, Zaid bin Tsabit, dan Malik; tiga menurut Ibnu Abbas, asy-Syafi'i, dan Abu Hanifah. Al-Qadhi memilih dua, dan al-Ghazali menjawab empat keberatan atasnya, sambil mencatat bahwa membawa jamak kepada dua butuh dalil lebih jelas daripada kepada tiga.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [120002026, 120002028, 120002033, 120002036, 120002038, 120002044],
+        "soal": {
+          "tanya": "Siapa yang berpendapat bahwa jumlah paling sedikit jamak adalah dua, menurut nukilan al-Ghazali?",
+          "jawab": "Umar, Zaid bin Tsabit, Malik, dan al-Qadhi yang membelanya dengan penggunaan bahasa."
+        }
+      }
+    ],
+    "kutipan": [
+      {
+        "gagasan": 1,
+        "passage_id": 120001970,
+        "char_start": 0,
+        "char_end": 108,
+        "terjemahan": "Dalil tetapnya keumuman adalah bahwa hujah terletak pada lafaz pembuat syariat, bukan pada pertanyaan dan sebabnya."
+      },
+      {
+        "gagasan": 5,
+        "passage_id": 120002008,
+        "char_start": 241,
+        "char_end": 394,
+        "terjemahan": "Orang Arab tidak membuat lafaz-lafaz ini untuk dipakai pada makna-maknanya kecuali secara bergantian; adapun secara sekaligus, tidak."
+      }
+    ],
+    "istilah": []
+  },
+  "asal": {
+    "pembuat": "claude-code",
+    "model": "claude-opus-5-5",
+    "plugin": "surau-redaksi@0.2.3",
+    "skill": "intisari-bab@1",
+    "operator": "agen",
+    "dibuat": "2026-11-28T03:52:12+07:00"
+  },
+  "periksa": {
+    "mandiri": [
+      {
+        "ke": 1,
+        "nilai": "benar",
+        "catatan": "p1963-p1971 dibaca ulang: jawaban mengikuti pertanyaan, bantahan atas tidak merinci keadaan (dinisbahkan kepada asy-Syafi'i), tiga syubhat, dan kekeliruan Abu Hanifah sesuai teks."
+      },
+      {
+        "ke": 2,
+        "nilai": "benar",
+        "catatan": "p1975-p2006: penolakan keumuman nafyu ash-shiyam, nukilan sahabat Abu Hanifah dan asy-Syafi'i, pilihan al-Ghazali (al-azhar 'indana) membolehkan niat sebagian, dan mafhum tanpa keumuman tepat."
+      },
+      {
+        "ke": 3,
+        "nilai": "benar",
+        "catatan": "p1984-p1990: perbuatan seperti mujmal, contoh shalat di Ka'bah, kekhususan seruan kepada Nabi, dan bantahan atas pendapat kaum (hadza fasid) setia; ayat tidak diparafrasekan."
+      },
+      {
+        "ke": 4,
+        "nilai": "benar",
+        "catatan": "p1992-p2000: hujah pada yang diceritakan, tiga kemungkinan, riwayat syuf'ah, kasus orang ihram, dan penilaian penulis atas asy-Syafi'i dan pilihan al-Qadhi (fihi nazhar) sesuai teks."
+      },
+      {
+        "ke": 5,
+        "nilai": "benar",
+        "catatan": "p2008-p2010: musytarak 'indana khilafan lil-Qadhi wa asy-Syafi'i, jawaban atas dalil al-Qadhi, hakikat-majaz sedikit lebih dekat, dan makna bersama shalawat tepat."
+      },
+      {
+        "ke": 6,
+        "nilai": "benar",
+        "catatan": "p2012-p2024: bantahan atas kaum tentang budak, kafir, dan Nabi, pilihan al-Qadhi yang ia nilai al-azhar soal perempuan pada jamak laki-laki, dan seruan langsung bagi yang hadir sesuai teks."
+      },
+      {
+        "ke": 7,
+        "nilai": "benar",
+        "catatan": "p2026-p2044: lafaz dekat mujmal, bantahan soal zakat hasil siraman langit, tiga tempat isim tunggal, nukilan para pendapat jamak paling sedikit, dan dukungan bagi al-Qadhi dengan catatan dalil lebih jelas sesuai teks."
+      }
+    ],
+    "independen": null,
+    "kode": {
+      "aturan": "konten@1",
+      "lolos": true,
+      "sumber_sha256": "00613f14a8b32f97f0d35f18e1df77224504b077a71f3608988dcda2486eb8ad",
+      "draf_sha256": "2308e72f7cd0da1eb7200074079c1056a20207acc07f49ef400ec1726bcb6660",
+      "waktu": "2026-11-27T20:52:12.672Z"
+    }
+  }
+}
