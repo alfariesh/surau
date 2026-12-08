@@ -4,6 +4,7 @@
 //   pnpm konten impor <berkas…>        → cek lengkap, lalu salin ke data/konten/<jenis>/ (status draf)
 //   pnpm konten daftar                 → semua unit di data/konten beserta status dan pemeriksaannya
 //   pnpm konten calon <section_id>     → paragraf calon Faedah (layak saja; --semua: dengan alasan)
+//   pnpm konten sumber <section_id>    → teks bagian dan sub-bagiannya (Arab dari korpus + terjemahan)
 //   --korpus produksi|staging|lokal    → korpus yang dibaca (bawaan produksi, sama dengan MCP;
 //                                        lokal = build `pnpm ingest korpus` di data/build)
 //   --ganti                            → impor boleh menimpa unit yang ada bila versinya lebih tinggi
@@ -35,6 +36,7 @@ import {
   readinessIssues,
 } from "@surau/core";
 import type { ContentCheck, ContentDraft, ContentIssue } from "@surau/core";
+import { getSectionPassages, getTranslations } from "@surau/db";
 import type { D1Db } from "@surau/db";
 import { z } from "zod";
 
@@ -293,6 +295,29 @@ async function calon(sectionId: number, all: boolean, which: z.infer<typeof korp
   return 0;
 }
 
+/** Teks sumber satu bagian untuk penulis dan pemeriksa bila kitabnya belum ada di MCP (ADR-153). */
+async function sumber(sectionId: number, which: z.infer<typeof korpus>) {
+  const corpus = await openRemoteCorpus(which);
+  try {
+    const rows = await getSectionPassages(corpus.db, sectionId, null, 100_000);
+    const texts = await getTranslations(
+      corpus.db,
+      rows.map((p) => p.id),
+      "id",
+    );
+    const byId = new Map(texts.map((t) => [t.passage_id, t.text]));
+    for (const p of rows) {
+      console.log(`## ${p.id} · ${p.kind} · juz ${p.juz} hlm. ${p.page_no}`);
+      console.log(p.text_raw);
+      console.log(`[terjemahan] ${byId.get(p.id) ?? "(belum ada)"}\n`);
+    }
+    console.log(`${rows.length} paragraf, ${byId.size} dengan terjemahan`);
+    return rows.length === 0 ? 1 : 0;
+  } finally {
+    await corpus.dispose();
+  }
+}
+
 async function daftar() {
   const files = listContentFiles();
   if (files.length === 0) {
@@ -331,7 +356,7 @@ async function main() {
   });
   const [command, ...rest] = positionals;
   const which = korpus.parse(values.korpus);
-  const files = command === "calon" ? [] : rest.map((f) => resolve(f));
+  const files = command === "calon" || command === "sumber" ? [] : rest.map((f) => resolve(f));
   for (const f of files) if (!existsSync(f)) throw new Error(`berkas tidak ada: ${f}`);
   let failed = 0;
   switch (command) {
@@ -356,9 +381,15 @@ async function main() {
       failed = await calon(id, values.semua, which);
       break;
     }
+    case "sumber": {
+      const id = Number(rest[0]);
+      if (!Number.isInteger(id) || id <= 0) throw new Error("pnpm konten sumber <section_id>");
+      failed = await sumber(id, which);
+      break;
+    }
     default:
       console.log(
-        `Perintah: cek | impor | daftar | calon (lihat komentar di ${basename(import.meta.filename)})`,
+        `Perintah: cek | impor | daftar | calon | sumber (lihat komentar di ${basename(import.meta.filename)})`,
       );
       process.exitCode = 2;
       return;
