@@ -150,6 +150,17 @@ Repo `OpenITI/0275AH`, commit `44e1c36738a2bf5c14dafa232a6ae1891e6171cd` (`maste
 
 ```bash
 curl -fLO "https://raw.githubusercontent.com/OpenITI/0275AH/44e1c36738a2bf5c14dafa232a6ae1891e6171cd/data/0255Jahiz/0255Jahiz.BayanWaTabyin/0255Jahiz.BayanWaTabyin.Shamela0010614-ara1.completed"
+
+### 'Uyun al-Akhbar (Gelombang 2, ADR-152, diunduh 2026-11-28)
+
+Repo `OpenITI/0300AH`, commit `01a1544130e0236850ef2698923ad01575c5bd7c` (`master` saat diunduh). Berkas dimulai di halaman cetak 37 jilid 1: mukadimah penyunting (halaman 3–37) tidak ada, dan memang tidak dimuat (ADR-150).
+
+| Berkas | Byte | sha256 |
+|---|---|---|
+| `0276IbnQutaybaDinawari.CuyunAkhbar.Shamela0023790-ara1.completed` | 2.161.456 | `63feaf90aae159bae10e1e371cb1233933f88525599b8fc5af5a11391738bee5` |
+
+```bash
+curl -fLO "https://raw.githubusercontent.com/OpenITI/0300AH/01a1544130e0236850ef2698923ad01575c5bd7c/data/0276IbnQutaybaDinawari/0276IbnQutaybaDinawari.CuyunAkhbar/0276IbnQutaybaDinawari.CuyunAkhbar.Shamela0023790-ara1.completed"
 ```
 
 ## Shamela lokal (drive pemilik, hanya-baca, T-09)
@@ -174,6 +185,8 @@ Lokasi `/Volumes/Elfariesh/database`. Tidak didistribusikan; dipakai untuk struk
 | `book/459/5459.db` (al-Mustashfa, dicek 2026-11-28) | 3.403.776 | `82e1a26c0209b50e18dc5e01cb724d51f6bcfb9b2b03a2a5e20bd81b2b2f904c` |
 
 | `book/614/10614.db` (al-Bayan wa at-Tabyin, dicek 2026-11-28) | 2.334.720 | `88ad0793b2fbfd96cf57ed4686e7efd8611d2e4f2b62f42779d2b7e6886d8261` |
+
+| `book/790/23790.db` ('Uyun al-Akhbar, dicek 2026-11-28) | 2.998.272 | `2b7d0ff0616ba936be1188f6ae3d1b373f9679e963c68c59174c85359f75fe94` |
 | `update/master/book.sqlite` | 11.882.496 | `acccdb02d46b80e21eab5da4127bf42b46020f5d09e727c477d1095eb8aa8794` |
 | `update/master/author.sqlite` | 8.933.376 | `0397cfc1f0c8d6dc61e13c0688e089d33f97aac6be981e3588368f49295a8a54` |
 

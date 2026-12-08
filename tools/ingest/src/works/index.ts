@@ -15,6 +15,7 @@ import { MUSTASHFA } from "./mustashfa.ts";
 import { RUSUM } from "./rusum.ts";
 import { TARIFAT } from "./tarifat.ts";
 import { TIBYAN } from "./tibyan.ts";
+import { UYUN } from "./uyun.ts";
 import { WARAQAT } from "./waraqat.ts";
 
 export type { CorpusConfig, WorkConfig } from "./config.ts";
@@ -33,6 +34,7 @@ export const WORKS: readonly WorkConfig[] = [
   NUZHAH,
   MUSTASHFA,
   BAYAN,
+  UYUN,
 ];
 
 /** Korpus bawaan Gelombang 1 + 2 (ADR-142, ADR-152): tanpa Ihya, dibangun di mesin mana pun. */

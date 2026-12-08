@@ -42,7 +42,32 @@ export interface MatanCheck {
   sizes: [number, number][];
   /** Halaman Shamela yang tidak punya pasangan di OpenITI. */
   missing: number[];
+  /**
+   * Halaman tanpa pasangan di OpenITI yang seluruhnya dibuang sebagai teks penyunting (`halaman` di
+   * berkas pentahqiq, ADR-150): tidak dimuat, jadi tidak menggagalkan gerbang (`excuseEditorPages`).
+   */
+  missingEditor?: number[];
   passed: number;
+}
+
+/**
+ * Pisahkan halaman tanpa pasangan OpenITI yang seluruh `page.id`-nya dibuang sebagai teks penyunting
+ * (ADR-152 tambahan 'Uyun al-Akhbar: mukadimah penyunting modern tidak ada di berkas OpenITI).
+ * Halaman yang dimuat tetap wajib punya pasangan; kemiripan dan `passed` tidak berubah.
+ */
+export function excuseEditorPages(
+  matan: MatanCheck,
+  pages: readonly ParsedPage[],
+  editorPageIds: ReadonlySet<number>,
+): MatanCheck {
+  if (editorPageIds.size === 0) return matan;
+  const isEditor = (i: number): boolean =>
+    pages[i]!.sourcePageIds.every((id) => editorPageIds.has(id));
+  return {
+    ...matan,
+    missing: matan.missing.filter((i) => !isEditor(i)),
+    missingEditor: matan.missing.filter(isEditor),
+  };
 }
 
 export function checkMatan(

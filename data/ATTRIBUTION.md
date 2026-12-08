@@ -123,10 +123,25 @@ Korpus `kitab-v11` (Gelombang 2, ADR-152), status `staging` (belum tayang). Kali
 | **al-Maktaba al-Shamela** | Digitalisasi asal edisi ini (kitab no. 5459). Matan dan struktur judul dibangun dari salinan lokal Shamela, lalu diverifikasi identik dengan rilis OpenITI di atas (laporan: [reports/al-mustashfa-5459-openiti.md](reports/al-mustashfa-5459-openiti.md)) | https://shamela.ws/book/5459 |
 | **Dar al-Kutub al-'Ilmiyyah**, tahqiq **Muhammad 'Abd as-Salam 'Abd asy-Syafi** | Penerbit edisi cetak: satu jilid, cetakan pertama 1413 H / 1993 M. Nomor halaman di Surau mengikuti cetakan ini (halaman 3–383). Hanya teks al-Ghazali yang dimuat | – |
 
+## 'Uyun al-Akhbar (Ibnu Qutaibah ad-Dinawari, w. 276 H)
+
+Status staging (Gelombang 2, ADR-152); belum tayang. Kalimat atribusi:
+
+> Teks: OpenITI (CC BY-NC-SA 4.0), versi Shamela0023790; digitalisasi asal: al-Maktaba al-Shamela; edisi: Dar al-Kutub al-'Ilmiyyah, Beirut, 1418 H, 4 jilid; mukadimah penyunting tidak disertakan
+
+| Pihak | Peran | Rujukan |
+|---|---|---|
+| **OpenITI** (Open Islamicate Texts Initiative) | Berkas berlisensi CC BY-NC-SA 4.0 yang menjadi dasar hak pakai teks. Versi `0276IbnQutaybaDinawari.CuyunAkhbar.Shamela0023790-ara1.completed` (matan) | repo `OpenITI/0300AH` commit `01a1544130e0236850ef2698923ad01575c5bd7c` |
+| **al-Maktaba al-Shamela** | Digitalisasi asal edisi ini (kitab no. 23790). Matan dan struktur judul dibangun dari salinan lokal Shamela, lalu diverifikasi identik dengan berkas OpenITI di atas (laporan: [reports/uyun-al-akhbar-23790-openiti.md](reports/uyun-al-akhbar-23790-openiti.md)) | https://shamela.ws/book/23790 |
+| **Dar al-Kutub al-'Ilmiyyah** | Penerbit edisi cetak: empat jilid, Beirut, 1418 H. Nomor halaman di Surau mengikuti cetakan ini | – |
+
 Perubahan yang dilakukan Surau atas teks tersebut:
 
 - HTML Shamela dibersihkan secara deterministik dan teks dipecah per paragraf; isi teks tidak diubah.
 - Edisi digital ini tidak memuat teks catatan kaki, mukadimah, atau indeks pentahqiq; judul berkurung siku dari edisi tetap dimuat sebagai daftar isi.
+
+- Empat label jilid Shamela di puncak daftar isi tidak dimuat; mukadimah Ibnu Qutaibah dan sepuluh kitabnya menjadi judul tingkat teratas (patch daftar isi, ADR-152).
+- Mukadimah penyunting modern (Dr. Yusuf 'Ali Thawil, halaman cetak 3–37 jilid 1) **tidak disertakan** (ADR-150). Daftar persisnya: [patches/uyun-al-akhbar-23790-pentahqiq.yaml](patches/uyun-al-akhbar-23790-pentahqiq.yaml).
 
 ## al-Muqaddimah al-Hadhramiyyah (Bafadl al-Hadrami, w. 918 H)
 

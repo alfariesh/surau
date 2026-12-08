@@ -69,3 +69,11 @@ export const TRANSLATE_NOTE_BAYAN_V1 = identity(
 - Nama orang, kabilah, dan tempat ditulis dalam transliterasi Latin; kata langka yang dijelaskan al-Jahiz ditulis dalam transliterasi dengan maknanya.
 `,
 );
+export const TRANSLATE_NOTE_UYUN_V1 = identity(
+  "kitab-uyun@1",
+  "'Uyun al-Akhbar karya Ibnu Qutaibah ad-Dinawari (w. 276 H), antologi adab berisi riwayat, ucapan, syair, dan kisah dari banyak tokoh",
+  `- Isinya kumpulan riwayat dari banyak orang (Nabi, sahabat, raja, hakim Persia dan India, penyair, orang Arab badui, dan lain-lain). Pertahankan setiap atribusi apa adanya ("qala fulan", "haddatsani fulan", "fi kitab al-Hind"): jangan menggabungkan, menghapus, atau menyebutnya ucapan Ibnu Qutaibah bila <teks> menisbatkannya kepada orang lain. Sanad (rantai perawi) diterjemahkan berurutan.
+- Jangan menilai derajat hadits atau keshahihan riwayat; terjemahkan apa adanya.
+- Syair diterjemahkan maknanya dalam prosa atau baris bebas, tanpa memaksakan rima. Nama orang, kabilah, dan tempat ditulis dalam transliterasi.
+`,
+);

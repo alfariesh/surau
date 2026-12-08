@@ -290,3 +290,17 @@ kitab:
     lisensi: CC BY-NC-SA 4.0
     catatan_kaki: none
     status: staging
+  - slug: uyun-al-akhbar
+    shamela: 23790
+    openiti:
+      uri: 0276IbnQutaybaDinawari.CuyunAkhbar.Shamela0023790-ara1.completed
+      rilis: "master 01a1544"
+      repo: OpenITI/0300AH
+    edisi: "Dar al-Kutub al-'Ilmiyyah, Beirut, 1418 H, 4 jilid (halaman cetak 3–468, 3–405, 3–322, 3–143); mukadimah penyunting Dr. Yusuf 'Ali Thawil tidak dimuat"
+    wafat_h: 276
+    lisensi: CC BY-NC-SA 4.0
+    catatan_kaki: none
+    status: staging
+    # Intisari Bab per judul tingkat teratas sesudah patch: mukadimah penulis (3) dan sepuluh kitab.
+    # Label jilid (1, 77, 210, 273) dan mukadimah penyunting (2) dibuang dari korpus, ADR-150.
+    intisari_bab: [3, 4, 24, 44, 78, 115, 180, 211, 230, 243, 274]

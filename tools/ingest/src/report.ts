@@ -154,7 +154,7 @@ export function openitiReport(
     "",
     `- Sebaran kemiripan: min ${dec(sorted[0] ?? 0)} · p1 ${dec(q(0.01))} · median ${dec(q(0.5))}.`,
     `- Halaman di bawah ambang: ${list(below)}.`,
-    `- Halaman Shamela tanpa pasangan di OpenITI: ${num(matan.missing.length)}.`,
+    `- Halaman Shamela tanpa pasangan di OpenITI: ${num(matan.missing.length)}${(matan.missingEditor?.length ?? 0) > 0 ? ` (ditambah ${num(matan.missingEditor!.length)} halaman teks penyunting yang tidak dimuat, ADR-150)` : ""}.`,
     "",
     ...takhrijSection,
   ].join("\n");
