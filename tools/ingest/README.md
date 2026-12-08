@@ -36,6 +36,8 @@ Syarat: drive Shamela terpasang (T-09; bisa ditimpa `--shamela <dir>` atau `SURA
 | `pnpm llm reconcile [--id BATCH]` | Bila pengiriman batch terputus (timeout, proses mati), catatan `submitting.json` tertinggal dan `submit`/`retry` menolak kirim. Perintah ini mencocokkannya dengan daftar batch di server (ADR-061): batch yang cocok dicatat; bila tidak ada, catatan dilepas (aman kirim ulang) hanya setelah proses pengirim mati dan ≥15 menit; bila lebih dari satu, periksa Console lalu pilih dengan `--id` | gratis |
 | `pnpm llm collect` | Unduh hasil mentah batch yang selesai (biaya aktual dari `usage`), lalu bangun ulang hasil lolos/gagal dari semua hasil mentah | gratis |
 | `pnpm llm rejudge` | Bangun ulang hasil lolos/gagal dari hasil mentah dengan aturan validasi dan sumber saat ini (setelah validasi atau pencocok ayat berubah) | gratis |
+| `pnpm llm sesi-bahan [--round 1\|2] [--huruf N] [--judul]` | Tulis paket kerja (`<dir>/sesi/r1`, `r2`, `judul`) untuk sesi Claude Sonnet dari request yang sama dengan batch (ADR-153); yang pernah ditolak ikut beserta alasannya | gratis |
+| `pnpm llm sesi-impor --from <berkas\|folder>` | Catat keluaran paket (`[{"custom_id","teks"}]`) sebagai batch lokal `sesi_…` lalu nilai dengan validator yang sama; berkas yang diterima diganti nama `impor-…` | gratis |
 | `pnpm llm retry --budget USD --confirm` | Kirim ulang yang gagal (refusal → Sonnet 5.5), maks. 3 percobaan per `custom_id` | berbayar (kecil) |
 | `pnpm llm report` | `data/reports/ihya-9472-terjemahan.md` (cakupan, gagal, biaya aktual vs estimasi, 20 sampel QA T-17 tahap 2) + halaman nilai lokal `data/build/llm/qa/review-batch.html` | gratis |
 
