@@ -55,10 +55,10 @@ export function digestTierOf(level: number, hasChildNodes: boolean): "book" | "s
  * Edisi kitab Gelombang 1 (ADR-147): kitab satu jilid tanpa node akar seluruh kitab. Bidayat
  * al-Hidayah (2), at-Tibyan (3), al-Ajurrumiyyah (4); Gelombang 2 (ADR-152): al-Munqidz (5),
  * al-Waraqat (6), al-Muqaddimah al-Hadhramiyyah (7), at-Ta'rifat (8), Rusum Dar al-Khilafah (9),
- * Nihayat az-Zain (10), Nuzhat al-Majalis (11), al-Mustashfa (12). ID edisi beku (ADR-029).
+ * Nihayat az-Zain (10), Nuzhat al-Majalis (11), al-Mustashfa (12), al-Bayan wa at-Tabyin (13). ID edisi beku (ADR-029).
  */
 export const SECTION_ONLY_EDITIONS: ReadonlySet<number> = new Set([
-  2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12,
+  2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13,
 ]);
 
 /**

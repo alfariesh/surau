@@ -59,4 +59,9 @@ export const SUMMARY_NOTES = {
 - Bedakan pendapat al-Ghazali, pendapat yang ia nukil (mis. al-Qadhi, Mu'tazilah, fuqaha'), dan pendapat yang ia bantah; keberatan "jika dikatakan ..." bukan pendapatnya. Istilah ushul fiqh ditulis dalam transliterasi baku.
 - Untuk ringkasan bahasa Inggris, atribusinya memakai al-Ghazali dan al-Mustashfa juga.`,
   },
+  bayan: identity(
+    "kitab-bayan@1",
+    "al-Bayan wa at-Tabyin, antologi adab dan retorika yang menghimpun khutbah, syair, dan ucapan banyak pembicara",
+    "al-Jahiz (w. 255 H)",
+  ),
 } as const;

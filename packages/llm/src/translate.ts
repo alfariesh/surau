@@ -8,6 +8,7 @@ import type { MaskedPassage } from "@surau/core";
 
 import { TRANSLATE_NOTE_AJURRUMIYYAH_V1 } from "../prompts/translate-note-ajurrumiyyah-v1.ts";
 import {
+  TRANSLATE_NOTE_BAYAN_V1,
   TRANSLATE_NOTE_HADHRAMIYYAH_V1,
   TRANSLATE_NOTE_MUSTASHFA_V1,
   TRANSLATE_NOTE_NIHAYAH_V1,
@@ -41,6 +42,7 @@ export const TRANSLATE_NOTES = {
   nihayah: TRANSLATE_NOTE_NIHAYAH_V1,
   nuzhah: TRANSLATE_NOTE_NUZHAH_V1,
   mustashfa: TRANSLATE_NOTE_MUSTASHFA_V1,
+  bayan: TRANSLATE_NOTE_BAYAN_V1,
 } as const;
 export type TranslatePrompt = (typeof TRANSLATE_PROMPTS)[keyof typeof TRANSLATE_PROMPTS];
 export type TranslateEffort = "low" | "medium" | "high";

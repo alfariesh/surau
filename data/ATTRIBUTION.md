@@ -192,6 +192,18 @@ Korpus `kitab-v11` (X32, Gelombang 2, ADR-152), status `staging` (belum tayang).
 | **al-Maktaba al-Shamela** | Digitalisasi asal edisi ini (kitab no. 6146). Matan dan struktur judul dibangun dari salinan lokal Shamela, lalu diverifikasi identik dengan rilis OpenITI di atas (laporan: [reports/nihayat-az-zain-6146-openiti.md](reports/nihayat-az-zain-6146-openiti.md)) | https://shamela.ws/book/6146 |
 | **Dar al-Fikr, Beirut** | Penerbit edisi cetak: satu jilid, cetakan pertama. Nomor halaman di Surau mengikuti cetakan ini (halaman 3–402) | – |
 
+## al-Bayan wa at-Tabyin (al-Jahiz, w. 255 H)
+
+Status `staging` (Gelombang 2, ADR-152); belum ikut korpus bawaan. Kalimat atribusi:
+
+> Teks: OpenITI 2025.1.9 (CC BY-NC-SA 4.0), versi Shamela0010614; digitalisasi asal: al-Maktaba al-Shamela; edisi: Dar wa Maktabat al-Hilal, Beirut, 1423 H, 3 jilid; mukadimah umum penyunting tidak disertakan
+
+| Pihak | Peran | Rujukan |
+|---|---|---|
+| **OpenITI** (Open Islamicate Texts Initiative), rilis 2025.1.9 | Rilis berlisensi CC BY-NC-SA 4.0 yang menjadi dasar hak pakai teks. Versi `0255Jahiz.BayanWaTabyin.Shamela0010614-ara1.completed` (matan) | Zenodo: https://zenodo.org/records/17767721 · repo `OpenITI/0275AH` commit `44e1c36738a2bf5c14dafa232a6ae1891e6171cd` |
+| **al-Maktaba al-Shamela** | Digitalisasi asal edisi ini (kitab no. 10614). Matan dan struktur judul dibangun dari salinan lokal Shamela, lalu diverifikasi identik dengan rilis OpenITI di atas (laporan: [reports/al-bayan-wa-at-tabyin-10614-openiti.md](reports/al-bayan-wa-at-tabyin-10614-openiti.md)) | https://shamela.ws/book/10614 |
+| **Dar wa Maktabat al-Hilal** | Penerbit edisi cetak: tiga jilid, Beirut, 1423 H. Nomor halaman di Surau mengikuti cetakan ini | – |
+
 Perubahan yang dilakukan Surau atas teks tersebut:
 
 - HTML Shamela dibersihkan secara deterministik dan teks dipecah per paragraf; isi teks tidak diubah.
@@ -215,6 +227,10 @@ Perubahan yang dilakukan Surau atas teks tersebut:
 - Judul bab yang dipecah Shamela menjadi beberapa baris digabung di bawah baris pertamanya, dan satu potongan kalimat badan yang ditandai judul diturunkan satu tingkat (patch daftar isi: [patches/nuzhat-al-majalis-28168.yaml](patches/nuzhat-al-majalis-28168.yaml)). Teks tidak diubah.
 - Halaman terakhir edisi digital tidak bernomor cetak (juga di OpenITI); di Surau diberi nomor berikutnya, juz 2 halaman 214. Halaman ini lebih panjang dari satu halaman cetak.
 - Edisi ini tanpa catatan kaki.
+
+- Tiga label jilid Shamela di puncak daftar isi tidak dimuat, dan bab-bab di bawahnya menjadi judul tingkat teratas (patch daftar isi, ADR-152). Jilid tetap tercatat per halaman.
+- Mukadimah umum penyunting (halaman cetak 5–25 jilid 1) **tidak disertakan** (ADR-150): bukan teks al-Jahiz. Daftar persisnya: [patches/al-bayan-wa-at-tabyin-10614-pentahqiq.yaml](patches/al-bayan-wa-at-tabyin-10614-pentahqiq.yaml).
+- Edisi digital ini tidak memuat teks catatan kaki penyunting. Penanda nomor catatan yang tersisa di teks utama tetap ada sebagai teks biasa tanpa tautan.
 
 ## Ayat Al-Qur'an (sejak korpus `ihya-v3`, S12)
 
