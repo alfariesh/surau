@@ -107,6 +107,18 @@ Repo `OpenITI/0825AH`, commit `2630748a4754b509908048087e569ccc8dd251ce` (`maste
 curl -fLO "https://raw.githubusercontent.com/OpenITI/0825AH/2630748a4754b509908048087e569ccc8dd251ce/data/0816IbnMuhammadSharifJurjani/0816IbnMuhammadSharifJurjani.Tacrifat/0816IbnMuhammadSharifJurjani.Tacrifat.Shamela0007312-ara1"
 ```
 
+### Nihayat az-Zain fi Irsyad al-Mubtadi'in (X32, Gelombang 2, diunduh 2026-11-28)
+
+Repo `OpenITI/1325AH`, commit `27121bbd8fd95b1c755758d0a5b2eecd418d8ba2` (`master` saat diunduh; label rilis 2025.1.9, ADR-152 butir 8). Edisi tanpa catatan kaki. 3 dari 401 penanda halaman berkas ini `PageV00P000`, diisi dari urutannya (`openiti.fillZeroPageMarkers`, ADR-152).
+
+| Berkas | Byte | sha256 |
+|---|---|---|
+| `1316IbnCumarBantaniJawi.NihayatZayn.Shamela0006146-ara1` | 1.683.243 | `1d894ca61872bfc9d6d6f97b4138fbd70dfb74b0dc23d16d9dffe2a7557c77b9` |
+
+```bash
+curl -fLO "https://raw.githubusercontent.com/OpenITI/1325AH/27121bbd8fd95b1c755758d0a5b2eecd418d8ba2/data/1316IbnCumarBantaniJawi/1316IbnCumarBantaniJawi.NihayatZayn/1316IbnCumarBantaniJawi.NihayatZayn.Shamela0006146-ara1"
+```
+
 ## Shamela lokal (drive pemilik, hanya-baca, T-09)
 
 Lokasi `/Volumes/Elfariesh/database`. Tidak didistribusikan; dipakai untuk struktur dan diverifikasi terhadap OpenITI (ADR-018).
@@ -122,6 +134,7 @@ Lokasi `/Volumes/Elfariesh/database`. Tidak didistribusikan; dipakai untuk struk
 | `book/173/8173.db` (Rusum Dar al-Khilafah, dicek 2026-11-28) | 360.448 | `25b73e7f119c9b4fae7316fe87b1e9e76e24dc8d49f953b5e27c46126cdba16c` |
 | `book/125/6125.db` (al-Muqaddimah al-Hadhramiyyah, dicek 2026-11-28) | 225.280 | `799a724bfaaecf4c1bd3f32b2fd042bf7fa967c2f8d221430e2cc32b439dcaf1` |
 | `book/312/7312.db` (at-Ta'rifat, dicek 2026-11-28) | 782.336 | `42fc284c431b3d6267e63345f83959248574f42b1b8c265d49397531bdd553b9` |
+| `book/146/6146.db` (Nihayat az-Zain, dicek 2026-11-28) | 2.392.064 | `108a60db1f19f6ba43e173791116e6f2716317c1bbc28c506f5aade395c61b1d` |
 | `update/master/book.sqlite` | 11.882.496 | `acccdb02d46b80e21eab5da4127bf42b46020f5d09e727c477d1095eb8aa8794` |
 | `update/master/author.sqlite` | 8.933.376 | `0397cfc1f0c8d6dc61e13c0688e089d33f97aac6be981e3588368f49295a8a54` |
 
