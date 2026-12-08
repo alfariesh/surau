@@ -180,6 +180,25 @@ Perubahan yang dilakukan Surau atas teks tersebut:
 - HTML Shamela dibersihkan secara deterministik dan teks dipecah per paragraf; isi teks tidak diubah.
 - Edisi ini tanpa catatan kaki dan tanpa teks badan penyunting modern. Kitab ini syarah atas *Qurrat al-'Ain bi Muhimmat ad-Din* (Zain ad-Din al-Malibari); lafaz matan ditandai kurung di dalam paragraf syarah, seperti di sumbernya.
 
+## Nuzhat al-Majalis wa Muntakhab an-Nafa'is ('Abd ar-Rahman ash-Shafuri, w. 894 H)
+
+Korpus Gelombang 2 (ADR-152), status `staging` (belum tayang). Kalimat atribusi:
+
+> Teks: OpenITI 2025.1.9 (CC BY-NC-SA 4.0), versi Shamela0028168; digitalisasi asal: al-Maktaba al-Shamela; edisi: al-Mathba'ah al-Kastaliyyah, Mesir, 1283 H, 2 jilid
+
+| Pihak | Peran | Rujukan |
+|---|---|---|
+| **OpenITI** (Open Islamicate Texts Initiative), rilis 2025.1.9 | Rilis berlisensi CC BY-NC-SA 4.0 yang menjadi dasar hak pakai teks. Versi `0894CabdRahmanSaffuri.NuzhatMajalis.Shamela0028168-ara1` (matan) | Zenodo: https://zenodo.org/records/17767721 · repo `OpenITI/0900AH` commit `85f43c6114694bf3631d31b24263aba13a150a3a` |
+| **al-Maktaba al-Shamela** | Digitalisasi asal edisi ini (kitab no. 28168). Matan dan struktur judul dibangun dari salinan lokal Shamela, lalu diverifikasi identik dengan rilis OpenITI di atas (laporan: [reports/nuzhat-al-majalis-28168-openiti.md](reports/nuzhat-al-majalis-28168-openiti.md)) | https://shamela.ws/book/28168 |
+| **al-Mathba'ah al-Kastaliyyah** (Mesir) | Penerbit edisi cetak: dua jilid, 1283 H, tanpa tahqiq. Nomor halaman di Surau mengikuti cetakan ini (juz 1 halaman 2–215, juz 2 halaman 2–214) | – |
+
+Perubahan yang dilakukan Surau atas teks tersebut:
+
+- HTML Shamela dibersihkan secara deterministik dan teks dipecah per paragraf; isi teks tidak diubah.
+- Judul bab yang dipecah Shamela menjadi beberapa baris digabung di bawah baris pertamanya, dan satu potongan kalimat badan yang ditandai judul diturunkan satu tingkat (patch daftar isi: [patches/nuzhat-al-majalis-28168.yaml](patches/nuzhat-al-majalis-28168.yaml)). Teks tidak diubah.
+- Halaman terakhir edisi digital tidak bernomor cetak (juga di OpenITI); di Surau diberi nomor berikutnya, juz 2 halaman 214. Halaman ini lebih panjang dari satu halaman cetak.
+- Edisi ini tanpa catatan kaki.
+
 ## Ayat Al-Qur'an (sejak korpus `ihya-v3`, S12)
 
 Kutipan ayat di dalam kitab dikenali otomatis dan ditautkan ke surah:ayat. Teks ayat, terjemahan, dan transliterasi yang tampil di Surau disalin **verbatim** dari sumber berikut. Model AI tidak pernah menulis, mengubah, atau menerjemahkan ayat (ADR-020, ADR-040).

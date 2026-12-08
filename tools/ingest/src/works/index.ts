@@ -9,6 +9,7 @@ import { HADHRAMIYYAH } from "./hadhramiyyah.ts";
 import { IHYA } from "./ihya.ts";
 import { MUNQIDZ } from "./munqidz.ts";
 import { NIHAYAH } from "./nihayah.ts";
+import { NUZHAH } from "./nuzhah.ts";
 import { RUSUM } from "./rusum.ts";
 import { TARIFAT } from "./tarifat.ts";
 import { TIBYAN } from "./tibyan.ts";
@@ -27,6 +28,7 @@ export const WORKS: readonly WorkConfig[] = [
   HADHRAMIYYAH,
   TARIFAT,
   NIHAYAH,
+  NUZHAH,
 ];
 
 /** Korpus bawaan Gelombang 1 + 2 (ADR-142, ADR-152): tanpa Ihya, dibangun di mesin mana pun. */

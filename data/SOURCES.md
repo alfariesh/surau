@@ -117,6 +117,17 @@ Repo `OpenITI/1325AH`, commit `27121bbd8fd95b1c755758d0a5b2eecd418d8ba2` (`maste
 
 ```bash
 curl -fLO "https://raw.githubusercontent.com/OpenITI/1325AH/27121bbd8fd95b1c755758d0a5b2eecd418d8ba2/data/1316IbnCumarBantaniJawi/1316IbnCumarBantaniJawi.NihayatZayn/1316IbnCumarBantaniJawi.NihayatZayn.Shamela0006146-ara1"
+
+### Nuzhat al-Majalis wa Muntakhab an-Nafa'is (Gelombang 2, ADR-152, diunduh 2026-11-28)
+
+Repo `OpenITI/0900AH`, commit `85f43c6114694bf3631d31b24263aba13a150a3a` (`master` saat diunduh; label rilis 2025.1.9, ADR-152 butir 8). Edisi tanpa catatan kaki.
+
+| Berkas | Byte | sha256 |
+|---|---|---|
+| `0894CabdRahmanSaffuri.NuzhatMajalis.Shamela0028168-ara1` | 2.345.629 | `9a883aacdb6676173598c87ca644acbfe4ff3c05c0d287058f149d023f0975c7` |
+
+```bash
+curl -fLO "https://raw.githubusercontent.com/OpenITI/0900AH/85f43c6114694bf3631d31b24263aba13a150a3a/data/0894CabdRahmanSaffuri/0894CabdRahmanSaffuri.NuzhatMajalis/0894CabdRahmanSaffuri.NuzhatMajalis.Shamela0028168-ara1"
 ```
 
 ## Shamela lokal (drive pemilik, hanya-baca, T-09)
@@ -135,6 +146,8 @@ Lokasi `/Volumes/Elfariesh/database`. Tidak didistribusikan; dipakai untuk struk
 | `book/125/6125.db` (al-Muqaddimah al-Hadhramiyyah, dicek 2026-11-28) | 225.280 | `799a724bfaaecf4c1bd3f32b2fd042bf7fa967c2f8d221430e2cc32b439dcaf1` |
 | `book/312/7312.db` (at-Ta'rifat, dicek 2026-11-28) | 782.336 | `42fc284c431b3d6267e63345f83959248574f42b1b8c265d49397531bdd553b9` |
 | `book/146/6146.db` (Nihayat az-Zain, dicek 2026-11-28) | 2.392.064 | `108a60db1f19f6ba43e173791116e6f2716317c1bbc28c506f5aade395c61b1d` |
+
+| `book/168/28168.db` (Nuzhat al-Majalis, dicek 2026-11-28) | 2.449.408 | `1a412b9a8ce33981b25ab08810bd99dfaa74c02a807fc9ef58e1d02391fcf64b` |
 | `update/master/book.sqlite` | 11.882.496 | `acccdb02d46b80e21eab5da4127bf42b46020f5d09e727c477d1095eb8aa8794` |
 | `update/master/author.sqlite` | 8.933.376 | `0397cfc1f0c8d6dc61e13c0688e089d33f97aac6be981e3588368f49295a8a54` |
 

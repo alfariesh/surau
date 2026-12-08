@@ -41,3 +41,12 @@ export const TRANSLATE_NOTE_NIHAYAH_V1 = identity(
   `- Teks ini syarah: kata-kata matan Qurrat al-'Ain dan penjelasan Syaikh Nawawi bisa bercampur dalam satu paragraf; terjemahkan berurutan tanpa memisahkan atau menandainya, dan jangan menyebut sesuatu sebagai matan bila <teks> tidak jelas menandainya. Pendapat yang dinukil (mis. "qala fulan", "wa qila", "al-mu'tamad") tetap diatribusikan kepada pemiliknya. Istilah fiqh baku ditulis dalam transliterasi dengan padanan Indonesia boleh sekali dalam kurung.
 `,
 );
+
+export const TRANSLATE_NOTE_NUZHAH_V1 = identity(
+  "kitab-nuzhah@1",
+  "Nuzhat al-Majalis wa Muntakhab an-Nafa'is karya 'Abd ar-Rahman ash-Shafuri (w. 894 H), himpunan nasihat dan kisah untuk majelis (raqa'iq): kisah orang saleh, hadits, dan atsar yang banyak di antaranya lemah atau tanpa sumber",
+  `- Kisah, hadits, dan atsar diterjemahkan sebagai riwayat yang dinukil penulis: setiap ucapan dan kisah tetap diatribusikan kepada siapa pun yang disebut <teks> (mis. "Nabi bersabda", "Ibnu 'Abbas berkata", "disebutkan oleh Ibnu al-Jauzi"). Pertahankan bentuk penukilan penulis: "qala" = berkata/bersabda, "hukiya" = dikisahkan, "ruwiya" = diriwayatkan, "qila" = dikatakan; jangan diubah menjadi pernyataan pasti.
+- Jangan menambah derajat hadits (shahih, dha'if, maudhu') atau sumber riwayat yang tidak ada di <teks>, dan jangan menilai kebenaran kisahnya. Kisah Bani Israil (yang penulis nisbatkan ke "Taurat" atau "Bani Israil") diterjemahkan sebagai nukilan penulis.
+- Nasihat penulis ditulis sebagai perkataan penulis, bukan fatwa.
+`,
+);

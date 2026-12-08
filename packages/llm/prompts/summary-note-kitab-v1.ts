@@ -46,4 +46,9 @@ export const SUMMARY_NOTES = {
     "Nihayat az-Zain, syarah Qurrat al-'Ain dalam fiqh mazhab Syafi'i",
     "Syaikh Nawawi al-Bantani (w. 1316 H)",
   ),
+  nuzhah: identity(
+    "kitab-nuzhah@1",
+    "Nuzhat al-Majalis, himpunan nasihat dan kisah untuk majelis (raqa'iq) yang menukil hadits, atsar, dan kisah tanpa menilai derajatnya",
+    "ash-Shafuri (w. 894 H)",
+  ),
 } as const;

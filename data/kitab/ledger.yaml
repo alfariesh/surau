@@ -254,3 +254,15 @@ kitab:
         70,
         71,
       ]
+  - slug: nuzhat-al-majalis
+    shamela: 28168
+    openiti:
+      uri: 0894CabdRahmanSaffuri.NuzhatMajalis.Shamela0028168-ara1
+      rilis: "2025.1.9"
+      repo: OpenITI/0900AH
+    edisi: "al-Mathba'ah al-Kastaliyyah, Mesir, 1283 H, tanpa tahqiq, 2 jilid (juz 1 halaman cetak 2–215, juz 2 halaman 2–214)"
+    wafat_h: 894
+    lisensi: CC BY-NC-SA 4.0
+    catatan_kaki: none
+    status: staging
+    # intisari_bab belum ditetapkan (batch terjemahan dulu, ADR-152 tambahan).
