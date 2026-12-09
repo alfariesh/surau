@@ -163,6 +163,7 @@ Indeks ini memuat semua ADR. Isi tiap ADR ada di file sendiri di folder [keputus
 | 151 | Situs dibuka lagi dengan Gelombang 1: satu PR (sakelar "1", ledger `tayang`, binding `kitab-v10`, landing, `/lisensi` tanpa Ihya); `/kitab/ihya/…` 404; suara minat tiga kitab berhenti; hub Intisari kitab kecil = daftar Intisari Bab; promote dijalankan pemilik | diterima | 2026-11-27 | [keputusan/ADR-151.md](keputusan/ADR-151.md) |
 | 152 | Gelombang 2 dari CSV pemilik (≤ US$90, Sonnet batch, tanpa audio): korpus `kitab-v11`; al-Munqidz + al-Waraqat lebih dulu; `openiti.fillZeroPageMarkers` (penanda `PageV00P000` diisi dari urutan, wajib pas); patch `parent: 0`; al-Munqidz matan 92/93; tambahan at-Ta'rifat (karya/edisi 8, label jilid + daftar isi penerbit dibuang, petunjuk terjemahan `istilah-tarifat@1`); petunjuk identitas kitab untuk terjemahan + ringkasan (`SUMMARY_NOTES`, ringkasan tanpa petunjuk usang), pola meta bocoran petunjuk, patch `prefix` | diterima | 2026-11-28 | [keputusan/ADR-152.md](keputusan/ADR-152.md) |
 | 153 | Terjemahan, ringkasan, dan judul lewat sesi Claude (Sonnet, langganan): `pnpm llm sesi-bahan`/`sesi-impor`, penilai batch yang sama | diterima | 2026-12-08 | [keputusan/ADR-153.md](keputusan/ADR-153.md) |
+| 154 | Patch ayat al-Mustashfa aktif (34 entri); `matcherRefs` membaca patch ayat semua kitab, ringkasan dan Intisari tetap dari rujukan pencocok | diterima | 2026-12-09 | [keputusan/ADR-154.md](keputusan/ADR-154.md) |
 
 ## Cara menambah ADR baru
 

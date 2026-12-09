@@ -20,11 +20,11 @@
 | Kutipan tanpa kurung sesudah pengantar (قال تعالى …): persis / mirip | 3 / 0 |
 | Kutipan S13 (paragraf badan): tanpa tanda (persis), dan pendek 2–3 kata sesudah pengantar (lafaz langka; bisa diperpanjang melewati beda ejaan) | 16 |
 | Kutipan terbelah dua paragraf badan berurutan (X02; aturan mode tanpa tanda, dua rujukan sebagian per pasang) | 0 pasang |
-| Kutipan dari patch ayat terverifikasi (X29, ADR-133; `data/patches/*-ayat.yaml`) | 0 |
-| **Rujukan ayat** (`passage_ayah_ref`) | **579** di 294 paragraf |
-| · sebagian ayat (`partial`) | 534 |
+| Kutipan dari patch ayat terverifikasi (X29, ADR-133; `data/patches/*-ayat.yaml`) | 34 |
+| **Rujukan ayat** (`passage_ayah_ref`) | **613** di 301 paragraf |
+| · sebagian ayat (`partial`) | 568 |
 | · lebih dari satu ayat | 1 |
-| · lafaz yang sama ada di letak lain (`alt_count` > 0) | 68 |
+| · lafaz yang sama ada di letak lain (`alt_count` > 0) | 79 |
 
 Gerbang S12: cocok persis ≥ 95% dari bentang `{…}` tervalidasi → 98,9% ✓.
 

@@ -13,7 +13,7 @@ import { normalizeArabic } from "@surau/text";
 import { z } from "zod";
 
 import { readStrictYaml } from "../patch.ts";
-import { IHYA } from "../works/ihya.ts";
+import { WORKS } from "../works/index.ts";
 import { exactHits, fuzzyMatch, locate, SIMILAR_MIN_SCORE } from "./matcher.ts";
 import type { QuranIndex } from "./matcher.ts";
 
@@ -178,32 +178,34 @@ export function applyAyahPatch(
 }
 
 /**
- * Rujukan pencocok saja, tanpa entri patch ayat (ADR-134 butir 5, opsi b). Ringkasan AI dan Intisari
- * dibuat dari teks bertanda rujukan ini, sehingga hash-nya tidak berubah oleh patch: patch hanya
- * berlaku untuk terjemahan per paragraf. Entri dikenali dari berkas patch (passage_id + char_start),
- * sehingga hasilnya sama untuk baris build maupun baris yang dibaca dari D1.
+ * Rujukan pencocok saja, tanpa entri patch ayat (ADR-134 butir 5, opsi b; ADR-154). Ringkasan AI dan
+ * Intisari dibuat dari teks bertanda rujukan ini, sehingga hash-nya tidak berubah oleh patch: patch
+ * hanya berlaku untuk terjemahan per paragraf. Entri dikenali dari berkas patch (passage_id +
+ * char_start; ID paragraf unik lintas kitab), sehingga hasilnya sama untuk baris build maupun baris
+ * yang dibaca dari D1. Bawaannya: berkas patch ayat semua kitab di `WORKS`.
  */
 export function matcherRefs<T extends { passage_id: number; char_start: number }>(
   refs: readonly T[],
-  patchPath: string = DEFAULT_PATCH,
+  patchPaths: string | readonly string[] = DEFAULT_PATCHES,
 ): T[] {
-  const keys = patchKeys(patchPath);
+  const keys = new Set(
+    (typeof patchPaths === "string" ? [patchPaths] : patchPaths).flatMap((p) => [...patchKeys(p)]),
+  );
   return keys.size === 0
     ? [...refs]
     : refs.filter((r) => !keys.has(`${r.passage_id}@${r.char_start}`));
 }
 
-const DEFAULT_PATCH = join(import.meta.dirname, "../../../..", IHYA.ayahPatch ?? "");
+const DEFAULT_PATCHES: readonly string[] = WORKS.flatMap((w) =>
+  w.ayahPatch === undefined ? [] : [join(import.meta.dirname, "../../../..", w.ayahPatch)],
+);
 const keyCache = new Map<string, Set<string>>();
 function patchKeys(path: string): Set<string> {
   let keys = keyCache.get(path);
   if (keys === undefined) {
-    keys =
-      IHYA.ayahPatch === undefined && path === DEFAULT_PATCH
-        ? new Set()
-        : new Set(
-            readStrictYaml(path, ayahPatch).ayat.map((e) => `${e.passage_id}@${e.char_start}`),
-          );
+    keys = new Set(
+      readStrictYaml(path, ayahPatch).ayat.map((e) => `${e.passage_id}@${e.char_start}`),
+    );
     keyCache.set(path, keys);
   }
   return keys;

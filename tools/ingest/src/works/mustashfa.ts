@@ -12,6 +12,9 @@ export const MUSTASHFA: WorkConfig = {
   // halaman terakhir = penutup penulis).
   footnotes: "none",
   ids: "data/ids/al-mustashfa-5459.json",
+  // Kutipan ayat bertanda kurung kurawal yang terlewat pencocok: 34 entri di 27 paragraf, dicek kode
+  // terhadap mushaf dan sitasi [surah: ayat] cetakan. Hanya untuk terjemahan per paragraf (ADR-154).
+  ayahPatch: "data/patches/al-mustashfa-5459-ayat.yaml",
   reportPrefix: "data/reports/al-mustashfa-5459",
   // Folder kerja LLM per kitab (ADR-137 butir 8); Sonnet seperti Gelombang 1.
   llm: {
