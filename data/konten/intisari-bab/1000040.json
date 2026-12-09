@@ -5,7 +5,7 @@
   "lang": "id",
   "versi": 1,
   "menggantikan": null,
-  "status": "draf",
+  "status": "siap",
   "asal": {
     "pembuat": "claude-code",
     "model": "claude-opus-5-5",
@@ -27,7 +27,24 @@
         "catatan": "p2512-p2513: setahun penuh, sepertiga anak, fasid karena belum diketahui, dan upah sepadan untuk masa menggembala sesuai teks."
       }
     ],
-    "independen": null,
+    "independen": {
+      "penilai": "agen pemeriksa-konten (claude-sonnet-5-5), konteks segar",
+      "tanggal": "2026-12-09",
+      "draf_sha256": "aa2b5fa3ed9cb36de4c2be3f1556a2fb467c886a5b23a8402da1e51e3574217d",
+      "nilai": [
+        {
+          "ke": 1,
+          "nilai": "benar",
+          "catatan": "Mukhabarah, muzara'ah, dan akibat tanah dibiarkan sesuai teks."
+        },
+        {
+          "ke": 2,
+          "nilai": "benar",
+          "catatan": "Mura'ah fasid dan hak upah sepadan sesuai teks."
+        }
+      ],
+      "laporan": "2 benar, 0 kurang, 0 salah. Kutipan sesuai offset."
+    },
     "kode": {
       "aturan": "konten@1",
       "lolos": true,

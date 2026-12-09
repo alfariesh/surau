@@ -1,0 +1,129 @@
+{
+  "format": "surau-konten/1",
+  "edition_id": 11,
+  "section_id": 1100048,
+  "lang": "id",
+  "versi": 1,
+  "menggantikan": null,
+  "status": "siap",
+  "asal": {
+    "pembuat": "claude-code",
+    "model": "claude-sonnet-5-5",
+    "plugin": "surau-redaksi@0.1.1",
+    "skill": "intisari-bab@1",
+    "operator": "agen",
+    "dibuat": "2026-12-09T08:23:26+07:00"
+  },
+  "periksa": {
+    "mandiri": [
+      {
+        "ke": 1,
+        "nilai": "benar",
+        "catatan": "p562: tahapan janin, pertanyaan malaikat setelah empat puluh hari, dan pendapat Ibnu Abbas serta Ibnu al-Arabi sesuai."
+      },
+      {
+        "ke": 2,
+        "nilai": "benar",
+        "catatan": "p563-p564: tulang, mata, telinga, lidah, suara, pencernaan, malaikat, susu ibu, dan gigi sesuai."
+      },
+      {
+        "ke": 3,
+        "nilai": "benar",
+        "catatan": "p564-p566: dua belas lubang, tujuh anggota sujud dan falak, perumpamaan bumi dan musim, serta cahaya sesuai."
+      },
+      {
+        "ke": 4,
+        "nilai": "benar",
+        "catatan": "p567-p568: anjuran berobat, akhlak dan kesedihan, bekam, dan jintan hitam sesuai; resep tidak diangkat sebagai anjuran."
+      }
+    ],
+    "independen": {
+      "penilai": "agen pemeriksa-konten (claude-sonnet-5-5), konteks segar",
+      "tanggal": "2026-12-09",
+      "draf_sha256": "ca5eb2d8d063ac1d828c19f9c66c76c718c6ac200d96bb6e21754adbb4b91dc7",
+      "nilai": [
+        {
+          "ke": 1,
+          "nilai": "benar",
+          "catatan": "Tahapan janin, pertanyaan malaikat, dan nukilan sifat anak sesuai teks."
+        },
+        {
+          "ke": 2,
+          "nilai": "benar",
+          "catatan": "Uraian anggota tubuh, pencernaan, dan penyusuan sesuai teks."
+        },
+        {
+          "ke": 3,
+          "nilai": "benar",
+          "catatan": "Perbandingan dengan alam atas dan bawah sesuai teks."
+        },
+        {
+          "ke": 4,
+          "nilai": "benar",
+          "catatan": "Anjuran berobat dan ringkasan catatan pengobatan sesuai teks."
+        }
+      ],
+      "laporan": "Kurang dicatat; boleh terbit (pedoman redaksi lapis 3)"
+    },
+    "kode": {
+      "aturan": "konten@1",
+      "lolos": true,
+      "sumber_sha256": "54242a4aa2b295d98cfd12ab455129c5f6ce6b30617420fdad0474fd598571a9",
+      "draf_sha256": "ca5eb2d8d063ac1d828c19f9c66c76c718c6ac200d96bb6e21754adbb4b91dc7",
+      "waktu": "2026-12-09T01:23:27.123Z"
+    }
+  },
+  "jenis": "intisari-bab",
+  "isi": {
+    "inti": "Ash-Shafuri menggambarkan penciptaan manusia dari air mani hingga tua, keteraturan anggota tubuhnya sebagai tanda kuasa Allah, lalu menukil faedah tentang berobat.",
+    "ringkasan": "Pasal ini menuturkan tahapan penciptaan janin dan peran malaikat menurut riwayat yang dinukil penulis, lalu menggambarkan susunan tulang, indra, tangan, dan alat pencernaan, serta pemeliharaan bayi dengan susu ibu. Penulis kemudian menyandingkan manusia dengan alam atas dan alam bawah. Bagian akhirnya berisi hadis anjuran berobat dan catatan pengobatan zaman itu untuk berbagai keluhan badan.",
+    "gagasan": [
+      {
+        "judul": "Janin ditetapkan ajal, rezeki, dan nasibnya, menurut riwayat yang dinukil penulis",
+        "isi": "Ash-Shafuri menerangkan perubahan air mani menjadi segumpal darah, lalu segumpal daging, kemudian tulang, saraf, urat, dan daging. Ia menukil dari Amr bin al-Ash bahwa sesudah empat puluh hari malaikat menanyakan apakah janin gugur atau sempurna, tunggal atau kembar, ajalnya, jenis kelaminnya, bahagia atau celakanya, dan rezekinya. Ia juga menukil pendapat Ibnu Abbas ra. dan Ibnu al-Arabi tentang asal sifat anak dari ayah dan ibu.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [110000562],
+        "soal": {
+          "tanya": "Kapan malaikat menanyakan keadaan janin menurut ucapan Amr bin al-Ash yang dinukil penulis?",
+          "jawab": "Setelah air mani menetap empat puluh hari di perut ibu."
+        }
+      },
+      {
+        "judul": "Anggota tubuh disusun sesuai kebutuhan manusia, menurut uraian penulis",
+        "isi": "Penulis menyebut tulang berjumlah banyak agar manusia dapat bergerak, mata berlapis dan dilindungi kelopak, telinga berliku agar serangga tidak cepat masuk, lidah menerjemahkan isi hati, dan suara tiap orang berbeda. Alat pencernaan mengolah makanan menjadi darah, dan setiap anggota diurus malaikat dengan pertolongan Allah. Bayi diberi susu ibu yang puting dan lubangnya sesuai, lalu gigi tumbuh ketika ia memerlukan makanan.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [110000563, 110000564],
+        "soal": {
+          "tanya": "Mengapa telinga dibuat berongga dan berkelok menurut uraian penulis?",
+          "jawab": "Agar binatang kecil tidak cepat masuk sehingga manusia sempat terbangun."
+        }
+      },
+      {
+        "judul": "Manusia menghimpun gambaran alam atas dan bawah, menurut penulis",
+        "isi": "Ash-Shafuri menyandingkan dua belas lubang pada bayi dengan gugusan bintang, tujuh anggota sujud dengan tujuh falak, dan tujuh indra serta kemampuan dengan tujuh bintang. Tubuh diibaratkan bumi, tulang gunung, urat sungai, dan masa hidup empat musim. Cahaya, gelap, kehalusan, dan kepadatan yang terbagi pada makhluk lain dihimpun pada anak Adam sehingga Allah memuji ciptaan-Nya.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [110000564, 110000565, 110000566],
+        "soal": {
+          "tanya": "Dengan apa masa muda dan masa tua diibaratkan menurut penulis?",
+          "jawab": "Masa muda seperti musim panas dan masa tua seperti musim dingin."
+        }
+      },
+      {
+        "judul": "Setiap penyakit diturunkan beserta obatnya, menurut riwayat yang dinukil penulis",
+        "isi": "Penulis membuka faedah pengobatan dengan sabda agar berobat karena setiap penyakit ada obatnya, lalu menukil bahwa akhlak buruk menyiksa diri dan banyak sedih menyakitkan badan. Sesudah itu ia menghimpun berbagai catatan pengobatan zaman itu untuk kepala, telinga, mata, gigi, dan perut, serta riwayat tentang bekam dan jintan hitam.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [110000567, 110000568],
+        "soal": {
+          "tanya": "Apa akibat banyak kesedihan menurut riwayat yang dinukil penulis?",
+          "jawab": "Badan orang itu menjadi sakit."
+        }
+      }
+    ],
+    "kutipan": [],
+    "istilah": []
+  }
+}

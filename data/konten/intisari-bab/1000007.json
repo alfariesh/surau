@@ -5,7 +5,7 @@
   "lang": "id",
   "versi": 1,
   "menggantikan": null,
-  "status": "draf",
+  "status": "siap",
   "asal": {
     "pembuat": "claude-code",
     "model": "claude-opus-5-5",
@@ -27,7 +27,24 @@
         "catatan": "p694-p695: amin ikut al-Fatihah, syarat mendengar, satu-satunya penyertaan, kasus selesai duluan dan tanpa menunggu (muktamad) sesuai teks."
       }
     ],
-    "independen": null,
+    "independen": {
+      "penilai": "agen pemeriksa-konten (claude-sonnet-5-5), konteks segar",
+      "tanggal": "2026-12-09",
+      "draf_sha256": "e7bae69b530fabbd4af4fd961015576397a6b91f2e4ca50243e3f601b0818583",
+      "nilai": [
+        {
+          "ke": 1,
+          "nilai": "benar",
+          "catatan": "Enam diam, ukuran, dan pengecualian imam sesuai p690-p693."
+        },
+        {
+          "ke": 2,
+          "nilai": "kurang",
+          "catatan": "Letak 'tanpa menunggu' memberi kesan amin kedua diucapkan tanpa menunggu imam."
+        }
+      ],
+      "laporan": "1 benar, 1 kurang, 0 salah"
+    },
     "kode": {
       "aturan": "konten@1",
       "lolos": true,

@@ -1,0 +1,192 @@
+{
+  "format": "surau-konten/1",
+  "edition_id": 11,
+  "section_id": 1100094,
+  "lang": "id",
+  "versi": 1,
+  "menggantikan": null,
+  "status": "siap",
+  "asal": {
+    "pembuat": "claude-code",
+    "model": "claude-sonnet-5-5",
+    "plugin": "surau-redaksi@0.1.1",
+    "skill": "intisari-bab@1",
+    "operator": "agen",
+    "dibuat": "2026-12-09T08:32:22+07:00"
+  },
+  "periksa": {
+    "mandiri": [
+      {
+        "ke": 1,
+        "nilai": "benar",
+        "catatan": "p1083: doa orang tua, pertemuan Ilyas, hidangan, puasa di Baitul Maqdis sesuai teks."
+      },
+      {
+        "ke": 2,
+        "nilai": "benar",
+        "catatan": "p1083: wasiat, pendapat ats-Tsa'labi sesuai teks."
+      },
+      {
+        "ke": 3,
+        "nilai": "benar",
+        "catatan": "p1084: merpati, janji, al-Khidir, Abdul Qadir sesuai teks."
+      },
+      {
+        "ke": 4,
+        "nilai": "benar",
+        "catatan": "p1085-p1086: malaikat, mata air, manik, al-Khidir minum, istana dan burung sesuai teks."
+      },
+      {
+        "ke": 5,
+        "nilai": "benar",
+        "catatan": "p1091-p1092: doa di Ka'bah dan doa istighfar sesuai teks."
+      },
+      {
+        "ke": 6,
+        "nilai": "benar",
+        "catatan": "p1088: isyarat dinding dan perahu, riwayat ujub sesuai teks; isi ayat tidak ditulis."
+      },
+      {
+        "ke": 7,
+        "nilai": "benar",
+        "catatan": "p1083 dan p1088: pendapat hidup, tempat, tembok, dan syarat Al-Qur'an sesuai teks."
+      }
+    ],
+    "independen": {
+      "penilai": "agen pemeriksa-konten (claude-sonnet-5-5), konteks segar",
+      "tanggal": "2026-12-09",
+      "draf_sha256": "77b6be6f12cc1848d182ec1558d26088513b3c9346c046a5d9c26a7dc8e2cd31",
+      "nilai": [
+        {
+          "ke": 1,
+          "nilai": "benar",
+          "catatan": "Doa orang tua, salam Ilyas, hidangan, dan puasa di Baitul Maqdis sesuai teks."
+        },
+        {
+          "ke": 2,
+          "nilai": "kurang",
+          "catatan": "Judul menjadikan meninggalkan maksiat sebagai wasiat, padahal itu jawaban sebab al-Khidir diperlihatkan yang gaib."
+        },
+        {
+          "ke": 3,
+          "nilai": "benar",
+          "catatan": "Kisah merpati, janji, al-Khidir, dan Syekh Abdul Qadir sesuai teks."
+        },
+        {
+          "ke": 4,
+          "nilai": "benar",
+          "catatan": "Pencarian mata air, manik merah, burung, dan batu sesuai teks."
+        },
+        {
+          "ke": 5,
+          "nilai": "kurang",
+          "catatan": "Frasa yang ia dengar terbaca seolah al-Khidir yang mendengar doa, padahal Ali yang mendengarnya dari al-Khidir."
+        },
+        {
+          "ke": 6,
+          "nilai": "benar",
+          "catatan": "Isyarat dinding, perahu, dan riwayat ujub sesuai teks."
+        },
+        {
+          "ke": 7,
+          "nilai": "kurang",
+          "catatan": "Isi sesuai, tetapi judul dibuka dengan Keduanya tanpa menyebut siapa."
+        }
+      ],
+      "laporan": "Kurang dicatat; boleh terbit (pedoman redaksi lapis 3)"
+    },
+    "kode": {
+      "aturan": "konten@1",
+      "lolos": true,
+      "sumber_sha256": "fcb775a77482430b16d65e3cbaaaaa0e3bb1b4dcb83806b98f1f180034686991",
+      "draf_sha256": "77b6be6f12cc1848d182ec1558d26088513b3c9346c046a5d9c26a7dc8e2cd31",
+      "waktu": "2026-12-09T01:32:26.861Z"
+    }
+  },
+  "jenis": "intisari-bab",
+  "isi": {
+    "inti": "Ash-Shafuri menghimpun kisah al-Khidir dan Ilyas as., termasuk umur panjang keduanya, nasihat al-Khidir kepada Musa as., dan perjalanan bersama Dzulqarnain.",
+    "ringkasan": "Penulis mengawali dengan riwayat al-Khidir dan Ilyas yang rindu menjadi bagian umat Muhammad saw., lalu menukil pendapat bahwa keduanya masih hidup dan nasihat al-Khidir kepada Musa as. Sesudah itu datang kisah Syekh Utsman yang dipertemukan dengan Syekh Abdul Qadir, perjalanan Dzulqarnain mencari mata air kehidupan, dan tafsiran isyarat atas peristiwa Musa as. bersama al-Khidir.",
+    "gagasan": [
+      {
+        "judul": "Al-Khidir dan Ilyas dikisahkan rindu menjadi umat Muhammad, menurut riwayat yang dinukil penulis",
+        "isi": "Penulis menukil riwayat Anas ra. tentang seorang tua yang berdoa menjadi bagian umat Muhammad saw. dan mengaku al-Khidir. Dalam riwayat lain, Ilyas menitip salam kepada Nabi saw., lalu keduanya berbincang dan makan hidangan dari langit. Disebutkan pula bahwa al-Khidir dan Ilyas berpuasa Ramadan setiap tahun di Baitul Maqdis.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [110001083],
+        "soal": {
+          "tanya": "Apa yang diminta Ilyas as. kepada Anas ra. untuk disampaikan kepada Nabi saw.?",
+          "jawab": "Salamnya, serta keinginannya sebagai saudara untuk bertemu beliau."
+        }
+      },
+      {
+        "judul": "Al-Khidir berwasiat agar meninggalkan maksiat dan tidak pemarah, menurut nukilan penulis",
+        "isi": "Penulis menukil percakapan Musa as. dengan al-Khidir: al-Khidir menyatakan diperlihatkan perkara gaib karena meninggalkan maksiat. Ia berwasiat agar berwajah ceria, bermanfaat, tidak keras kepala, tidak berjalan tanpa keperluan, tidak mencela orang yang bersalah, dan menangisi kesalahan sendiri. Penulis juga menukil pendapat bahwa ia seorang nabi yang terhalang dari pandangan mata.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [110001083],
+        "soal": {
+          "tanya": "Karena apa al-Khidir diperlihatkan perkara gaib menurut jawabannya kepada Musa as.?",
+          "jawab": "Karena ia meninggalkan maksiat kepada Allah."
+        }
+      },
+      {
+        "judul": "Syekh Utsman ditunjukkan al-Khidir kepada Syekh Abdul Qadir, menurut kisah yang dinukil penulis",
+        "isi": "Dalam kisah yang dinukil, Syekh Utsman ash-Shairafini mendengar merpati bertasbih lalu cintanya kepada dunia tercabut. Ia berjanji menyerahkan diri kepada seorang syekh, kemudian al-Khidir menemuinya di jalan atas perintah Syekh Abdul Qadir al-Kailani, yang ia sebut penghulu para arif pada masanya, dan menyuruhnya selalu menyertai syekh itu.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [110001084],
+        "soal": {
+          "tanya": "Apa yang membuat cinta dunia tercabut dari hati Syekh Utsman?",
+          "jawab": "Mendengar merpati-merpati bertasbih dan menasihati dengan lisan fasih."
+        }
+      },
+      {
+        "judul": "Al-Khidir meminum air kehidupan sedangkan Dzulqarnain tidak, menurut kisah yang dinukil penulis",
+        "isi": "Penulis menukil bahwa Dzulqarnain mencari mata air kehidupan dalam kegelapan setelah mendengarnya dari seorang malaikat. Al-Khidir berjalan di depan membawa manik merah, menemukan mata air itu, lalu minum dan mandi. Dzulqarnain tidak menemukannya dan sampai di istana tempat seekor burung menanyainya. Ia juga menerima batu yang baru seimbang dengan segenggam tanah, perumpamaan manusia yang tidak pernah kenyang.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [110001085, 110001086],
+        "soal": {
+          "tanya": "Siapa yang menemukan dan meminum air kehidupan menurut kisah itu?",
+          "jawab": "Al-Khidir, sedangkan Dzulqarnain tidak menemukannya."
+        }
+      },
+      {
+        "judul": "Doa memohon ampun dikaitkan dengan al-Khidir, menurut riwayat yang dinukil penulis",
+        "isi": "Penulis menukil beberapa faedah dari al-Khidir, di antaranya doa seusai salat fardu yang ia dengar di dekat Ka'bah menurut riwayat Ali ra., dan doa panjang memohon ampun atas dosa yang diulangi, janji yang diingkari, niat yang tercampur, serta nikmat yang dipakai bermaksiat.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [110001091, 110001092],
+        "soal": {
+          "tanya": "Atas hal apa saja ampunan dimohon dalam doa al-Khidir yang dinukil penulis?",
+          "jawab": "Dosa yang diulangi, janji diingkari, niat tercampur, dan nikmat yang disalahgunakan."
+        }
+      },
+      {
+        "judul": "Tembok miring ditafsirkan sebagai hamba yang bermaksiat, menurut isyarat yang dinukil penulis",
+        "isi": "Penulis menukil tafsiran batin atas peristiwa bersama al-Khidir: dinding miring adalah hamba pendurhaka, harta di bawahnya adalah hati yang menyimpan tauhid, dan Allah menegakkannya dengan tobat. Perahu diumpamakan anggota tubuh mukmin yang diberi cela agar setan tidak berminat. Disertakan pula riwayat bahwa ujub lebih dikhawatirkan daripada dosa.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [110001088],
+        "soal": {
+          "tanya": "Apa yang diumpamakan dengan harta simpanan di bawah dinding menurut isyarat itu?",
+          "jawab": "Hati orang yang bermaksiat, yang di dalamnya ada tauhid."
+        }
+      },
+      {
+        "judul": "Keduanya masih hidup menunjuki orang tersesat, menurut pendapat al-Ala'i yang dinukil penulis",
+        "isi": "Penulis menukil al-Ala'i bahwa al-Khidir dan Ilyas tetap hidup sampai hari kiamat: al-Khidir berkeliling di lautan dan Ilyas di pegunungan menunjuki orang yang tersesat, lalu malamnya keduanya berkumpul menjaga tembok Ya'juj dan Ma'juj. Pendapat lain yang dinukil menyatakan keduanya hidup selama Al-Qur'an masih ada di bumi.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [110001083, 110001088],
+        "soal": {
+          "tanya": "Di mana al-Khidir dan Ilyas berkumpul pada malam hari menurut al-Ala'i?",
+          "jawab": "Di dekat tembok penghalang Ya'juj dan Ma'juj untuk menjaganya."
+        }
+      }
+    ],
+    "kutipan": [],
+    "istilah": []
+  }
+}

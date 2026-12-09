@@ -6,7 +6,7 @@
   "section_id": 1100042,
   "versi": 1,
   "menggantikan": null,
-  "status": "draf",
+  "status": "siap",
   "isi": {
     "inti": "Ash-Shafuri menukil makna tawakal, kisah-kisah tentang rezeki yang Allah antarkan kepada orang yang bersandar kepada-Nya, lalu membedakan tawakal, taslim, dan tafwidh.",
     "ringkasan": "Ash-Shafuri membuka pasal dengan ayat dan sabda tentang tawakal, serta ucapan al-Hasan al-Bashri bahwa tawakal ialah rida terhadap perbuatan Allah. Ia menukil kisah orang berutang yang mengadukan perkaranya hanya kepada Allah, dua malaikat dan harta karun, semut Nabi Sulaiman as. yang membawa rezeki ulat di dasar laut, burung buta, dan gagak yang memberi makan orang yang diikat perampok. Ia menukil kisah kucing yang memberi makan kucing buta, kisah Nabi Isa as. dan para hawari, satu jawaban tentang matahari yang dikembalikan, lalu menutup dengan beda tawakal, taslim, dan tafwidh.",
@@ -74,7 +74,29 @@
         "catatan": "p518-p519, p521, p523: definisi al-Hasan al-Bashri, jawaban penulis tentang matahari (jawaban kedua yang ia sebut lebih baik), dan beda tawakal, taslim, tafwidh sesuai teks."
       }
     ],
-    "independen": null,
+    "independen": {
+      "penilai": "agen pemeriksa-konten (claude-sonnet-5-5), konteks segar",
+      "tanggal": "2026-12-09",
+      "draf_sha256": "c0b2555b41f326cb4df58f4e39ff36ef8c8af13594132d935ddff7764b4a878e",
+      "nilai": [
+        {
+          "ke": 1,
+          "nilai": "benar",
+          "catatan": "Kisah orang berutang, dua malaikat, semut, dan gagak sesuai teks."
+        },
+        {
+          "ke": 2,
+          "nilai": "benar",
+          "catatan": "Kisah kucing, para hawari, dan tafsir Umar sesuai teks."
+        },
+        {
+          "ke": 3,
+          "nilai": "benar",
+          "catatan": "Gloss tawakal, jawaban tentang matahari, dan beda tiga istilah sesuai teks."
+        }
+      ],
+      "laporan": "Kurang dicatat; boleh terbit (pedoman redaksi lapis 3)"
+    },
     "kode": {
       "aturan": "konten@1",
       "lolos": true,

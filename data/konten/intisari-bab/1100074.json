@@ -1,0 +1,171 @@
+{
+  "format": "surau-konten/1",
+  "edition_id": 11,
+  "section_id": 1100074,
+  "lang": "id",
+  "versi": 1,
+  "menggantikan": null,
+  "status": "siap",
+  "asal": {
+    "pembuat": "claude-code",
+    "model": "claude-sonnet-5-5",
+    "plugin": "surau-redaksi@0.1.1",
+    "skill": "intisari-bab@1",
+    "operator": "agen",
+    "dibuat": "2026-12-09T08:27:12+07:00"
+  },
+  "periksa": {
+    "mandiri": [
+      {
+        "ke": 1,
+        "nilai": "benar",
+        "catatan": "p963-p964: ragu kecuali Abu Bakar, mimpi Bahira, urutan pertama masuk Islam sesuai teks."
+      },
+      {
+        "ke": 2,
+        "nilai": "benar",
+        "catatan": "p964 lima hal; p966 Ibnu Rajab dan Ibnu Abi Jamrah (yakin)."
+      },
+      {
+        "ke": 3,
+        "nilai": "benar",
+        "catatan": "p964 keutamaan, wajib cinta; p966 Umar, wudu malaikat, surga, menunggu pencintanya."
+      },
+      {
+        "ke": 4,
+        "nilai": "benar",
+        "catatan": "p967-p968: mimpi pohon roboh, penjelasan Jibril, versi lain dari al-Majmu', mayit disalatkan."
+      },
+      {
+        "ke": 5,
+        "nilai": "benar",
+        "catatan": "p968-p969: ukiran cincin, hukum cincin emas, perbedaan tangan; sesuai teks."
+      },
+      {
+        "ke": 6,
+        "nilai": "benar",
+        "catatan": "p968-p969: sembilan hari, shalat terakhir di belakangnya, tiga suapan dan tiga julukan."
+      }
+    ],
+    "independen": {
+      "penilai": "agen pemeriksa-konten (claude-sonnet-5-5), konteks segar",
+      "tanggal": "2026-12-09",
+      "draf_sha256": "30f81e4b086ab6c2253ab248b0f3e3ee0839d0f82b2f12a4d453608438908d36",
+      "nilai": [
+        {
+          "ke": 1,
+          "nilai": "benar",
+          "catatan": "Keraguan, mimpi di Syam, dan urutan pemeluk pertama sesuai."
+        },
+        {
+          "ke": 2,
+          "nilai": "kurang",
+          "catatan": "Pernyataan 'bukan karena banyaknya puasa dan shalat' adalah sabda yang dinukil, bukan tafsiran ulama."
+        },
+        {
+          "ke": 3,
+          "nilai": "benar",
+          "catatan": "Sabda keutamaan, harapan Umar, wudu, dan bagian di surga sesuai."
+        },
+        {
+          "ke": 4,
+          "nilai": "kurang",
+          "catatan": "Kisah tidak menyebut suami itu telah wafat sehingga 'menghidupkannya' dan sabda Nabi sulit dipahami."
+        },
+        {
+          "ke": 5,
+          "nilai": "kurang",
+          "catatan": "Judul 'Nama Nabi enggan dipisahkan' rancu; yang enggan memisahkan adalah Abu Bakar."
+        },
+        {
+          "ke": 6,
+          "nilai": "benar",
+          "catatan": "Imamah sembilan hari dan tiga suapan sesuai."
+        }
+      ],
+      "laporan": "Kurang dicatat; boleh terbit (pedoman redaksi lapis 3)"
+    },
+    "kode": {
+      "aturan": "konten@1",
+      "lolos": true,
+      "sumber_sha256": "1c1320ad253660a032874eeecce622f98205ee3e5329652d844ad16eb8fa494c",
+      "draf_sha256": "30f81e4b086ab6c2253ab248b0f3e3ee0839d0f82b2f12a4d453608438908d36",
+      "waktu": "2026-12-09T01:27:13.920Z"
+    }
+  },
+  "jenis": "intisari-bab",
+  "isi": {
+    "inti": "Ash-Shafuri menghimpun riwayat dan kisah tentang Abu Bakar ash-Shiddiq ra.: kesegeraannya beriman, keutamaan yang disebut baginya, rahasia kedudukannya, karamahnya, dan imamahnya menjelang wafat Nabi saw.",
+    "ringkasan": "Bab ini dibuka dengan sebab gelar ash-Shiddiq dan keislaman Abu Bakar ra., termasuk mimpinya di Syam. Penulis menukil riwayat tentang keutamaannya di atas para sahabat, lima hal yang menurut jawabannya membuatnya mendahului yang lain, kisah-kisah karamah dan kebenaran ucapannya, ukiran cincin disertai masalah memakai cincin, lalu kepemimpinan shalatnya ketika Nabi saw. sakit dan penghormatan beliau dengan tiga suapan.",
+    "gagasan": [
+      {
+        "judul": "Abu Bakar ra. menerima Islam tanpa ragu sehingga berhak bergelar ash-Shiddiq, menurut yang dinukil",
+        "isi": "Ar-Razi disebut menukil bahwa setiap orang yang ditawari Islam sempat ragu kecuali Abu Bakar. Penulis menukil kisah mimpinya di Syam yang ditakwil Bahira bahwa ia akan menjadi pembantu dan pengganti seorang nabi, lalu ia bersyahadat setelah Nabi saw. menyebut mimpi itu. Dinukil urutan pemeluk Islam pertama: Khadijah dari perempuan, Ali dari anak-anak, Abu Bakar dari orang dewasa, dan Zaid dari budak.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [110000963, 110000964],
+        "soal": {
+          "tanya": "Dari kalangan orang dewasa, siapa yang disebut pertama masuk Islam dalam pembagian yang dinukil penulis?",
+          "jawab": "Orang itu ialah Abu Bakar ra."
+        }
+      },
+      {
+        "judul": "Keunggulan Abu Bakar bertumpu pada cinta kepada Allah, menurut ulama yang dinukil",
+        "isi": "Ketika ditanya Ali ra., Abu Bakar menyebut lima hal: ia menjadi pencari Tuhan, tidak pernah kenyang dengan makanan dan minuman dunia sejak masuk Islam, memilih amal akhirat, dan menjaga persahabatan dengan Nabi saw. Sebagian ulama disebut menafsirkan bahwa ia mendahului bukan karena banyaknya puasa dan shalat, melainkan karena sesuatu di dadanya, yaitu cinta kepada Allah dan nasihat kepada makhluk, atau keyakinan.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [110000964, 110000966],
+        "soal": {
+          "tanya": "Apa yang membuat Abu Bakar ra. mendahului para sahabat menurut penafsiran yang dinukil Ibnu Rajab?",
+          "jawab": "Cinta kepada Allah dan nasihat kepada makhluk, bukan banyaknya puasa dan shalat."
+        }
+      },
+      {
+        "judul": "Bagian Abu Bakar di surga disebut sangat luas, menurut riwayat yang dinukil",
+        "isi": "Penulis menukil sabda bahwa ia sahabat paling utama yang membenarkan ketika orang mendustakan, dan bahwa mencintainya diwajibkan atas umat. Umar ra. disebut berharap amalnya setara sehari amal Abu Bakar. Dinukil kisah wudu dengan air yang disediakan malaikat, gambaran luasnya bagiannya di surga, dan bahwa ia tidak mau masuk surga sebelum orang yang mencintainya masuk.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [110000964, 110000966],
+        "soal": {
+          "tanya": "Apa harapan Umar ra. tentang amalnya dibandingkan amal Abu Bakar ra. menurut riwayat yang dinukil?",
+          "jawab": "Ia ingin seluruh amalnya setara dengan satu hari amal Abu Bakar."
+        }
+      },
+      {
+        "judul": "Allah menjaga kebenaran ucapan Abu Bakar ra., menurut kisah yang dinukil penulis",
+        "isi": "Seorang perempuan bermimpi dan Nabi saw. menyuruhnya bersabar, sedangkan Abu Bakar mengatakan ia akan berkumpul dengan suaminya malam itu; suaminya pun datang, dan Jibril menjelaskan bahwa Allah menghidupkannya agar dusta tidak berlaku pada lisan Abu Bakar. Penulis juga menukil dari al-Majmu' bahwa peristiwa itu antara Ali dan Abu Bakar, serta kisah kesaksian Abu Bakar yang diterima untuk menyalatkan seorang mayit.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [110000967, 110000968],
+        "soal": {
+          "tanya": "Mengapa suami perempuan itu disebut dihidupkan kembali dalam kisah yang dinukil penulis?",
+          "jawab": "Agar dusta tidak berlaku pada lisan Abu Bakar yang bergelar shiddiq."
+        }
+      },
+      {
+        "judul": "Nama Nabi enggan dipisahkan dari nama Allah, menurut kisah cincin yang dinukil",
+        "isi": "Disuruh mengukir kalimat tauhid, Abu Bakar menambahkan nama Muhammad Rasulullah karena tidak ingin memisahkannya dari nama Allah, lalu namanya sendiri muncul pada ukiran, yang menurut riwayat itu ditulis Allah karena Abu Bakar tidak mau memisahkan nama Nabi. Penulis lalu menukil masalah memakai cincin, di antaranya haramnya cincin emas bagi laki-laki baligh dan perbedaan tentang tangan yang lebih utama.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [110000968, 110000969],
+        "soal": {
+          "tanya": "Mengapa Abu Bakar ra. menambahkan nama Nabi saw. pada ukiran cincin menurut kisah yang dinukil?",
+          "jawab": "Ia tidak rela memisahkan nama Nabi dari nama Allah."
+        }
+      },
+      {
+        "judul": "Nabi saw. shalat di belakang Abu Bakar saat sakit, menurut riwayat yang dinukil",
+        "isi": "Penulis menukil bahwa Abu Bakar mengimami orang selama sembilan hari dalam sakit yang membawa wafat Nabi saw., dan shalat terakhir beliau dilakukan di belakangnya. Dinukil pula kisah Nabi saw. menyuapi Abu Bakar tiga suap, sementara sahabat lain satu suap, disertai ucapan selamat dari Jibril, Mikail, dan Allah dengan julukan 'Atiq, Rafiq, dan Shiddiq.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [110000968, 110000969],
+        "soal": {
+          "tanya": "Berapa lama Abu Bakar ra. mengimami orang saat Nabi saw. sakit menurut Raudh al-Afkar?",
+          "jawab": "Ia mengimami selama sembilan hari."
+        }
+      }
+    ],
+    "kutipan": [],
+    "istilah": []
+  }
+}

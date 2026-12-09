@@ -5,7 +5,7 @@
   "lang": "id",
   "versi": 1,
   "menggantikan": null,
-  "status": "draf",
+  "status": "siap",
   "asal": {
     "pembuat": "claude-code",
     "model": "claude-opus-5-5",
@@ -29,21 +29,48 @@
       {
         "ke": 3,
         "nilai": "benar",
-        "catatan": "p338-p340: penerimaan barang tidak bergerak dan bergerak, kapal dan hewan, barang ringan, barang gaib, izin penjual hanya bila ia berhak menahan sesuai."
+        "catatan": "Diperbaiki sesudah periksa independen dan dicek ulang ke paragraf dasar."
       },
       {
         "ke": 4,
         "nilai": "benar",
-        "catatan": "p340-p343: syarat menukar harga sesudah akad lazim menurut kesamaan jenis dan illat, utang pinjaman, tempo dengan tunai, larangan menjual barang salam, penentuan harga sesuai."
+        "catatan": "Diperbaiki sesudah periksa independen dan dicek ulang ke paragraf dasar."
       }
     ],
-    "independen": null,
+    "independen": {
+      "penilai": "agen pemeriksa-konten (claude-sonnet-5-5), konteks segar",
+      "tanggal": "2026-12-09",
+      "draf_sha256": "0ac34b2eb2dda7c06fda0b5ed11e4b6126bddf3060778c28b16e14b8643b7116",
+      "nilai": [
+        {
+          "ke": 1,
+          "nilai": "kurang",
+          "catatan": "Syarat hak khiyar pada kalimat 'perusakan oleh pembeli terhitung penerimaan' (p2336) hilang."
+        },
+        {
+          "ke": 2,
+          "nilai": "benar",
+          "catatan": "Daftar tindakan yang batal, pengecualian, dan yang tetap sah sesuai p2337."
+        },
+        {
+          "ke": 3,
+          "nilai": "benar",
+          "catatan": "Cara penerimaan barang tidak bergerak, bergerak, ringan, dan gaib sesuai p2338-p2340."
+        },
+        {
+          "ke": 4,
+          "nilai": "kurang",
+          "catatan": "Frasa 'keduanya sama jenis' untuk penentuan harga kabur; maksudnya keduanya sama-sama barang atau sama-sama uang."
+        }
+      ],
+      "laporan": "2 benar, 2 kurang, 0 salah; inti dan ringkasan sesuai."
+    },
     "kode": {
       "aturan": "konten@1",
       "lolos": true,
       "sumber_sha256": "0852838fd14e4d36312d165d1bc145f1fb5a570ebeb0a246f54dbaad0acc1595",
-      "draf_sha256": "a00f7e5e6b78150f4de8717d49c3d7bbeffa7f11809bfed0f6983ff5cdac999b",
-      "waktu": "2026-11-27T20:40:41.418Z"
+      "draf_sha256": "0ac34b2eb2dda7c06fda0b5ed11e4b6126bddf3060778c28b16e14b8643b7116",
+      "waktu": "2026-12-09T01:48:09.671Z"
     }
   },
   "jenis": "intisari-bab",
@@ -75,7 +102,7 @@
       },
       {
         "judul": "Barang tidak bergerak diterima dengan pengosongan, barang bergerak dengan pemindahan, menurut penulis",
-        "isi": "Menurut penulis, penerimaan barang tidak bergerak seperti tanah, bangunan, pohon, dan kapal besar di darat terjadi dengan pengosongan oleh penjual, disertai lafaz, penyerahan kunci, dan pengosongan dari barang milik penjual atau orang lain, kecuali tanaman di tanah yang dijual. Barang bergerak diterima dengan dipindahkan; kapal bermuatan harus dikosongkan dari barang selain milik pembeli, sedangkan punggung hewan tidak perlu, karena kapal dianggap wadah seperti rumah. Barang ringan cukup diambil dengan tangan. Barang yang gaib cukup dengan berlalunya waktu yang memungkinkan, dan izin penjual tidak diperlukan kecuali ia berhak menahan barang.",
+        "isi": "Menurut penulis, penerimaan barang tidak bergerak seperti tanah, bangunan, pohon, dan kapal besar di darat terjadi dengan pengosongan oleh penjual, disertai lafaz, penyerahan kunci, dan pengosongan dari barang milik penjual atau orang lain, kecuali tanaman di tanah yang dijual. Barang bergerak diterima dengan dipindahkan; kapal bermuatan harus dikosongkan dari barang selain milik pembeli, sedangkan punggung hewan tidak perlu. Barang ringan cukup diambil dengan tangan. Bila gaib dari tempat akad, barang tidak bergerak cukup dikosongkan disertai waktu untuk mencapainya, sedangkan barang bergerak di tangan pembeli atau orang lain cukup dengan waktu untuk memindahkannya. Izin penjual tidak diperlukan kecuali ia berhak menahan barang.",
         "sikap": "author",
         "jenis": "idea",
         "dasar": [100002338, 100002339, 100002340],
@@ -86,7 +113,7 @@
       },
       {
         "judul": "Menukar harga di tanggungan dibolehkan dengan syarat riba, menurut penulis",
-        "isi": "Penulis membolehkan menukar harga yang ada di tanggungan sesudah akad menjadi lazim, walau barang jualan belum diterima. Bila penggantinya sejenis dalam riba, seperti emas dengan emas, disyaratkan tunai, sama, dan diterima di majelis; bila hanya sama illatnya, seperti dirham dengan dinar, disyaratkan diterima di majelis; bila tidak sama illatnya, cukup ditentukan di majelis. Menukar juga boleh dari utang pinjaman dan ganti barang yang dirusak. Menukar yang bertempo dengan yang tunai tidak sah, sebaliknya sah. Barang pesanan salam tidak boleh dijual sebelum diterima. Harga adalah uang bila dibalas selain uang; bila keduanya sama jenis, harga adalah yang disertai huruf ba'.",
+        "isi": "Penulis membolehkan menukar harga yang ada di tanggungan sesudah akad menjadi lazim, walau barang jualan belum diterima. Bila penggantinya sejenis dalam riba, seperti emas dengan emas, disyaratkan tunai, sama, dan diterima di majelis; bila hanya sama illatnya, seperti dirham dengan dinar, disyaratkan diterima di majelis; bila tidak sama illatnya, cukup ditentukan di majelis. Menukar juga boleh dari utang pinjaman dan ganti barang yang dirusak. Mengganti utang tunai dengan pengganti bertempo tidak sah, sedangkan sebaliknya sah. Barang pesanan salam tidak boleh dijual sebelum diterima. Harga adalah uang bila dibalas selain uang; bila keduanya sama jenis, harga adalah yang disertai huruf ba'.",
         "sikap": "author",
         "jenis": "idea",
         "dasar": [100002340, 100002341, 100002342, 100002343],

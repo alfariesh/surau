@@ -5,7 +5,7 @@
   "lang": "id",
   "versi": 1,
   "menggantikan": null,
-  "status": "draf",
+  "status": "siap",
   "asal": {
     "pembuat": "claude-code",
     "model": "claude-opus-5-5",
@@ -42,7 +42,39 @@
         "catatan": "p3351-p3353: pengakuan dan sumpah orang ketiga, dua pembeli dengan tanggal berbeda atau sama dan kedua harga, dan ahli waris yang bersumpah sesuai teks."
       }
     ],
-    "independen": null,
+    "independen": {
+      "penilai": "agen pemeriksa-konten (claude-sonnet-5-5), konteks segar",
+      "tanggal": "2026-12-09",
+      "draf_sha256": "9a55b46afe69146c2e4ba18d94f86a6ece75ac4faad5002783f0485e3c143365",
+      "nilai": [
+        {
+          "ke": 1,
+          "nilai": "benar",
+          "catatan": "Akibat diam, saat menjadi penolak sumpah, tawaran tiga kali, kewajiban memberi tahu, dan kutipan sesuai teks."
+        },
+        {
+          "ke": 2,
+          "nilai": "kurang",
+          "catatan": "Judul \"harus meliputi sebagian gugatan\" menyesatkan; teks menuntut pengingkaran meliputi seluruh gugatan beserta tiap bagiannya."
+        },
+        {
+          "ke": 3,
+          "nilai": "benar",
+          "catatan": "Tiga keadaan penguasaan barang, pengecualian tambahan pengetahuan, dan bukti budak sesuai teks."
+        },
+        {
+          "ke": 4,
+          "nilai": "kurang",
+          "catatan": "Penguatan karena tanggal lebih dahulu dan jenis saksi ditulis tanpa batasan bahwa bukti pemegang barang tetap didahulukan."
+        },
+        {
+          "ke": 5,
+          "nilai": "benar",
+          "catatan": "Pengakuan orang ketiga, dua bukti pembelian, dan ahli waris yang bersumpah sesuai teks."
+        }
+      ],
+      "laporan": "3 benar, 2 kurang, 0 salah. Inti dan ringkasan sesuai."
+    },
     "kode": {
       "aturan": "konten@1",
       "lolos": true,

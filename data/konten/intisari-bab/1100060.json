@@ -1,0 +1,129 @@
+{
+  "format": "surau-konten/1",
+  "edition_id": 11,
+  "section_id": 1100060,
+  "lang": "id",
+  "versi": 1,
+  "menggantikan": null,
+  "status": "siap",
+  "asal": {
+    "pembuat": "claude-code",
+    "model": "claude-sonnet-5-5",
+    "plugin": "surau-redaksi@0.1.1",
+    "skill": "intisari-bab@1",
+    "operator": "agen",
+    "dibuat": "2026-12-09T08:22:02+07:00"
+  },
+  "periksa": {
+    "mandiri": [
+      {
+        "ke": 1,
+        "nilai": "benar",
+        "catatan": "p677-p678: riwayat Ali, tiga bagian cahaya, lima ratus tahun, punggung-dahi-telunjuk Adam sesuai teks."
+      },
+      {
+        "ke": 2,
+        "nilai": "benar",
+        "catatan": "p679: perpindahan cahaya, mimpi Abdul Muththalib, pendeta Syam, pinangan Wahb-Barrah, dan pendapat al-Hushni sesuai teks."
+      },
+      {
+        "ke": 3,
+        "nilai": "benar",
+        "catatan": "p680-p681: haid terhenti, kunjungan para nabi, Kisra dan api Persia, wafat Abdullah (qila) sesuai teks."
+      },
+      {
+        "ke": 4,
+        "nilai": "benar",
+        "catatan": "p681-p683: tiga bendera, Asiyah, asy-Syifa, khitan dua riwayat, Ka'bah dan berhala, serta malaikat sesuai teks."
+      }
+    ],
+    "independen": {
+      "penilai": "agen pemeriksa-konten (claude-sonnet-5-5), konteks segar",
+      "tanggal": "2026-12-09",
+      "draf_sha256": "87506f092ccbcc1307be9145f34e6661f7ea217fec60a9694e173bb392ea85a9",
+      "nilai": [
+        {
+          "ke": 1,
+          "nilai": "kurang",
+          "catatan": "Pembagian cahaya Allah menjadi tiga bagian dilebur menjadi 'berasal dari cahaya itu' (cahaya Nabi)."
+        },
+        {
+          "ke": 2,
+          "nilai": "benar",
+          "catatan": "Perpindahan cahaya, mimpi, dan dua versi pernikahan sesuai teks."
+        },
+        {
+          "ke": 3,
+          "nilai": "benar",
+          "catatan": "Kabar gembira para nabi, tanda di Persia, dan wafatnya Abdullah sesuai teks."
+        },
+        {
+          "ke": 4,
+          "nilai": "kurang",
+          "catatan": "Keterangan ibu Abdurrahman bin Auf disebut tanpa isinya."
+        }
+      ],
+      "laporan": "Kurang dicatat; boleh terbit (pedoman redaksi lapis 3)"
+    },
+    "kode": {
+      "aturan": "konten@1",
+      "lolos": true,
+      "sumber_sha256": "f37f24357e20f860de0791c9436af5f627545ad1999681c98f91d5c86a72790e",
+      "draf_sha256": "87506f092ccbcc1307be9145f34e6661f7ea217fec60a9694e173bb392ea85a9",
+      "waktu": "2026-12-09T01:22:03.105Z"
+    }
+  },
+  "jenis": "intisari-bab",
+  "isi": {
+    "inti": "Ash-Shafuri menghimpun riwayat dan kisah tentang cahaya Nabi Muhammad saw., perpindahannya melalui para leluhur, masa kandungan Aminah, serta peristiwa menakjubkan pada malam kelahiran beliau.",
+    "ringkasan": "Penulis membuka bab dengan ayat tentang rasul dan pujian panjang kepada Nabi saw., lalu menukil riwayat bahwa cahaya beliau diciptakan sebelum makhluk lain dan berpindah dari Adam as. ke sulbi para leluhur sampai Abdullah. Ia menukil kisah pernikahan Abdullah dan Aminah, penglihatan Aminah selama mengandung, wafatnya Abdullah, lalu malam kelahiran dengan berbagai tanda, termasuk keterangan tentang khitan dan kunjungan malaikat.",
+    "gagasan": [
+      {
+        "judul": "Cahaya Nabi saw. diciptakan lebih dahulu, menurut riwayat yang dinukil penulis",
+        "isi": "Ash-Shafuri menukil riwayat dari Ali ra. bahwa sebelum bumi dan langit ada, cahaya Nabi saw. diciptakan, dan beliau, ahli bait, para istri, sahabat, serta pecintanya berasal dari cahaya itu. Menurut ucapan Ibnu Abbas ra., cahaya itu mengelilingi Arasy lima ratus tahun sebelum Adam. Kemudian cahaya itu ditempatkan di punggung Adam as., dipindahkan ke dahinya, lalu ke jari telunjuknya, yang menurut kisah itu menjadi asal tasyahud.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [110000677, 110000678],
+        "soal": {
+          "tanya": "Berapa lama cahaya Nabi saw. mengelilingi Arasy sebelum Adam menurut nukilan dari Ibnu Abbas ra.?",
+          "jawab": "Lima ratus tahun sebelum Adam diciptakan."
+        }
+      },
+      {
+        "judul": "Cahaya itu berpindah melalui sulbi hingga Abdullah dan Aminah, menurut penulis",
+        "isi": "Penulis menukil bahwa cahaya itu berpindah dari sulbi ke sulbi, melalui Ibrahim as. dan Isma'il, sampai Abdul Muththalib. Ia menukil mimpi Abdul Muththalib tentang rantai yang keluar dari punggungnya dan menjadi pohon, serta kisah para pendeta Syam yang hendak membunuh Abdullah. Wahb dan Barrah lalu meminang Abdullah untuk Aminah, sedangkan Taqiyuddin al-Hushni, sebagaimana dinukil, menyebut Aminah berada dalam asuhan pamannya, Wuhaib.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [110000679],
+        "soal": {
+          "tanya": "Siapa yang mengasuh Aminah ketika dinikahkan dengan Abdullah menurut Taqiyuddin al-Hushni yang dinukil penulis?",
+          "jawab": "Pamannya yang bernama Wuhaib."
+        }
+      },
+      {
+        "judul": "Masa kandungan Aminah diliputi kabar gembira para nabi, menurut kisah yang dinukil penulis",
+        "isi": "Dalam kisah yang dinukil, Aminah tidak merasa berat atau mengidam, hanya heran haidnya berhenti. Tiap bulan, dari Adam sampai Isa as., seorang nabi datang memberi kabar gembira. Pada bulan-bulan itu disebut Iwan Kisra terbelah, api Persia padam, dan mahkota Kisra jatuh. Dikatakan pula bahwa Abdullah wafat pada bulan keempat kandungan, pada usia dua puluh lima tahun, dan dimakamkan di Madinah.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [110000680, 110000681],
+        "soal": {
+          "tanya": "Pada usia berapa Abdullah wafat menurut keterangan yang dinukil penulis?",
+          "jawab": "Dua puluh lima tahun, ketika kandungan Aminah berusia empat bulan."
+        }
+      },
+      {
+        "judul": "Malam kelahiran disertai tanda-tanda gaib, menurut berbagai riwayat yang dinukil penulis",
+        "isi": "Aminah, dalam nukilan penulis, melihat tiga bendera putih di atas Ka'bah, rumahnya, dan Baitul Maqdis, cahaya memenuhi bumi, serta Asiyah menjadi bidan. Penulis juga menukil keterangan ibu Abdurrahman bin Auf dari asy-Syifa, dan riwayat bahwa Nabi saw. lahir sudah berkhitan, sementara riwayat lain menyebut Abdul Muththalib mengkhitannya pada hari ketujuh. Ka'bah pun dikisahkan condong dan berhala-berhala berjatuhan.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [110000681, 110000682, 110000683],
+        "soal": {
+          "tanya": "Apa perbedaan dua keterangan tentang khitan Nabi saw. yang dinukil penulis?",
+          "jawab": "Satu menyebut beliau lahir berkhitan, satu lagi Abdul Muththalib mengkhitannya hari ketujuh."
+        }
+      }
+    ],
+    "kutipan": [],
+    "istilah": []
+  }
+}

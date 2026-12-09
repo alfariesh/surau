@@ -1,0 +1,108 @@
+{
+  "format": "surau-konten/1",
+  "edition_id": 11,
+  "section_id": 1100073,
+  "lang": "id",
+  "versi": 1,
+  "menggantikan": null,
+  "status": "siap",
+  "asal": {
+    "pembuat": "claude-code",
+    "model": "claude-sonnet-5-5",
+    "plugin": "surau-redaksi@0.1.1",
+    "skill": "intisari-bab@1",
+    "operator": "agen",
+    "dibuat": "2026-12-09T08:27:12+07:00"
+  },
+  "periksa": {
+    "mandiri": [
+      {
+        "ke": 1,
+        "nilai": "benar",
+        "catatan": "p960: penafsiran Ibnu Abbas, kebencian, wazir dan semenda, menyakiti; sesuai teks."
+      },
+      {
+        "ke": 2,
+        "nilai": "benar",
+        "catatan": "p960: dua riwayat cinta sahabat dan sahabat wafat di negeri kaum; sesuai teks."
+      },
+      {
+        "ke": 3,
+        "nilai": "benar",
+        "catatan": "p960: definisi, 'tidak terputus oleh kemurtadan' sesuai teks Arab, 104.000, tabiin terbaik."
+      }
+    ],
+    "independen": {
+      "penilai": "agen pemeriksa-konten (claude-sonnet-5-5), konteks segar",
+      "tanggal": "2026-12-09",
+      "draf_sha256": "42a947e049a515d1196c0803db7238d621bfefa88347e3a73ecdb00bd848624b",
+      "nilai": [
+        {
+          "ke": 1,
+          "nilai": "benar",
+          "catatan": "Celaan atas kebencian dan menyakiti sahabat sesuai."
+        },
+        {
+          "ke": 2,
+          "nilai": "kurang",
+          "catatan": "Keterangan 'pada hari kiamat' hilang dari sabda tentang sahabat yang wafat di suatu negeri."
+        },
+        {
+          "ke": 3,
+          "nilai": "benar",
+          "catatan": "Definisi sahabat, jumlah 104.000, dan tabiin terbaik sesuai."
+        }
+      ],
+      "laporan": "Kurang dicatat; boleh terbit (pedoman redaksi lapis 3)"
+    },
+    "kode": {
+      "aturan": "konten@1",
+      "lolos": true,
+      "sumber_sha256": "4f1f2fae489810423f27b73b4115d5f573210b414811c608ff484c96bd4395eb",
+      "draf_sha256": "42a947e049a515d1196c0803db7238d621bfefa88347e3a73ecdb00bd848624b",
+      "waktu": "2026-12-09T01:27:13.647Z"
+    }
+  },
+  "jenis": "intisari-bab",
+  "isi": {
+    "inti": "Ash-Shafuri menukil riwayat tentang keutamaan para sahabat, larangan membenci atau mencela mereka, pahala mencintai mereka, serta keterangan siapa yang disebut sahabat.",
+    "ringkasan": "Bab ini dibuka dengan penafsiran Ibnu Abbas ra. bahwa orang-orang pilihan yang dimaksud adalah para sahabat Nabi saw. Penulis menukil riwayat yang mencela kebencian dan celaan kepada mereka, dan menjanjikan kebersamaan di surga bagi yang mencintai mereka. Ia menyebut tabiin terbaik menurut penduduk beberapa kota, mendefinisikan sahabat menurut mazhab al-Bukhari dan ahli hadits, lalu menukil jumlah sahabat saat Nabi saw. wafat.",
+    "gagasan": [
+      {
+        "judul": "Membenci dan menyakiti sahabat dicela keras, menurut riwayat yang dinukil penulis",
+        "isi": "Penulis menukil penafsiran Ibnu Abbas ra. bahwa hamba pilihan yang dimaksud adalah para sahabat Nabi saw. Dinukil sabda bahwa memikul dosa para hamba lebih baik daripada membenci seorang sahabat, bahwa Allah memilih bagi Nabi saw. para pembantu dan kerabat semenda dari mereka, dan bahwa menyakiti mereka sama dengan menyakiti beliau serta menyakiti Allah.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [110000960],
+        "soal": {
+          "tanya": "Menyakiti para sahabat disamakan dengan menyakiti siapa menurut riwayat yang dinukil dari asy-Syifa'?",
+          "jawab": "Menyakiti Nabi saw., dan itu berarti menyakiti Allah."
+        }
+      },
+      {
+        "judul": "Mencintai seluruh sahabat dan keluarga Nabi dijanjikan kebersamaan di surga, menurut riwayat yang dinukil",
+        "isi": "Penulis menukil sabda bahwa siapa mencintai seluruh sahabat, setia kepada mereka, dan memohonkan ampun bagi mereka akan bersama Nabi saw. di surga. Dinukil pula bahwa siapa mencintai sahabat, istri, dan keluarga beliau tanpa mencela seorang pun hingga wafat akan berada pada derajat beliau, serta bahwa sahabat yang wafat di suatu negeri menjadi cahaya dan pemimpin penduduknya.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [110000960],
+        "soal": {
+          "tanya": "Apa yang dijanjikan bagi orang yang mencintai seluruh sahabat dan memohonkan ampun bagi mereka?",
+          "jawab": "Allah menjadikannya bersama Nabi saw. di surga pada hari kiamat."
+        }
+      },
+      {
+        "judul": "Sahabat ialah muslim yang pernah melihat Nabi saw., menurut mazhab al-Bukhari yang dinukil",
+        "isi": "Penulis menukil bahwa menurut mazhab al-Bukhari dan ahli hadits, sahabat ialah setiap muslim yang pernah melihat Nabi saw. walau sesaat dan tanpa duduk bersamanya, serta disebutkan bahwa persahabatan tidak terputus oleh kemurtadan. Ibnu ash-Shalah disebut menyatakan bahwa saat Nabi saw. wafat ada seratus empat ribu sahabat yang mendengar dan meriwayatkan darinya. Disebut pula tabiin terbaik menurut penduduk Madinah, Kufah, dan Bashrah.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [110000960],
+        "soal": {
+          "tanya": "Berapa jumlah sahabat saat Nabi saw. wafat menurut Ibnu ash-Shalah yang dinukil penulis?",
+          "jawab": "Seratus empat ribu sahabat."
+        }
+      }
+    ],
+    "kutipan": [],
+    "istilah": []
+  }
+}

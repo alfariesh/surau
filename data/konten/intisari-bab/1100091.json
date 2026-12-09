@@ -1,0 +1,171 @@
+{
+  "format": "surau-konten/1",
+  "edition_id": 11,
+  "section_id": 1100091,
+  "lang": "id",
+  "versi": 1,
+  "menggantikan": null,
+  "status": "siap",
+  "asal": {
+    "pembuat": "claude-code",
+    "model": "claude-sonnet-5-5",
+    "plugin": "surau-redaksi@0.1.1",
+    "skill": "intisari-bab@1",
+    "operator": "agen",
+    "dibuat": "2026-12-09T08:29:35+07:00"
+  },
+  "periksa": {
+    "mandiri": [
+      {
+        "ke": 1,
+        "nilai": "benar",
+        "catatan": "p1057-p1058: mimpi surga, tulisan, dan jawaban Jibril sesuai teks."
+      },
+      {
+        "ke": 2,
+        "nilai": "benar",
+        "catatan": "p1058: mimpi, tafsir, penyembelihan anak, dan kelahiran di gua sesuai teks."
+      },
+      {
+        "ke": 3,
+        "nilai": "benar",
+        "catatan": "p1059-p1060: pertanyaan tentang pencipta, debat, dua terpidana, penghancuran berhala sesuai teks."
+      },
+      {
+        "ke": 4,
+        "nilai": "benar",
+        "catatan": "p1060-p1062: tawaran penjaga, dialog Jibril, dingin, dan akhir Namrud sesuai teks."
+      },
+      {
+        "ke": 5,
+        "nilai": "benar",
+        "catatan": "p1062-p1063: khitan pertama, urutan bersuci, dua pendapat usia, imam sesuai teks."
+      },
+      {
+        "ke": 6,
+        "nilai": "benar",
+        "catatan": "p1060: Abu ath-Thayyib, contoh khulu' untuk melepas sumpah sesuai teks."
+      }
+    ],
+    "independen": {
+      "penilai": "agen pemeriksa-konten (claude-sonnet-5-5), konteks segar",
+      "tanggal": "2026-12-09",
+      "draf_sha256": "8ff6b1ca0331c80c6e3884580402de2558f793bac9308b96938b3c799ca93fb5",
+      "nilai": [
+        {
+          "ke": 1,
+          "nilai": "benar",
+          "catatan": "Mimpi surga dan jawaban Jibril sesuai p110001057-058."
+        },
+        {
+          "ke": 2,
+          "nilai": "benar",
+          "catatan": "Mimpi Namrud, pembunuhan anak, dan gua sesuai p110001058."
+        },
+        {
+          "ke": 3,
+          "nilai": "benar",
+          "catatan": "Pencarian Tuhan, debat, dan penghancuran berhala sesuai p110001059-060."
+        },
+        {
+          "ke": 4,
+          "nilai": "benar",
+          "catatan": "Penolakan bantuan, api dingin, dan akhir Namrud sesuai p110001060-062."
+        },
+        {
+          "ke": 5,
+          "nilai": "benar",
+          "catatan": "Rangkaian bersuci, usia khitan, dan gelar imam sesuai p110001062-063."
+        },
+        {
+          "ke": 6,
+          "nilai": "benar",
+          "catatan": "Masalah siasat sumpah sesuai p110001060 dan disandarkan kepada Abu ath-Thayyib."
+        }
+      ],
+      "laporan": "Kurang dicatat; boleh terbit (pedoman redaksi lapis 3)"
+    },
+    "kode": {
+      "aturan": "konten@1",
+      "lolos": true,
+      "sumber_sha256": "f597a713feea6810fb2a1c3a5b51fe4a192b868db1b933fa019ae45b4fe79791",
+      "draf_sha256": "8ff6b1ca0331c80c6e3884580402de2558f793bac9308b96938b3c799ca93fb5",
+      "waktu": "2026-12-09T01:32:26.040Z"
+    }
+  },
+  "jenis": "intisari-bab",
+  "isi": {
+    "inti": "Ash-Shafuri menukil kisah Nabi Ibrahim as. sejak kelahirannya di masa Namrud, perdebatan dan ujian api, hingga sunah fitrah yang dinisbahkan kepadanya.",
+    "ringkasan": "Penulis mengawali dengan mimpi Ibrahim as. tentang surga bagi Nabi Muhammad saw. dan umatnya, lalu menuturkan mimpi Namrud, kelahiran dan pencarian Ibrahim akan Tuhan, perdebatannya dengan Namrud, serta penghancuran berhala. Sesudah itu ia menukil kisah pelemparan Ibrahim ke api yang menolak bantuan, dan menutup dengan keterangan tentang khitan serta sunah kebersihan.",
+    "gagasan": [
+      {
+        "judul": "Ibrahim dikisahkan melihat surga yang disiapkan bagi umat Muhammad, menurut nukilan penulis",
+        "isi": "Penulis menukil kisah bahwa Ibrahim as. bermimpi melihat surga seluas langit dan bumi, dengan pohon, dahan, dan buah berupa kalimat tauhid dan zikir, serta tulisan bahwa ia disiapkan bagi Muhammad dan umatnya. Ketika kaumnya bertanya siapa Muhammad, Jibril menyampaikan bahwa beliau kekasih Allah, nabi terakhir, dan pemberi syafaat pertama pada hari kiamat.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [110001057, 110001058],
+        "soal": {
+          "tanya": "Untuk siapa surga dalam mimpi Nabi Ibrahim as. disiapkan menurut kisah itu?",
+          "jawab": "Untuk Nabi Muhammad saw. dan umatnya."
+        }
+      },
+      {
+        "judul": "Kelahiran Ibrahim didahului mimpi buruk Namrud, menurut kisah yang dinukil penulis",
+        "isi": "Menurut kisah yang dinukil, Namrud berkali-kali bermimpi yang oleh sebagian dukun ditafsirkan sebagai tanda lahirnya anak yang akan merebut kerajaannya. Ia memisahkan laki-laki dari perempuan dan menyembelih anak-anak laki-laki. Ibu Ibrahim mengandung dan melahirkannya secara tersembunyi di sebuah gua, tempat ia dilihat mengisap susu dan madu dari jarinya.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [110001058],
+        "soal": {
+          "tanya": "Bagaimana Ibrahim as. disebut mendapat makanan di gua dalam kisah yang dinukil penulis?",
+          "jawab": "Ia mengisap susu dari satu jari dan madu dari jari lain."
+        }
+      },
+      {
+        "judul": "Ibrahim membantah Namrud lalu menghancurkan berhala, menurut kisah yang dinukil penulis",
+        "isi": "Penulis menukil bahwa Ibrahim as. sejak kecil mempertanyakan siapa pencipta makhluk dan tidak menerima Namrud sebagai tuhan. Dalam perdebatan, Namrud mengaku mampu menghidupkan dan mematikan dengan membunuh seorang terpidana dan membiarkan yang lain, lalu bingung ketika diminta mendatangkan matahari dari arah lain. Ibrahim kemudian menghancurkan berhala dan menggantungkan kapak pada berhala yang tersisa.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [110001059, 110001060],
+        "soal": {
+          "tanya": "Apa yang dilakukan Namrud untuk mengaku mampu menghidupkan dan mematikan?",
+          "jawab": "Ia membunuh seorang terpidana kisas dan membiarkan yang lain hidup."
+        }
+      },
+      {
+        "judul": "Ibrahim bertawakal saat dilempar ke api, menurut riwayat yang dinukil penulis",
+        "isi": "Dalam riwayat yang dinukil penulis, Ibrahim as. menolak tawaran penjaga air dan angin, serta menjawab Jibril bahwa ia tidak meminta kepadanya dan rida pada keputusan Allah Yang Maha Agung. Api itu menjadi dingin dan Ibrahim keluar selamat. Namrud kemudian tetap kafir sampai dibinasakan dengan nyamuk.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [110001060, 110001061, 110001062],
+        "soal": {
+          "tanya": "Apa jawaban Ibrahim as. ketika penjaga air dan angin menawarkan pertolongan?",
+          "jawab": "Ia tidak membutuhkan keduanya karena cukup Allah baginya."
+        }
+      },
+      {
+        "judul": "Khitan dan kebersihan diri dinisbahkan sebagai sunah Ibrahim, menurut nukilan penulis",
+        "isi": "Penulis menyebut Ibrahim as. laki-laki pertama yang berkhitan. Menukil al-Wahidi, ia menerima perintah bersuci lalu berkumur, membersihkan hidung, bersiwak, memotong kumis dan kuku, hingga berkhitan pada usia seratus dua puluh tahun, atau delapan puluh menurut pendapat lain. Karena ia menunaikan ujian itu dengan sempurna, ia dijadikan imam yang diteladani.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [110001062, 110001063],
+        "soal": {
+          "tanya": "Pada usia berapa Ibrahim as. berkhitan menurut dua pendapat yang disebutkan?",
+          "jawab": "Seratus dua puluh tahun, atau delapan puluh tahun menurut pendapat lain."
+        }
+      },
+      {
+        "judul": "Siasat untuk melepaskan sumpah dibolehkan, menurut Abu ath-Thayyib yang dinukil penulis",
+        "isi": "Penulis menyisipkan masalah fikih: Abu ath-Thayyib membolehkan siasat dengan berdalil pada perbuatan Ibrahim as. dan sebuah ayat. Contohnya, orang yang menggantungkan talak tiga pada masuknya istri ke rumah dapat menceraikannya dengan khulu', lalu menikahinya kembali sesudah ia masuk rumah sehingga sumpahnya terlepas.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [110001060],
+        "soal": {
+          "tanya": "Dengan apa Abu ath-Thayyib berdalil membolehkan siasat menurut nukilan penulis?",
+          "jawab": "Dengan perbuatan Nabi Ibrahim as. dan sebuah ayat Al-Qur'an."
+        }
+      }
+    ],
+    "kutipan": [],
+    "istilah": []
+  }
+}

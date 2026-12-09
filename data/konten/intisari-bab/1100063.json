@@ -1,0 +1,150 @@
+{
+  "format": "surau-konten/1",
+  "edition_id": 11,
+  "section_id": 1100063,
+  "lang": "id",
+  "versi": 1,
+  "menggantikan": null,
+  "status": "siap",
+  "asal": {
+    "pembuat": "claude-code",
+    "model": "claude-sonnet-5-5",
+    "plugin": "surau-redaksi@0.1.1",
+    "skill": "intisari-bab@1",
+    "operator": "agen",
+    "dibuat": "2026-12-09T08:22:02+07:00"
+  },
+  "periksa": {
+    "mandiri": [
+      {
+        "ke": 1,
+        "nilai": "benar",
+        "catatan": "p688: mimpi Halimah, sepuluh perempuan, bayi yatim, dan susu kanan-kiri sesuai teks."
+      },
+      {
+        "ke": 2,
+        "nilai": "benar",
+        "catatan": "p696, p705-p706: keledai, empat puluh Nasrani, kesuburan, pertumbuhan sesuai teks; daftar pemberi salam diperbaiki menurut p705 (batu, pohon, binatang buas, burung; kambing hanya berlindung di sisi beliau)."
+      },
+      {
+        "ke": 3,
+        "nilai": "benar",
+        "catatan": "p706: tiga orang, bagian setan, cap, bentuk cap, as-Subki, tahun kelima sesuai teks."
+      },
+      {
+        "ke": 4,
+        "nilai": "benar",
+        "catatan": "p713: penghormatan Halimah, usia 6, 8, 12, 25 sesuai teks."
+      },
+      {
+        "ke": 5,
+        "nilai": "benar",
+        "catatan": "p713-p714: sifat memaafkan, mukjizat hewan dan penyembuhan, Al-Qur'an sesuai teks."
+      }
+    ],
+    "independen": {
+      "penilai": "agen pemeriksa-konten (claude-sonnet-5-5), konteks segar",
+      "tanggal": "2026-12-09",
+      "draf_sha256": "e3eda6f3eb4a810fb3310f8ff2b44340e9d5464b8770e61c0916e891152b3067",
+      "nilai": [
+        {
+          "ke": 1,
+          "nilai": "benar",
+          "catatan": "Mimpi Halimah, sepuluh perempuan, bayi yatim, dan penolakan susu kiri sesuai p688."
+        },
+        {
+          "ke": 2,
+          "nilai": "benar",
+          "catatan": "Keberkahan, empat puluh Nasrani, dan salam alam sesuai p696, p705, p706."
+        },
+        {
+          "ke": 3,
+          "nilai": "benar",
+          "catatan": "Pembelahan dada, cap kenabian, as-Subki, dan tahun kelima sesuai p706."
+        },
+        {
+          "ke": 4,
+          "nilai": "benar",
+          "catatan": "Urutan peristiwa dan usia sesuai p713."
+        },
+        {
+          "ke": 5,
+          "nilai": "benar",
+          "catatan": "Akhlak, mukjizat, dan Al-Qur'an sesuai p713-p714."
+        }
+      ],
+      "laporan": "Kurang dicatat; boleh terbit (pedoman redaksi lapis 3)"
+    },
+    "kode": {
+      "aturan": "konten@1",
+      "lolos": true,
+      "sumber_sha256": "1fab06b19f460f28f9dc083248d52fe0037e430e491b8b4b3519b727abd0bfb2",
+      "draf_sha256": "e3eda6f3eb4a810fb3310f8ff2b44340e9d5464b8770e61c0916e891152b3067",
+      "waktu": "2026-12-09T01:38:53.867Z"
+    }
+  },
+  "jenis": "intisari-bab",
+  "isi": {
+    "inti": "Ash-Shafuri menukil kisah Halimah as-Sa'diyyah menyusui Nabi saw. beserta keberkahan, peristiwa pembelahan dada, masa kecil sampai kerasulan, lalu sifat dan mukjizat beliau.",
+    "ringkasan": "Penulis menukil kisah bahwa Halimah terpilih menyusui Nabi saw. ketika hidupnya sempit, lalu membawa beliau pulang dengan berbagai keberkahan. Ia menyebut pembelahan dada, pengembalian beliau kepada ibunya, penghormatan kepada Halimah sesudah kenabian, wafatnya Aminah dan Abdul Muththalib, perjalanan ke Syam, serta pernikahan dengan Khadijah. Pasal ditutup dengan sifat akhlak beliau dan sejumlah mukjizat, termasuk Al-Qur'an.",
+    "gagasan": [
+      {
+        "judul": "Halimah dipilih menyusui Nabi saw., menurut kisah yang dinukil penulis",
+        "isi": "Ash-Shafuri menukil dari Syaraf al-Mushthafa bahwa Halimah yang sedang lapar bermimpi minum dari sungai dan disuruh ke Makkah. Sepuluh perempuan berangkat mencari anak susuan, sedangkan yang lain menolak bayi yatim itu. Halimah menerimanya, dan bayi itu mau menyusu pada susu kanan tetapi menolak yang kiri, yang menurut kisah itu karena ia adil kepada saudara susuannya yang berbagi susu.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [110000688],
+        "soal": {
+          "tanya": "Mengapa bayi itu menolak susu kiri Halimah menurut kisah yang dinukil penulis?",
+          "jawab": "Karena adil, sebab ada saudara susuan yang berbagi susu dengannya."
+        }
+      },
+      {
+        "judul": "Keberkahan menyertai masa Halimah mengasuh beliau, menurut kisah yang dinukil penulis",
+        "isi": "Penulis menukil bahwa keledai Halimah menjadi gesit, lembah menjadi subur, susu ternak mengalir, dan beliau tumbuh dalam sehari seperti sebulan. Empat puluh orang Nasrani yang hendak membunuhnya dikisahkan terbakar api dari langit. Ketika beliau ikut menggembala, batu, pohon, binatang buas, dan burung dikisahkan memberi salam, dan tempat yang beliau injak menjadi hijau.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [110000696, 110000705, 110000706],
+        "soal": {
+          "tanya": "Apa yang dikisahkan terjadi pada empat puluh orang yang hendak membunuh Nabi saw. kecil?",
+          "jawab": "Api turun dari langit dan membakar mereka semua."
+        }
+      },
+      {
+        "judul": "Bagian setan dikeluarkan dari dada beliau, menurut kisah Halimah yang dinukil penulis",
+        "isi": "Penulis menukil bahwa tiga orang mendatangi beliau, membelah dadanya, mengeluarkan bagian setan, dan memberi cap kenabian di antara kedua bahunya. Ia menyebut berbagai gambaran bentuk cap itu dalam riwayat, seperti telur merpati atau apel, dan keterangan as-Subki tentang gumpalan darah yang dihilangkan. Halimah lalu mengembalikan beliau kepada Aminah pada tahun kelima.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [110000706],
+        "soal": {
+          "tanya": "Pada tahun ke berapa Halimah mengembalikan Nabi saw. kepada ibunya menurut kisah yang dinukil penulis?",
+          "jawab": "Pada tahun kelima, setelah peristiwa pembelahan dada."
+        }
+      },
+      {
+        "judul": "Masa kecil hingga pernikahan beliau diringkas penulis menurut urutan usia",
+        "isi": "Penulis menyebut Halimah datang setelah kenabian lalu dimuliakan oleh beliau, Abu Bakar, dan Umar. Aminah wafat ketika beliau berusia enam tahun, dan Abdul Muththalib ketika beliau berusia delapan tahun. Pada usia dua belas tahun, rahib Buhaira melihat beliau dalam perjalanan ke Syam bersama Abu Thalib, dan pada usia dua puluh lima tahun beliau membawa dagangan Khadijah ke Syam lalu menikahinya.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [110000713],
+        "soal": {
+          "tanya": "Pada usia berapa rahib Buhaira melihat Nabi saw. menurut penulis?",
+          "jawab": "Pada usia dua belas tahun, ketika pergi ke Syam bersama Abu Thalib."
+        }
+      },
+      {
+        "judul": "Akhlak pemaaf dan mukjizat beliau dipuji penulis di akhir pasal",
+        "isi": "Penulis menggambarkan beliau menyambung orang yang memutuskan, memberi yang menolak, memaafkan yang menzalimi, dan tidak membalas walau mampu. Ia menyebut mukjizat seperti unta al-Adhba, laba-laba dan pohon pada malam di gua, rusa yang menepati janji, serta sembuhnya orang sakit. Ia memandang Al-Qur'an sebagai mukjizat yang membungkam kefasihan bangsa Arab.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [110000713, 110000714],
+        "soal": {
+          "tanya": "Mukjizat apa yang disebut penulis membungkam kefasihan bangsa Arab?",
+          "jawab": "Al-Qur'an yang diturunkan kepada beliau."
+        }
+      }
+    ],
+    "kutipan": [],
+    "istilah": []
+  }
+}

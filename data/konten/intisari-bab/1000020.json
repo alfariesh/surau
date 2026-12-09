@@ -5,7 +5,7 @@
   "lang": "id",
   "versi": 1,
   "menggantikan": null,
-  "status": "draf",
+  "status": "siap",
   "asal": {
     "pembuat": "claude-code",
     "model": "claude-opus-5-5",
@@ -49,16 +49,58 @@
       {
         "ke": 7,
         "nilai": "benar",
-        "catatan": "p1889-p1903: syarat penerima, maula menurut yang lebih sahih, pengecualian upah pengangkut, sedekah sunah setiap hari, lebih utama rahasia, Ramadan, kerabat, dan batas kebutuhan nafkah sesuai teks."
+        "catatan": "Diperbaiki sesudah periksa independen dan dicek ulang ke paragraf dasar."
       }
     ],
-    "independen": null,
+    "independen": {
+      "penilai": "agen pemeriksa-konten (claude-sonnet-5-5), konteks segar",
+      "tanggal": "2026-12-09",
+      "draf_sha256": "e6f6830ad2f83d75e76b8e311dd7de51cd4265022cd447af2d9dc014f6ccce7b",
+      "nilai": [
+        {
+          "ke": 1,
+          "nilai": "benar",
+          "catatan": "Setia pada paragraf dasar; atribusi dan sikap tepat."
+        },
+        {
+          "ke": 2,
+          "nilai": "kurang",
+          "catatan": "Klaim bahwa niat boleh datang sesudah pemisahan atau penyerahan kepada wakil sebelum dibagikan tidak tercakup dalam paragraf dasar."
+        },
+        {
+          "ke": 3,
+          "nilai": "kurang",
+          "catatan": "Istilah 'zakat barang' yang dilawankan dengan zakat perdagangan membingungkan, apalagi contohnya uang dirham."
+        },
+        {
+          "ke": 4,
+          "nilai": "kurang",
+          "catatan": "Kebolehan bagi penuntut ilmu syar'i di isi kehilangan syarat bahwa ia bisa meraih ilmu itu dan bekerja menghalanginya."
+        },
+        {
+          "ke": 5,
+          "nilai": "kurang",
+          "catatan": "Cara pembuktian dibatasi pada dua saksi adil atau berita tersebar, padahal teks juga menerima seorang adil dengan dua perempuan serta pembenaran pemberi utang atau tuan; dasar juga belum memuat paragraf gharim kedua-ketiga dan pejuang."
+        },
+        {
+          "ke": 6,
+          "nilai": "benar",
+          "catatan": "Setia pada paragraf dasar; atribusi dan sikap tepat."
+        },
+        {
+          "ke": 7,
+          "nilai": "benar",
+          "catatan": "Setia pada paragraf dasar; atribusi dan sikap tepat."
+        }
+      ],
+      "laporan": "3 benar, 4 kurang, 0 salah."
+    },
     "kode": {
       "aturan": "konten@1",
       "lolos": true,
       "sumber_sha256": "2831995f06f0be50c376a25bdd162bc3f77c826eafb9cf2f94d7db6fcef19bb4",
-      "draf_sha256": "42bfb3c9559eccbc44cc66c81577079b59181889d6a79b1ff5bebfac2084ffb8",
-      "waktu": "2026-11-27T20:37:15.271Z"
+      "draf_sha256": "e6f6830ad2f83d75e76b8e311dd7de51cd4265022cd447af2d9dc014f6ccce7b",
+      "waktu": "2026-12-09T01:39:32.181Z"
     }
   },
   "jenis": "intisari-bab",
@@ -134,7 +176,7 @@
       },
       {
         "judul": "Zakat tidak sah bagi orang kafir, budak, Bani Hasyim, dan orang kaya, menurut penulis",
-        "isi": "Penulis mensyaratkan penerima zakat tidak berstatus budak kecuali mukatab, tidak kafir, dan bukan dari Bani Hasyim dan Bani Muthalib beserta maula mereka menurut pendapat yang lebih sahih. Zakat kepada orang kaya karena harta atau usaha, atau yang tercukupi nafkah kerabat atau suami, tidak sah, tetapi pengangkut, penakar, dan penjaga zakat boleh dari kalangan itu karena yang mereka terima adalah upah. Sesudah itu ia menyebut sedekah sunah dianjurkan setiap hari dengan apa yang mudah, dan lebih utama diberikan secara rahasia, di Ramadan, dan kepada kerabat serta tetangga, tetapi tidak dengan harta yang dibutuhkan untuk nafkah tanggungannya bila ia tidak sabar atas kesempitan.",
+        "isi": "Penulis mensyaratkan penerima zakat tidak berstatus budak kecuali mukatab, tidak kafir, dan bukan dari Bani Hasyim dan Bani Muthalib beserta maula mereka menurut pendapat yang lebih sahih. Zakat kepada orang kaya karena harta atau usaha, atau yang tercukupi nafkah kerabat atau suami, tidak sah, tetapi pengangkut, penakar, dan penjaga zakat boleh orang kafir, budak, atau dari Bani Hasyim dan Bani Muthalib, karena yang mereka terima adalah upah. Sesudah itu ia menyebut sedekah sunah dianjurkan setiap hari dengan apa yang mudah, dan lebih utama diberikan secara rahasia, di Ramadan, dan kepada kerabat serta tetangga, tetapi tidak dengan harta yang dibutuhkan untuk nafkah tanggungannya bila ia tidak sabar atas kesempitan.",
         "sikap": "author",
         "jenis": "idea",
         "dasar": [100001889, 100001890, 100001896, 100001898, 100001900, 100001903],

@@ -1,53 +1,11 @@
 {
   "format": "surau-konten/1",
-  "jenis": "intisari-bab",
-  "lang": "id",
   "edition_id": 11,
   "section_id": 1100047,
+  "lang": "id",
   "versi": 1,
   "menggantikan": null,
-  "status": "draf",
-  "isi": {
-    "inti": "Ash-Shafuri menukil riwayat bahwa menanam dan bercocok tanam bernilai sedekah, memuliakan gandum dan roti, serta menghimpun riwayat dan keterangan tentang khasiat beberapa buah dan makanan.",
-    "ringkasan": "Ash-Shafuri membuka pasal dengan sabda bahwa tanaman yang dimakan burung, manusia, atau binatang menjadi sedekah bagi penanamnya, lalu kisah orang tua yang tetap menanam dan ucapan sahabat tentang menanam walau sudah tua. Ia menukil riwayat tentang kemuliaan gandum dan jelai, perintah memuliakan roti, dan kisah Nabi Adam as. sebagai petani pertama. Ia menutup dengan sepuluh faedah, di antaranya keutamaan anggur, kismis, kurma bagi perempuan nifas, buah tin, dan minyak zaitun.",
-    "gagasan": [
-      {
-        "judul": "Menanam bernilai sedekah sampai akhir zaman, menurut riwayat dan ucapan sahabat yang dinukil penulis",
-        "isi": "Ash-Shafuri menukil sabda bahwa setiap muslim yang menanam lalu tanamannya dimakan burung, manusia, atau binatang, mendapat pahala sedekah, dan pahala orang yang menanam karena Allah sebanyak buah yang keluar darinya. Ia menukil kisah orang tua yang menanam pohon dan menjawab raja bahwa orang terdahulu menanam lalu mereka makan, dan mereka menanam agar orang sesudahnya makan; raja pun memberinya hadiah tiga kali. Ia menukil pula Abdullah bin Salam agar tidak meninggalkan tanaman walau Dajjal keluar, dan Usman ra. yang lebih memilih kiamat datang saat ia termasuk orang yang memperbaiki.",
-        "sikap": "reported",
-        "jenis": "idea",
-        "dasar": [110000557],
-        "soal": {
-          "tanya": "Apa jawaban orang tua yang menanam pohon kepada raja dalam kisah yang dinukil penulis?",
-          "jawab": "Orang terdahulu menanam lalu mereka makan, dan mereka menanam agar orang sesudahnya makan."
-        }
-      },
-      {
-        "judul": "Gandum dan roti wajib dimuliakan, menurut riwayat para nabi yang dinukil penulis",
-        "isi": "Penulis menukil riwayat bahwa dalam Zabur Allah disebut menjadikan gandum dan jelai penegak dunia, dan bahwa merusaknya mendatangkan ancaman; Abdullah bin Salam menyebut keduanya kepala segala berkah. Ia menukil perintah memuliakan roti karena kaum yang menghinakannya diuji dengan lapar, serta kisah seorang sahabat yang memerdekakan budak yang memakan suapan jatuh, karena orang yang mengangkat suapan dan membersihkannya disebut diampuni. Ia juga menukil bahwa Nabi Adam as. adalah petani pertama, dan tanaman Hawa menjadi jelai.",
-        "sikap": "reported",
-        "jenis": "idea",
-        "dasar": [110000557, 110000558],
-        "soal": {
-          "tanya": "Mengapa sahabat itu memerdekakan budaknya yang memakan suapan jatuh, dalam kisah yang dinukil penulis?",
-          "jawab": "Karena orang yang mengangkat suapan, membersihkannya, lalu memakannya disebut diampuni, dan ia enggan dilayani orang yang diampuni."
-        }
-      },
-      {
-        "judul": "Kurma, tin, dan zaitun disebut berkhasiat, menurut riwayat yang dinukil penulis",
-        "isi": "Dalam faedah-faedah penutup, ash-Shafuri menukil riwayat bahwa Nabi saw. menyukai anggur, dan bahwa kismis disebut menguatkan urat, menghilangkan penyakit, dan memadamkan amarah. Ia menukil sabda agar perempuan nifas diberi makan kurma karena itulah makanan Maryam saat melahirkan, keterangan bahwa buah tin disebut menyembuhkan wasir, dan sabda tentang minyak zaitun yang disebut mengandung obat bagi tujuh puluh penyakit. Ia menambah keterangan adz-Dzahabi bahwa meminyaki badan dengan zaitun menguatkan rambut dan disebut penawar bagi orang fakir.",
-        "sikap": "reported",
-        "jenis": "idea",
-        "dasar": [110000558, 110000559, 110000560],
-        "soal": {
-          "tanya": "Makanan apa yang dianjurkan bagi perempuan nifas menurut sabda yang dinukil penulis?",
-          "jawab": "Kurma, karena itulah makanan Maryam ketika melahirkan."
-        }
-      }
-    ],
-    "kutipan": [],
-    "istilah": []
-  },
+  "status": "siap",
   "asal": {
     "pembuat": "claude-code",
     "model": "claude-opus-5-5",
@@ -61,26 +19,90 @@
       {
         "ke": 1,
         "nilai": "benar",
-        "catatan": "p557: pahala sedekah dari tanaman, kisah orang tua dan raja (hadiah tiga kali), Abdullah bin Salam dan Dajjal, serta ucapan Usman sesuai teks."
+        "catatan": "p557: judul tanpa tambahan waktu; jawaban orang tua diperbaiki pelakunya (pendahulu menanam, kami makan; kami menanam, generasi sesudah makan); hadiah tiga kali, Abdullah bin Salam, dan Usman sesuai teks."
       },
       {
         "ke": 2,
         "nilai": "benar",
-        "catatan": "p557-p558: Zabur tentang gandum dan jelai, memuliakan roti, sahabat memerdekakan budak yang memakan suapan, Adam petani pertama dan tanaman Hawa sesuai teks."
+        "catatan": "p557-p558: judul tidak lagi menetapkan hukum wajib; Zabur, perintah memuliakan roti, kisah sahabat dan budak, Adam dan Hawa sesuai teks."
       },
       {
         "ke": 3,
         "nilai": "benar",
-        "catatan": "p558-p560: anggur dan kismis, kurma bagi nifas karena makanan Maryam, tin, zaitun tujuh puluh penyakit, dan keterangan adz-Dzahabi sesuai teks; tanpa status hadits."
+        "catatan": "p558-p560: anggur, kismis, kurma, tin, zaitun sesuai teks; keterangan adz-Dzahabi dipisah antara meminyaki dan meminum; tanpa status hadits."
       }
     ],
-    "independen": null,
+    "independen": {
+      "penilai": "agen pemeriksa-konten (claude-sonnet-5-5), konteks segar",
+      "tanggal": "2026-12-09",
+      "draf_sha256": "6067d0b053a76722c7823f02ac90918fa45dae2fd3993023637618ba67ccb5e5",
+      "nilai": [
+        {
+          "ke": 1,
+          "nilai": "kurang",
+          "catatan": "Makna sesuai teks, tetapi kalimat tentang pesan Abdullah bin Salam rumpang."
+        },
+        {
+          "ke": 2,
+          "nilai": "benar",
+          "catatan": "Gandum, jelai, roti, budak, Adam, dan Hawa sesuai teks."
+        },
+        {
+          "ke": 3,
+          "nilai": "benar",
+          "catatan": "Anggur, kismis, kurma, tin, zaitun, dan keterangan adz-Dzahabi sesuai teks."
+        }
+      ],
+      "laporan": "Kurang dicatat; boleh terbit (pedoman redaksi lapis 3)"
+    },
     "kode": {
       "aturan": "konten@1",
       "lolos": true,
       "sumber_sha256": "8b399f72f113bd85cc6fcb9471cc1eb5031f2af512cf0d71ac2db16a0856f0fe",
-      "draf_sha256": "83dab1ea8c4279d902789dcbe137f78b328fce994c01c07febbf48ecb3033cc0",
-      "waktu": "2026-11-27T20:51:10.990Z"
+      "draf_sha256": "6067d0b053a76722c7823f02ac90918fa45dae2fd3993023637618ba67ccb5e5",
+      "waktu": "2026-12-09T01:37:23.613Z"
     }
+  },
+  "jenis": "intisari-bab",
+  "isi": {
+    "inti": "Ash-Shafuri menukil riwayat bahwa menanam dan bercocok tanam bernilai sedekah, memuliakan gandum dan roti, serta menghimpun riwayat dan keterangan tentang khasiat beberapa buah dan makanan.",
+    "ringkasan": "Ash-Shafuri membuka pasal dengan sabda bahwa tanaman yang dimakan burung, manusia, atau binatang menjadi sedekah bagi penanamnya, lalu kisah orang tua yang tetap menanam dan ucapan sahabat tentang menanam walau sudah tua. Ia menukil riwayat tentang kemuliaan gandum dan jelai, perintah memuliakan roti, dan kisah Nabi Adam as. sebagai petani pertama. Dalam sepuluh faedah yang memuat bahasan itu, ia juga menyebut keutamaan anggur, kismis, kurma bagi perempuan nifas, buah tin, dan minyak zaitun.",
+    "gagasan": [
+      {
+        "judul": "Menanam bernilai sedekah, menurut riwayat dan ucapan sahabat yang dinukil penulis",
+        "isi": "Ash-Shafuri menukil sabda bahwa setiap muslim yang menanam lalu tanamannya dimakan burung, manusia, atau binatang, mendapat pahala sedekah, dan pahala orang yang menanam karena Allah sebanyak buah yang keluar darinya. Ia menukil kisah orang tua yang menanam pohon dan menjawab raja bahwa orang terdahulu menanam sehingga orang sekarang dapat makan, dan orang sekarang menanam agar generasi berikutnya makan; raja pun memberinya hadiah tiga kali. Ia menukil pula Abdullah bin Salam agar tidak meninggalkan tanaman walau Dajjal keluar, dan Usman ra. yang lebih memilih kiamat datang saat ia termasuk orang yang memperbaiki.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [110000557],
+        "soal": {
+          "tanya": "Apa jawaban orang tua yang menanam pohon kepada raja dalam kisah yang dinukil penulis?",
+          "jawab": "Orang terdahulu menanam sehingga orang sekarang dapat makan, dan orang sekarang pun menanam agar generasi berikutnya makan."
+        }
+      },
+      {
+        "judul": "Gandum dan roti diperintahkan untuk dimuliakan, menurut riwayat yang dinukil penulis",
+        "isi": "Penulis menukil riwayat bahwa dalam Zabur Allah disebut menjadikan gandum dan jelai penegak dunia, dan bahwa merusaknya mendatangkan ancaman; Abdullah bin Salam menyebut keduanya kepala segala berkah. Ia menukil perintah memuliakan roti karena kaum yang menghinakannya diuji dengan lapar, serta kisah seorang sahabat yang memerdekakan budak yang memakan suapan jatuh, karena orang yang mengangkat suapan dan membersihkannya disebut diampuni. Ia juga menukil bahwa Nabi Adam as. adalah petani pertama, dan tanaman Hawa menjadi jelai.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [110000557, 110000558],
+        "soal": {
+          "tanya": "Mengapa sahabat itu memerdekakan budaknya yang memakan suapan jatuh, dalam kisah yang dinukil penulis?",
+          "jawab": "Karena orang yang mengangkat suapan, membersihkannya, lalu memakannya disebut diampuni, dan ia enggan dilayani orang yang diampuni."
+        }
+      },
+      {
+        "judul": "Kurma, tin, dan zaitun disebut berkhasiat, menurut riwayat yang dinukil penulis",
+        "isi": "Dalam faedah-faedah penutup, ash-Shafuri menukil riwayat bahwa Nabi saw. menyukai anggur, dan bahwa kismis disebut menguatkan urat, menghilangkan penyakit, dan memadamkan amarah. Ia menukil sabda agar perempuan nifas diberi makan kurma karena itulah makanan Maryam saat melahirkan, keterangan bahwa buah tin disebut menyembuhkan wasir, dan sabda tentang minyak zaitun yang disebut mengandung obat bagi tujuh puluh penyakit. Ia menambah keterangan adz-Dzahabi bahwa meminyaki badan dengan minyak zaitun disebut menguatkan rambut dan anggota badan serta memperlambat uban, sedangkan meminumnya disebut bermanfaat terhadap racun dan menjadi penawar bagi orang fakir.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [110000558, 110000559, 110000560],
+        "soal": {
+          "tanya": "Makanan apa yang dianjurkan bagi perempuan nifas menurut sabda yang dinukil penulis?",
+          "jawab": "Kurma, karena itulah makanan Maryam ketika melahirkan."
+        }
+      }
+    ],
+    "kutipan": [],
+    "istilah": []
   }
 }

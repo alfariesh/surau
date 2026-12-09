@@ -1,0 +1,129 @@
+{
+  "format": "surau-konten/1",
+  "edition_id": 11,
+  "section_id": 1100055,
+  "lang": "id",
+  "versi": 1,
+  "menggantikan": null,
+  "status": "siap",
+  "asal": {
+    "pembuat": "claude-code",
+    "model": "claude-sonnet-5-5",
+    "plugin": "surau-redaksi@0.1.1",
+    "skill": "intisari-bab@1",
+    "operator": "agen",
+    "dibuat": "2026-12-09T08:21:02+07:00"
+  },
+  "periksa": {
+    "mandiri": [
+      {
+        "ke": 1,
+        "nilai": "benar",
+        "catatan": "p641: Ibrahim as. pertama, perintah menyemir uban, kegembiraan malaikat, angka 700 dan 7.000 sesuai."
+      },
+      {
+        "ke": 2,
+        "nilai": "benar",
+        "catatan": "p641: anjuran bagi perempuan, idah wafat, izin suami atau tuan, larangan bagi laki-laki, makruh lalu haram kecuali jihad sesuai."
+      },
+      {
+        "ke": 3,
+        "nilai": "benar",
+        "catatan": "p641-p642: sisir tiap malam, ucapan Ali, jenggot perhiasan, air dan tanpa air serta hari-hari sesuai."
+      },
+      {
+        "ke": 4,
+        "nilai": "benar",
+        "catatan": "p642: tafsir mimpi uban, makruh, nukilan Syarh al-Muhadzdzab, dan uban budak sebagai cacat sesuai."
+      }
+    ],
+    "independen": {
+      "penilai": "agen pemeriksa-konten (claude-sonnet-5-5), konteks segar",
+      "tanggal": "2026-12-09",
+      "draf_sha256": "c280fc53a38ea92ae93dd044fc98d2d923c40ae6f59718f7756d97c592842689",
+      "nilai": [
+        {
+          "ke": 1,
+          "nilai": "benar",
+          "catatan": "Riwayat Ibrahim as., perintah menyemir, dan angka 700 serta 7.000 sesuai p641."
+        },
+        {
+          "ke": 2,
+          "nilai": "benar",
+          "catatan": "Anjuran, idah wafat, izin suami atau tuan, larangan bagi laki-laki, dan pendapat tentang warna hitam sesuai p641."
+        },
+        {
+          "ke": 3,
+          "nilai": "benar",
+          "catatan": "Riwayat menyisir, ucapan Ali ra., dan ucapan Wahb sesuai p641-p642."
+        },
+        {
+          "ke": 4,
+          "nilai": "benar",
+          "catatan": "Tafsir mimpi, hukum makruh, nukilan Syarh al-Muhadzdzab, dan cacat budak sesuai p642."
+        }
+      ],
+      "laporan": "Kurang dicatat; boleh terbit (pedoman redaksi lapis 3)"
+    },
+    "kode": {
+      "aturan": "konten@1",
+      "lolos": true,
+      "sumber_sha256": "ab8ece90d7755666a26500fa297db2cf84e6f09ece1f07a7f4d50069b6c0d7a7",
+      "draf_sha256": "c280fc53a38ea92ae93dd044fc98d2d923c40ae6f59718f7756d97c592842689",
+      "waktu": "2026-12-09T01:21:09.562Z"
+    }
+  },
+  "jenis": "intisari-bab",
+  "isi": {
+    "inti": "Ash-Shafuri menghimpun riwayat, nukilan ahli fikih, dan keterangan lain tentang menyemir rambut dengan pacar, larangan warna hitam, menyisir jenggot, serta uban.",
+    "ringkasan": "Pasal ini dibuka dengan riwayat bahwa Nabi Ibrahim as. orang pertama yang memakai pacar, disertai anjuran menyemir yang dinukil penulis. Penulis lalu menerangkan siapa yang dianjurkan atau dilarang memakai pacar dan pendapat tentang warna hitam. Sesudah itu ia menukil keutamaan menyisir kepala dan jenggot, termasuk menurut hari-harinya, dan menutup dengan tafsir mimpi tentang uban serta masalah seputar mencabut uban.",
+    "gagasan": [
+      {
+        "judul": "Menyemir uban dengan pacar dianjurkan, menurut riwayat yang dinukil penulis",
+        "isi": "Ash-Shafuri menukil dari Anas ra. bahwa orang pertama yang memakai pacar ialah Nabi Ibrahim as. Ia menukil riwayat bahwa Nabi saw. menyuruh seorang muslim yang kepala dan jenggotnya putih untuk menyemirnya, dan bahwa malaikat bergembira dengan semiran orang mukmin. Ia juga menukil ucapan Abu Thaibah ra. bahwa satu dirham untuk menyemir jenggot berpahala tujuh ribu, lebih dari satu dirham di jalan Allah yang berpahala tujuh ratus.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [110000641],
+        "soal": {
+          "tanya": "Siapa orang pertama yang memakai pacar menurut riwayat Anas ra. yang dinukil penulis?",
+          "jawab": "Nabi Ibrahim as. adalah orang pertama yang memakai pacar."
+        }
+      },
+      {
+        "judul": "Pemakaian pacar dan warna hitam dibatasi, menurut keterangan penulis",
+        "isi": "Penulis menerangkan bahwa pacar disukai bagi perempuan, tetapi bisa haram pada masa idah wafat di bagian tubuh yang tampak. Mewarnai dengan hitam, mewarnai sebagian ujung jari, dan melukisnya disebut haram bagi perempuan kecuali dengan izin suami atau tuannya, sedangkan laki-laki dilarang memakai pacar di tangan dan kaki kecuali darurat. Tentang warna hitam, ia menukil dari Syarh al-Muhadzdzab pendapat al-Ghazali dan al-Baghawi bahwa itu makruh, lalu penegasan bahwa yang benar haram kecuali untuk jihad.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [110000641],
+        "soal": {
+          "tanya": "Kapan warna hitam dikecualikan dari keharaman menurut penegasan dalam Syarh al-Muhadzdzab yang dinukil penulis?",
+          "jawab": "Warna hitam dikecualikan bila dipakai untuk keperluan jihad."
+        }
+      },
+      {
+        "judul": "Menyisir jenggot membawa banyak kebaikan, menurut riwayat yang dinukil penulis",
+        "isi": "Ash-Shafuri menukil riwayat bahwa menyisir kepala dan jenggot setiap malam menghindarkan dari berbagai bala dan menambah umur, serta ucapan Ali ra. bahwa sisir menghilangkan kefakiran. Ia menyebut jenggot sebagai perhiasan laki-laki dan keindahan wajah. Ia juga menukil dari Wahb bin Munabbih bahwa menyisir dengan air mengurangi kesedihan, sedangkan tanpa air menambahnya, disertai manfaat menyisir pada tiap hari dalam sepekan.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [110000641, 110000642],
+        "soal": {
+          "tanya": "Apa bedanya menyisir jenggot dengan air dan tanpa air menurut ucapan Wahb bin Munabbih yang dinukil penulis?",
+          "jawab": "Dengan air kesedihan berkurang, sedangkan tanpa air kesedihan bertambah."
+        }
+      },
+      {
+        "judul": "Mencabut uban dinilai makruh, menurut penulis yang juga menukil pendapat lebih keras",
+        "isi": "Penulis lebih dulu menyebut tafsir mimpi: uban menjadi kewibawaan bagi orang tua dan kesusahan bagi anak muda, dan mencabut uban dalam mimpi menandakan tidak memuliakan orang tua ketika terjaga. Mencabutnya disebut makruh, dan ia menukil dari Syarh al-Muhadzdzab bahwa pendapat haram pun tidak jauh karena ada larangan tentangnya. Ia menutup dengan masalah uban pada budak sebelum waktunya yang dianggap cacat.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [110000642],
+        "soal": {
+          "tanya": "Bagaimana mencabut uban dinilai dalam pasal ini?",
+          "jawab": "Dinilai makruh, dan pendapat yang menyatakan haram disebut tidak jauh."
+        }
+      }
+    ],
+    "kutipan": [],
+    "istilah": []
+  }
+}

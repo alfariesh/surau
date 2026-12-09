@@ -1,0 +1,150 @@
+{
+  "format": "surau-konten/1",
+  "edition_id": 11,
+  "section_id": 1100078,
+  "lang": "id",
+  "versi": 1,
+  "menggantikan": null,
+  "status": "siap",
+  "asal": {
+    "pembuat": "claude-code",
+    "model": "claude-sonnet-5-5",
+    "plugin": "surau-redaksi@0.1.1",
+    "skill": "intisari-bab@1",
+    "operator": "agen",
+    "dibuat": "2026-12-09T08:27:12+07:00"
+  },
+  "periksa": {
+    "mandiri": [
+      {
+        "ke": 1,
+        "nilai": "benar",
+        "catatan": "p985-p986: tiga sebab gelar, kemiripan, riwayat banyak putri."
+      },
+      {
+        "ke": 2,
+        "nilai": "benar",
+        "catatan": "p986: empat hari, kiriman bertahap, doa ridha, urutan terbaik menurut Ali."
+      },
+      {
+        "ke": 3,
+        "nilai": "benar",
+        "catatan": "p986-p987: sunah kifayah Syafi'i, fardu kifayah Malik, syarat hamdalah."
+      },
+      {
+        "ke": 4,
+        "nilai": "benar",
+        "catatan": "p987-p988: puasa, khatam satu rakaat, cuka, pemalu, tangan kanan."
+      },
+      {
+        "ke": 5,
+        "nilai": "benar",
+        "catatan": "p987-p988: surah an-Nur, sirat, bisikan, tahun 35, usia 90 atau 80."
+      }
+    ],
+    "independen": {
+      "penilai": "agen pemeriksa-konten (claude-sonnet-5-5), konteks segar",
+      "tanggal": "2026-12-09",
+      "draf_sha256": "e0a7fd97ee57f14d7676d5e7aa3fe03a650f05b9e65b591238fc184bffcb5bff",
+      "nilai": [
+        {
+          "ke": 1,
+          "nilai": "benar",
+          "catatan": "Sebab gelar dan dua sabda sesuai p985-p986."
+        },
+        {
+          "ke": 2,
+          "nilai": "kurang",
+          "catatan": "Kisah sesuai, tetapi ucapan Ali di mimbar tidak terkait judul tentang pertolongan kepada keluarga Nabi."
+        },
+        {
+          "ke": 3,
+          "nilai": "benar",
+          "catatan": "Hukum mendoakan orang bersin dan nukilannya sesuai p986-p987."
+        },
+        {
+          "ke": 4,
+          "nilai": "benar",
+          "catatan": "Ibadah, makanan, dan rasa malu sesuai p987-p988."
+        },
+        {
+          "ke": 5,
+          "nilai": "kurang",
+          "catatan": "Kata 'kepadanya' pada bisikan Nabi merujuk ke Aisyah, padahal yang dibisiki Utsman."
+        }
+      ],
+      "laporan": "Kurang dicatat; boleh terbit (pedoman redaksi lapis 3)"
+    },
+    "kode": {
+      "aturan": "konten@1",
+      "lolos": true,
+      "sumber_sha256": "0138041b5ad535ce8f69be6e34581ee391e5cf1affd9b76524e0e70a106efb03",
+      "draf_sha256": "e0a7fd97ee57f14d7676d5e7aa3fe03a650f05b9e65b591238fc184bffcb5bff",
+      "waktu": "2026-12-09T01:27:14.733Z"
+    }
+  },
+  "jenis": "intisari-bab",
+  "isi": {
+    "inti": "Ash-Shafuri menghimpun riwayat tentang Utsman bin Affan ra.: nasab dan gelar Dzun Nurain, pernikahannya dengan dua putri Nabi saw., kedermawanan, ibadah, rasa malu, dan kematiannya yang terzalimi.",
+    "ringkasan": "Bab ini dibuka dengan nasab Utsman dan para sahabat yang bernama sama, lalu alasan gelar Dzun Nurain dan pernikahannya dengan Ruqayyah kemudian Ummu Kultsum. Penulis menukil kisah kedermawanannya kepada keluarga Nabi saw. yang kelaparan, faedah tentang adab bersin, kabar tentang kematiannya dan kedudukannya di akhirat, ketekunan ibadahnya, rasa malunya, masa pemerintahannya, dan penutup berisi pujian penulis.",
+    "gagasan": [
+      {
+        "judul": "Gelar Dzun Nurain dikaitkan dengan beberapa sebab, menurut pendapat yang dinukil penulis",
+        "isi": "Disebutkan bahwa Utsman digelari pemilik dua cahaya karena akan diberi dua cahaya pada hari kiamat, atau karena kedermawanannya pada masa jahiliah dan Islam, atau karena menikahi dua putri Rasulullah, yaitu Ruqayyah lalu Ummu Kultsum. Dinukil sabda bahwa ia paling mirip Nabi saw. dalam rupa dan akhlak, serta bahwa andai beliau punya banyak putri, semuanya akan dinikahkan dengannya satu demi satu.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [110000985, 110000986],
+        "soal": {
+          "tanya": "Pernikahan dengan siapa yang disebut sebagai salah satu sebab Utsman digelari Dzun Nurain?",
+          "jawab": "Dengan dua putri Rasulullah, Ruqayyah lalu Ummu Kultsum."
+        }
+      },
+      {
+        "judul": "Utsman segera menolong keluarga Nabi yang kelaparan, menurut kisah yang dinukil penulis",
+        "isi": "Aisyah ra. berkisah bahwa mereka empat hari tidak makan. Utsman datang, menangis mendengarnya, lalu mengirim tepung dan kurma, kemudian roti dan daging panggang. Ketika Nabi saw. mengetahuinya, beliau tidak duduk, langsung ke masjid dan berdoa agar Allah meridai Utsman. Disebut pula ucapan Ali ra. di mimbar yang menyebut Abu Bakar, Umar, lalu Utsman sebagai orang terbaik.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [110000986],
+        "soal": {
+          "tanya": "Apa doa Nabi saw. setelah mengetahui pemberian Utsman kepada keluarganya?",
+          "jawab": "Beliau menyatakan rida kepada Utsman dan memohon agar Allah meridainya."
+        }
+      },
+      {
+        "judul": "Orang bersin yang memuji Allah dianjurkan didoakan, menurut keterangan fikih yang dinukil",
+        "isi": "Bertolak dari riwayat tentang Utsman bersin, penulis menukil bahwa mendoakan orang bersin merupakan sunah kifayah menurut asy-Syafi'i dan fardu kifayah menurut Imam Malik, bila ia mengucapkan hamdalah; bila mengucapkan lain, ia tidak berhak didoakan. Orang yang didoakan dianjurkan membalas dengan doa hidayah atau ampunan. Ia juga menukil riwayat tentang keutamaan mendahului memuji Allah ketika orang lain bersin.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [110000986, 110000987],
+        "soal": {
+          "tanya": "Menurut keterangan yang dinukil, kapan orang yang bersin tidak berhak didoakan?",
+          "jawab": "Ketika ia mengucapkan selain hamdalah, misalnya takbir."
+        }
+      },
+      {
+        "judul": "Utsman dikenal tekun beribadah dan sangat pemalu, menurut riwayat yang dinukil penulis",
+        "isi": "Penulis Shifat ash-Shafwah disebut menyatakan bahwa Utsman berpuasa sepanjang tahun dan shalat malam, bahkan dikisahkan mengkhatamkan Al-Qur'an dalam satu rakaat. Ia menjamu orang dengan hidangan para pemimpin sedangkan sendiri makan cuka dan minyak zaitun. Dinukil sabda bahwa ia orang paling pemalu di umat ini, dan ucapannya bahwa tangan kanannya tak pernah menyentuh kemaluan setelah menjabat tangan Nabi saw.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [110000987, 110000988],
+        "soal": {
+          "tanya": "Apa makanan Utsman sendiri ketika menjamu orang dengan hidangan para pemimpin?",
+          "jawab": "Ia makan cuka dan minyak zaitun."
+        }
+      },
+      {
+        "judul": "Kematian Utsman dikabarkan lebih dahulu dan ia dibunuh secara zalim, menurut yang dinukil",
+        "isi": "Dinukil bahwa Nabi saw. mengatakan Utsman akan dibunuh saat membaca surah an-Nur dan datang pada hari kiamat dengan kemuliaan di atas sirat. Aisyah ra. mengisahkan Nabi saw. membisikkan sesuatu kepadanya saat sakit. Utsman disebut dibunuh secara zalim pada hari Jumat tahun 35, dalam usia sembilan puluh tahun atau menurut pendapat lain delapan puluh.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [110000987, 110000988],
+        "soal": {
+          "tanya": "Pada tahun berapa Utsman dibunuh menurut keterangan yang dinukil penulis?",
+          "jawab": "Pada tahun 35 Hijriah, pada hari Jumat."
+        }
+      }
+    ],
+    "kutipan": [],
+    "istilah": []
+  }
+}

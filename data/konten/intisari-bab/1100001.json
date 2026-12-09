@@ -6,7 +6,7 @@
   "section_id": 1100001,
   "versi": 1,
   "menggantikan": null,
-  "status": "draf",
+  "status": "siap",
   "isi": {
     "inti": "Menurut ash-Shafuri, jiwa senang pada kisah orang saleh, sehingga ia menghimpun kisah, nasihat, masalah fikih, dan faedah pengobatan dalam kitab yang ia beri nama Nuzhat al-Majalis.",
     "ringkasan": "Ash-Shafuri membuka dengan pujian kepada Allah Swt., syahadat, dan shalawat atas Nabi saw. beserta keluarga dan sahabatnya. Ia lalu menyebut alasan menulis: jiwa senang pada kisah yang indah dan berita orang saleh, maka ia memenuhinya dengan harapan pahala. Ia menukil ucapan al-Junaid bahwa kisah orang saleh adalah salah satu bala tentara Allah, beserta dalilnya. Sesudah itu ia menjelaskan isi kitab, susunannya dalam bab dan pasal, nama kitab, dan penutupnya dengan pembahasan surga.",
@@ -82,7 +82,29 @@
         "catatan": "p110000003: alasan dari sabda tentang turunnya rahmat saat orang saleh disebut (tanpa status), isi kitab (faedah, nasihat, fikih, pengobatan, keutamaan Nabi saw. dan sahabat), susunan bab dan pasal, nama, dan penutup surga sesuai teks."
       }
     ],
-    "independen": null,
+    "independen": {
+      "penilai": "agen pemeriksa-konten (claude-sonnet-5-5), konteks segar",
+      "tanggal": "2026-12-09",
+      "draf_sha256": "21f268acbc521ef23399e03ad2a7113787060a96e89e49c78e380d4d65f653a7",
+      "nilai": [
+        {
+          "ke": 1,
+          "nilai": "benar",
+          "catatan": "Alasan menulis, syarat, doa, dan kutipan sesuai p110000002."
+        },
+        {
+          "ke": 2,
+          "nilai": "benar",
+          "catatan": "Ucapan al-Junaid dan dalilnya sesuai p110000002-3."
+        },
+        {
+          "ke": 3,
+          "nilai": "benar",
+          "catatan": "Isi kitab, nama, dan penutup surga sesuai p110000003."
+        }
+      ],
+      "laporan": "Kurang dicatat; boleh terbit (pedoman redaksi lapis 3)"
+    },
     "kode": {
       "aturan": "konten@1",
       "lolos": true,

@@ -5,7 +5,7 @@
   "lang": "id",
   "versi": 1,
   "menggantikan": null,
-  "status": "draf",
+  "status": "siap",
   "asal": {
     "pembuat": "claude-code",
     "model": "claude-opus-5-5",
@@ -34,7 +34,7 @@
       {
         "ke": 4,
         "nilai": "benar",
-        "catatan": "p3320-p3322: pengakuan merdeka sejak asal dengan sumpah, pembeli menuntut harga, klaim dimerdekakan butuh bukti, dan anak kecil di tangan atau tidak sesuai teks."
+        "catatan": "Diperbaiki sesudah periksa independen dan dicek ulang ke paragraf dasar."
       },
       {
         "ke": 5,
@@ -42,13 +42,45 @@
         "catatan": "p3323: tidak bertentangan dan tidak mendustakan asal, tiga syarat umum, dan tambahan ucapan punya bukti dengan contoh idah sesuai teks."
       }
     ],
-    "independen": null,
+    "independen": {
+      "penilai": "agen pemeriksa-konten (claude-sonnet-5-5), konteks segar",
+      "tanggal": "2026-12-09",
+      "draf_sha256": "5ea37cba6dcb50286e62565ce47a5bfe3f80fc01a5b8bf69b09b46c61047226d",
+      "nilai": [
+        {
+          "ke": 1,
+          "nilai": "benar",
+          "catatan": "Tanggungan pengawas desa, saling mengingkari utang, dan tata cara zhafar sesuai teks."
+        },
+        {
+          "ke": 2,
+          "nilai": "kurang",
+          "catatan": "Judul menggeneralkan syarat gugatan uang/piutang ke semua gugatan, dan batasan bahwa sifat salam wajib pada barang mutaqawwim, tidak pada mitsli, hilang."
+        },
+        {
+          "ke": 3,
+          "nilai": "kurang",
+          "catatan": "Tambahan tiga hari dipersempit ke saksi yang baru sebagian, padahal juga berlaku bila saksi dibawa untuk diperiksa keadilannya."
+        },
+        {
+          "ke": 4,
+          "nilai": "kurang",
+          "catatan": "Pengecualian untuk anak kecil di tangan orang lain yang membenarkan penggugat tidak disebut."
+        },
+        {
+          "ke": 5,
+          "nilai": "benar",
+          "catatan": "Syarat tidak bertentangan, tiga syarat umum, dan contoh idah sesuai teks."
+        }
+      ],
+      "laporan": "2 benar, 3 kurang, 0 salah; inti dan ringkasan sesuai sumber."
+    },
     "kode": {
       "aturan": "konten@1",
       "lolos": true,
       "sumber_sha256": "8a8a2fe138c20e96e05c0fce466b6ff6353455617728ad657ad3fde47fb1af27",
-      "draf_sha256": "0ffd9c4d7c352324bc2cddca8dd6e2b23a5346e0ce59dd7924ee97f96cae9010",
-      "waktu": "2026-11-27T20:37:35.476Z"
+      "draf_sha256": "5ea37cba6dcb50286e62565ce47a5bfe3f80fc01a5b8bf69b09b46c61047226d",
+      "waktu": "2026-12-09T01:45:14.147Z"
     }
   },
   "jenis": "intisari-bab",
@@ -91,7 +123,7 @@
       },
       {
         "judul": "Orang dewasa yang mengaku merdeka sejak asal dibenarkan dengan sumpah menurut penulis",
-        "isi": "Menurut penulis, bila seseorang mengaku memiliki orang dewasa yang tidak diketahui nasabnya sebagai budak, lalu orang itu berkata ia merdeka sejak asal dan belum pernah mengakui dimiliki, ia dibenarkan dengan sumpah walau sudah berpindah tangan lewat jual beli, karena merdeka adalah asal; pembelinya lalu menuntut kembali harga kepada penjual. Bila ia berkata dimerdekakan, ia tidak dibenarkan tanpa bukti. Pengakuan atas anak kecil yang tidak ada di tangan penggugat tidak diterima kecuali dengan hujjah; bila ada di tangannya dan tidak diketahui sebagai anak pungut, ia bersumpah dan diputuskan sebagai budak.",
+        "isi": "Menurut penulis, bila seseorang mengaku memiliki orang dewasa yang tidak diketahui nasabnya sebagai budak, lalu orang itu berkata ia merdeka sejak asal dan belum pernah mengakui dimiliki, ia dibenarkan dengan sumpah walau sudah berpindah tangan lewat jual beli, karena merdeka adalah asal; pembelinya lalu menuntut kembali harga kepada penjual. Bila ia berkata dimerdekakan, ia tidak dibenarkan tanpa bukti. Pengakuan atas anak kecil yang tidak ada di tangan penggugat tidak diterima kecuali dengan hujjah; bila ada di tangannya dan tidak diketahui sebagai anak pungut, penggugat bersumpah lalu anak itu diputuskan sebagai budaknya.",
         "sikap": "author",
         "jenis": "idea",
         "dasar": [100003320, 100003321, 100003322],

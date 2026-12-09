@@ -5,7 +5,7 @@
   "lang": "id",
   "versi": 1,
   "menggantikan": null,
-  "status": "draf",
+  "status": "siap",
   "asal": {
     "pembuat": "claude-code",
     "model": "claude-opus-5-5",
@@ -52,7 +52,49 @@
         "catatan": "p667-p677: empat syarat iftitah, ta'awudz tiap rakaat dan juga di jenazah, pelan, lafaz paling utama (muktamad), wakaf tiap ayat sesuai teks."
       }
     ],
-    "independen": null,
+    "independen": {
+      "penilai": "agen pemeriksa-konten (claude-sonnet-5-5), konteks segar",
+      "tanggal": "2026-12-09",
+      "draf_sha256": "680837567395223b2b442d7e26c62ee458e698420ecff15282f7b20adb5e7454",
+      "nilai": [
+        {
+          "ke": 1,
+          "nilai": "kurang",
+          "catatan": "Pengecualian sunah bersebab yang cukup dengan shalat apa saja (hukumnya seperti sunah mutlak) hilang; p616 tidak ada di dasar."
+        },
+        {
+          "ke": 2,
+          "nilai": "benar",
+          "catatan": "Setia pada p623-p627."
+        },
+        {
+          "ke": 3,
+          "nilai": "kurang",
+          "catatan": "Isi setia; kata 'memadakan' di judul bukan bahasa Indonesia yang lazim."
+        },
+        {
+          "ke": 4,
+          "nilai": "benar",
+          "catatan": "Setia pada p636-p645."
+        },
+        {
+          "ke": 5,
+          "nilai": "kurang",
+          "catatan": "Ukuran kesulitan di teks mencakup hilangnya khusyuk atau kesempurnaannya."
+        },
+        {
+          "ke": 6,
+          "nilai": "kurang",
+          "catatan": "Syarat 'mampu membaca benar, walau dengan belajar' hilang; dasar tidak memuat p659-p660 dan p662-p663."
+        },
+        {
+          "ke": 7,
+          "nilai": "kurang",
+          "catatan": "Kalimat sunah berhenti di ujung ayat bersumber p679 yang tidak ada di dasar."
+        }
+      ],
+      "laporan": "2 benar, 5 kurang, 0 salah"
+    },
     "kode": {
       "aturan": "konten@1",
       "lolos": true,

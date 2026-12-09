@@ -1,0 +1,192 @@
+{
+  "format": "surau-konten/1",
+  "edition_id": 11,
+  "section_id": 1100066,
+  "lang": "id",
+  "versi": 1,
+  "menggantikan": null,
+  "status": "siap",
+  "asal": {
+    "pembuat": "claude-code",
+    "model": "claude-sonnet-5-5",
+    "plugin": "surau-redaksi@0.1.1",
+    "skill": "intisari-bab@1",
+    "operator": "agen",
+    "dibuat": "2026-12-09T08:22:55+07:00"
+  },
+  "periksa": {
+    "mandiri": [
+      {
+        "ke": 1,
+        "nilai": "benar",
+        "catatan": "p732-p733: makna tasbih, katak 400 tahun, keutamaan subhanallah wa bihamdih sesuai teks."
+      },
+      {
+        "ke": 2,
+        "nilai": "benar",
+        "catatan": "p733-p734: al-Ala'i, al-Qusyairi, ahli isyarat, empat ahli fikih sesuai teks."
+      },
+      {
+        "ke": 3,
+        "nilai": "benar",
+        "catatan": "p735, p737: alasan malam, perbantahan siang-malam, khilaf penciptaan sesuai teks."
+      },
+      {
+        "ke": 4,
+        "nilai": "benar",
+        "catatan": "p735-p737: jawaban Ibnu al-Jauzi, pendapat muallif, lima pelita sesuai teks."
+      },
+      {
+        "ke": 5,
+        "nilai": "benar",
+        "catatan": "p737-p739: hadits 40 tahun, jawaban, wabah, Sulaiman, batu tanpa suara, emas-perak sesuai teks."
+      },
+      {
+        "ke": 6,
+        "nilai": "benar",
+        "catatan": "p740-p741: Makhul, Ka'b, Muqatil, al-Hasan, penamaan diberkahi sesuai teks."
+      },
+      {
+        "ke": 7,
+        "nilai": "benar",
+        "catatan": "p741-p744: pasukan, gunung Qaf, lembaran, Ibrahim dan ahli ibadah, kelelawar sesuai teks."
+      }
+    ],
+    "independen": {
+      "penilai": "agen pemeriksa-konten (claude-sonnet-5-5), konteks segar",
+      "tanggal": "2026-12-09",
+      "draf_sha256": "c51bac069b74c59657e92856aa78bd8fd3ff796d67b6497d427a4cadd11c0b4b",
+      "nilai": [
+        {
+          "ke": 1,
+          "nilai": "benar",
+          "catatan": "Makna tasbih, keutamaannya, dan kisah katak sesuai teks."
+        },
+        {
+          "ke": 2,
+          "nilai": "benar",
+          "catatan": "Gelar hamba dan kisah empat ahli fikih sesuai teks."
+        },
+        {
+          "ke": 3,
+          "nilai": "benar",
+          "catatan": "Alasan-alasan malam hari dan perbedaan urutan penciptaan sesuai teks."
+        },
+        {
+          "ke": 4,
+          "nilai": "benar",
+          "catatan": "Jawaban Ibnu al-Jauzi, pendapat penulis, dan lima pelita sesuai teks."
+        },
+        {
+          "ke": 5,
+          "nilai": "kurang",
+          "catatan": "Jawaban atas kemusykilan empat puluh tahun terbaca sebagai jawaban penulis."
+        },
+        {
+          "ke": 6,
+          "nilai": "benar",
+          "catatan": "Nukilan keutamaan Baitul Maqdis sesuai teks."
+        },
+        {
+          "ke": 7,
+          "nilai": "kurang",
+          "catatan": "Alam di balik gunung Qaf bukan penglihatan, melainkan jawaban Nabi atas pertanyaan."
+        }
+      ],
+      "laporan": "Kurang dicatat; boleh terbit (pedoman redaksi lapis 3)"
+    },
+    "kode": {
+      "aturan": "konten@1",
+      "lolos": true,
+      "sumber_sha256": "0682733e2d97b2efc8986114e0a15fbd4db76599976b60b4535b0e26bcf76279",
+      "draf_sha256": "c51bac069b74c59657e92856aa78bd8fd3ff796d67b6497d427a4cadd11c0b4b",
+      "waktu": "2026-12-09T01:22:55.789Z"
+    }
+  },
+  "jenis": "intisari-bab",
+  "isi": {
+    "inti": "Ash-Shafuri menghimpun penafsiran, riwayat, dan kisah seputar Isra' dan Mi'raj: makna tasbih, kemuliaan gelar hamba, hikmah perjalanan malam, keutamaan Baitul Maqdis, serta keajaiban yang disaksikan.",
+    "ringkasan": "Penulis membuka bab dengan makna tasbih dan keutamaannya, lalu membahas mengapa Nabi saw. disebut hamba dalam peristiwa itu serta mengapa tasbih dipakai di awal. Ia menukil beragam alasan perjalanan terjadi pada malam hari dan mengapa beliau disebut pelita. Sesudah itu ia menguraikan Masjidil Aqsha, kisah pembangunannya, keutamaan Baitul Maqdis, penglihatan pada malam mi'raj, dan kisah Ibrahim as. menyaksikan keajaiban ciptaan.",
+    "gagasan": [
+      {
+        "judul": "Tasbih bermakna menyucikan Allah dan besar nilainya, menurut riwayat yang dinukil",
+        "isi": "Ash-Shafuri menukil bahwa tasbih berarti menyucikan Allah Swt. dari segala yang tidak layak bagi-Nya, lalu menukil riwayat dan ucapan ulama tentang keutamaannya, terutama kalimat tasbih disertai pujian. Ia menukil pula kisah Nabi Musa as. yang timbul rasa ujub setelah beribadah semalam, lalu diingatkan seekor katak yang mengaku telah bertasbih empat ratus tahun.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [110000732, 110000733],
+        "soal": {
+          "tanya": "Siapa yang mengingatkan Nabi Musa as. ketika timbul rasa ujub dalam kisah yang dinukil penulis?",
+          "jawab": "Seekor katak yang mengaku telah lama bertasbih kepada Allah."
+        }
+      },
+      {
+        "judul": "Gelar hamba merupakan kemuliaan bagi Nabi saw., menurut ulama yang dinukil penulis",
+        "isi": "Penulis menukil al-Ala'i bahwa seandainya ada nama yang lebih mulia bagi Nabi saw., tentu beliau disebut dengannya dalam peristiwa agung itu. Ulama lain menyebut gelar itu agar umat tidak menuhankan beliau seperti kaum Nasrani terhadap Isa as. Penulis juga menukil kisah empat ahli fikih yang berselisih tentang Isa, dengan yang keempat membuktikan Isa hamba dan utusan karena ia makan, minum, dan tidur.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [110000733, 110000734],
+        "soal": {
+          "tanya": "Alasan apa yang dipakai orang keempat untuk menunjukkan Isa as. adalah hamba Allah?",
+          "jawab": "Isa makan, minum, dan tidur seperti diakui lawan bicaranya."
+        }
+      },
+      {
+        "judul": "Isra' dilakukan pada malam hari dengan beragam hikmah yang dinukil penulis",
+        "isi": "Ash-Shafuri menukil beberapa penjelasan: iman kepada yang gaib lebih kuat, raja hanya memanggil orang khusus pada malam hari, Nabi saw. laksana purnama, malam terhibur dengan peristiwa itu, dan untuk membantah anggapan bahwa siang pencipta kebaikan dan malam pencipta keburukan. Ia juga menukil perbantahan siang dan malam serta perbedaan pendapat tentang mana yang diciptakan lebih dahulu.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [110000735, 110000737],
+        "soal": {
+          "tanya": "Anggapan keliru apa yang disebut dibantah oleh peristiwa mi'raj di malam hari?",
+          "jawab": "Bahwa siang pencipta kebaikan dan malam pencipta keburukan."
+        }
+      },
+      {
+        "judul": "Nabi saw. disebut pelita, bukan matahari, antara lain karena matahari pernah disembah",
+        "isi": "Penulis menukil jawaban Ibnu al-Jauzi mengapa beliau dinamai pelita: pelita nama umum bagi segala penerang, dekat dengan yang menuju, tidak melemahkan pandangan, dan alat orang fakir. Penulis lalu menambahkan pendapatnya sendiri bahwa matahari pernah disembah selain Allah, sedangkan pelita tidak. Ia juga menukil pembagian Ibnu al-Imad atas lima pelita, dengan Muhammad saw. sebagai pelita agama.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [110000735, 110000737],
+        "soal": {
+          "tanya": "Apa alasan tambahan dari penulis sendiri mengapa Nabi saw. tidak disebut matahari?",
+          "jawab": "Karena matahari pernah disembah selain Allah, sedangkan pelita tidak."
+        }
+      },
+      {
+        "judul": "Masjidil Aqsha dibangun kembali oleh Dawud dan Sulaiman, menurut kisah yang dinukil",
+        "isi": "Penulis menukil hadits al-Bukhari bahwa jarak pembangunan Masjidil Haram dan Masjidil Aqsha empat puluh tahun, lalu menjawab bahwa Dawud as. boleh jadi memperbarui bangunan yang pernah ada. Ia menukil kisah wabah yang menimpa Bani Israil, pembangunan yang diteruskan Sulaiman as. dengan bantuan jin, cara memahat batu tanpa suara, dan emas serta perak yang melapisi lantainya.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [110000737, 110000738, 110000739],
+        "soal": {
+          "tanya": "Bagaimana dijawab kemusykilan jarak empat puluh tahun antara dua masjid itu?",
+          "jawab": "Mungkin pernah dibangun, runtuh, lalu diperbarui oleh Dawud as."
+        }
+      },
+      {
+        "judul": "Beribadah dan berziarah di Baitul Maqdis diutamakan, menurut riwayat yang dinukil",
+        "isi": "Ash-Shafuri menukil ucapan Makhul, Ka'b al-Ahbar, Muqatil, dan al-Hasan al-Bashri tentang keutamaan shalat, ziarah, tinggal, wafat, dan bersedekah di sana. Menurut ucapan Ka'b, kebaikan dan keburukan di dalamnya sama-sama berlipat seribu. Penulis juga menukil alasan penamaannya sebagai tempat yang diberkahi, yaitu tempat para nabi dan turunnya malaikat, serta tempat manusia dihimpun pada hari kiamat.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [110000740, 110000741],
+        "soal": {
+          "tanya": "Apa yang terjadi pada keburukan di Baitul Maqdis menurut ucapan Ka'b al-Ahbar yang dinukil?",
+          "jawab": "Keburukan di sana dilipatgandakan seribu, sama seperti kebaikan."
+        }
+      },
+      {
+        "judul": "Mi'raj dan perjalanan Ibrahim memperlihatkan keajaiban ciptaan, menurut kisah yang dinukil",
+        "isi": "Penulis menukil penglihatan Nabi saw. akan pasukan yang tidak terhitung, alam di balik gunung Qaf, serta lembaran di bawah Arasy berisi al-Fatihah dan seluruh Al-Qur'an. Ia menukil kisah Ibrahim as. yang mengira ibadahnya sempurna lalu diperlihatkan ahli ibadah lain, termasuk seekor katak dan malaikat, serta kisah kelelawar yang mengingatkan bahwa gerak makhluk mengandung kemaslahatan.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [110000741, 110000742, 110000743, 110000744],
+        "soal": {
+          "tanya": "Mengapa kelelawar menasihati Ibrahim as. agar tidak memintakan ketenangan bagi matahari, angin, dan air?",
+          "jawab": "Karena kemaslahatan alam ada pada gerak mereka."
+        }
+      }
+    ],
+    "kutipan": [],
+    "istilah": []
+  }
+}

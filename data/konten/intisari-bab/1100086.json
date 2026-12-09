@@ -1,0 +1,108 @@
+{
+  "format": "surau-konten/1",
+  "edition_id": 11,
+  "section_id": 1100086,
+  "lang": "id",
+  "versi": 1,
+  "menggantikan": null,
+  "status": "siap",
+  "asal": {
+    "pembuat": "claude-code",
+    "model": "claude-sonnet-5-5",
+    "plugin": "surau-redaksi@0.1.1",
+    "skill": "intisari-bab@1",
+    "operator": "agen",
+    "dibuat": "2026-12-09T08:26:46+07:00"
+  },
+  "periksa": {
+    "mandiri": [
+      {
+        "ke": 1,
+        "nilai": "benar",
+        "catatan": "p1043: dua belas paman, empat mendapati Islam, status keempatnya, dan alasan julukan Abu Lahab sesuai teks."
+      },
+      {
+        "ke": 2,
+        "nilai": "benar",
+        "catatan": "p1043: tahun kedua kenabian, Shafa, budak perempuan, busur, dan sikap Quraisy sesuai teks."
+      },
+      {
+        "ke": 3,
+        "nilai": "benar",
+        "catatan": "p1043: pujian, sumpah tujuh puluh, memilih sabar dan kafarat, usia 59 di Uhud sesuai teks; isi ayat tidak ditulis."
+      }
+    ],
+    "independen": {
+      "penilai": "agen pemeriksa-konten (claude-sonnet-5-5), konteks segar",
+      "tanggal": "2026-12-09",
+      "draf_sha256": "475df49d2e8e1aace0f608dca5cbf7f4e5767559bd69a2b0788c8d98a6f8aaa5",
+      "nilai": [
+        {
+          "ke": 1,
+          "nilai": "benar",
+          "catatan": "Jumlah paman dan penjelasan julukan Abu Lahab sesuai p110001043."
+        },
+        {
+          "ke": 2,
+          "nilai": "benar",
+          "catatan": "Sebab keislaman Hamzah sesuai p110001043."
+        },
+        {
+          "ke": 3,
+          "nilai": "kurang",
+          "catatan": "Sumpah Nabi bersyarat, tetapi syaratnya hilang."
+        }
+      ],
+      "laporan": "Kurang dicatat; boleh terbit (pedoman redaksi lapis 3)"
+    },
+    "kode": {
+      "aturan": "konten@1",
+      "lolos": true,
+      "sumber_sha256": "f0d3a2cb974e3227881f2490f052324bde3b28e80e7f1e2a0be8591bd4a488e9",
+      "draf_sha256": "475df49d2e8e1aace0f608dca5cbf7f4e5767559bd69a2b0788c8d98a6f8aaa5",
+      "waktu": "2026-12-09T01:32:25.433Z"
+    }
+  },
+  "jenis": "intisari-bab",
+  "isi": {
+    "inti": "Ash-Shafuri memaparkan kedudukan Hamzah ra. sebagai paman dan saudara sesusuan Nabi saw., sebab keislamannya, pujian Nabi saw., dan gugurnya di perang Uhud.",
+    "ringkasan": "Penulis mengawali dengan hubungan Hamzah ra. dengan Nabi saw. dan keterangan tentang para paman beliau yang mendapati masa Islam. Penulis lalu menceritakan keislaman Hamzah ra. setelah Abu Jahal mencaci Nabi saw., menukil pujian Nabi saw. kepadanya, dan mengakhiri dengan kisah gugurnya di Uhud serta sikap Nabi saw. yang akhirnya memilih bersabar.",
+    "gagasan": [
+      {
+        "judul": "Hamzah termasuk empat paman Nabi yang mendapati Islam, menurut penulis",
+        "isi": "Ash-Shafuri menyebut Hamzah ra. sebagai paman dan saudara sesusuan Nabi saw. Dari dua belas paman beliau, empat yang mendapati Islam: Abu Thalib dan Abu Lahab wafat dalam kekafiran, sedangkan Hamzah dan al-Abbas masuk Islam. Penulis juga menjelaskan bahwa Abu Lahab disebut dengan julukan itu karena nama aslinya mengandung penghambaan kepada berhala, dan karena nama lebih mulia daripada julukan.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [110001043],
+        "soal": {
+          "tanya": "Berapa paman Nabi saw. yang mendapati Islam, dan siapa yang masuk Islam, menurut penulis?",
+          "jawab": "Empat orang; yang masuk Islam hanya Hamzah dan al-Abbas."
+        }
+      },
+      {
+        "judul": "Hamzah masuk Islam setelah Abu Jahal mencaci Nabi, menurut penulis",
+        "isi": "Menurut penulis, Hamzah ra. masuk Islam pada tahun kedua kenabian. Saat ia berburu, Abu Jahal mencaci dan menyakiti Nabi saw. di Shafa, sementara beliau tidak membalas. Seorang budak perempuan menyampaikannya kepada Hamzah, lalu ia memukul kepala Abu Jahal dengan busur hingga terluka dan menyatakan dirinya seagama dengan Muhammad. Sejak itu kaum Quraisy menahan diri terhadap Nabi saw.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [110001043],
+        "soal": {
+          "tanya": "Apa yang membuat Hamzah ra. marah sehingga ia menyatakan keislamannya menurut penulis?",
+          "jawab": "Kabar bahwa Abu Jahal mencaci dan menyakiti Nabi saw. di Shafa."
+        }
+      },
+      {
+        "judul": "Nabi memilih bersabar atas gugurnya Hamzah, menurut riwayat yang dinukil penulis",
+        "isi": "Penulis menukil pujian Nabi saw. bahwa Hamzah adalah singa Allah dan Rasul-Nya serta paman beliau yang terbaik. Dalam riwayat Abu Hurairah ra., beliau menangis melihat jasadnya dirusak dan bersumpah akan membalas terhadap tujuh puluh orang musuh. Setelah turun sebuah ayat, beliau memilih bersabar dan membayar kafarat sumpahnya. Hamzah gugur di Uhud pada usia lima puluh sembilan tahun.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [110001043],
+        "soal": {
+          "tanya": "Apa yang dilakukan Nabi saw. terhadap sumpahnya setelah turun sebuah ayat menurut riwayat itu?",
+          "jawab": "Beliau memilih bersabar dan membayar kafarat atas sumpahnya."
+        }
+      }
+    ],
+    "kutipan": [],
+    "istilah": []
+  }
+}

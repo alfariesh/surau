@@ -5,7 +5,7 @@
   "lang": "id",
   "versi": 1,
   "menggantikan": null,
-  "status": "draf",
+  "status": "siap",
   "asal": {
     "pembuat": "claude-code",
     "model": "claude-opus-5-5",
@@ -19,7 +19,7 @@
       {
         "ke": 1,
         "nilai": "benar",
-        "catatan": "p2418-p2422, p2429: definisi, empat rukun, kabul tanpa upah, dan kabul segera berupah menurut asy-Syabramallisi berbeda dengan Ibnu Hajar sesuai teks."
+        "catatan": "Diperbaiki sesudah periksa independen dan dicek ulang ke paragraf dasar."
       },
       {
         "ke": 2,
@@ -52,13 +52,55 @@
         "catatan": "p2458-p2467: dua jenis syirkah, tiga yang batal, nukilan Abu Hanifah dan Malik, dan lima syarat syirkah 'inan sesuai teks."
       }
     ],
-    "independen": null,
+    "independen": {
+      "penilai": "agen pemeriksa-konten (claude-sonnet-5-5), konteks segar",
+      "tanggal": "2026-12-09",
+      "draf_sha256": "2916394eeb7fd5a4f809690056da888193a4702db5af5f10ec22a7d7492f4767",
+      "nilai": [
+        {
+          "ke": 1,
+          "nilai": "benar",
+          "catatan": "Setia pada paragraf dasar; atribusi dan sikap tepat."
+        },
+        {
+          "ke": 2,
+          "nilai": "benar",
+          "catatan": "Setia pada paragraf dasar; atribusi dan sikap tepat."
+        },
+        {
+          "ke": 3,
+          "nilai": "kurang",
+          "catatan": "Izin mutlak digambarkan hanya harga sepadan atau lebih, tanpa menyebut kekurangan kecil yang lazim ditoleransi."
+        },
+        {
+          "ke": 4,
+          "nilai": "benar",
+          "catatan": "Setia pada paragraf dasar; atribusi dan sikap tepat."
+        },
+        {
+          "ke": 5,
+          "nilai": "benar",
+          "catatan": "Setia pada paragraf dasar; atribusi dan sikap tepat."
+        },
+        {
+          "ke": 6,
+          "nilai": "kurang",
+          "catatan": "Pecahan ditulis 'seperempat seperenam sepersepuluh' tanpa kata 'dari', upah sepadan pada qiradh fasid disebut tanpa pengecualian ketika pemilik mensyaratkan seluruh laba untuknya, dan syarat modal diketahui serta ditentukan di majelis tidak ada di dasar."
+        },
+        {
+          "ke": 7,
+          "nilai": "kurang",
+          "catatan": "Dua dari lima syarat syirkah 'inan (sejenis dan saling mengizinkan) tidak tercakup dalam dasar."
+        }
+      ],
+      "laporan": "4 benar, 3 kurang, 0 salah."
+    },
     "kode": {
       "aturan": "konten@1",
       "lolos": true,
       "sumber_sha256": "ce87221795f6c20ced837548dbd1a014c3b5d2d4faf08e2add6160679da5dfba",
-      "draf_sha256": "da5edd33c477e9f1935e88ef985fc671a5f394397404a81a6e04abc46da75143",
-      "waktu": "2026-11-27T20:44:11.645Z"
+      "draf_sha256": "2916394eeb7fd5a4f809690056da888193a4702db5af5f10ec22a7d7492f4767",
+      "waktu": "2026-12-09T01:39:32.200Z"
     }
   },
   "jenis": "intisari-bab",
@@ -68,7 +110,7 @@
     "gagasan": [
       {
         "judul": "Kabul wakalah berupah harus diucapkan segera, menurut penulis",
-        "isi": "Penulis mendefinisikan wakalah sebagai penyerahan urusan seseorang kepada orang lain dalam pekerjaan tertentu dengan cara tertentu semasa hidup, dan menerimanya dianjurkan. Rukunnya empat: yang mewakilkan, wakil, perkara yang diwakilkan, dan sighat. Pada wakalah tanpa upah, kabul tidak harus diucapkan; cukup lafaz dari satu pihak dan perbuatan dari pihak lain, kecuali dalam kasus barang yang dikuasai orang lain. Pada wakalah dengan upah, kabul wajib segera dengan lafaz bila pekerjaannya tertentu, karena ia menjadi ijarah, sebagaimana diterangkan asy-Syabramallisi, berbeda dengan Ibnu Hajar.",
+        "isi": "Penulis mendefinisikan wakalah sebagai penyerahan urusan seseorang kepada orang lain dalam pekerjaan tertentu dengan cara tertentu semasa hidup, dan menerimanya dianjurkan. Rukunnya empat: yang mewakilkan, wakil, perkara yang diwakilkan, dan sighat. Pada wakalah tanpa upah, kabul tidak harus diucapkan; cukup lafaz dari satu pihak dan perbuatan dari pihak lain, kecuali dalam kasus barang yang dikuasai orang lain. Pada wakalah dengan upah, kabul wajib segera dengan lafaz bila pekerjaannya tertentu, karena ia menjadi ijarah, baik perwakilannya berbentuk perintah maupun tidak menurut asy-Syabramallisi, berbeda dengan Ibnu Hajar.",
         "sikap": "author",
         "jenis": "idea",
         "dasar": [100002418, 100002420, 100002422, 100002429],

@@ -5,7 +5,7 @@
   "lang": "id",
   "versi": 1,
   "menggantikan": null,
-  "status": "draf",
+  "status": "siap",
   "asal": {
     "pembuat": "claude-code",
     "model": "claude-opus-5-5",
@@ -39,7 +39,7 @@
       {
         "ke": 5,
         "nilai": "benar",
-        "catatan": "p1248, p1250, p1253-p1255: sunah muakkad, waktu dan setinggi tombak, tujuh dan lima takbir, mursal sejak malam Idul Fitri dan Idul Adha, muqayyad dua puluh tiga dan tujuh belas, muqayyad khusus Adha sesuai teks."
+        "catatan": "Diperbaiki sesudah periksa independen dan dicek ulang ke paragraf dasar."
       },
       {
         "ke": 6,
@@ -52,13 +52,55 @@
         "catatan": "p1300-p1302, p1317-p1319: dua puluh dan tiga puluh enam bagi Madinah dengan dua puluh tetap lebih utama, salam tiap dua rakaat, lima waktu terlarang dengan pengecualian Jumat dan Tanah Haram Makkah sesuai teks."
       }
     ],
-    "independen": null,
+    "independen": {
+      "penilai": "agen pemeriksa-konten (claude-sonnet-5-5), konteks segar",
+      "tanggal": "2026-12-09",
+      "draf_sha256": "aba7596bcec1bc65e38cf6adf989c2265d7ec4f1e2c84fa474c95218d9a952dd",
+      "nilai": [
+        {
+          "ke": 1,
+          "nilai": "benar",
+          "catatan": "Definisi nafl, empat macam, hukum jamaah, dan bilangan rawatib serta kutipan sesuai."
+        },
+        {
+          "ke": 2,
+          "nilai": "benar",
+          "catatan": "Batas witir, cara pisah dan sambung, beda al-Khatib dan ar-Ramli, serta waktunya sesuai."
+        },
+        {
+          "ke": 3,
+          "nilai": "kurang",
+          "catatan": "Isi tidak menyebut bahwa tahiyat tercapai dengan shalat fardu atau sunah lain, padahal itu konteks rincian niat dan soalnya."
+        },
+        {
+          "ke": 4,
+          "nilai": "benar",
+          "catatan": "Cakupan istikharah, cara sesudahnya, shalat taubat, dan tidak diqadhanya sunah bersebab sesuai."
+        },
+        {
+          "ke": 5,
+          "nilai": "benar",
+          "catatan": "Waktu dan takbir hari raya serta bilangan takbir muqayyad sesuai."
+        },
+        {
+          "ke": 6,
+          "nilai": "kurang",
+          "catatan": "Tingkat tengah istisqa adalah doa sesudah shalat dan di dalam khutbah, bukan sesudah khutbah, dan dasar belum lengkap."
+        },
+        {
+          "ke": 7,
+          "nilai": "benar",
+          "catatan": "Tarawih, nafl mutlak, lima waktu terlarang, dan pengecualian Tanah Haram sesuai."
+        }
+      ],
+      "laporan": "5 benar, 2 kurang, 0 salah; inti, ringkasan, dan dua kutipan sesuai."
+    },
     "kode": {
       "aturan": "konten@1",
       "lolos": true,
       "sumber_sha256": "21876d12e21f688b96bc0aa7222891d44fba4c1a6aa7ddb849e868c3ded30589",
-      "draf_sha256": "3855ea89647783c1ecd35ddd9ad3a9c0bcdf91c05255bf6af6fe4a9ae33510d8",
-      "waktu": "2026-11-27T20:34:20.972Z"
+      "draf_sha256": "aba7596bcec1bc65e38cf6adf989c2265d7ec4f1e2c84fa474c95218d9a952dd",
+      "waktu": "2026-12-09T01:38:26.567Z"
     }
   },
   "jenis": "intisari-bab",
@@ -112,7 +154,7 @@
       },
       {
         "judul": "Takbir muqayyad hanya untuk Idul Adha, menurut uraian penulis",
-        "isi": "Menurut Syaikh Nawawi, shalat dua hari raya adalah sunah muakkad, waktunya antara terbit matahari dan tergelincirnya, dan disunahkan menundanya sampai matahari naik setinggi tombak. Paling sedikit dua rakaat seperti rawatib, dan yang paling sempurna dengan tujuh takbir di rakaat pertama dan lima di rakaat kedua sebelum taawudz. Takbir mursal dimulai sejak terbenam matahari pada malam Idul Fitri dan malam Idul Adha sampai imam masuk shalat. Takbir muqayyad, khusus Idul Adha, diucapkan sesudah shalat dari subuh hari Arafah sampai akhir hari tasyrik, berjumlah dua puluh tiga shalat fardu bagi selain jamaah haji dan tujuh belas bagi jamaah haji.",
+        "isi": "Menurut Syaikh Nawawi, shalat dua hari raya adalah sunah muakkad, waktunya antara terbit matahari dan tergelincirnya, dan disunahkan menundanya sampai matahari naik setinggi tombak. Paling sedikit dua rakaat seperti rawatib, dan yang paling sempurna dengan tujuh takbir di rakaat pertama dan lima di rakaat kedua sebelum taawudz. Takbir mursal dimulai sejak terbenam matahari pada malam Idul Fitri dan malam Idul Adha sampai imam masuk shalat. Takbir muqayyad, khusus Idul Adha, diucapkan sesudah shalat sampai akhir hari tasyrik: bagi selain jamaah haji mulai subuh hari Arafah (dua puluh tiga shalat fardu), bagi jamaah haji mulai zuhur hari Nahr (tujuh belas).",
         "sikap": "author",
         "jenis": "idea",
         "dasar": [100001248, 100001250, 100001253, 100001254, 100001255],

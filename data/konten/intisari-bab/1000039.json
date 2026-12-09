@@ -5,7 +5,7 @@
   "lang": "id",
   "versi": 1,
   "menggantikan": null,
-  "status": "draf",
+  "status": "siap",
   "asal": {
     "pembuat": "claude-code",
     "model": "claude-opus-5-5",
@@ -27,7 +27,24 @@
         "catatan": "p2506: izin bersyarat yang tidak terwujud, izin mutlak sesudah jawaban ya, dan saling bersumpah lalu fasakh dengan upah sepadan sesuai teks."
       }
     ],
-    "independen": null,
+    "independen": {
+      "penilai": "agen pemeriksa-konten (claude-sonnet-5-5), konteks segar",
+      "tanggal": "2026-12-09",
+      "draf_sha256": "86a1fc96c71f44322a1fb3ff4e6ab1a39fed8ee729a8bc36b003a38556fe4e05",
+      "nilai": [
+        {
+          "ke": 1,
+          "nilai": "kurang",
+          "catatan": "Kewajiban penjahit mengganti kekurangan akibat mencabut benang terlewat."
+        },
+        {
+          "ke": 2,
+          "nilai": "benar",
+          "catatan": "Izin bersyarat, izin mutlak, dan saling bersumpah sesuai teks."
+        }
+      ],
+      "laporan": "1 benar, 1 kurang, 0 salah."
+    },
     "kode": {
       "aturan": "konten@1",
       "lolos": true,

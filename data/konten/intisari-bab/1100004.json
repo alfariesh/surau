@@ -6,7 +6,7 @@
   "section_id": 1100004,
   "versi": 1,
   "menggantikan": null,
-  "status": "draf",
+  "status": "siap",
   "isi": {
     "inti": "Menurut ash-Shafuri, sahnya iman disyaratkan akidah yang benar, yaitu menyucikan Allah dari arah, tempat, anggota tubuh, dan gerak, sehingga dalil yang lahirnya menetapkan hal itu wajib ditakwilkan.",
     "ringkasan": "Ash-Shafuri membuka kitab akidah dengan sifat-sifat Allah dan penyucian-Nya dari arah dan tempat, lalu menukil ucapan para imam dan sufi tentang istiwa. Ia menjawab ayat-ayat yang lahirnya menunjuk ketinggian tempat dengan takwil keagungan dan kekuasaan, beserta dalil akal. Sesudahnya ia menjawab hadits turun ke langit dunia, hadits budak perempuan, hadits tangan dan kaki, serta menyimpulkan bahwa ahli kebenaran menakwilkannya dengan hati atau lisan. Ia menutup dengan makna turunnya Al-Qur'an, jawaban Ali ra. kepada seorang Yahudi, dan pembahasan para sahabat tentang perkara ini.",
@@ -138,7 +138,49 @@
         "catatan": "p110000022: makna turunnya Al-Qur'an lewat Jibril, bukan perpindahan tempat, dalil ternak dan besi disebut sebagai ayat tentangnya, sabda Allah ada tanpa sesuatu bersama-Nya, jawaban Ali ra. kepada Yahudi, dan pembahasan Ibnu Abbas dan Ali sesuai teks."
       }
     ],
-    "independen": null,
+    "independen": {
+      "penilai": "agen pemeriksa-konten (claude-sonnet-5-5), konteks segar",
+      "tanggal": "2026-12-09",
+      "draf_sha256": "697c68c55d23c4a187b4892aaed0a09e612a9a38d83b93a2228bc6f3014eced2",
+      "nilai": [
+        {
+          "ke": 1,
+          "nilai": "benar",
+          "catatan": "Syarat sah iman dan daftar penyucian sesuai p110000015."
+        },
+        {
+          "ke": 2,
+          "nilai": "kurang",
+          "catatan": "Judul menyandarkan rumusan 'istiwa diketahui, caranya tidak' kepada para imam, padahal itu ucapan Malik saja."
+        },
+        {
+          "ke": 3,
+          "nilai": "benar",
+          "catatan": "Takwil ketinggian dan dalil akal sesuai p110000015-17."
+        },
+        {
+          "ke": 4,
+          "nilai": "benar",
+          "catatan": "Penjelasan al-Qurthubi dan jawaban Imam al-Haramain sesuai p110000017."
+        },
+        {
+          "ke": 5,
+          "nilai": "benar",
+          "catatan": "Budak perempuan, makna tangan, dan telapak kaki sesuai p110000018."
+        },
+        {
+          "ke": 6,
+          "nilai": "kurang",
+          "catatan": "'Ucapan tiga kali' tidak bisa dipahami karena tidak disebut apa yang diulang."
+        },
+        {
+          "ke": 7,
+          "nilai": "benar",
+          "catatan": "Makna turun, hadits, dan jawaban Ali sesuai p110000022."
+        }
+      ],
+      "laporan": "Kurang dicatat; boleh terbit (pedoman redaksi lapis 3)"
+    },
     "kode": {
       "aturan": "konten@1",
       "lolos": true,

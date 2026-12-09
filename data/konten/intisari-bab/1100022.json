@@ -6,7 +6,7 @@
   "section_id": 1100022,
   "versi": 1,
   "menggantikan": null,
-  "status": "draf",
+  "status": "siap",
   "isi": {
     "inti": "Ash-Shafuri mencela ghibah dan namimah lewat tafsir para ulama, riwayat ancaman, batasan ghibah beserta enam keadaan yang membolehkannya, dan kisah-kisah orang saleh yang takut menggunjing.",
     "ringkasan": "Penulis membuka dengan penjelasan Ibnu Abbas dan para mufasir tentang pengumpat dan pengadu domba. Ia menyelipkan faedah tentang pahala menyingkirkan gangguan dari jalan, lalu menukil ucapan dan riwayat yang mencela namimah dan ghibah. Dalam sebuah masalah ia menjelaskan batasan ghibah, kewajiban mengingkarinya, dan keutamaan membela kehormatan saudara, lalu menyebut enam keadaan yang membolehkan ghibah. Bab ditutup dengan kisah Dawud ath-Tha'i, al-Hasan al-Bashri, ucapan Hatim al-Asham, dan kisah Nabi Isa as. dengan Iblis.",
@@ -122,7 +122,44 @@
         "catatan": "p333-p334: kisah Dawud ath-Tha'i, al-Hasan al-Bashri dan kurma basah, ucapan Hatim al-Asham, dan Isa dengan Iblis sesuai teks."
       }
     ],
-    "independen": null,
+    "independen": {
+      "penilai": "agen pemeriksa-konten (claude-sonnet-5-5), konteks segar",
+      "tanggal": "2026-12-09",
+      "draf_sha256": "4fc1558a4168092c4a7c58c1c4d148db3d79754254d0b0366a2dcfe597680e29",
+      "nilai": [
+        {
+          "ke": 1,
+          "nilai": "benar",
+          "catatan": "Ragam tafsir dan penisbahan kepada tokoh sesuai p110000331."
+        },
+        {
+          "ke": 2,
+          "nilai": "benar",
+          "catatan": "Dua riwayat beserta bilangannya sesuai p110000331."
+        },
+        {
+          "ke": 3,
+          "nilai": "benar",
+          "catatan": "Ucapan Yahya bin Aktsam, nukilan ar-Raudhah, dan tiga riwayat sesuai p110000331-332."
+        },
+        {
+          "ke": 4,
+          "nilai": "kurang",
+          "catatan": "Tulisan sebagai media ghibah hilang dari perincian lafaz dan isyarat."
+        },
+        {
+          "ke": 5,
+          "nilai": "kurang",
+          "catatan": "Batasan nasihat, yaitu hanya bila bahaya tidak tertolak kecuali dengan itu, hilang."
+        },
+        {
+          "ke": 6,
+          "nilai": "benar",
+          "catatan": "Empat kisah dan ucapan sesuai p110000333-334."
+        }
+      ],
+      "laporan": "Kurang dicatat; boleh terbit (pedoman redaksi lapis 3)"
+    },
     "kode": {
       "aturan": "konten@1",
       "lolos": true,

@@ -6,7 +6,7 @@
   "section_id": 1100003,
   "versi": 1,
   "menggantikan": null,
-  "status": "draf",
+  "status": "siap",
   "isi": {
     "inti": "Dalam bab ikhlas, ash-Shafuri menghimpun riwayat, ucapan ulama, dan kisah yang menunjukkan bahwa nilai amal bergantung pada niatnya, dan amal karena Allah berbeda hasilnya dari amal karena dunia.",
     "ringkasan": "Ash-Shafuri membuka bab dengan ayat dan sabda tentang niat, lalu ucapan Ma'ruf al-Karkhi dan Uwais al-Qarni. Ia menukil kisah ahli ibadah yang hendak menebang pohon, penjelasan Ibnu al-'Arabi, dan kisah kijang yang mengunjungi Adam as. Ia menyisipkan masalah fikih tentang ibadah yang bercampur tujuan lain serta faedah tentang kesturi dan ambar. Sesudahnya ia menukil ucapan para sufi tentang ikhlas dan riya, kisah-kisah tentang amal fi sabilillah dan niat para raja, lalu menutup dengan doa perlindungan dari syirik tersembunyi.",
@@ -138,7 +138,49 @@
         "catatan": "p110000012-p110000013: kisah al-Junaid dan Abu al-Hasan (teks menulis ats-Tsauri) dengan seratus dirham dan segenggam, serta sabda syirik samar dan doanya tanpa status sesuai teks."
       }
     ],
-    "independen": null,
+    "independen": {
+      "penilai": "agen pemeriksa-konten (claude-sonnet-5-5), konteks segar",
+      "tanggal": "2026-12-09",
+      "draf_sha256": "3e45ed3fff31d0d5c1bda1ef7dfafe561ccb38bb0bf3b194e93acf3ffdd28687",
+      "nilai": [
+        {
+          "ke": 1,
+          "nilai": "benar",
+          "catatan": "Ayat, niat, Ma'ruf, dan Uwais sesuai p110000008."
+        },
+        {
+          "ke": 2,
+          "nilai": "benar",
+          "catatan": "Kisah pohon, Ibnu al-'Arabi, dan kijang sesuai p110000008."
+        },
+        {
+          "ke": 3,
+          "nilai": "kurang",
+          "catatan": "Syarat kesucian wadah kesturi (terlepas saat kijang hidup) dihilangkan."
+        },
+        {
+          "ke": 4,
+          "nilai": "kurang",
+          "catatan": "Dzu an-Nun menyebut 'di antara tanda ikhlas', tetapi draf menjadikannya tanda ikhlas satu-satunya."
+        },
+        {
+          "ke": 5,
+          "nilai": "benar",
+          "catatan": "Kisah Ibnu Umar, dua mimpi, perempuan saleh, dan al-Hasan sesuai p110000010 dan p110000012."
+        },
+        {
+          "ke": 6,
+          "nilai": "kurang",
+          "catatan": "Judul tentang niat penguasa mengubah keberkahan tidak mencakup kisah wazir, yang tentang niat buruk pemfitnah berbalik kepadanya."
+        },
+        {
+          "ke": 7,
+          "nilai": "kurang",
+          "catatan": "Tokoh yang sama disebut ats-Tsauri lalu tiba-tiba An-Nuri tanpa penjelasan."
+        }
+      ],
+      "laporan": "Kurang dicatat; boleh terbit (pedoman redaksi lapis 3)"
+    },
     "kode": {
       "aturan": "konten@1",
       "lolos": true,

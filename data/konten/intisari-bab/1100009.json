@@ -5,7 +5,7 @@
   "lang": "id",
   "versi": 1,
   "menggantikan": null,
-  "status": "draf",
+  "status": "siap",
   "asal": {
     "pembuat": "claude-code",
     "model": "claude-opus-5-5",
@@ -52,7 +52,49 @@
         "catatan": "p138-p140: hewan yang masuk surga dinukil dari an-Nasafi, komentar penulis tentang anjing Ashabul Kahfi disebut dalam Al-Qur'an karena menyertai mereka, al-Qusyairi, Ibrahim bin Adham, cinta dan benci karena Allah, Tsauban sesuai teks."
       }
     ],
-    "independen": null,
+    "independen": {
+      "penilai": "agen pemeriksa-konten (claude-sonnet-5-5), konteks segar",
+      "tanggal": "2026-12-09",
+      "draf_sha256": "f4f8b0be8b4f8af946dd4e92fbb295701946864fb72d6843bdd803b0788e8384",
+      "nilai": [
+        {
+          "ke": 1,
+          "nilai": "benar",
+          "catatan": "Ucapan kaum arif, jawaban Abdul Qadir, dan riwayat saling mencintai sesuai p110000109-110."
+        },
+        {
+          "ke": 2,
+          "nilai": "benar",
+          "catatan": "Empat macam cinta, tanda cinta, syair, dan kutipan sesuai p110000110-112."
+        },
+        {
+          "ke": 3,
+          "nilai": "kurang",
+          "catatan": "Susunan kalimat membuat tiga perkara milik Allah terbaca dicintai semua tokoh yang disebut."
+        },
+        {
+          "ke": 4,
+          "nilai": "benar",
+          "catatan": "Kisah Isa, mimpi as-Sari, dan kisah para pecinta sesuai p110000116-124."
+        },
+        {
+          "ke": 5,
+          "nilai": "kurang",
+          "catatan": "Letak tiga cinta tepat, tetapi batasan zikir yang disyariatkan dari al-Adzkar hilang."
+        },
+        {
+          "ke": 6,
+          "nilai": "kurang",
+          "catatan": "Perbedaan rumah dan tempat tinggal kabur, dan perempuan itu menceburkan diri atas suruhan suami, bukan dibakar."
+        },
+        {
+          "ke": 7,
+          "nilai": "benar",
+          "catatan": "An-Nasafi, al-Qusyairi, Ibrahim bin Adham, dan Tsauban sesuai p110000138-140."
+        }
+      ],
+      "laporan": "Kurang dicatat; boleh terbit (pedoman redaksi lapis 3)"
+    },
     "kode": {
       "aturan": "konten@1",
       "lolos": true,

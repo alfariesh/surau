@@ -5,7 +5,7 @@
   "lang": "id",
   "versi": 1,
   "menggantikan": null,
-  "status": "draf",
+  "status": "siap",
   "asal": {
     "pembuat": "claude-code",
     "model": "claude-opus-5-5",
@@ -34,7 +34,7 @@
       {
         "ke": 4,
         "nilai": "benar",
-        "catatan": "p40-p43: empat rukun, syarat, tiga tingkat iktikaf, hukum keluar dengan dan tanpa niat kembali, uzur yang tidak memutus keberturutan sesuai."
+        "catatan": "Diperbaiki sesudah periksa independen dan dicek ulang ke paragraf dasar."
       },
       {
         "ke": 5,
@@ -42,13 +42,45 @@
         "catatan": "p44-p49: sembilan pembatal, akibat pada tiga jenis iktikaf, haramnya bersetubuh di masjid, ghibah mengurangi pahala sesuai."
       }
     ],
-    "independen": null,
+    "independen": {
+      "penilai": "agen pemeriksa-konten (claude-sonnet-5-5), konteks segar",
+      "tanggal": "2026-12-09",
+      "draf_sha256": "94340b42a51217a169848b160bc9bba429407e0bf50609b496a82003580108d8",
+      "nilai": [
+        {
+          "ke": 1,
+          "nilai": "benar",
+          "catatan": "Setia pada paragraf dasar; atribusi dan sikap tepat."
+        },
+        {
+          "ke": 2,
+          "nilai": "benar",
+          "catatan": "Setia pada paragraf dasar; atribusi dan sikap tepat."
+        },
+        {
+          "ke": 3,
+          "nilai": "benar",
+          "catatan": "Setia pada paragraf dasar; atribusi dan sikap tepat."
+        },
+        {
+          "ke": 4,
+          "nilai": "benar",
+          "catatan": "Setia pada paragraf dasar; atribusi dan sikap tepat."
+        },
+        {
+          "ke": 5,
+          "nilai": "benar",
+          "catatan": "Setia pada paragraf dasar; atribusi dan sikap tepat."
+        }
+      ],
+      "laporan": "5 benar, 0 kurang, 0 salah."
+    },
     "kode": {
       "aturan": "konten@1",
       "lolos": true,
       "sumber_sha256": "c40b2500033b703814b9e53e3846709a9dc62c471432b5d640b19c22c213edec",
-      "draf_sha256": "3fbefd052e1d1c781a7472aba4e25463cefd8b01e2b01ba58b1600bb037074c8",
-      "waktu": "2026-11-27T20:40:40.383Z"
+      "draf_sha256": "94340b42a51217a169848b160bc9bba429407e0bf50609b496a82003580108d8",
+      "waktu": "2026-12-09T01:39:32.185Z"
     }
   },
   "jenis": "intisari-bab",
@@ -91,7 +123,7 @@
       },
       {
         "judul": "Iktikaf punya empat rukun dan tiga tingkat, menurut penulis",
-        "isi": "Rukun iktikaf menurut penulis empat: niat, berdiam yang lebih lama dari kadar tuma'ninah shalat, masjid, dan orang yang beriktikaf; syaratnya Islam, berakal, dan bebas dari hadats besar. Iktikaf ada tiga tingkat: mutlak, berjangka tanpa berturut-turut, dan berjangka serta berturut-turut. Pada yang mutlak dan berjangka tanpa berturut, keluar selain untuk buang hajat tanpa niat kembali lalu kembali mewajibkan niat baru, sedangkan keluar dengan niat kembali tidak. Pada yang berturut-turut, keberturutan tidak putus karena uzur seperti lupa, haid atau nifas, sakit berat, dan azan muazin tetap di menara dekat masjid; keluar tanpa uzur memutusnya.",
+        "isi": "Rukun iktikaf menurut penulis empat: niat, berdiam melebihi kadar tuma'ninah shalat, masjid, dan orang yang beriktikaf; syaratnya Islam, berakal, dan bebas hadats besar. Tingkatnya tiga: mutlak, berjangka tanpa berturut-turut, dan berjangka berturut-turut. Pada yang mutlak, keluar tanpa niat kembali lalu kembali mewajibkan niat baru; pada yang berjangka tanpa berturut-turut demikian pula, kecuali keluar untuk buang hajat. Keluar dengan niat kembali tidak memerlukannya. Pada yang berturut-turut, keberturutan tidak putus karena uzur seperti lupa, haid atau nifas yang umumnya tak terhindarkan selama masa itu, sakit berat, dan azan muazin tetap di menara dekat masjid.",
         "sikap": "author",
         "jenis": "idea",
         "dasar": [100002040, 100002041, 100002042, 100002043],

@@ -6,7 +6,7 @@
   "section_id": 1100029,
   "versi": 1,
   "menggantikan": null,
-  "status": "draf",
+  "status": "siap",
   "isi": {
     "inti": "Ash-Shafuri menukil riwayat dan kisah tentang keutamaan awal Muharram, hari Asyura, puasa hari-hari putih dan hari-hari hitam, serta keutamaan puasa sunah secara umum.",
     "ringkasan": "Penulis membuka dengan doa awal tahun dan riwayat puasa Muharram, lalu menukil pahala puasa Asyura dan makna namanya. Ia menyebut daftar peristiwa para nabi yang dikaitkan dengan hari Asyura, termasuk kisah bahtera Nuh as. dan cincin Sulaiman as., beserta catatan bahwa kisah cincin ditolak al-Qadhi 'Iyadh. Sesudahnya ia menukil amalan pada hari itu, faedah pengobatan mata, dan kisah seorang lelaki di Mesir. Bab ditutup dengan puasa para nabi, asal nama hari-hari putih, hari-hari hitam, dan kisah-kisah tentang keutamaan puasa.",
@@ -122,7 +122,44 @@
         "catatan": "p394-p395: jawaban perampok yang menyisakan tempat berdamai (jawaban dirapikan agar tidak menambah kata Tuhan), lalu bertemu di thawaf; seruan kepada Abu Musa dan kisah Bilal sesuai teks."
       }
     ],
-    "independen": null,
+    "independen": {
+      "penilai": "agen pemeriksa-konten (claude-sonnet-5-5), konteks segar",
+      "tanggal": "2026-12-09",
+      "draf_sha256": "4a977105e386d159c812f8ca9c2d3533535ed1b803f6c8c78e6115f1b4f169df",
+      "nilai": [
+        {
+          "ke": 1,
+          "nilai": "benar",
+          "catatan": "Doa awal tahun, pahala puasa Muharram dan Asyura, serta makna nama sesuai teks."
+        },
+        {
+          "ke": 2,
+          "nilai": "benar",
+          "catatan": "Peristiwa para nabi dan catatan penolakan al-Qadhi 'Iyadh sesuai teks."
+        },
+        {
+          "ke": 3,
+          "nilai": "benar",
+          "catatan": "Amalan Asyura dan kisah lelaki di Mesir sesuai teks."
+        },
+        {
+          "ke": 4,
+          "nilai": "kurang",
+          "catatan": "Jumlah puasa Sulaiman dirumuskan sehingga terbaca hanya tiga hari sebulan."
+        },
+        {
+          "ke": 5,
+          "nilai": "benar",
+          "catatan": "Pahala hari putih, hari hitam menurut al-Mawardi, dan tambahan Ibnu al-'Imad sesuai teks."
+        },
+        {
+          "ke": 6,
+          "nilai": "benar",
+          "catatan": "Kisah asy-Syibli, Abu Musa, dan Bilal sesuai teks."
+        }
+      ],
+      "laporan": "Kurang dicatat; boleh terbit (pedoman redaksi lapis 3)"
+    },
     "kode": {
       "aturan": "konten@1",
       "lolos": true,

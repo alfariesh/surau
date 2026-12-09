@@ -1,0 +1,129 @@
+{
+  "format": "surau-konten/1",
+  "edition_id": 11,
+  "section_id": 1100056,
+  "lang": "id",
+  "versi": 1,
+  "menggantikan": null,
+  "status": "siap",
+  "asal": {
+    "pembuat": "claude-code",
+    "model": "claude-sonnet-5-5",
+    "plugin": "surau-redaksi@0.1.1",
+    "skill": "intisari-bab@1",
+    "operator": "agen",
+    "dibuat": "2026-12-09T08:21:17+07:00"
+  },
+  "periksa": {
+    "mandiri": [
+      {
+        "ke": 1,
+        "nilai": "benar",
+        "catatan": "p644: riwayat balasan sekadar akal, perkakas/tunggangan/tiang/tujuan, dan tiga macam lelaki sesuai teks Arab."
+      },
+      {
+        "ke": 2,
+        "nilai": "benar",
+        "catatan": "p644: ucapan Ali, perintah mundur-maju (kebodohan tidak menuruti perintah kedua secara semestinya), dicintai/dibenci, dan tanya jawab Aisyah sesuai teks."
+      },
+      {
+        "ke": 3,
+        "nilai": "benar",
+        "catatan": "p644-p645: urutan Ibnu al-Mubarak, hadits istikharah dan musyawarah, dan shalat istikharah sesuai teks."
+      },
+      {
+        "ke": 4,
+        "nilai": "benar",
+        "catatan": "p645-p647: tiga pertanyaan sahabat, definisi orang berakal sebagai yang bertakwa, asal kata akal, dan syair sesuai teks."
+      }
+    ],
+    "independen": {
+      "penilai": "agen pemeriksa-konten (claude-sonnet-5-5), konteks segar",
+      "tanggal": "2026-12-09",
+      "draf_sha256": "d6fa9f37bed1fbbc3e694c0d32ec0e48be3dc46d959116d2eeef46196911b35e",
+      "nilai": [
+        {
+          "ke": 1,
+          "nilai": "benar",
+          "catatan": "Balasan sekadar akal, riwayat Ibnu Abbas, dan pembagian Qatadah sesuai p644."
+        },
+        {
+          "ke": 2,
+          "nilai": "benar",
+          "catatan": "Ucapan Ali, riwayat penciptaan akal dan kebodohan, serta riwayat Aisyah sesuai p644."
+        },
+        {
+          "ke": 3,
+          "nilai": "benar",
+          "catatan": "Urutan Ibnu al-Mubarak, hadits istikharah, dan shalat istikharah sesuai p645."
+        },
+        {
+          "ke": 4,
+          "nilai": "benar",
+          "catatan": "Orang berakal ialah yang bertakwa, asal kata, dan syair sesuai p645-p647."
+        }
+      ],
+      "laporan": "Kurang dicatat; boleh terbit (pedoman redaksi lapis 3)"
+    },
+    "kode": {
+      "aturan": "konten@1",
+      "lolos": true,
+      "sumber_sha256": "93aa09d056bcfdcd1a68098bbb9f0f9f5f7f5ef32e7034b330ecf0db31092ce7",
+      "draf_sha256": "d6fa9f37bed1fbbc3e694c0d32ec0e48be3dc46d959116d2eeef46196911b35e",
+      "waktu": "2026-12-09T01:21:18.066Z"
+    }
+  },
+  "jenis": "intisari-bab",
+  "isi": {
+    "inti": "Ash-Shafuri menghimpun riwayat, nukilan ulama, kisah, dan syair tentang keutamaan akal sebagai bekal orang mukmin, ukuran keunggulan manusia, dan pendorong menuju takwa.",
+    "ringkasan": "Penulis membuka bab dengan tafsiran bahwa yang dimaksud hati pada ayat pembuka adalah akal, lalu menukil riwayat tentang akal sebagai bekal mukmin. Ia menukil pembagian manusia menurut akal dan musyawarah, riwayat tentang penciptaan akal dan kebodohan, serta urutan pemberian terbaik menurut Ibnu al-Mubarak. Sesudah itu ia menyinggung istikharah, lalu menutup dengan riwayat bahwa orang berakal ialah yang bertakwa, asal kata akal, dan syair pujian bagi akal.",
+    "gagasan": [
+      {
+        "judul": "Akal disebut bekal utama orang mukmin, menurut riwayat yang dinukil penulis",
+        "isi": "Penulis menukil riwayat bahwa seseorang bisa termasuk ahli shalat, puasa, haji, dan jihad, tetapi hanya dibalas sekadar akalnya. Riwayat lain dari Ibnu Abbas ra. menyebut akal sebagai perkakas, tunggangan, tiang, dan tujuan orang mukmin. Qatadah, sebagaimana dinukil, membagi lelaki menjadi tiga: yang berakal, setengah lelaki yang tidak berakal tetapi bermusyawarah dengan orang berakal, dan yang tidak berakal serta tidak bermusyawarah.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [110000644],
+        "soal": {
+          "tanya": "Siapa yang disebut setengah lelaki dalam pembagian Qatadah yang dinukil penulis?",
+          "jawab": "Orang yang tidak berakal tetapi bermusyawarah dengan orang-orang berakal."
+        }
+      },
+      {
+        "judul": "Orang berakal dicintai manusia dan orang bodoh dibenci, menurut nukilan penulis",
+        "isi": "Ash-Shafuri menukil ucapan Ali ra. bahwa akal diciptakan dari cahaya tersembunyi, dengan ilmu, pemahaman, zuhud, rasa malu, hikmah, dan sifat baik lain sebagai bagian-bagiannya. Dalam riwayat Ibnu Abbas ra., akal menuruti perintah mundur dan maju, sedangkan kebodohan tidak. Karena itu orang berakal dicintai walau tidak berbuat baik kepada mereka, dan orang bodoh dibenci walau tidak berbuat buruk. Aisyah ra. juga diriwayatkan mendengar bahwa manusia saling mengungguli di dunia dan akhirat dengan akal.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [110000644],
+        "soal": {
+          "tanya": "Dengan apa manusia saling mengungguli di dunia dan akhirat menurut riwayat Aisyah ra. yang dinukil penulis?",
+          "jawab": "Dengan akal, baik di dunia maupun di akhirat."
+        }
+      },
+      {
+        "judul": "Bermusyawarah dan beristikharah dianjurkan ketika menimbang urusan, menurut nukilan penulis",
+        "isi": "Penulis menukil Ibnu al-Mubarak yang menyebut pemberian terbaik bagi seseorang adalah akal, lalu bila tidak ada, adab yang baik, kemudian diam yang panjang, saudara saleh yang dimintai pendapat, dan terakhir kematian yang segera. Ia menukil hadits bahwa orang yang beristikharah tidak kecewa dan yang bermusyawarah tidak menyesal. Ia juga menukil keterangan tentang shalat istikharah sebagai sunah beserta surah yang dibaca pada tiap rakaatnya.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [110000645],
+        "soal": {
+          "tanya": "Apa urutan kedua setelah akal dalam jawaban Ibnu al-Mubarak yang dinukil penulis?",
+          "jawab": "Adab yang baik, bila seseorang tidak memiliki akal."
+        }
+      },
+      {
+        "judul": "Takwa menjadi ciri sejati akal, menurut riwayat dan syair yang dinukil penulis",
+        "isi": "Dalam riwayat yang dinukil, Umar, Abu Hurairah, dan Ubay bin Ka'b bertanya siapa manusia paling banyak ibadahnya, paling berilmu, dan paling utama; jawabannya orang berakal, yaitu orang yang bertakwa, bukan sekadar yang fasih dan dermawan. Penulis menyebut kata akal berasal dari tali pengikat unta, karena akal menahan pemiliknya dari kebinasaan. Syair yang dinukil memuji bahwa sempurnanya akal menyempurnakan akhlak.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [110000645, 110000646, 110000647],
+        "soal": {
+          "tanya": "Mengapa akal dikaitkan dengan tali pengikat unta dalam penjelasan yang disebut penulis?",
+          "jawab": "Karena akal menahan pemiliknya dari kebinasaan seperti tali menahan unta pergi."
+        }
+      }
+    ],
+    "kutipan": [],
+    "istilah": []
+  }
+}

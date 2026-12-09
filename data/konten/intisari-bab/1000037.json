@@ -5,7 +5,7 @@
   "lang": "id",
   "versi": 1,
   "menggantikan": null,
-  "status": "draf",
+  "status": "siap",
   "asal": {
     "pembuat": "claude-code",
     "model": "claude-opus-5-5",
@@ -27,7 +27,24 @@
         "catatan": "p2474-p2475: tiga rukun, mukatab dan masjid, pengecualian tetangga dan penerima wakaf, syarat sebab kepemilikan, dan sighat sebagai syarat sesuai teks."
       }
     ],
-    "independen": null,
+    "independen": {
+      "penilai": "agen pemeriksa-konten (claude-sonnet-5-5), konteks segar",
+      "tanggal": "2026-12-09",
+      "draf_sha256": "8d96166aac9ebd1a8816fa1aed6e6dd13536ae0fa69bfae06a6eadb5b7656c8b",
+      "nilai": [
+        {
+          "ke": 1,
+          "nilai": "benar",
+          "catatan": "Definisi, tujuan, dan cakupan tanah beserta ikutannya sesuai teks."
+        },
+        {
+          "ke": 2,
+          "nilai": "benar",
+          "catatan": "Tiga rukun, pengecualian, dan kedudukan sighat sesuai teks."
+        }
+      ],
+      "laporan": "2 benar, 0 kurang, 0 salah. Kutipan sesuai offset."
+    },
     "kode": {
       "aturan": "konten@1",
       "lolos": true,

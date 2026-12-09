@@ -1,12 +1,109 @@
 {
   "format": "surau-konten/1",
-  "jenis": "intisari-bab",
-  "lang": "id",
   "edition_id": 11,
   "section_id": 1100006,
+  "lang": "id",
   "versi": 1,
   "menggantikan": null,
-  "status": "draf",
+  "status": "siap",
+  "asal": {
+    "pembuat": "claude-code",
+    "model": "claude-opus-5-5",
+    "plugin": "surau-redaksi@0.2.3",
+    "skill": "intisari-bab@1",
+    "operator": "agen",
+    "dibuat": "2026-11-28T03:31:40+07:00"
+  },
+  "periksa": {
+    "mandiri": [
+      {
+        "ke": 1,
+        "nilai": "benar",
+        "catatan": "p110000057-p110000058: tafsir al-Junaidi (ilmu Dawud dan Sulaiman, kalimat takwa), makna huruf dari 'Izhat al-Albab, dan riwayat turunnya basmalah (awan, angin, hewan, setan, sumpah tentang orang sakit) sesuai teks; tanpa status."
+      },
+      {
+        "ke": 2,
+        "nilai": "benar",
+        "catatan": "p110000058-p110000060: tiga nama untuk tiga golongan, adh-Dhahhak (langit dan bumi), 'Ikrimah (satu dan seratus rahmat), dan an-Naisaburi (khusus lafal, umum makna, dan sebaliknya) sesuai teks; bilangan disalin."
+      },
+      {
+        "ke": 3,
+        "nilai": "benar",
+        "catatan": "p110000059, p110000062-p110000063: putri Namrud, urutan nabi penerima basmalah dari an-Nasafi (pada Isa as. terangkat ketika ia diangkat, bukan wafat), ruh orang arif, Yahudi dan Syekh Atha, serta ular sesuai teks."
+      },
+      {
+        "ke": 4,
+        "nilai": "benar",
+        "catatan": "p110000064-p110000065: al-Qurthubi (keistimewaan umat), ijmak menurut ar-Razi, hudhud, tiga jawaban penulis soal Sulaiman as., dan Nuh as. tanpa ar-Rahman ar-Rahim sesuai teks; sikap penulis karena jawabannya ia susun."
+      },
+      {
+        "ke": 5,
+        "nilai": "benar",
+        "catatan": "p110000068: mazhab asy-Syafi'i (ayat al-Fatihah, Al-Qur'an secara hukum, tidak mengkafirkan), ijmak di an-Naml, Malikiyah, tasmiyah buruan menurut asy-Syafi'i, Abu Hanifah, dan Ahmad, serta ijmak tasmiyah makan sesuai teks."
+      },
+      {
+        "ke": 6,
+        "nilai": "benar",
+        "catatan": "p110000073-p110000079: ta'awudz, cakupan al-Fatihah (disebut penulis tanpa nukilan, judul disesuaikan), makna dan jahar amin, serta kewajiban al-Fatihah menurut para imam sesuai teks."
+      },
+      {
+        "ke": 7,
+        "nilai": "benar",
+        "catatan": "p91: yang terhimpun dalam al-Ikhlas adalah bagian nama dan sifat; p93: keutamaan membaca dari mushaf diberi batasan penulis soal tadabur, dari mushaf maupun selainnya."
+      }
+    ],
+    "independen": {
+      "penilai": "agen pemeriksa-konten (claude-sonnet-5-5), konteks segar",
+      "tanggal": "2026-12-09",
+      "draf_sha256": "db3a72b8d5c2c1451df937cd8832620308c199909c595528134cdbf1b3b493f6",
+      "nilai": [
+        {
+          "ke": 1,
+          "nilai": "benar",
+          "catatan": "Tafsir al-Junaidi, makna huruf, dan riwayat turunnya basmalah sesuai p57."
+        },
+        {
+          "ke": 2,
+          "nilai": "benar",
+          "catatan": "Tiga golongan dan beda ar-Rahman dengan ar-Rahim sesuai p58-60."
+        },
+        {
+          "ke": 3,
+          "nilai": "benar",
+          "catatan": "Kisah-kisah keselamatan dan nukilan an-Nasafi sesuai p59-63."
+        },
+        {
+          "ke": 4,
+          "nilai": "benar",
+          "catatan": "Jawaban tentang surat Sulaiman dan basmalah Nuh sesuai p64."
+        },
+        {
+          "ke": 5,
+          "nilai": "benar",
+          "catatan": "Perbedaan mazhab tentang basmalah dan tasmiyah sesuai p68."
+        },
+        {
+          "ke": 6,
+          "nilai": "benar",
+          "catatan": "Ta'awudz, isi al-Fatihah, amin, dan hukumnya sesuai p73-79."
+        },
+        {
+          "ke": 7,
+          "nilai": "benar",
+          "catatan": "Surah pilihan, sebab al-Ikhlas sepertiga Al-Qur'an, dan keutamaan mushaf sesuai p70-96."
+        }
+      ],
+      "laporan": "Kurang dicatat; boleh terbit (pedoman redaksi lapis 3)"
+    },
+    "kode": {
+      "aturan": "konten@1",
+      "lolos": true,
+      "sumber_sha256": "1f44f5b35635e67957d8041464eefb663a2b53469e7af0f03795559f6b0f37c6",
+      "draf_sha256": "db3a72b8d5c2c1451df937cd8832620308c199909c595528134cdbf1b3b493f6",
+      "waktu": "2026-12-09T01:31:40.717Z"
+    }
+  },
+  "jenis": "intisari-bab",
   "isi": {
     "inti": "Dalam pasal basmalah, ash-Shafuri menghimpun tafsir, riwayat, kisah, dan masalah fikih tentang keutamaan basmalah dan al-Fatihah, lalu tentang ayat dan surah pilihan serta membaca dari mushaf.",
     "ringkasan": "Ash-Shafuri membuka dengan tafsir kaum sufi atas basmalah dan riwayat keutamaannya, lalu perbedaan makna ar-Rahman dan ar-Rahim menurut para ulama. Ia menukil banyak kisah tentang basmalah yang menyelamatkan, kisah Sulaiman as. dan Bilqis, serta masalah fikih basmalah dalam shalat, berburu, dan makan. Pembahasan berlanjut ke al-Fatihah: ta'awudz, isinya, dialog dalam shalat, amin, hukum membacanya, dan tafsir sebagian lafaznya. Bab ditutup dengan keutamaan ayat Kursi, akhir al-Baqarah, Yasin, al-Ikhlas, dan membaca dari mushaf.",
@@ -35,7 +132,7 @@
       },
       {
         "judul": "Basmalah menyelamatkan para nabi dan orang beriman, menurut kisah-kisah yang dinukil penulis",
-        "isi": "Ash-Shafuri menukil kisah putri Namrud yang melihat Ibrahim as. selamat di dalam api karena basmalah di lisannya, lalu ia beriman. Dari an-Nasafi ia menukil bahwa basmalah turun kepada Adam, Nuh, Ibrahim, Musa, Sulaiman, dan Isa as., lalu terangkat setiap kali mereka wafat, sampai turun kepada Nabi saw. hingga hari kiamat. Ia menyebut pula kisah ruh orang arif yang terbang karena rindu saat melihat tulisan basmalah ketika malaikat maut datang, kisah seorang Yahudi yang masuk Islam lewat Syekh Atha, dan kisah ular yang racunnya batal karena basmalah.",
+        "isi": "Ash-Shafuri menukil kisah putri Namrud yang melihat Ibrahim as. selamat di dalam api karena basmalah di lisannya, lalu ia beriman. Dari an-Nasafi ia menukil bahwa basmalah turun kepada Adam, Nuh, Ibrahim, Musa, Sulaiman, dan Isa as., lalu terangkat sesudah masa tiap nabi, dan pada Isa as. ketika ia diangkat Allah, sampai turun kepada Nabi saw. hingga hari kiamat. Ia menyebut pula kisah ruh orang arif yang terbang karena rindu saat melihat tulisan basmalah ketika malaikat maut datang, kisah seorang Yahudi yang masuk Islam lewat Syekh Atha, dan kisah ular yang racunnya batal karena basmalah.",
         "sikap": "reported",
         "jenis": "idea",
         "dasar": [110000059, 110000062, 110000063],
@@ -67,7 +164,7 @@
         }
       },
       {
-        "judul": "Al-Fatihah menghimpun isi Al-Qur'an, menurut ulama yang dinukil penulis",
+        "judul": "Al-Fatihah menghimpun isi Al-Qur'an, menurut penjelasan yang disebut penulis",
         "isi": "Penulis menukil bahwa ta'awudz sebelum membaca dianjurkan menurut kebanyakan ulama, beserta beberapa lafaznya dari para sahabat. Ia menyebut bahwa seluruh pujian, nama Allah, rahmat, ancaman, ibadah, permohonan, dan doa hidayah dalam Al-Qur'an terkandung dalam lafaz-lafaz al-Fatihah. Tentang amin, ia menukil maknanya Ya Allah kabulkanlah serta pendapat lain, dan dari Syarh al-Muhadzdzab bahwa amin disunahkan dan dikeraskan oleh imam, makmum, dan yang shalat sendirian dalam shalat jahar. Ia menukil pula bahwa menurut asy-Syafi'i al-Fatihah wajib di setiap rakaat kecuali bagi masbuq, sedangkan menurut Malik dan Ahmad tidak wajib bagi makmum.",
         "sikap": "reported",
         "jenis": "idea",
@@ -79,72 +176,17 @@
       },
       {
         "judul": "Membaca dari mushaf lebih utama daripada dari hafalan, menurut al-Adzkar yang dinukil penulis",
-        "isi": "Penulis menukil tafsir mimpi membaca setiap surah, lalu riwayat keutamaan ayat Kursi, dua ayat akhir al-Baqarah, dan Yasin yang disebut hati Al-Qur'an. Ia menjelaskan al-Ikhlas setara sepertiga Al-Qur'an karena Al-Qur'an terdiri dari hukum, janji dan ancaman, serta nama dan sifat, dan ketiganya terhimpun di dalamnya; ia menyebut pula kisah Tsabit al-Bunani yang menghadiahkan bacaan al-Ikhlas kepada para penghuni kubur. Ia menukil dari al-Adzkar bahwa membaca dari mushaf lebih utama daripada dari hafalan, dan bahwa Abu Bakar ra. yang pertama menamainya mushaf.",
+        "isi": "Penulis menukil tafsir mimpi membaca setiap surah, lalu riwayat keutamaan ayat Kursi, dua ayat akhir al-Baqarah, dan Yasin yang disebut hati Al-Qur'an. Ia menjelaskan al-Ikhlas setara sepertiga Al-Qur'an karena Al-Qur'an terdiri dari hukum, janji dan ancaman, serta nama dan sifat, dan bagian nama dan sifat itu terhimpun di dalamnya; ia menyebut pula kisah Tsabit al-Bunani yang menghadiahkan bacaan al-Ikhlas kepada para penghuni kubur. Ia menukil dari al-Adzkar bahwa membaca dari mushaf lebih utama daripada dari hafalan, dan bahwa Abu Bakar ra. yang pertama menamainya mushaf. Penulis mencatat bahwa keutamaan itu terkait tadabur dan tafakur, baik membaca dari mushaf maupun selainnya.",
         "sikap": "reported",
         "jenis": "idea",
         "dasar": [110000070, 110000085, 110000088, 110000091, 110000093, 110000096],
         "soal": {
           "tanya": "Mengapa al-Ikhlas disetarakan dengan sepertiga Al-Qur'an menurut penjelasan yang disebut penulis?",
-          "jawab": "Karena hukum, janji dan ancaman, serta nama dan sifat terhimpun di dalamnya."
+          "jawab": "Karena sepertiga bagian berupa nama dan sifat terhimpun di dalam surah itu."
         }
       }
     ],
     "kutipan": [],
     "istilah": []
-  },
-  "asal": {
-    "pembuat": "claude-code",
-    "model": "claude-opus-5-5",
-    "plugin": "surau-redaksi@0.2.3",
-    "skill": "intisari-bab@1",
-    "operator": "agen",
-    "dibuat": "2026-11-28T03:31:40+07:00"
-  },
-  "periksa": {
-    "mandiri": [
-      {
-        "ke": 1,
-        "nilai": "benar",
-        "catatan": "p110000057-p110000058: tafsir al-Junaidi (ilmu Dawud dan Sulaiman, kalimat takwa), makna huruf dari 'Izhat al-Albab, dan riwayat turunnya basmalah (awan, angin, hewan, setan, sumpah tentang orang sakit) sesuai teks; tanpa status."
-      },
-      {
-        "ke": 2,
-        "nilai": "benar",
-        "catatan": "p110000058-p110000060: tiga nama untuk tiga golongan, adh-Dhahhak (langit dan bumi), 'Ikrimah (satu dan seratus rahmat), dan an-Naisaburi (khusus lafal, umum makna, dan sebaliknya) sesuai teks; bilangan disalin."
-      },
-      {
-        "ke": 3,
-        "nilai": "benar",
-        "catatan": "p110000059, p110000062-p110000063: putri Namrud, urutan nabi penerima basmalah dari an-Nasafi, ruh orang arif dan malaikat maut, Yahudi dan Syekh Atha, ular dan Isa as. sesuai teks; frasa malaikat maut dirapikan karena teks tidak menyebut basmalah di tangannya."
-      },
-      {
-        "ke": 4,
-        "nilai": "benar",
-        "catatan": "p110000064-p110000065: al-Qurthubi (keistimewaan umat), ijmak menurut ar-Razi, hudhud, tiga jawaban penulis soal Sulaiman as., dan Nuh as. tanpa ar-Rahman ar-Rahim sesuai teks; sikap penulis karena jawabannya ia susun."
-      },
-      {
-        "ke": 5,
-        "nilai": "benar",
-        "catatan": "p110000068: mazhab asy-Syafi'i (ayat al-Fatihah, Al-Qur'an secara hukum, tidak mengkafirkan), ijmak di an-Naml, Malikiyah, tasmiyah buruan menurut asy-Syafi'i, Abu Hanifah, dan Ahmad, serta ijmak tasmiyah makan sesuai teks."
-      },
-      {
-        "ke": 6,
-        "nilai": "benar",
-        "catatan": "p110000073-p110000079: ta'awudz menurut kebanyakan ulama, cakupan al-Fatihah, makna amin dan jaharnya dari Syarh al-Muhadzdzab, kewajiban al-Fatihah menurut asy-Syafi'i (kecuali masbuq) serta Malik dan Ahmad sesuai teks."
-      },
-      {
-        "ke": 7,
-        "nilai": "benar",
-        "catatan": "p110000070, p110000085-p110000096: tafsir mimpi surah, ayat Kursi, akhir al-Baqarah, Yasin hati Al-Qur'an, sepertiga Al-Qur'an karena tiga isi, Tsabit al-Bunani, dan al-Adzkar soal mushaf serta Abu Bakar ra. sesuai teks; tanpa status riwayat."
-      }
-    ],
-    "independen": null,
-    "kode": {
-      "aturan": "konten@1",
-      "lolos": true,
-      "sumber_sha256": "1f44f5b35635e67957d8041464eefb663a2b53469e7af0f03795559f6b0f37c6",
-      "draf_sha256": "dd8b1e803dbd7dcbe590aa8a191b1bec522fbbd7ddaa26a440495919b5e06336",
-      "waktu": "2026-11-27T20:39:08.413Z"
-    }
   }
 }

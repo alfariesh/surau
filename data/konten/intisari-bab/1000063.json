@@ -5,7 +5,7 @@
   "lang": "id",
   "versi": 1,
   "menggantikan": null,
-  "status": "draf",
+  "status": "siap",
   "asal": {
     "pembuat": "claude-code",
     "model": "claude-opus-5-5",
@@ -49,16 +49,58 @@
       {
         "ke": 7,
         "nilai": "benar",
-        "catatan": "p1036-p1051: definisi istibra', sebab, kadar, dibenarkan tanpa sumpah, beda tawanan dan lainnya sesuai."
+        "catatan": "Diperbaiki sesudah periksa independen dan dicek ulang ke paragraf dasar."
       }
     ],
-    "independen": null,
+    "independen": {
+      "penilai": "agen pemeriksa-konten (claude-sonnet-5-5), konteks segar",
+      "tanggal": "2026-12-09",
+      "draf_sha256": "7a9f5602ec2753a42091bba0442482ea4d2e56bf8f3e377bb549cb0e0e74e4ed",
+      "nilai": [
+        {
+          "ke": 1,
+          "nilai": "benar",
+          "catatan": "Setia pada paragraf dasar; atribusi dan sikap tepat."
+        },
+        {
+          "ke": 2,
+          "nilai": "benar",
+          "catatan": "Setia pada paragraf dasar; atribusi dan sikap tepat."
+        },
+        {
+          "ke": 3,
+          "nilai": "kurang",
+          "catatan": "Soal ambigu karena ada dua qaul qadim (sembilan bulan dan empat tahun) dan frasa 'perempuan itu' tidak dijelaskan."
+        },
+        {
+          "ke": 4,
+          "nilai": "benar",
+          "catatan": "Setia pada paragraf dasar; atribusi dan sikap tepat."
+        },
+        {
+          "ke": 5,
+          "nilai": "kurang",
+          "catatan": "Pengecualian persetubuhan karena sangkaan istri merdeka diletakkan sesudah idah talak dan akibatnya tidak disebut, padahal hanya mengenai idah wafat (menjadi empat bulan sepuluh hari)."
+        },
+        {
+          "ke": 6,
+          "nilai": "benar",
+          "catatan": "Setia pada paragraf dasar; atribusi dan sikap tepat."
+        },
+        {
+          "ke": 7,
+          "nilai": "kurang",
+          "catatan": "Beberapa klaim tidak tercakup dalam dasar (wajib walau rahim yakin bersih, sebab hilangnya firasy, kadar hamil, pembenaran tanpa sumpah)."
+        }
+      ],
+      "laporan": "4 benar, 3 kurang, 0 salah."
+    },
     "kode": {
       "aturan": "konten@1",
       "lolos": true,
       "sumber_sha256": "6a7737291973fb0ce20bcbff41299ba65835c2d285dd49bc2d829a9e6bb08d57",
-      "draf_sha256": "15ef7d3867b8ff43075421cc3b6fb59518acd2df78462af263ff6027863e5720",
-      "waktu": "2026-11-27T20:48:09.820Z"
+      "draf_sha256": "7a9f5602ec2753a42091bba0442482ea4d2e56bf8f3e377bb549cb0e0e74e4ed",
+      "waktu": "2026-12-09T01:42:34.976Z"
     }
   },
   "jenis": "intisari-bab",
@@ -134,7 +176,7 @@
       },
       {
         "judul": "Istibra' budak cukup satu haid, satu bulan, atau melahirkan, menurut penulis",
-        "isi": "Penulis mendefinisikan istibra' sebagai masa menunggu karena adanya atau hilangnya kepemilikan, atau karena halalnya persetubuhan kembali, untuk memastikan rahim bersih atau sebagai ibadah. Istibra' wajib karena memiliki budak perempuan walaupun rahimnya yakin bersih, dan karena hilangnya hubungan tuan dengan budak yang ia gauli atau ummu walad dengan dimerdekakan atau wafatnya tuan; tuan tidak sah menikahkan budak yang ia gauli sebelum istibra'. Kadarnya satu haid penuh bagi yang haid, satu bulan bagi yang tidak haid, dan melahirkan bagi yang hamil, dan budak dibenarkan tanpa sumpah bila berkata sudah haid. Sebelum istibra', budak tawanan hanya haram digauli, sedangkan budak lain haram dinikmati dengan cara apa pun.",
+        "isi": "Penulis mendefinisikan istibra' sebagai masa menunggu karena adanya atau hilangnya kepemilikan, atau karena halalnya persetubuhan kembali, untuk memastikan rahim bersih atau sebagai ibadah. Istibra' wajib karena memiliki budak perempuan walaupun rahimnya yakin bersih, dan karena hilangnya hubungan tuan dengan budak yang ia gauli atau ummu walad dengan dimerdekakan atau wafatnya tuan; tuan tidak sah menikahkan budak yang ia gauli sebelum istibra'. Kadarnya satu haid penuh bagi yang haid, satu bulan bagi yang tidak haid, dan melahirkan bagi yang hamil, dan budak dibenarkan tanpa sumpah bila berkata sudah haid. Sebelum istibra', budak tawanan atau yang dibeli dari kafir harbi hanya haram digauli, sedangkan budak lain haram dinikmati dengan cara apa pun.",
         "sikap": "author",
         "jenis": "idea",
         "dasar": [100003036, 100003040, 100003043, 100003044, 100003049, 100003051],

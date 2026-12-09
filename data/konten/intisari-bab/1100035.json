@@ -6,7 +6,7 @@
   "section_id": 1100035,
   "versi": 1,
   "menggantikan": null,
-  "status": "draf",
+  "status": "siap",
   "isi": {
     "inti": "Ash-Shafuri menghimpun riwayat, kisah, dan ucapan ulama yang memuji sikap lapang dada, memaafkan kesalahan saudara, dan menahan marah, termasuk kisah kelapangan Allah terhadap Fir'aun.",
     "ringkasan": "Ash-Shafuri membuka bab dengan ayat tentang orang yang menahan marah dan memaafkan, lalu menukil riwayat tentang kemuliaan orang pemaaf dan seburuk-buruk manusia yang tidak menerima uzur. Ia menyelipkan masalah fikih tentang pembatalan jual beli oleh wakil, kisah Ali ra. yang memerdekakan budaknya, serta riwayat tentang sabar atas gangguan manusia. Sesudah itu ia menukil kisah panjang Nabi Musa as. diutus kepada Fir'aun yang menggambarkan kelapangan Allah, akhir Fir'aun saat tenggelam, lalu ucapan ulama bahwa sifat lapang dada lebih utama daripada sekadar menahan marah.",
@@ -90,7 +90,34 @@
         "catatan": "p455-p457: ahli keutamaan masuk surga sebelum hisab, doa Aisyah, tiga orang yang tidak dicela al-Fudhail, ucapan Ibnu Abbas, dan nukilan al-Ihya tentang lapang dada sesuai teks."
       }
     ],
-    "independen": null,
+    "independen": {
+      "penilai": "agen pemeriksa-konten (claude-sonnet-5-5), konteks segar",
+      "tanggal": "2026-12-09",
+      "draf_sha256": "8fa46a2ced85cc55f80401a20522b5d14514e022fe1ec0ff6e8a624cb751c8c3",
+      "nilai": [
+        {
+          "ke": 1,
+          "nilai": "benar",
+          "catatan": "Riwayat pemaaf, penolak uzur, iqalah, dan masalah wakil sesuai teks."
+        },
+        {
+          "ke": 2,
+          "nilai": "benar",
+          "catatan": "Kisah Ali, pesan kepada Musa, mimpi, dan maaf tanpa celaan sesuai teks."
+        },
+        {
+          "ke": 3,
+          "nilai": "kurang",
+          "catatan": "Jawaban atas pertanyaan Musa soal penangguhan Fir'aun tidak disebut."
+        },
+        {
+          "ke": 4,
+          "nilai": "benar",
+          "catatan": "Riwayat ahli keutamaan, doa, al-Fudhail, Ibnu Abbas, dan al-Ihya sesuai teks."
+        }
+      ],
+      "laporan": "Kurang dicatat; boleh terbit (pedoman redaksi lapis 3)"
+    },
     "kode": {
       "aturan": "konten@1",
       "lolos": true,

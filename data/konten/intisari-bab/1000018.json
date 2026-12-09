@@ -5,7 +5,7 @@
   "lang": "id",
   "versi": 1,
   "menggantikan": null,
-  "status": "draf",
+  "status": "siap",
   "asal": {
     "pembuat": "claude-code",
     "model": "claude-opus-5-5",
@@ -29,7 +29,7 @@
       {
         "ke": 3,
         "nilai": "benar",
-        "catatan": "p1729-p1730: pita tidak melebihi berat kain dan empat jari lebarnya, tambalan empat jari, pinggiran menurut kebiasaan, wali memakaikan tanpa menghamparkan, darurat dan hajat sesuai teks."
+        "catatan": "Diperbaiki sesudah periksa independen dan dicek ulang ke paragraf dasar."
       },
       {
         "ke": 4,
@@ -42,13 +42,45 @@
         "catatan": "p1735-p1738: perempuan boleh sutra secara umum, kain berhias emas hanya dipakai menurut al-mu'tamad dengan alasannya, bejana haram bagi semua, tindik hidung haram dan telinga perempuan boleh sesuai teks."
       }
     ],
-    "independen": null,
+    "independen": {
+      "penilai": "agen pemeriksa-konten (claude-sonnet-5-5), konteks segar",
+      "tanggal": "2026-12-09",
+      "draf_sha256": "16033e4afa723c7cdedeeea13e375fe13fbef28c75ae4485265a83f72c831111",
+      "nilai": [
+        {
+          "ke": 1,
+          "nilai": "benar",
+          "catatan": "Setia pada paragraf dasar; atribusi dan sikap tepat."
+        },
+        {
+          "ke": 2,
+          "nilai": "benar",
+          "catatan": "Setia pada paragraf dasar; atribusi dan sikap tepat."
+        },
+        {
+          "ke": 3,
+          "nilai": "benar",
+          "catatan": "Setia pada paragraf dasar; atribusi dan sikap tepat."
+        },
+        {
+          "ke": 4,
+          "nilai": "benar",
+          "catatan": "Setia pada paragraf dasar; atribusi dan sikap tepat."
+        },
+        {
+          "ke": 5,
+          "nilai": "kurang",
+          "catatan": "Judul 'perempuan boleh memakai emas dan perak kecuali bejana dan selain pakaian' memberi kesan semua pemakaian selain pakaian haram, padahal batasan itu hanya untuk kain yang ditenun, disepuh, atau disulam emas/perak."
+        }
+      ],
+      "laporan": "4 benar, 1 kurang, 0 salah."
+    },
     "kode": {
       "aturan": "konten@1",
       "lolos": true,
       "sumber_sha256": "6e4d0a0f174ea6328ec3a01a30a514c3d49ba49580895d76c69ec17e8ee959d2",
-      "draf_sha256": "26df5bef4a1639f62eed2ff6134c201a193ccaba0248c8460dc0cab6dcd233a5",
-      "waktu": "2026-11-27T20:37:15.266Z"
+      "draf_sha256": "16033e4afa723c7cdedeeea13e375fe13fbef28c75ae4485265a83f72c831111",
+      "waktu": "2026-12-09T01:42:34.970Z"
     }
   },
   "jenis": "intisari-bab",
@@ -79,8 +111,8 @@
         }
       },
       {
-        "judul": "Pinggiran sutra dibatasi empat jari dan darurat membolehkan sutra, menurut penulis",
-        "isi": "Penulis membolehkan pita sutra pada pakaian dengan syarat tidak melebihi berat kainnya dan lebarnya tidak lebih dari empat jari walau panjangnya lebih, serta tambalan tidak lebih dari empat jari panjang dan lebar. Pinggiran sutra boleh sebatas kebiasaan orang semisalnya, dan lebihnya wajib dipotong. Wali yang berhak mendidik boleh memakaikan sutra kepada anak kecil dan orang gila, tetapi tidak menghamparkannya. Sutra juga boleh dipakai karena darurat, seperti panas dan dingin yang membinasakan atau perang mendadak, dan karena hajat, seperti kudis, kutu, dan menutup aurat bila tidak ada kain lain.",
+        "judul": "Pita dan tambalan sutra dibatasi empat jari, pinggirannya menurut kebiasaan",
+        "isi": "Penulis membolehkan pita sutra pada pakaian dengan syarat tidak melebihi berat kainnya dan lebarnya tidak lebih dari empat jari walau panjangnya lebih, serta tambalan tidak lebih dari empat jari panjang dan lebar. Pinggiran sutra boleh sebatas kebiasaan orang semisalnya, dan lebihnya wajib dipotong. Wali yang berhak mendidik boleh memakaikan sutra kepada anak kecil dan orang gila, tetapi tidak menghamparkannya. Sutra juga boleh dipakai karena darurat, seperti panas dan dingin yang membinasakan atau memudaratkan atau perang mendadak, dan karena hajat, seperti kudis, kutu, dan menutup aurat, semuanya bila tidak ada selain sutra yang bisa menggantikannya.",
         "sikap": "author",
         "jenis": "idea",
         "dasar": [100001729, 100001730],

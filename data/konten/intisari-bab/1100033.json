@@ -6,7 +6,7 @@
   "section_id": 1100033,
   "versi": 1,
   "menggantikan": null,
-  "status": "draf",
+  "status": "siap",
   "isi": {
     "inti": "Ash-Shafuri menukil riwayat dan kisah tentang pahala jihad, ribath, memanah, dan mati syahid, lalu menjelaskan sendiri beda syahid akhirat dan syahid dunia-akhirat menurut mazhab Syafi'i dan Hanafi.",
     "ringkasan": "Penulis membuka dengan riwayat sebab turunnya beberapa ayat jihad dan riwayat tentang arwah syuhada Uhud, lalu menukil pahala besar bagi orang yang berperang dan berjaga di perbatasan. Ia menyebut tafsir-tafsir huruf pembuka surah Thaha, keutamaan memanah, dan asal busur. Sesudahnya ia menukil kisah-kisah orang yang gugur dan disambut bidadari, kisah Iblis yang mencegah seseorang mati syahid, daftar orang yang disebut syahid, kisah Masyithah dan Asiyah, lalu penjelasannya tentang hukum memandikan syahid dan beberapa kisah serta keterangan penutup tentang arwah syuhada.",
@@ -138,7 +138,49 @@
         "catatan": "p427: kisah bata dari debu (an-Nasafi), tawanan dan budak perempuan, ucapan Amr bin al-Ash, dan tiga alasan nama syahid dari Syarh al-Muhadzdzab sesuai teks."
       }
     ],
-    "independen": null,
+    "independen": {
+      "penilai": "agen pemeriksa-konten (claude-sonnet-5-5), konteks segar",
+      "tanggal": "2026-12-09",
+      "draf_sha256": "b2b6fed0fd1af6fa1eb2098b4114e24ecdd466058c2f1639d72bda59d339470b",
+      "nilai": [
+        {
+          "ke": 1,
+          "nilai": "benar",
+          "catatan": "Sebab turun ayat, arwah syuhada Uhud, dan riwayat Ali sesuai p421-422."
+        },
+        {
+          "ke": 2,
+          "nilai": "benar",
+          "catatan": "Pahala ribath sesuai p422-423."
+        },
+        {
+          "ke": 3,
+          "nilai": "benar",
+          "catatan": "Tafsir Thaha, pahala memanah, dan asal busur sesuai p423-424."
+        },
+        {
+          "ke": 4,
+          "nilai": "benar",
+          "catatan": "Tiga kisah sesuai p424-425; dari sepuluh tawanan, yang terakhir selamat."
+        },
+        {
+          "ke": 5,
+          "nilai": "kurang",
+          "catatan": "Daftar sembilan syahid adalah faedah yang disampaikan penulis sendiri, bukan nukilan."
+        },
+        {
+          "ke": 6,
+          "nilai": "kurang",
+          "catatan": "Batasan syahid dunia-akhirat kehilangan syarat karena sebab perang."
+        },
+        {
+          "ke": 7,
+          "nilai": "benar",
+          "catatan": "Kisah bata, tawanan, dan tiga alasan nama syahid sesuai p426-427."
+        }
+      ],
+      "laporan": "Kurang dicatat; boleh terbit (pedoman redaksi lapis 3)"
+    },
     "kode": {
       "aturan": "konten@1",
       "lolos": true,

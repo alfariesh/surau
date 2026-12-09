@@ -1,0 +1,192 @@
+{
+  "format": "surau-konten/1",
+  "edition_id": 11,
+  "section_id": 1100092,
+  "lang": "id",
+  "versi": 1,
+  "menggantikan": null,
+  "status": "siap",
+  "asal": {
+    "pembuat": "claude-code",
+    "model": "claude-sonnet-5-5",
+    "plugin": "surau-redaksi@0.1.1",
+    "skill": "intisari-bab@1",
+    "operator": "agen",
+    "dibuat": "2026-12-09T08:30:13+07:00"
+  },
+  "periksa": {
+    "mandiri": [
+      {
+        "ke": 1,
+        "nilai": "benar",
+        "catatan": "p1066: ciri umat, jawaban, permohonan, dan sabda tentang Musa sesuai teks."
+      },
+      {
+        "ke": 2,
+        "nilai": "benar",
+        "catatan": "p1068-p1070: ramalan dan penyembelihan bayi, wahyu ilham, peti, Asiyah, kesembuhan sesuai teks."
+      },
+      {
+        "ke": 3,
+        "nilai": "benar",
+        "catatan": "p1067-p1068: janggut, hidangan, bara, tiga jawaban, dan komentar penulis memilih jawaban ketiga sesuai teks."
+      },
+      {
+        "ke": 4,
+        "nilai": "benar",
+        "catatan": "p1070-1071: teks tidak menyebut penyusuan terjadi di istana; kata itu dibuang dari judul."
+      },
+      {
+        "ke": 5,
+        "nilai": "benar",
+        "catatan": "p1070: Fir'aun yang meminta tenggang dan Musa yang memberinya; diperbaiki."
+      },
+      {
+        "ke": 6,
+        "nilai": "benar",
+        "catatan": "p1073: kimia, pasukan, bumi menelan, tujuh puluh kali, dan jawaban sesuai teks."
+      },
+      {
+        "ke": 7,
+        "nilai": "benar",
+        "catatan": "p1074-p1075: wasiat yatim dan janda, kasih sayang, tiga perkara sesuai teks; penilaian sanad tidak ditulis."
+      }
+    ],
+    "independen": {
+      "penilai": "agen pemeriksa-konten (claude-sonnet-5-5), konteks segar",
+      "tanggal": "2026-12-09",
+      "draf_sha256": "bcd019c9a8f9eff59923c4ce7910fc1246d6a489da86886e7e38c6e92352a64e",
+      "nilai": [
+        {
+          "ke": 1,
+          "nilai": "benar",
+          "catatan": "Permohonan Musa dan sabda penutupnya sesuai teks."
+        },
+        {
+          "ke": 2,
+          "nilai": "benar",
+          "catatan": "Ramalan, penyembelihan bayi, peti, kesembuhan, dan permintaan Asiyah sesuai teks."
+        },
+        {
+          "ke": 3,
+          "nilai": "kurang",
+          "catatan": "Dua peristiwa (janggut pada usia dua tahun, hidangan pada usia empat tahun) digabung, dan penulis hanya menilai jawaban ketiga lebih baik daripada yang kedua."
+        },
+        {
+          "ke": 4,
+          "nilai": "benar",
+          "catatan": "Penolakan menyusu, upah satu dinar, dan seruan pada usia empat puluh sesuai teks."
+        },
+        {
+          "ke": 5,
+          "nilai": "benar",
+          "catatan": "Tenggang hari perhiasan, tongkat menjadi ular, dan imannya para penyihir sesuai teks."
+        },
+        {
+          "ke": 6,
+          "nilai": "benar",
+          "catatan": "Kimia, pasukan, bumi menelan, dan tujuh puluh kali minta tolong sesuai teks."
+        },
+        {
+          "ke": 7,
+          "nilai": "benar",
+          "catatan": "Wasiat yatim dan janda serta tiga perkara peringan hisab sesuai teks."
+        }
+      ],
+      "laporan": "Kurang dicatat; boleh terbit (pedoman redaksi lapis 3)"
+    },
+    "kode": {
+      "aturan": "konten@1",
+      "lolos": true,
+      "sumber_sha256": "047d10f1759d5a78c16c4940d5f36e292758e15bb80fb01701fe9aa868db29fa",
+      "draf_sha256": "bcd019c9a8f9eff59923c4ce7910fc1246d6a489da86886e7e38c6e92352a64e",
+      "waktu": "2026-12-09T01:41:48.364Z"
+    }
+  },
+  "jenis": "intisari-bab",
+  "isi": {
+    "inti": "Ash-Shafuri menukil kisah Nabi Musa as. sejak kelahirannya, hidup di istana Fir'aun, menghadapi para penyihir dan Qarun, sampai wasiat tentang kasih sayang.",
+    "ringkasan": "Penulis mengawali dengan kerinduan Musa as. menjadi bagian umat Muhammad saw., lalu menuturkan kelahirannya yang disembunyikan, peti di sungai Nil, ujian bara di istana, dan kembalinya ia disusui ibunya. Sesudah itu datang kisah tongkat dan para penyihir, pembunuhan seorang lelaki, serta ditelannya Qarun, dan ditutup dengan wasiat berbuat baik kepada anak yatim, janda, dan sesama.",
+    "gagasan": [
+      {
+        "judul": "Musa disebut memohon menjadi bagian umat Muhammad, menurut kisah yang dinukil penulis",
+        "isi": "Penulis menukil bahwa Musa as. mendapati dalam Taurat gambaran umat terbaik yang berhaji, berpuasa sebulan, dan keburukannya diganti kebaikan, lalu memohon agar itu umatnya; setiap kali dijawab bahwa itu umat Muhammad. Ia pun memohon menjadi bagian darinya. Penulis mengaitkannya dengan sabda bahwa seandainya Musa hidup, ia akan mengikuti Nabi saw.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [110001066],
+        "soal": {
+          "tanya": "Apa permohonan Musa as. setelah berkali-kali dijawab bahwa umat itu milik Muhammad saw.?",
+          "jawab": "Agar ia dijadikan bagian dari umat Muhammad saw."
+        }
+      },
+      {
+        "judul": "Musa diselamatkan lewat peti di sungai Nil, menurut kisah yang dinukil penulis",
+        "isi": "Penulis menukil bahwa Fir'aun menyembelih bayi Bani Israil setelah diramal akan lahir anak yang membinasakannya. Ibu Musa diilhami menyusuinya, lalu menaruhnya dalam peti ke sungai. Putri Fir'aun dan Asiyah menemukannya; Asiyah mencintainya, penyakit sopak putri itu sembuh, dan Asiyah meminta agar bayi itu tidak dibunuh.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [110001068, 110001069, 110001070],
+        "soal": {
+          "tanya": "Siapa yang meminta agar bayi Musa tidak dibunuh menurut kisah itu?",
+          "jawab": "Asiyah, yang menaruh kasih kepada bayi tersebut."
+        }
+      },
+      {
+        "judul": "Ujian bara pada masa kecil menyelamatkan Musa, menurut penjelasan yang dinukil penulis",
+        "isi": "Dikisahkan bahwa Musa kecil mencengkeram janggut Fir'aun dan menumpahkan makanan ke kepalanya. Asiyah membelanya dengan menguji memakai kurma dan bara; Musa mengambil bara hingga lidahnya terbakar. Penulis memaparkan beberapa jawaban mengapa lidahnya, bukan tangannya, yang terbakar, dan ia memilih bahwa lidah ditahan agar rahasia kerasulan tidak terbuka sebelum waktunya.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [110001067, 110001068],
+        "soal": {
+          "tanya": "Menurut jawaban yang lebih dipilih penulis, mengapa bara membakar lidah Musa as.?",
+          "jawab": "Agar ia tidak membuka rahasia kerasulan sebelum waktunya."
+        }
+      },
+      {
+        "judul": "Musa kembali disusui ibunya sendiri, menurut kisah yang dinukil penulis",
+        "isi": "Dalam kisah yang dinukil, bayi Musa menolak menyusu pada perempuan lain, sehingga saudara perempuannya membawa ibunya. Fir'aun menyerahkan bayi itu kepadanya dengan upah satu dinar sehari. Upah itu disebut boleh diambil karena harta orang kafir harbi. Pada usia empat puluh, Musa mengetahui kebatilan Fir'aun dan menyerunya kepada Allah Swt.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [110001070, 110001071],
+        "soal": {
+          "tanya": "Berapa upah yang diterima ibu Musa untuk menyusui anaknya menurut kisah itu?",
+          "jawab": "Satu dinar setiap hari dari Fir'aun."
+        }
+      },
+      {
+        "judul": "Para penyihir beriman setelah melihat mukjizat tongkat, menurut kisah yang dinukil penulis",
+        "isi": "Dikisahkan Musa as. menyeru Fir'aun, lalu Fir'aun meminta tenggang sampai hari perhiasan dan Musa memberinya. Para penyihir melemparkan tali dan tongkat berisi air raksa, lalu tongkat Musa menjadi ular yang menelan sihir mereka dan menghampiri kubah Fir'aun hingga ia meminta ampun. Para penyihir menyadari itu kekuasaan Allah, lalu bersujud dan beriman.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [110001070, 110001071],
+        "soal": {
+          "tanya": "Apa yang dilakukan para penyihir setelah melihat tongkat Musa as. menjadi ular?",
+          "jawab": "Mereka bersujud dan menyatakan beriman kepada Tuhan semesta alam."
+        }
+      },
+      {
+        "judul": "Qarun ditelan bumi setelah memusuhi Musa, menurut kisah yang dinukil penulis",
+        "isi": "Penulis menukil bahwa Qarun, kerabat Musa as., memperoleh ilmu kimia lewat istrinya lalu dari Musa, kemudian datang dengan pasukannya untuk membunuh Musa. Musa memerintahkan bumi menelannya, dan Qarun meminta tolong tujuh puluh kali tanpa diampuni Musa; disebutkan bahwa seandainya ia meminta tolong kepada Allah sekali saja, ia ditolong.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [110001073],
+        "soal": {
+          "tanya": "Apa yang disebut akan terjadi andai Qarun meminta tolong kepada Allah sekali saja?",
+          "jawab": "Allah akan menolongnya dengan sekali permintaan itu."
+        }
+      },
+      {
+        "judul": "Kasih sayang dan memaafkan diwasiatkan kepada Musa dan umat, menurut riwayat yang dinukil penulis",
+        "isi": "Penulis menukil wasiat kepada Musa as. agar menjadi seperti ayah bagi anak yatim dan suami yang lembut bagi janda, serta bahwa siapa menyayangi akan disayangi. Di akhir pasal ia menukil sabda tentang tiga hal yang meringankan hisab: memberi orang yang menahan pemberian, menyambung yang memutus, dan memaafkan yang menzalimi.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [110001074, 110001075],
+        "soal": {
+          "tanya": "Apa tiga hal yang disebut meringankan hisab dalam riwayat yang dinukil penulis?",
+          "jawab": "Memberi yang menahan pemberian, menyambung yang memutus, dan memaafkan yang menzalimi."
+        }
+      }
+    ],
+    "kutipan": [],
+    "istilah": []
+  }
+}

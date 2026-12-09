@@ -1,0 +1,129 @@
+{
+  "format": "surau-konten/1",
+  "edition_id": 11,
+  "section_id": 1100097,
+  "lang": "id",
+  "versi": 1,
+  "menggantikan": null,
+  "status": "siap",
+  "asal": {
+    "pembuat": "claude-code",
+    "model": "claude-sonnet-5-5",
+    "plugin": "surau-redaksi@0.1.1",
+    "skill": "intisari-bab@1",
+    "operator": "agen",
+    "dibuat": "2026-12-09T08:32:21+07:00"
+  },
+  "periksa": {
+    "mandiri": [
+      {
+        "ke": 1,
+        "nilai": "benar",
+        "catatan": "p1103-p1104: empat rakaat Zuhur dan Ashar, duduk sesudah Subuh sesuai teks."
+      },
+      {
+        "ke": 2,
+        "nilai": "benar",
+        "catatan": "p1103-p1104: jabat tangan, parit, pembelaan kehormatan, dan makan bersama sesuai teks."
+      },
+      {
+        "ke": 3,
+        "nilai": "benar",
+        "catatan": "p1104 dan p1106: zikir, rukuk tiga kali, dan permohonan tiga kali sesuai teks."
+      },
+      {
+        "ke": 4,
+        "nilai": "benar",
+        "catatan": "p1106: kisah perempuan tua, Adam, hud-hud, dan kesimpulan penulis sesuai teks."
+      }
+    ],
+    "independen": {
+      "penilai": "agen pemeriksa-konten (claude-sonnet-5-5), konteks segar",
+      "tanggal": "2026-12-09",
+      "draf_sha256": "8548af4c99fc3db9d889163cf64acef637677be54a623c86348e17c7118b4fc8",
+      "nilai": [
+        {
+          "ke": 1,
+          "nilai": "kurang",
+          "catatan": "Syarat hanya mengucapkan kebaikan selama duduk hingga Duha hilang, dan judul menyebut zikir pagi yang tidak ada di isi."
+        },
+        {
+          "ke": 2,
+          "nilai": "benar",
+          "catatan": "Jabat tangan, parit, pembelaan kehormatan, dan makan bersama sesuai teks."
+        },
+        {
+          "ke": 3,
+          "nilai": "benar",
+          "catatan": "Lafal zikir, tasbih rukuk, dan permohonan tiga kali sesuai teks."
+        },
+        {
+          "ke": 4,
+          "nilai": "benar",
+          "catatan": "Kisah perempuan tua dan kesimpulan penulis tentang ilmu sesuai teks."
+        }
+      ],
+      "laporan": "Kurang dicatat; boleh terbit (pedoman redaksi lapis 3)"
+    },
+    "kode": {
+      "aturan": "konten@1",
+      "lolos": true,
+      "sumber_sha256": "bb5e9eb59f27b16b4cb58fb53dd807681c3705257f96e9253fc28f62c2682fef",
+      "draf_sha256": "8548af4c99fc3db9d889163cf64acef637677be54a623c86348e17c7118b4fc8",
+      "waktu": "2026-12-09T01:32:27.419Z"
+    }
+  },
+  "jenis": "intisari-bab",
+  "isi": {
+    "inti": "Ash-Shafuri menghimpun riwayat tentang amalan yang dijanjikan menjauhkan pelakunya dari neraka, mulai dari shalat dan zikir sampai kebaikan kepada saudara dan menuntut ilmu.",
+    "ringkasan": "Penulis menyatakan amalan semacam ini banyak, lalu menyebut sebagian yang datang dari Nabi saw.: berjabat tangan karena Allah, shalat sunah di sekitar Zuhur dan Ashar, duduk sesudah Subuh, membantu serta membela saudara, dan zikir tertentu. Ia menambahkan adab makan bersama dan keutamaan ilmu, lalu menutup dengan doa memohon selamat dari neraka.",
+    "gagasan": [
+      {
+        "judul": "Shalat sunah dan zikir pagi dijanjikan menutupi dari neraka, menurut riwayat yang dinukil penulis",
+        "isi": "Penulis menukil riwayat bahwa orang yang shalat empat rakaat sebelum dan sesudah Zuhur diharamkan atas neraka, dan empat rakaat sebelum Ashar membawa ampunan. Ia juga menukil beberapa riwayat bahwa duduk di tempat shalat sesudah Subuh sampai matahari terbit atau sampai shalat Duha menghapus dosa dan menutupi dari neraka.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [110001103, 110001104],
+        "soal": {
+          "tanya": "Amalan sesudah shalat Subuh apa yang disebut menutupi pelakunya dari neraka?",
+          "jawab": "Duduk di tempat shalat sampai matahari terbit atau sampai shalat Duha."
+        }
+      },
+      {
+        "judul": "Membantu dan membela saudara dijanjikan selamat dari neraka, menurut riwayat yang dinukil penulis",
+        "isi": "Penulis menukil bahwa dua orang yang saling mencintai karena Allah lalu berjabat tangan dan bershalawat diampuni sebelum berpisah. Orang yang berjalan memenuhi keperluan saudaranya diberi parit pemisah dari neraka, dan yang membela kehormatan saudaranya yang tidak hadir dibebaskan dari neraka. Ia juga menukil anjuran memperbanyak saudara dan berlama-lama makan bersama mereka.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [110001103, 110001104],
+        "soal": {
+          "tanya": "Apa balasan membela kehormatan saudara yang tidak hadir menurut riwayat yang dinukil penulis?",
+          "jawab": "Orang itu dibebaskan dari neraka."
+        }
+      },
+      {
+        "judul": "Zikir dan permohonan tertentu dikabarkan membebaskan dari neraka, menurut riwayat yang dinukil penulis",
+        "isi": "Penulis menukil lafal tahlil bersama tasbih dan tahmid, ucapan ketika pagi, panggilan kepada Allah Swt. sebagai Yang Membebaskan para hamba, serta tasbih dalam rukuk yang diulang tiga kali. Ia juga menukil riwayat bahwa memohon surga atau perlindungan dari neraka tiga kali membuat surga dan neraka sendiri turut mendoakan pemohonnya.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [110001104, 110001106],
+        "soal": {
+          "tanya": "Apa yang terjadi bila seseorang memohon perlindungan dari neraka tiga kali menurut riwayat itu?",
+          "jawab": "Neraka sendiri memohon agar orang itu dilindungi darinya."
+        }
+      },
+      {
+        "judul": "Ilmu memuliakan pemiliknya seperti perempuan tua Bani Israil, menurut penulis",
+        "isi": "Penulis menukil kisah perempuan tua yang menunjukkan kubur Nabi Yusuf as. kepada Nabi Musa as. dengan syarat ia bersamanya di surga. Ash-Shafuri lalu menyimpulkan, seperti Adam yang diajari nama-nama dan burung hud-hud yang mengetahui air, pengetahuan mengangkat kedudukan; demikian pula orang mukmin yang berilmu dimuliakan di atas yang lain.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [110001106],
+        "soal": {
+          "tanya": "Syarat apa yang diajukan perempuan tua itu sebelum menunjukkan kubur Nabi Yusuf as.?",
+          "jawab": "Agar ia bersama Nabi Musa as. di surga."
+        }
+      }
+    ],
+    "kutipan": [],
+    "istilah": []
+  }
+}

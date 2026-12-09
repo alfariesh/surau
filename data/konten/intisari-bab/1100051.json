@@ -1,0 +1,150 @@
+{
+  "format": "surau-konten/1",
+  "edition_id": 11,
+  "section_id": 1100051,
+  "lang": "id",
+  "versi": 1,
+  "menggantikan": null,
+  "status": "siap",
+  "asal": {
+    "pembuat": "claude-code",
+    "model": "claude-sonnet-5-5",
+    "plugin": "surau-redaksi@0.1.1",
+    "skill": "intisari-bab@1",
+    "operator": "agen",
+    "dibuat": "2026-12-09T08:22:37+07:00"
+  },
+  "periksa": {
+    "mandiri": [
+      {
+        "ke": 1,
+        "nilai": "benar",
+        "catatan": "p610-p611: sabda dan hadits qudsi tentang zalim, Abu Hanifah, semut Sulaiman, dan ikan rampasan sesuai."
+      },
+      {
+        "ke": 2,
+        "nilai": "benar",
+        "catatan": "p611: dua kisah dinding dan dua butir kurma Ibrahim bin Adham sesuai."
+      },
+      {
+        "ke": 3,
+        "nilai": "benar",
+        "catatan": "p611-p613: pengecualian utang, rincian al-Qurthubi, keutamaan meminjami, dan doa pelunas utang sesuai."
+      },
+      {
+        "ke": 4,
+        "nilai": "benar",
+        "catatan": "p613-p614: tiga hakim (alasan hakim ketiga diperjelas), hakim saleh, sabda, dan fardu kifayah sesuai."
+      },
+      {
+        "ke": 5,
+        "nilai": "benar",
+        "catatan": "p614-p615: tiga pintu setan, enam buah, dengki, serta Iblis dan Qabil sesuai."
+      }
+    ],
+    "independen": {
+      "penilai": "agen pemeriksa-konten (claude-sonnet-5-5), konteks segar",
+      "tanggal": "2026-12-09",
+      "draf_sha256": "b600d0a4cb497269cb98bee45dc86c8a29e34e4c3de3cd0f7653e0c8f3978746",
+      "nilai": [
+        {
+          "ke": 1,
+          "nilai": "benar",
+          "catatan": "Sabda, ancaman bagi yang membiarkan, dan ketiga kisah sesuai p610-p611."
+        },
+        {
+          "ke": 2,
+          "nilai": "benar",
+          "catatan": "Kisah Abu Hanifah, Abu Yazid, dan Ibrahim bin Adham sesuai p611."
+        },
+        {
+          "ke": 3,
+          "nilai": "kurang",
+          "catatan": "Judul menyederhanakan pengecualian menjadi tak mampu saja, padahal al-Qurthubi mensyaratkan utang yang benar."
+        },
+        {
+          "ke": 4,
+          "nilai": "benar",
+          "catatan": "Kisah tiga hakim, hakim saleh, sabda, dan fardu kifayah sesuai p613-p614."
+        },
+        {
+          "ke": 5,
+          "nilai": "benar",
+          "catatan": "Tiga pintu setan, enam turunan, dan dengki sesuai p614-p615."
+        }
+      ],
+      "laporan": "Kurang dicatat; boleh terbit (pedoman redaksi lapis 3)"
+    },
+    "kode": {
+      "aturan": "konten@1",
+      "lolos": true,
+      "sumber_sha256": "4df0a0f8379202fdf74c02d4cecfcbd76a2304319791ea7e1ae52fb9eb7f2877",
+      "draf_sha256": "b600d0a4cb497269cb98bee45dc86c8a29e34e4c3de3cd0f7653e0c8f3978746",
+      "waktu": "2026-12-09T01:22:38.158Z"
+    }
+  },
+  "jenis": "intisari-bab",
+  "isi": {
+    "inti": "Ash-Shafuri menghimpun riwayat, kisah, dan keterangan tentang bahaya kezaliman, kehati-hatian atas hak orang lain, utang, tanggung jawab hakim, serta dengki sebagai buah hawa nafsu.",
+    "ringkasan": "Bab dibuka dengan nukilan tentang makna adil dan ancaman bagi orang zalim, diikuti kisah-kisah tentang takut menzalimi. Sesudah itu penulis menukil kisah kehati-hatian para ulama atas hak orang lain, lalu pembahasan utang beserta doa yang dinukil untuk melunasinya. Ia kemudian menuturkan beratnya jabatan hakim dan menutup dengan penjelasan ar-Razi tentang tiga pintu setan dan dengki.",
+    "gagasan": [
+      {
+        "judul": "Kezaliman dibalas, termasuk pembiarannya, menurut riwayat yang dinukil penulis",
+        "isi": "Ash-Shafuri menukil sabda bahwa kezaliman adalah kegelapan pada hari kiamat, dan riwayat bahwa Allah akan membalas orang zalim serta orang yang mampu menolong tetapi membiarkan orang dizalimi. Ia menuturkan Abu Hanifah yang pingsan saat diingatkan anak yang terinjak kakinya, semut yang menegur Nabi Sulaiman as., dan pembantu penguasa yang merampas ikan hingga tangannya sakit, lalu pulih setelah meminta kerelaan pemiliknya dan bertobat.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [110000610, 110000611],
+        "soal": {
+          "tanya": "Siapa selain orang zalim yang akan dibalas menurut riwayat yang dinukil penulis?",
+          "jawab": "Orang yang melihat orang dizalimi dan mampu menolongnya tetapi tidak menolong."
+        }
+      },
+      {
+        "judul": "Hak sekecil apa pun dijaga dengan hati-hati, menurut kisah yang dinukil penulis",
+        "isi": "Penulis menukil kisah Abu Hanifah yang meminta dihalalkan oleh seorang Majusi karena dinding rumahnya terkena najis, dan Abu Yazid al-Bisthami yang meminta hal serupa karena berpegangan pada dinding orang lain; keduanya diikuti keislaman pemilik rumah. Ia juga menukil kisah Ibrahim bin Adham yang ketaatannya tertahan setahun karena mengambil dua butir kurma yang dikira miliknya, hingga anak penjual menghalalkannya.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [110000611],
+        "soal": {
+          "tanya": "Mengapa ketaatan Ibrahim bin Adham tertahan setahun menurut kisah yang dinukil penulis?",
+          "jawab": "Karena ia mengambil dua butir kurma yang dikira bagian dari belanjaannya."
+        }
+      },
+      {
+        "judul": "Utang berat tanggungannya, kecuali bagi yang tak mampu, menurut nukilan penulis",
+        "isi": "Ash-Shafuri menukil riwayat bahwa gugur di jalan Allah menghapus dosa kecuali utang. Ia menukil al-Qurthubi bahwa itu berlaku bagi orang yang mampu melunasi atau tidak berwasiat, sedangkan orang yang berutang secara benar lalu wafat dalam keadaan sulit akan ditunaikan Allah. Ia juga menukil keutamaan memberi pinjaman serta beberapa doa yang disebut sebagai jalan terlunasinya utang.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [110000611, 110000612, 110000613],
+        "soal": {
+          "tanya": "Bagi siapa ancaman utang itu berlaku menurut al-Qurthubi yang dinukil penulis?",
+          "jawab": "Bagi yang wafat padahal mampu melunasi atau tidak mewasiatkannya."
+        }
+      },
+      {
+        "judul": "Jabatan hakim penuh bahaya bila tidak adil, menurut riwayat yang dinukil penulis",
+        "isi": "Penulis menukil kisah tiga hakim Bani Israil: dua menerima suap lalu memutuskan anak kuda sebagai anak sapi, sedangkan hakim ketiga menyatakan sapi tidak mungkin melahirkan kuda; dua di neraka, satu di surga. Ia menukil kisah hakim saleh yang disiksa karena lebih menyimak salah satu pihak, serta sabda bahwa orang yang diangkat menjadi hakim seperti disembelih tanpa pisau. Ia menyebut peradilan sebagai fardu kifayah, yang wajib diminta bila hanya satu orang yang layak.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [110000613, 110000614],
+        "soal": {
+          "tanya": "Apa kesalahan hakim saleh dalam kisah yang dinukil penulis?",
+          "jawab": "Ia lebih menyimak ucapan salah satu pihak yang berperkara daripada pihak lainnya."
+        }
+      },
+      {
+        "judul": "Dengki lahir dari syahwat, amarah, dan hawa nafsu, menurut nukilan penulis",
+        "isi": "Ash-Shafuri menukil ar-Razi bahwa setan masuk lewat syahwat, amarah, dan hawa nafsu, yang masing-masing menimbulkan jenis kezaliman. Dari ketiganya lahir kikir dan tamak, bangga diri dan sombong, serta kekufuran dan bidah, lalu keenamnya melahirkan dengki. Dengki disebut maksiat pertama di langit, ketika Iblis mendengki Adam, dan pertama di bumi, ketika Qabil mendengki Habil.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [110000614, 110000615],
+        "soal": {
+          "tanya": "Apa yang disebut lahir bila enam sifat buruk berkumpul pada manusia menurut nukilan penulis?",
+          "jawab": "Lahir dengki sebagai keburukan yang ketujuh."
+        }
+      }
+    ],
+    "kutipan": [],
+    "istilah": []
+  }
+}

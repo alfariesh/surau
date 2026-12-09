@@ -1,19 +1,116 @@
 {
   "format": "surau-konten/1",
-  "jenis": "intisari-bab",
-  "lang": "id",
   "edition_id": 11,
   "section_id": 1100038,
+  "lang": "id",
   "versi": 1,
   "menggantikan": null,
-  "status": "draf",
+  "status": "siap",
+  "asal": {
+    "pembuat": "claude-code",
+    "model": "claude-opus-5-5",
+    "plugin": "surau-redaksi@0.2.3",
+    "skill": "intisari-bab@1",
+    "operator": "agen",
+    "dibuat": "2026-11-28T15:20:00+07:00"
+  },
+  "periksa": {
+    "mandiri": [
+      {
+        "ke": 1,
+        "nilai": "benar",
+        "catatan": "p481-p482: naungan, enam keutamaan, dan budak Aisyah sesuai; atribusi istigfar dibetulkan ke penjelasan Abu al-Laits."
+      },
+      {
+        "ke": 2,
+        "nilai": "benar",
+        "catatan": "p482-p484: delapan dirham (dibetulkan: dua dirham untuk budak), empat dirham di majelis Manshur, Habib, dan roti Aisyah sesuai."
+      },
+      {
+        "ke": 3,
+        "nilai": "benar",
+        "catatan": "p485-p486: dua sekutu, perempuan tua, jawaban Sulaiman, dan tambahan dua puluh tahun sesuai; judul dipertajam."
+      },
+      {
+        "ke": 4,
+        "nilai": "benar",
+        "catatan": "p486-p487: air, garam, api, jawaban kepada Sa'd, serta faedah air, garam, besi sesuai."
+      },
+      {
+        "ke": 5,
+        "nilai": "benar",
+        "catatan": "p488: kisah Umar bin Abdul Aziz dikeluarkan karena tidak mendukung judul; kisah Ali dan Usman sesuai."
+      },
+      {
+        "ke": 6,
+        "nilai": "benar",
+        "catatan": "p488-p490: lima hikmah, harta tidak berkurang, dan dua jawaban tentang bala sesuai; kalimat bala diperjelas."
+      },
+      {
+        "ke": 7,
+        "nilai": "benar",
+        "catatan": "p490-p492: kisah ular, membalas kebaikan, orang asing, dan kisah ke India sesuai; judul tidak lagi menyebut wajib."
+      }
+    ],
+    "independen": {
+      "penilai": "agen pemeriksa-konten (claude-sonnet-5-5), konteks segar",
+      "tanggal": "2026-12-09",
+      "draf_sha256": "4037b528f1656b105a7d4dd993e2e38a9873ac9e0534fd39f58903c4fbac03d1",
+      "nilai": [
+        {
+          "ke": 1,
+          "nilai": "benar",
+          "catatan": "Riwayat keutamaan sedekah, kisah budak Aisyah, dan sedekah tanpa harta sesuai teks."
+        },
+        {
+          "ke": 2,
+          "nilai": "benar",
+          "catatan": "Kisah delapan dirham, majelis Manshur, Habib, dan Aisyah sesuai teks."
+        },
+        {
+          "ke": 3,
+          "nilai": "kurang",
+          "catatan": "Kisah perempuan tua dipotong sebelum hasil yang menjadi pokoknya."
+        },
+        {
+          "ke": 4,
+          "nilai": "benar",
+          "catatan": "Air, garam, api, dan jawaban kepada Sa'd sesuai teks."
+        },
+        {
+          "ke": 5,
+          "nilai": "benar",
+          "catatan": "Kisah Ali dan Usman sesuai teks."
+        },
+        {
+          "ke": 6,
+          "nilai": "benar",
+          "catatan": "Lima hikmah dan dua jawaban lain sesuai uraian penulis."
+        },
+        {
+          "ke": 7,
+          "nilai": "benar",
+          "catatan": "Kisah ular, balas budi, dan orang asing sesuai teks."
+        }
+      ],
+      "laporan": "Kurang dicatat; boleh terbit (pedoman redaksi lapis 3)"
+    },
+    "kode": {
+      "aturan": "konten@1",
+      "lolos": true,
+      "sumber_sha256": "ae9e8b5b1b178ed2c7d678439c770e492c0f3d16716312855e3ad44c93ae982a",
+      "draf_sha256": "4037b528f1656b105a7d4dd993e2e38a9873ac9e0534fd39f58903c4fbac03d1",
+      "waktu": "2026-12-09T01:20:40.589Z"
+    }
+  },
+  "jenis": "intisari-bab",
   "isi": {
     "inti": "Ash-Shafuri menghimpun riwayat dan kisah tentang keutamaan sedekah dan berbuat baik, serta menjawab sendiri beberapa pertanyaan tentang sedekah, seperti mengapa Nabi saw. tidak memakannya dan mengapa harta tidak berkurang karenanya.",
     "ringkasan": "Ash-Shafuri membuka bab dengan riwayat tentang naungan sedekah dan manfaatnya di dunia dan akhirat, lalu menukil sedekah tanpa harta seperti tasbih dan senyum. Ia menukil banyak kisah orang bersedekah, dari Nabi saw. dengan delapan dirham sampai kisah Bani Israil, Nabi Dawud as., dan Ali ra. Ia menyebut perkara yang tidak boleh ditahan seperti air, garam, dan api, lalu menjawab pertanyaan tentang larangan sedekah bagi Nabi saw. dan tentang harta yang tidak berkurang. Bab ditutup dengan keutamaan berbuat baik, membalas kebaikan, dan memuliakan orang asing.",
     "gagasan": [
       {
         "judul": "Sedekah menaungi pelakunya di dunia dan akhirat, menurut riwayat yang dinukil penulis",
-        "isi": "Ash-Shafuri menukil sabda bahwa setiap orang berada di bawah naungan sedekahnya sampai perkara manusia diputuskan, dan bahwa sedekah punya enam keutamaan: tiga di dunia, yaitu menambah rezeki, menambah harta, dan memakmurkan rumah, serta tiga di akhirat, yaitu menutup aurat, menaungi kepala, dan menjadi penghalang dari api. Ia menukil kisah budak perempuan Aisyah ra. yang dibebaskan dari neraka karena bersedekah setengah butir kurma, lalu riwayat bahwa tasbih, senyum, dan istigfar bagi orang beriman juga terhitung sedekah bagi yang tidak berharta.",
+        "isi": "Ash-Shafuri menukil sabda bahwa setiap orang berada di bawah naungan sedekahnya sampai perkara manusia diputuskan, dan bahwa sedekah punya enam keutamaan: tiga di dunia, yaitu menambah rezeki, menambah harta, dan memakmurkan rumah, serta tiga di akhirat, yaitu menutup aurat, menaungi kepala, dan menjadi penghalang dari api. Ia menukil kisah budak perempuan Aisyah ra. yang dibebaskan dari neraka karena bersedekah setengah butir kurma, lalu riwayat bahwa tasbih dan senyum juga sedekah, serta penjelasan Abu al-Laits bahwa istigfar bagi kaum mukmin menjadi sedekah orang yang tidak berharta.",
         "sikap": "reported",
         "jenis": "idea",
         "dasar": [110000481, 110000482],
@@ -24,7 +121,7 @@
       },
       {
         "judul": "Sedikit sedekah berbuah banyak, menurut kisah-kisah yang dinukil penulis",
-        "isi": "Penulis menukil kisah Nabi saw. yang keluar membawa delapan dirham untuk membeli kemeja, lalu memberikan uangnya kepada budak perempuan yang kehilangan uang dan kemejanya kepada orang tua yang tidak berpakaian, hingga budak itu pun dimerdekakan tuannya. Ia menukil kisah budak seorang Yahudi yang bersedekah empat dirham di majelis Manshur bin Ammar, lalu tuannya memerdekakannya, memberinya empat ribu dirham, dan masuk Islam. Ia menambah kisah istri Habib al-Ajami dan kisah Aisyah ra. yang bersedekah dengan roti satu-satunya lalu mendapat hadiah kambing.",
+        "isi": "Penulis menukil kisah Nabi saw. yang keluar membawa delapan dirham untuk membeli kemeja, lalu memberikan dua dirham kepada budak perempuan yang kehilangan uang dan kemeja yang dibelinya kepada orang tua yang tidak berpakaian, hingga budak itu pun dimerdekakan tuannya. Ia menukil kisah budak seorang Yahudi yang bersedekah empat dirham di majelis Manshur bin Ammar, lalu tuannya memerdekakannya, memberinya empat ribu dirham, dan masuk Islam. Ia menambah kisah istri Habib al-Ajami dan kisah Aisyah ra. yang bersedekah dengan roti satu-satunya lalu mendapat hadiah kambing.",
         "sikap": "reported",
         "jenis": "idea",
         "dasar": [110000482, 110000483, 110000484],
@@ -34,7 +131,7 @@
         }
       },
       {
-        "judul": "Sedekah tidak menghapus kewajiban memutuskan perkara, menurut kisah Nabi Sulaiman as. yang dinukil penulis",
+        "judul": "Memutus perkara didahulukan atas sedekah, menurut kisah yang dinukil penulis",
         "isi": "Ash-Shafuri menukil kisah dua sekutu dari Bani Israil: yang satu membelanjakan hartanya untuk dunia, yang lain menyedekahkannya hingga jatuh miskin, lalu di akhirat yang bersedekah melihat temannya di tengah neraka; penulis menyebut bahwa begitulah ia menemukan kisah itu. Ia menukil kisah perempuan tua yang tepungnya diterbangkan angin; Nabi Dawud as. dua kali memberinya seribu dirham, lalu Nabi Sulaiman as. menegaskan bahwa memutuskan perkara wajib dan sedekah hanya keutamaan. Ia juga menukil kisah pemuda yang umurnya ditambah dua puluh tahun karena bersedekah dua puluh dirham.",
         "sikap": "reported",
         "jenis": "idea",
@@ -57,7 +154,7 @@
       },
       {
         "judul": "Sahabat yang bersedekah dibalas berlipat, menurut kisah-kisah yang dinukil penulis",
-        "isi": "Ash-Shafuri menukil kisah Umar bin Abdul Aziz yang menjual kembali madu yang dibeli dengan memakai kuda pos milik kaum muslimin dan menyerahkan kelebihannya ke baitulmal. Ia menukil kisah Ali ra. yang menyedekahkan enam dirham hasil menjual kain Fatimah ra., lalu membeli unta dari Jibril seharga seratus secara utang dan menjualnya kepada Mikail dengan untung enam puluh. Ia juga menukil kisah Usman ra. yang menebus baju besi Ali ra., dan kisah Usman ra. menyedekahkan kafilah gandum saat paceklik, karena Allah menjanjikan sepuluh kali lipat, lebih besar dari untung yang ditawarkan para pedagang.",
+        "isi": "Ash-Shafuri menukil kisah Ali ra. yang menyedekahkan enam dirham hasil menjual kain Fatimah ra., lalu membeli unta dari Jibril seharga seratus secara utang dan menjualnya kepada Mikail dengan untung enam puluh. Ia menukil kisah Ali ra. memberikan dinar pinjaman kepada orang yang anaknya lapar, lalu mendapati hidangan di rumahnya. Ia juga menukil kisah Usman ra. yang menebus baju besi Ali ra., dan kisah Usman ra. menyedekahkan kafilah gandum saat paceklik, karena Allah menjanjikan sepuluh kali lipat, lebih besar dari untung yang ditawarkan para pedagang.",
         "sikap": "reported",
         "jenis": "idea",
         "dasar": [110000488],
@@ -68,7 +165,7 @@
       },
       {
         "judul": "Larangan sedekah bagi Nabi saw. punya lima hikmah, menurut jawaban penulis",
-        "isi": "Ash-Shafuri menjawab mengapa Nabi saw. menganjurkan sedekah padahal haram memakannya: agar tidak ada yang mengira beliau menyuruhnya untuk diri sendiri, untuk menampakkan kemuliaan beliau, karena beliau rahmat bagi alam, karena tangan yang memberi lebih baik dari yang menerima, dan karena beliau menolak perbendaharaan bumi. Ia juga menjawab bahwa harta tidak berkurang karena sedekah sebab sedekah jatuh ke tangan Allah lalu dipelihara dan ditumbuhkan, dan bahwa sedekah menolak bala saat sedekah itu atau menolak bala hukuman, bukan bala ujian.",
+        "isi": "Ash-Shafuri menjawab mengapa Nabi saw. menganjurkan sedekah padahal haram memakannya: agar tidak ada yang mengira beliau menyuruhnya untuk diri sendiri, untuk menampakkan kemuliaan beliau, karena beliau rahmat bagi alam, karena tangan yang memberi lebih baik dari yang menerima, dan karena beliau menolak perbendaharaan bumi. Ia juga menjawab bahwa harta tidak berkurang karena sedekah sebab sedekah jatuh ke tangan Allah lalu dipelihara dan ditumbuhkan, dan bahwa sedekah menolak bala pada saat bersedekah, atau yang ditolak ialah bala hukuman, bukan bala ujian.",
         "sikap": "author",
         "jenis": "idea",
         "dasar": [110000488, 110000489, 110000490],
@@ -78,7 +175,7 @@
         }
       },
       {
-        "judul": "Kebaikan wajib dibalas dan orang asing dimuliakan, menurut riwayat yang dinukil penulis",
+        "judul": "Kebaikan patut dibalas dan orang asing dimuliakan, menurut riwayat yang dinukil penulis",
         "isi": "Penulis menukil kisah seorang saleh yang melindungi ular yang mengaku bertauhid lalu hendak dipatuknya, hingga datang malaikat yang menyebut dirinya kebaikan yang ia lakukan. Ia menukil sabda bahwa orang yang berbuat baik di dunia menjadi ahli kebaikan di akhirat, perintah membalas kebaikan atau mendoakan pelakunya, dan bahwa orang yang tidak berterima kasih kepada manusia tidak bersyukur kepada Allah. Ia menutup dengan riwayat keutamaan memuliakan orang asing dan kisah lelaki yang diterbangkan angin Nabi Sulaiman as. ke India tempat ajalnya ditetapkan.",
         "sikap": "reported",
         "jenis": "idea",
@@ -91,24 +188,5 @@
     ],
     "kutipan": [],
     "istilah": []
-  },
-  "asal": {
-    "pembuat": "claude-code",
-    "model": "claude-opus-5-5",
-    "plugin": "surau-redaksi@0.2.3",
-    "skill": "intisari-bab@1",
-    "operator": "agen",
-    "dibuat": "2026-11-28T15:20:00+07:00"
-  },
-  "periksa": {
-    "mandiri": [],
-    "independen": null,
-    "kode": {
-      "aturan": "konten@1",
-      "lolos": true,
-      "sumber_sha256": "ae9e8b5b1b178ed2c7d678439c770e492c0f3d16716312855e3ad44c93ae982a",
-      "draf_sha256": "8746f0ab776ca6e935f0a257ab087dbc7302be8898b7c4b8fe89fbc918f9376d",
-      "waktu": "2026-11-27T20:51:10.985Z"
-    }
   }
 }

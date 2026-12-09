@@ -1,0 +1,171 @@
+{
+  "format": "surau-konten/1",
+  "edition_id": 11,
+  "section_id": 1100079,
+  "lang": "id",
+  "versi": 1,
+  "menggantikan": null,
+  "status": "siap",
+  "asal": {
+    "pembuat": "claude-code",
+    "model": "claude-sonnet-5-5",
+    "plugin": "surau-redaksi@0.1.1",
+    "skill": "intisari-bab@1",
+    "operator": "agen",
+    "dibuat": "2026-12-09T08:27:12+07:00"
+  },
+  "periksa": {
+    "mandiri": [
+      {
+        "ke": 1,
+        "nilai": "benar",
+        "catatan": "p990-p991: ciri, usia 8 atau 7, paceklik, Ibnu Abbas, lahir di Ka'bah."
+      },
+      {
+        "ke": 2,
+        "nilai": "benar",
+        "catatan": "p993: kisah semangka, sabda perjanjian, masalah arsy dan tiga khiyar; klaim khasiat tidak diangkat."
+      },
+      {
+        "ke": 3,
+        "nilai": "benar",
+        "catatan": "p995: perbandingan dengan Adam pada amal, bukan ilmu; diperbaiki sesuai teks Arab."
+      },
+      {
+        "ke": 4,
+        "nilai": "benar",
+        "catatan": "p996 karamah; p996-p997 putusan susu; isi ayat tidak ditulis."
+      },
+      {
+        "ke": 5,
+        "nilai": "benar",
+        "catatan": "p997-p998: sujud di Abu Qubais, kisah hidangan, alasan Anas."
+      },
+      {
+        "ke": 6,
+        "nilai": "benar",
+        "catatan": "p997-p998: urutan khilafah, lima tahun, Ramadan, Kufah, pujian penutup."
+      }
+    ],
+    "independen": {
+      "penilai": "agen pemeriksa-konten (claude-sonnet-5-5), konteks segar",
+      "tanggal": "2026-12-09",
+      "draf_sha256": "3051a2d104735770fc694cbfc57eb15cc43da99f9180dba8e046e135dff2306d",
+      "nilai": [
+        {
+          "ke": 1,
+          "nilai": "benar",
+          "catatan": "Ciri, usia masuk Islam, asuhan Nabi, dan kelahiran di Ka'bah sesuai teks."
+        },
+        {
+          "ke": 2,
+          "nilai": "benar",
+          "catatan": "Kisah semangka, masalah cacat tanpa arsy, dan tiga khiyar sesuai teks."
+        },
+        {
+          "ke": 3,
+          "nilai": "benar",
+          "catatan": "Pahala mencintai Ali, perbandingan dengan para nabi (Adam pada amal), dan pesan kepada Anshar sesuai teks Arab."
+        },
+        {
+          "ke": 4,
+          "nilai": "kurang",
+          "catatan": "Ayat waris yang dipakai Ali dilabeli 'ayat tentang kelebihan laki-laki', padahal itu tafsiran dalam argumen Ali, bukan pokok ayatnya."
+        },
+        {
+          "ke": 5,
+          "nilai": "kurang",
+          "catatan": "Doa Nabi di teks tidak memuat 'untuk ikut makan', dan Jibril memperlihatkan Ali kepada siapa tidak disebut."
+        },
+        {
+          "ke": 6,
+          "nilai": "benar",
+          "catatan": "Ucapan di mimbar, masa khilafah, wafat, dan penutup sesuai teks."
+        }
+      ],
+      "laporan": "Kurang dicatat; boleh terbit (pedoman redaksi lapis 3)"
+    },
+    "kode": {
+      "aturan": "konten@1",
+      "lolos": true,
+      "sumber_sha256": "29baea1605e11800d1cfcd843539ff8f73d78fe786abb3006677d2637cf18e56",
+      "draf_sha256": "3051a2d104735770fc694cbfc57eb15cc43da99f9180dba8e046e135dff2306d",
+      "waktu": "2026-12-09T01:41:42.244Z"
+    }
+  },
+  "jenis": "intisari-bab",
+  "isi": {
+    "inti": "Ash-Shafuri menghimpun riwayat tentang Ali bin Abi Thalib ra.: ciri dan keislamannya, kisah-kisah yang disandarkan kepadanya, keutamaan mencintainya, keputusan hukumnya, serta kekhalifahan dan wafatnya.",
+    "ringkasan": "Bab ini dibuka dengan ciri Ali, asuhan Nabi saw., keislamannya sejak kecil, dan kelahirannya di dalam Ka'bah. Penulis menukil kisah semangka disertai masalah jual beli, kisah zuhud dan penjelasan tentang kesaksian bumi, riwayat keutamaan mencintai Ali, karamah-karamahnya, keputusannya dalam perselisihan dua ibu, uraian tentang daging, doa sujudnya, hidangan yang membawanya kepada Nabi, lalu kekhalifahan dan wafatnya.",
+    "gagasan": [
+      {
+        "judul": "Ali masuk Islam sejak kecil dalam asuhan Nabi saw., menurut riwayat yang dinukil penulis",
+        "isi": "Ali digambarkan berperawakan sedang, bermata hitam, dan berwajah tampan. Ia masuk Islam ketika berusia delapan atau tujuh tahun. Saat Quraisy dilanda paceklik, Nabi saw. mengambil Ali untuk meringankan beban Abu Thalib. Ibnu Abbas ra. disebut berkata bahwa Ali orang pertama masuk Islam sesudah Khadijah. Penulis juga menukil dari al-Fushul al-Muhimmah bahwa ibunya melahirkannya di dalam Ka'bah.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [110000990, 110000991],
+        "soal": {
+          "tanya": "Mengapa Nabi saw. mengasuh Ali menurut riwayat yang dinukil penulis?",
+          "jawab": "Untuk meringankan beban Abu Thalib yang banyak tanggungannya saat paceklik."
+        }
+      },
+      {
+        "judul": "Kisah semangka pahit disertai rincian hukum mengembalikan barang cacat, menurut penulis yang menukil",
+        "isi": "Ali mendapati semangka yang dibeli pahit, menyuruh Bilal mengembalikannya, dan mengisahkan sabda bahwa kecintaan kepadanya diambil perjanjiannya atas manusia dan pepohonan. Dari situ penulis memuat masalah fikih: semangka berulat atau asam boleh dikembalikan tanpa ganti rugi cacat, dan khiyar ada tiga macam, yaitu majlis, syarat, dan cacat. Disusul kisah dan faedah lain tentang semangka.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [110000993],
+        "soal": {
+          "tanya": "Apa tiga macam khiyar yang disebut penulis dalam masalah jual beli semangka?",
+          "jawab": "Khiyar majlis, khiyar syarat, dan khiyar karena cacat."
+        }
+      },
+      {
+        "judul": "Mencintai Ali disebut membawa pahala besar, menurut riwayat yang dinukil penulis",
+        "isi": "Penulis menukil sabda bahwa yang mencintai Ali dengan hati, lisan, dan tangan mendapat pahala seperti seluruh umat, serta ucapan Ibnu Abbas ra. bahwa cinta kepadanya memakan dosa. Ali diserupakan dengan Adam dalam amal, Nuh dalam pemahaman, Ibrahim dalam kesantunan, Musa dalam zuhud, dan Muhammad dalam keelokan. Kaum Anshar diperintahkan mencintai dan memuliakannya agar tidak tersesat sesudah Nabi saw.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [110000995],
+        "soal": {
+          "tanya": "Dalam hal apa Ali diserupakan dengan Nabi Adam as. pada riwayat yang dinukil penulis?",
+          "jawab": "Ali diserupakan dengan Nabi Adam as. dalam hal amalnya."
+        }
+      },
+      {
+        "judul": "Karamah Ali dan keputusannya yang cermat dikisahkan penulis dari berbagai sumber",
+        "isi": "Penulis menukil kisah cincin Ali yang mengusir binatang buas, ular yang dibunuhnya saat bayi, dan bahwa ia mendengar jawaban Umar di kubur. Pada masanya dua perempuan berebut anak laki-laki; Ali menimbang air susu keduanya dan memutuskan anak itu bagi pemilik susu yang lebih berat, dengan dalil dari ayat tentang kelebihan laki-laki.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [110000996, 110000997],
+        "soal": {
+          "tanya": "Bagaimana Ali memutuskan perselisihan dua perempuan tentang bayi laki-laki?",
+          "jawab": "Ia menimbang air susu keduanya dan memberikan bayi kepada pemilik susu yang lebih berat."
+        }
+      },
+      {
+        "judul": "Doa Ali dalam sujud dan kecintaan Nabi kepadanya disebutkan dalam riwayat yang dinukil",
+        "isi": "Dalam riwayat dari kitab karya al-Ghazali, Jibril memperlihatkan Ali bersujud sambil menangis memohon belas kasih Allah. Anas ra. mengisahkan Nabi saw. berdoa agar didatangkan makhluk yang paling dicintai Allah dan beliau untuk ikut makan; Ali mengetuk pintu tiga kali, Anas menahannya karena berharap yang datang orang Anshar, lalu Nabi saw. bergembira menerima Ali.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [110000997, 110000998],
+        "soal": {
+          "tanya": "Mengapa Anas menahan Ali di pintu ketika Nabi saw. berdoa agar didatangkan orang yang dicintai?",
+          "jawab": "Karena ia berharap yang datang adalah seorang lelaki dari kaum Anshar."
+        }
+      },
+      {
+        "judul": "Ali menegaskan keutamaan Abu Bakar dan Umar lalu wafat terbunuh, menurut yang dinukil",
+        "isi": "Di mimbar Ali disebut berkata bahwa sebaik-baik umat ini Abu Bakar dan Umar, dan kekhalifahan dibuka dengan Abu Bakar, diikuti Umar dan Utsman, lalu ditutup dengannya. Dinukil bahwa ia memerintah lima tahun atau sedikit kurang, terbunuh pada bulan Ramadan dan dimakamkan di Kufah. Penulis menutup dengan pujian atas keberaniannya dan menjanjikan lanjutan pada bab Fatimah.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [110000997, 110000998],
+        "soal": {
+          "tanya": "Siapa yang disebut Ali sebagai sebaik-baik umat ini saat berkhutbah di mimbar?",
+          "jawab": "Abu Bakar dan Umar."
+        }
+      }
+    ],
+    "kutipan": [],
+    "istilah": []
+  }
+}

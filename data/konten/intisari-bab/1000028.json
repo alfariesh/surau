@@ -5,7 +5,7 @@
   "lang": "id",
   "versi": 1,
   "menggantikan": null,
-  "status": "draf",
+  "status": "siap",
   "asal": {
     "pembuat": "claude-code",
     "model": "claude-opus-5-5",
@@ -42,7 +42,39 @@
         "catatan": "p331-p333: penipuan yang memberi khiyar dan yang tidak, kaca dikira permata, khiyar segera secara ijmak, uzur orang jahil dengan sumpah, tanpa ganti rugi bila lalai sesuai."
       }
     ],
-    "independen": null,
+    "independen": {
+      "penilai": "agen pemeriksa-konten (claude-sonnet-5-5), konteks segar",
+      "tanggal": "2026-12-09",
+      "draf_sha256": "440859ac24da611cb9cde20dea89549bda1e95f580ac21beec79096f38eef3d3",
+      "nilai": [
+        {
+          "ke": 1,
+          "nilai": "kurang",
+          "catatan": "Berpisah badan yang memutus khiyar disebut tanpa syarat sukarela."
+        },
+        {
+          "ke": 2,
+          "nilai": "benar",
+          "catatan": "Batas tiga hari, larangan pada riba/salam, dan kepemilikan sesuai."
+        },
+        {
+          "ke": 3,
+          "nilai": "benar",
+          "catatan": "Sebab khiyar kekurangan dan pengecualian perbuatan pembeli sesuai."
+        },
+        {
+          "ke": 4,
+          "nilai": "kurang",
+          "catatan": "Dasar tidak memuat paragraf jenis cacat kedua sampai kelima."
+        },
+        {
+          "ke": 5,
+          "nilai": "benar",
+          "catatan": "Penipuan, kesegeraan, uzur, dan gugurnya ganti rugi sesuai."
+        }
+      ],
+      "laporan": "Tidak ada kekeliruan makna; satu batasan hilang dan dasar kurang lengkap."
+    },
     "kode": {
       "aturan": "konten@1",
       "lolos": true,

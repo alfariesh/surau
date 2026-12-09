@@ -1,0 +1,150 @@
+{
+  "format": "surau-konten/1",
+  "edition_id": 11,
+  "section_id": 1100082,
+  "lang": "id",
+  "versi": 1,
+  "menggantikan": null,
+  "status": "siap",
+  "asal": {
+    "pembuat": "claude-code",
+    "model": "claude-sonnet-5-5",
+    "plugin": "surau-redaksi@0.1.1",
+    "skill": "intisari-bab@1",
+    "operator": "agen",
+    "dibuat": "2026-12-09T08:27:24+07:00"
+  },
+  "periksa": {
+    "mandiri": [
+      {
+        "ke": 1,
+        "nilai": "benar",
+        "catatan": "p1018: jawaban Nabi, tafsir al-Kalabadzi, dan sabda pembebasan dari neraka sesuai teks."
+      },
+      {
+        "ke": 2,
+        "nilai": "benar",
+        "catatan": "p1018-p1019: perumpamaan pohon, perahu Nuh, dan bintang sesuai teks."
+      },
+      {
+        "ke": 3,
+        "nilai": "benar",
+        "catatan": "p1019: tiga pendapat (pengikut agama, al-Kalbi, Ibnu Abbas) dan hadis cinta keluarga sesuai teks."
+      },
+      {
+        "ke": 4,
+        "nilai": "benar",
+        "catatan": "p1019: apel dari Jibril, wangi surga selama mengandung dan menyusui sesuai teks."
+      },
+      {
+        "ke": 5,
+        "nilai": "benar",
+        "catatan": "p1019 dan p1021: akad di langit, saksi malaikat, Thuba, dan tangisan Ummu Aiman sesuai teks."
+      }
+    ],
+    "independen": {
+      "penilai": "agen pemeriksa-konten (claude-sonnet-5-5), konteks segar",
+      "tanggal": "2026-12-09",
+      "draf_sha256": "c9d37ef540ff70959be7cf259e3e0c5c73a18987cb62b39467b19a3e71d30b33",
+      "nilai": [
+        {
+          "ke": 1,
+          "nilai": "benar",
+          "catatan": "Jawaban Nabi dan penjelasan al-Kalabadzi sesuai p1018."
+        },
+        {
+          "ke": 2,
+          "nilai": "benar",
+          "catatan": "Perumpamaan pohon, perahu Nuh, dan bintang sesuai p1018-p1019."
+        },
+        {
+          "ke": 3,
+          "nilai": "benar",
+          "catatan": "Perbedaan pendapat dan pemiliknya sesuai p1019."
+        },
+        {
+          "ke": 4,
+          "nilai": "benar",
+          "catatan": "Kisah apel dan wangi surga sesuai p1019."
+        },
+        {
+          "ke": 5,
+          "nilai": "benar",
+          "catatan": "Pernikahan di langit dan kisah Ummu Aiman sesuai p1019 dan p1021."
+        }
+      ],
+      "laporan": "Kurang dicatat; boleh terbit (pedoman redaksi lapis 3)"
+    },
+    "kode": {
+      "aturan": "konten@1",
+      "lolos": true,
+      "sumber_sha256": "df8b82c226351f29d51b821c0178b283ef37b1d95569d324389743d86f5ada5a",
+      "draf_sha256": "c9d37ef540ff70959be7cf259e3e0c5c73a18987cb62b39467b19a3e71d30b33",
+      "waktu": "2026-12-09T01:32:24.241Z"
+    }
+  },
+  "jenis": "intisari-bab",
+  "isi": {
+    "inti": "Ash-Shafuri menukil riwayat tentang kemuliaan Fathimah ra. dan keluarga Nabi saw., serta kisah bahwa ia dinikahkan dengan Ali ra. di langit.",
+    "ringkasan": "Penulis mengawali dengan jawaban Nabi saw. kepada Ali ra. tentang siapa yang lebih beliau cintai, lalu menukil perumpamaan keluarga beliau sebagai pohon dan perahu Nuh, serta anjuran mencintai mereka. Ia kemudian memaparkan perbedaan pendapat tentang siapa ahli bait, dan menutup dengan kisah penciptaan Fathimah ra. serta perayaan pernikahannya di langit.",
+    "gagasan": [
+      {
+        "judul": "Cinta Nabi kepada Fathimah dan kemuliaan Ali dibedakan, menurut penjelasan yang dinukil penulis",
+        "isi": "Penulis menukil jawaban Nabi saw. kepada Ali ra. bahwa Fathimah lebih beliau cintai, sedangkan Ali lebih mulia di sisinya. Al-Kalabadzi, sebagaimana dinukil penulis, menjelaskan bahwa kelembutan kepada Fathimah dipengaruhi tabiat, sedangkan kemuliaan berasal dari Allah Swt., sehingga kedudukan Ali lebih tinggi. Penulis juga menukil sabda bahwa orang yang mencintai Fathimah dan kedua putranya dibebaskan dari neraka.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [110001018],
+        "soal": {
+          "tanya": "Menurut al-Kalabadzi, mengapa cinta kepada Fathimah dibedakan dari kemuliaan Ali?",
+          "jawab": "Cinta dipengaruhi tabiat, sedangkan kemuliaan datang dari Allah Swt."
+        }
+      },
+      {
+        "judul": "Keluarga Nabi diumpamakan pohon dan perahu Nuh, menurut riwayat yang dinukil penulis",
+        "isi": "Dalam riwayat yang dinukil penulis, Nabi saw. menyebut dirinya pohon, Fathimah kandungannya, Ali benang sarinya, Hasan dan Husain buahnya, serta para pencinta mereka daunnya. Beliau juga mengumpamakan keluarganya seperti perahu Nuh: yang menaikinya selamat dan yang tertinggal binasa. Para sahabat pun diumpamakan bintang penunjuk jalan.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [110001018, 110001019],
+        "soal": {
+          "tanya": "Dengan apa Nabi saw. mengumpamakan keluarganya dalam riwayat tentang keselamatan yang dinukil penulis?",
+          "jawab": "Dengan perahu Nuh; yang menaikinya selamat."
+        }
+      },
+      {
+        "judul": "Siapa yang disebut keluarga Nabi diperselisihkan, menurut pendapat yang dinukil penulis",
+        "isi": "Penulis mengingatkan penjelasan sebelumnya bahwa keluarga Nabi saw. ialah pemeluk agamanya dan pengikutnya sampai hari kiamat, pendapat yang dinilai al-Azhari lebih dekat kepada kebenaran. Al-Kalbi dan lainnya berpendapat ahli bait adalah Fathimah, al-Hasan, dan al-Husain, sedangkan Ibnu Abbas ra. dan lainnya menyatakan mereka hanyalah para istri Nabi saw. Penulis juga menukil riwayat panjang tentang keutamaan orang yang wafat dalam cinta kepada keluarga Muhammad.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [110001019],
+        "soal": {
+          "tanya": "Siapa saja ahli bait menurut al-Kalbi dan lainnya yang dinukil penulis?",
+          "jawab": "Fathimah, al-Hasan, dan al-Husain."
+        }
+      },
+      {
+        "judul": "Fathimah dikisahkan tercipta dari apel surga, menurut nukilan penulis",
+        "isi": "Ash-Shafuri menukil dari an-Nasafi dan lainnya bahwa ketika Nabi saw. masuk surga pada malam Mikraj, Jibril memberinya apel dan menyatakan bahwa darinya akan diciptakan seorang putri yang dikandung Khadijah ra. Disebutkan Khadijah mencium wangi surga selama mengandung, wangi itu berpindah kepada Fathimah, sehingga Nabi saw. menciumnya ketika rindu surga.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [110001019],
+        "soal": {
+          "tanya": "Mengapa Nabi saw. mencium Fathimah ra. ketika rindu surga dalam kisah itu?",
+          "jawab": "Karena wangi surga disebut berpindah kepada Fathimah."
+        }
+      },
+      {
+        "judul": "Pernikahan Ali dan Fathimah dirayakan penghuni langit, menurut riwayat yang dinukil penulis",
+        "isi": "Penulis menukil riwayat bahwa Allah Swt. menikahkan Ali ra. dengan Fathimah ra. di langit sebelum akad di bumi, disaksikan para malaikat, dan pohon Thuba menaburkan mutiara serta perhiasan yang dipungut para bidadari. Dalam riwayat Jabir, Ummu Aiman menangis karena teringat pernikahan Fathimah yang tidak ditaburi apa pun, lalu Nabi saw. menceritakan perayaan di langit itu.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [110001019, 110001021],
+        "soal": {
+          "tanya": "Mengapa Ummu Aiman menangis menurut riwayat Jabir yang dinukil penulis?",
+          "jawab": "Ia teringat bahwa pernikahan Fathimah tidak ditaburi apa pun."
+        }
+      }
+    ],
+    "kutipan": [],
+    "istilah": []
+  }
+}

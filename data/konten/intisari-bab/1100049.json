@@ -1,0 +1,192 @@
+{
+  "format": "surau-konten/1",
+  "edition_id": 11,
+  "section_id": 1100049,
+  "lang": "id",
+  "versi": 1,
+  "menggantikan": null,
+  "status": "siap",
+  "asal": {
+    "pembuat": "claude-code",
+    "model": "claude-sonnet-5-5",
+    "plugin": "surau-redaksi@0.1.1",
+    "skill": "intisari-bab@1",
+    "operator": "agen",
+    "dibuat": "2026-12-09T08:24:01+07:00"
+  },
+  "periksa": {
+    "mandiri": [
+      {
+        "ke": 1,
+        "nilai": "benar",
+        "catatan": "p570-p571: sabda tentang tangis, jawaban soal Iblis, dan kisah Syuaib sesuai."
+      },
+      {
+        "ke": 2,
+        "nilai": "benar",
+        "catatan": "p571, p577-p578: Israfil, ucapan Isa, Jibril menurut ats-Tsauri dan di tirai Ka'bah sesuai."
+      },
+      {
+        "ke": 3,
+        "nilai": "benar",
+        "catatan": "p571: dialog Iblis dan Adam, empat pemberian bagi Adam, dan bagian Iblis sesuai."
+      },
+      {
+        "ke": 4,
+        "nilai": "benar",
+        "catatan": "p573: kisah budak Aisyah (rumusan mimpi diperjelas), empat puluh pagi, laknat, qada, dan syarat sahnya tindakan sesuai."
+      },
+      {
+        "ke": 5,
+        "nilai": "benar",
+        "catatan": "p574-p575: pengeluaran keturunan Adam, jawaban Nabi, golongan menurut an-Nasafi, dan Rabi'ah sesuai."
+      },
+      {
+        "ke": 6,
+        "nilai": "benar",
+        "catatan": "p576-p577: Malik bin Dinar, tiga tempat, dan tobat pendurhaka sesuai."
+      },
+      {
+        "ke": 7,
+        "nilai": "benar",
+        "catatan": "p577-p578: penggembala dan Ibnu Umar, perumpamaan kurma, Bal'am dan Barshisha, serta doa sesuai."
+      }
+    ],
+    "independen": {
+      "penilai": "agen pemeriksa-konten (claude-sonnet-5-5), konteks segar",
+      "tanggal": "2026-12-09",
+      "draf_sha256": "e321ae9c07892116ca7744dfa070a9f773cc1a6c887e71689559dfbaab54ae35",
+      "nilai": [
+        {
+          "ke": 1,
+          "nilai": "benar",
+          "catatan": "Riwayat tangisan, jawaban tentang Iblis, dan kisah Syuaib sesuai teks."
+        },
+        {
+          "ke": 2,
+          "nilai": "benar",
+          "catatan": "Kisah takutnya malaikat dan nabi sesuai teks."
+        },
+        {
+          "ke": 3,
+          "nilai": "benar",
+          "catatan": "Dialog Iblis dan Adam beserta karunianya sesuai teks."
+        },
+        {
+          "ke": 4,
+          "nilai": "benar",
+          "catatan": "Kisah, riwayat, dan masalah fikih tentang khamar sesuai teks."
+        },
+        {
+          "ke": 5,
+          "nilai": "benar",
+          "catatan": "Riwayat ketentuan keturunan Adam, an-Nasafi, dan Rabi`ah sesuai teks."
+        },
+        {
+          "ke": 6,
+          "nilai": "kurang",
+          "catatan": "Kisah Malik bin Dinar dipadatkan sehingga terbaca seolah catatan amal benar-benar beterbangan di hadapannya."
+        },
+        {
+          "ke": 7,
+          "nilai": "benar",
+          "catatan": "Kisah penggembala, perumpamaan kurma, Bal`am, Barshisha, dan doa sesuai teks."
+        }
+      ],
+      "laporan": "Kurang dicatat; boleh terbit (pedoman redaksi lapis 3)"
+    },
+    "kode": {
+      "aturan": "konten@1",
+      "lolos": true,
+      "sumber_sha256": "86755cb891c944ed9a55b0a6853487315fbf48c0e5fe16744c54da193202ea08",
+      "draf_sha256": "e321ae9c07892116ca7744dfa070a9f773cc1a6c887e71689559dfbaab54ae35",
+      "waktu": "2026-12-09T01:24:01.822Z"
+    }
+  },
+  "jenis": "intisari-bab",
+  "isi": {
+    "inti": "Ash-Shafuri menghimpun riwayat dan kisah tentang rasa takut kepada Allah: tangisan karenanya, takutnya malaikat dan hamba saleh, bahaya khamar dan hilang iman, serta tobat.",
+    "ringkasan": "Bab dibuka dengan keutamaan menangis karena takut kepada Allah dan jawaban tentang tangisan Iblis. Penulis lalu menukil kisah takutnya malaikat dan nabi, dialog Iblis dan Adam, serta peringatan tentang khamar. Sesudah itu ia menyinggung ketentuan keturunan Adam, kengerian hari kiamat, tobat orang yang takut, dan kisah-kisah tentang rasa diawasi Allah. Bab ditutup dengan pelajaran dari orang yang tergelincir di akhir hidupnya.",
+    "gagasan": [
+      {
+        "judul": "Tangis karena takut kepada Allah bernilai tinggi, menurut riwayat yang dinukil penulis",
+        "isi": "Ash-Shafuri menukil sabda bahwa orang yang menangis karena takut kepada Allah tidak masuk neraka, dan bahwa air mata pendosa memadamkan murka Tuhan. Tentang tangisan Iblis, dijawab bahwa yang disebut adalah air mata pendosa, bukan orang kafir. Ia menukil pula kisah Nabi Syuaib as. yang menyatakan tangisnya bukan karena neraka atau surga, melainkan karena rindu kepada Allah.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [110000570, 110000571],
+        "soal": {
+          "tanya": "Mengapa tangisan Iblis tidak bermanfaat menurut jawaban dalam bab ini?",
+          "jawab": "Karena yang disebut bermanfaat adalah air mata pendosa, bukan air mata orang kafir."
+        }
+      },
+      {
+        "judul": "Makhluk yang dekat dengan Allah pun tetap takut, menurut kisah yang dinukil penulis",
+        "isi": "Penulis menukil kisah Israfil dan para malaikat yang menangis karena khawatir menjadi hamba yang ibadahnya ditolak, serta ucapan Nabi Isa as. bahwa para nabi takut kepada kekafiran. Ia juga menukil dari Sufyan ats-Tsauri bahwa Jibril tidak merasa aman walau telah dimuliakan, dan riwayat Jibril bergantung pada tirai Ka'bah memohon agar keadaannya tidak diubah.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [110000571, 110000577, 110000578],
+        "soal": {
+          "tanya": "Apa yang ditakuti para nabi menurut ucapan Nabi Isa as. yang dinukil penulis?",
+          "jawab": "Para nabi takut kepada kekafiran."
+        }
+      },
+      {
+        "judul": "Pintu tobat tetap terbuka bagi anak Adam, menurut kisah yang dinukil penulis",
+        "isi": "Ash-Shafuri menukil dialog ketika Iblis meminta kuasa atas Adam dan keturunannya, lalu Adam meminta perlindungan. Adam diberi malaikat penjaga bagi tiap anaknya, balasan sepuluh kali bagi satu kebaikan, tobat yang tidak dicabut selama ruh di badan, dan ampunan Allah. Dalam kisah yang sama disebut hal-hal yang menjadi bagian Iblis, seperti dusta dan minuman yang memabukkan.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [110000571],
+        "soal": {
+          "tanya": "Sampai kapan tobat tidak dicabut dari anak Adam menurut kisah yang dinukil penulis?",
+          "jawab": "Selama ruh masih berada di dalam badan mereka."
+        }
+      },
+      {
+        "judul": "Khamar diperingatkan dengan keras, menurut riwayat dan kisah yang dinukil penulis",
+        "isi": "Penulis menukil kisah budak perempuan Aisyah ra. yang terbangun dengan tangan kering setelah dalam mimpi memberi minum ayahnya, seorang peminum. Ia menukil riwayat bahwa shalat peminum khamar tidak diterima empat puluh pagi dan bahwa laknat mengenai peminum, penjual, hingga pembawanya. Ia juga menyebut bahwa orang yang mabuk wajib mengqada shalat, dan tindakannya dianggap sah bila ia minum dengan sukarela dan tahu larangannya.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [110000573],
+        "soal": {
+          "tanya": "Apa yang wajib dilakukan orang yang mabuk terhadap shalatnya menurut bab ini?",
+          "jawab": "Ia wajib mengqada shalat yang ditinggalkannya."
+        }
+      },
+      {
+        "judul": "Nasib hamba di akhir hayat patut dikhawatirkan, menurut nukilan penulis",
+        "isi": "Ash-Shafuri menukil riwayat tentang keturunan Adam yang dikeluarkan dari punggungnya, sebagian untuk surga dan sebagian untuk neraka, dan jawaban Nabi saw. bahwa tiap hamba dimudahkan beramal sesuai ketentuannya sampai wafat. Ia menukil an-Nasafi tentang golongan yang hidup muslim tetapi wafat dalam selainnya, dan sebaliknya. Ia juga menukil tangisan Rabi'ah al-Adawiyah saat memandang daging panggang karena teringat neraka.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [110000574, 110000575],
+        "soal": {
+          "tanya": "Mengapa Rabi'ah al-Adawiyah menangis saat memandang daging panggang?",
+          "jawab": "Karena hewan masuk api sudah mati, sedangkan manusia masuk neraka dalam keadaan hidup."
+        }
+      },
+      {
+        "judul": "Rasa takut mengantar kepada tobat yang diterima, menurut kisah yang dinukil penulis",
+        "isi": "Penulis menukil Malik bin Dinar yang merenungi catatan amal yang beterbangan sampai fajar, dan riwayat bahwa pada saat catatan beterbangan, timbangan, dan shirath orang tidak ingat orang lain. Ia menukil kisah pendurhaka yang pingsan memohon syafaat langit dan bumi, lalu dikabari bahwa tobatnya diterima dan pemberi syafaatnya adalah rasa takutnya.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [110000576, 110000577],
+        "soal": {
+          "tanya": "Apa yang menjadi pemberi syafaat bagi pendurhaka itu menurut kisah yang dinukil penulis?",
+          "jawab": "Rasa takutnya sendiri kepada Allah."
+        }
+      },
+      {
+        "judul": "Merasa diawasi Allah menjaga iman dan amanah, menurut kisah yang dinukil penulis",
+        "isi": "Ash-Shafuri menukil penggembala yang menolak berdusta kepada tuannya dengan bertanya di mana Allah, lalu dimerdekakan Ibnu Umar ra. Hati yang dingin dari rasa takut diibaratkan pohon kurma di tanah dingin. Ia menukil kisah Bal'am dan Barshisha yang beribadah lama tetapi berakhir buruk, serta doa dari at-Tirmidzi al-Hakim bagi yang takut kehilangan iman.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [110000577, 110000578],
+        "soal": {
+          "tanya": "Apa yang dilakukan Ibnu Umar ra. terhadap penggembala itu menurut kisah yang dinukil penulis?",
+          "jawab": "Membelinya, memerdekakannya, lalu membeli kambing-kambing itu dan menghibahkannya kepadanya."
+        }
+      }
+    ],
+    "kutipan": [],
+    "istilah": []
+  }
+}

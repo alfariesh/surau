@@ -1,12 +1,109 @@
 {
   "format": "surau-konten/1",
-  "jenis": "intisari-bab",
-  "lang": "id",
   "edition_id": 11,
   "section_id": 1100023,
+  "lang": "id",
   "versi": 1,
   "menggantikan": null,
-  "status": "draf",
+  "status": "siap",
+  "asal": {
+    "pembuat": "claude-code",
+    "model": "claude-opus-5-5",
+    "plugin": "surau-redaksi@0.2.3",
+    "skill": "intisari-bab@1",
+    "operator": "agen",
+    "dibuat": "2026-11-28T04:15:00+07:00"
+  },
+  "periksa": {
+    "mandiri": [
+      {
+        "ke": 1,
+        "nilai": "benar",
+        "catatan": "p336: ats-Tsa'labi, sabda tentang menyayangi yatim, rumah terbaik, nasihat kepada Abu ad-Darda', sepuluh kebaikan per helai rambut, dan dua jari di surga sesuai teks."
+      },
+      {
+        "ke": 2,
+        "nilai": "benar",
+        "catatan": "p336: kisah pendosa yang memberi pakaian, tangis yatim mengguncang Arasy, dan as-Suddi tentang api dari lubang tubuh sesuai teks."
+      },
+      {
+        "ke": 3,
+        "nilai": "benar",
+        "catatan": "p336: masalah dari ar-Raudhah (nazar pakaian, definisi yatim, larangan memisahkan, nenek dan ayah) sesuai teks."
+      },
+      {
+        "ke": 4,
+        "nilai": "benar",
+        "catatan": "p337: kisah Umar dan orang tua (satu vs tiga perkara, tiga ayat disebut temanya saja) dan faedah menutup aib sesuai teks."
+      },
+      {
+        "ke": 5,
+        "nilai": "benar",
+        "catatan": "p337-p338: berita pengadu domba tidak diterima kecuali sepuluh masalah (Ibnu al-'Imad, al-Asnawi), Umar bin Abdul Aziz, dan Musa di naungan Arasy sesuai teks."
+      },
+      {
+        "ke": 6,
+        "nilai": "benar",
+        "catatan": "p338-p339: hasad memakan kebaikan, Hadi al-Qulub, kisah dua kubur (kencing dan namimah), dan masalah istinja sesuai teks."
+      },
+      {
+        "ke": 7,
+        "nilai": "benar",
+        "catatan": "p339-p341: serigala takut berbuat namimah; hujan tertahan karena ada pengadu domba di Bani Israil dan Allah tidak membuka namanya; judul diperbaiki."
+      }
+    ],
+    "independen": {
+      "penilai": "agen pemeriksa-konten (claude-sonnet-5-5), konteks segar",
+      "tanggal": "2026-12-09",
+      "draf_sha256": "97baeaeb47f30b46237ec5eaa3d1f1ba643c72f39ba3cb1c3ca832541b2133b4",
+      "nilai": [
+        {
+          "ke": 1,
+          "nilai": "benar",
+          "catatan": "Riwayat tentang menyayangi yatim sesuai p336."
+        },
+        {
+          "ke": 2,
+          "nilai": "benar",
+          "catatan": "Kisah pendosa, tangis yatim, dan as-Suddi sesuai p336."
+        },
+        {
+          "ke": 3,
+          "nilai": "benar",
+          "catatan": "Masalah nazar, pengertian yatim, dan larangan memisahkan sesuai p336."
+        },
+        {
+          "ke": 4,
+          "nilai": "benar",
+          "catatan": "Kisah Umar dan keutamaan menutup aib sesuai p337."
+        },
+        {
+          "ke": 5,
+          "nilai": "benar",
+          "catatan": "Penolakan berita namimah, pengecualian, dan dua kisah sesuai p337-338."
+        },
+        {
+          "ke": 6,
+          "nilai": "benar",
+          "catatan": "Hasad, dua penghuni kubur, dan istinja sesuai p338-339."
+        },
+        {
+          "ke": 7,
+          "nilai": "kurang",
+          "catatan": "Jawaban Allah kepada Musa dirumuskan membingungkan."
+        }
+      ],
+      "laporan": "Kurang dicatat; boleh terbit (pedoman redaksi lapis 3)"
+    },
+    "kode": {
+      "aturan": "konten@1",
+      "lolos": true,
+      "sumber_sha256": "fb4b606a9410a270b9ad89a382d037bceec98ceced9ce91ea8d150cdb76a9462",
+      "draf_sha256": "97baeaeb47f30b46237ec5eaa3d1f1ba643c72f39ba3cb1c3ca832541b2133b4",
+      "waktu": "2026-12-09T01:31:42.077Z"
+    }
+  },
+  "jenis": "intisari-bab",
   "isi": {
     "inti": "Ash-Shafuri menukil riwayat tentang keutamaan menyayangi anak yatim dan ancaman memakan hartanya, lalu meluas ke larangan memata-matai, namimah, dan hasad, disertai masalah fikih dan kisah-kisah.",
     "ringkasan": "Penulis membuka dengan ayat dan sabda tentang memuliakan anak yatim, kisah pendosa yang selamat karena memberi pakaian kepada yatim, dan masalah fikih tentang yatim dan larangan memisahkan anak dari ibunya. Ia menukil ancaman bagi pemakan harta yatim, kisah Umar ra. dengan orang yang minum khamr, dan keutamaan menutup aib. Pembahasan lalu beralih ke namimah: berita pengadu domba tidak diterima kecuali dalam sepuluh masalah, ancaman hasad, dua penghuni kubur, masalah istinja, serta kisah serigala dengan Nabi Ya'qub as. dan kisah Nabi Musa as. meminta hujan.",
@@ -78,7 +175,7 @@
         }
       },
       {
-        "judul": "Serigala dan Bani Israil enggan berbuat namimah, menurut kisah-kisah yang dinukil penulis",
+        "judul": "Serigala takut berbuat namimah dan hujan tertahan karena pengadu domba, menurut kisah dinukil",
         "isi": "Ash-Shafuri menyebut kisah serigala yang datang memberi ucapan selamat ketika Nabi Ya'qub as. berkumpul kembali dengan Nabi Yusuf as.; ditanya mengapa tidak mengabarkannya, serigala menjawab bahwa ia takut berbuat namimah. Ia juga menukil dari Ka'ab al-Ahbar bahwa doa minta hujan Nabi Musa as. tidak dikabulkan karena ada seorang pengadu domba, dan ketika Musa meminta orang itu ditunjukkan, disebutkan bahwa Allah melarang namimah sehingga tidak akan menjadi pengadu domba; mereka pun bertaubat lalu hujan turun.",
         "sikap": "reported",
         "jenis": "idea",
@@ -91,60 +188,5 @@
     ],
     "kutipan": [],
     "istilah": []
-  },
-  "asal": {
-    "pembuat": "claude-code",
-    "model": "claude-opus-5-5",
-    "plugin": "surau-redaksi@0.2.3",
-    "skill": "intisari-bab@1",
-    "operator": "agen",
-    "dibuat": "2026-11-28T04:15:00+07:00"
-  },
-  "periksa": {
-    "mandiri": [
-      {
-        "ke": 1,
-        "nilai": "benar",
-        "catatan": "p336: ats-Tsa'labi, sabda tentang menyayangi yatim, rumah terbaik, nasihat kepada Abu ad-Darda', sepuluh kebaikan per helai rambut, dan dua jari di surga sesuai teks."
-      },
-      {
-        "ke": 2,
-        "nilai": "benar",
-        "catatan": "p336: kisah pendosa yang memberi pakaian, tangis yatim mengguncang Arasy, dan as-Suddi tentang api dari lubang tubuh sesuai teks."
-      },
-      {
-        "ke": 3,
-        "nilai": "benar",
-        "catatan": "p336: masalah dari ar-Raudhah (nazar pakaian, definisi yatim, larangan memisahkan, nenek dan ayah) sesuai teks."
-      },
-      {
-        "ke": 4,
-        "nilai": "benar",
-        "catatan": "p337: kisah Umar dan orang tua (satu vs tiga perkara, tiga ayat disebut temanya saja) dan faedah menutup aib sesuai teks."
-      },
-      {
-        "ke": 5,
-        "nilai": "benar",
-        "catatan": "p337-p338: berita pengadu domba tidak diterima kecuali sepuluh masalah (Ibnu al-'Imad, al-Asnawi), Umar bin Abdul Aziz, dan Musa di naungan Arasy sesuai teks."
-      },
-      {
-        "ke": 6,
-        "nilai": "benar",
-        "catatan": "p338-p339: hasad memakan kebaikan, Hadi al-Qulub, kisah dua kubur (kencing dan namimah), dan masalah istinja sesuai teks."
-      },
-      {
-        "ke": 7,
-        "nilai": "benar",
-        "catatan": "p339-p341: kisah serigala dengan Ya'qub (takut namimah) dan kisah Musa meminta hujan dari Ka'ab al-Ahbar sesuai teks."
-      }
-    ],
-    "independen": null,
-    "kode": {
-      "aturan": "konten@1",
-      "lolos": true,
-      "sumber_sha256": "fb4b606a9410a270b9ad89a382d037bceec98ceced9ce91ea8d150cdb76a9462",
-      "draf_sha256": "3e4759a4bdfbf83979f2e8164bc8f5716b545f2462ac5bc11766943e447c94b6",
-      "waktu": "2026-11-27T20:53:34.527Z"
-    }
   }
 }

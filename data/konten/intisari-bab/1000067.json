@@ -5,7 +5,7 @@
   "lang": "id",
   "versi": 1,
   "menggantikan": null,
-  "status": "draf",
+  "status": "siap",
   "asal": {
     "pembuat": "claude-code",
     "model": "claude-opus-5-5",
@@ -19,7 +19,7 @@
       {
         "ke": 1,
         "nilai": "benar",
-        "catatan": "p3189-p3190: definisi, ta'zir tanpa maksiat, ketergelinciran pertama, pembunuh pezina muhshan yang tetap diqishash secara lahir, dan gabungan dengan kafarat dan had sesuai teks."
+        "catatan": "Diperbaiki sesudah periksa independen dan dicek ulang ke paragraf dasar."
       },
       {
         "ke": 2,
@@ -32,23 +32,45 @@
         "catatan": "p3192: ayah, guru, tuan, suami untuk haknya bukan hak Allah, dan beda pemaafan had dan ta'zir sesuai teks."
       }
     ],
-    "independen": null,
+    "independen": {
+      "penilai": "agen pemeriksa-konten (claude-sonnet-5-5), konteks segar",
+      "tanggal": "2026-12-09",
+      "draf_sha256": "43825671e6720fd62817a61f55ed5404f385224e7adb33cd185fefa034fa6f8e",
+      "nilai": [
+        {
+          "ke": 1,
+          "nilai": "benar",
+          "catatan": "Setia pada paragraf dasar; atribusi dan sikap tepat."
+        },
+        {
+          "ke": 2,
+          "nilai": "benar",
+          "catatan": "Setia pada paragraf dasar; atribusi dan sikap tepat."
+        },
+        {
+          "ke": 3,
+          "nilai": "benar",
+          "catatan": "Setia pada paragraf dasar; atribusi dan sikap tepat."
+        }
+      ],
+      "laporan": "3 benar, 0 kurang, 0 salah."
+    },
     "kode": {
       "aturan": "konten@1",
       "lolos": true,
       "sumber_sha256": "ae38dbbfea1ad7fb58c9019aa297ed56eef94d6129bb6ab4bf56f6d29cd7094c",
-      "draf_sha256": "49dd23f131384a26d10b3b75fa39ca71ae90a01eeb4d13a92199dc7e9a25e6f4",
-      "waktu": "2026-11-27T20:37:35.472Z"
+      "draf_sha256": "43825671e6720fd62817a61f55ed5404f385224e7adb33cd185fefa034fa6f8e",
+      "waktu": "2026-12-09T01:44:01.628Z"
     }
   },
   "jenis": "intisari-bab",
   "isi": {
     "inti": "Menurut Syaikh Nawawi, ta'zir adalah hukuman pendidikan atas dosa yang umumnya tidak punya had dan kafarat, dan bentuk serta kadarnya diserahkan kepada ijtihad imam.",
-    "ringkasan": "Syaikh Nawawi mendefinisikan ta'zir secara bahasa dan syariat, lalu menyebut keadaan di luar kebiasaan: ta'zir tanpa maksiat, maksiat tanpa ta'zir, serta ta'zir yang berkumpul dengan kafarat, dengan had, atau dengan keduanya. Ia kemudian menjelaskan lafaz yang ditandai kurung bahwa imam menta'zir maksiat yang tidak punya had dan kafarat, dengan contoh dan bentuk-bentuk hukumannya. Bagian ini ditutup dengan ta'zir oleh ayah, guru, tuan, dan suami, serta akibat pemaafan oleh pemilik hak had atau ta'zir.",
+    "ringkasan": "Syaikh Nawawi mendefinisikan ta'zir secara bahasa dan syariat, lalu menyebut keadaan di luar kebiasaan: ta'zir tanpa maksiat, maksiat tanpa ta'zir, serta ta'zir yang berkumpul dengan kafarat, dengan had, atau dengan keduanya. Ia kemudian menjelaskan matan bahwa imam menta'zir maksiat yang tidak punya had dan kafarat, dengan contoh dan bentuk-bentuk hukumannya. Bagian ini ditutup dengan ta'zir oleh ayah, guru, tuan, dan suami, serta akibat pemaafan oleh pemilik hak had atau ta'zir.",
     "gagasan": [
       {
         "judul": "Ta'zir kadang ada tanpa maksiat dan kadang gugur walau ada dosa, menurut penulis",
-        "isi": "Penulis mendefinisikan ta'zir sebagai pendidikan atas dosa yang tidak punya had dan kafarat pada umumnya. Di luar kebiasaan itu, ta'zir bisa disyariatkan tanpa maksiat, seperti perbuatan orang yang belum mukallaf dan orang yang mencari nafkah dengan hiburan mubah. Ta'zir juga bisa tidak ada walau tanpa had dan kafarat, seperti dosa kecil dan ketergelinciran pertama dari orang yang tidak dikenal jahat, serta orang yang membunuh pezina muhshan yang ia dapati bersama keluarganya karena uzurnya, walau secara lahir ia tetap diqishash. Ta'zir bisa berkumpul dengan kafarat, dengan had, atau dengan keduanya sekaligus.",
+        "isi": "Penulis mendefinisikan ta'zir sebagai pendidikan atas dosa yang tidak punya had dan kafarat pada umumnya. Di luar kebiasaan itu, ta'zir bisa disyariatkan tanpa maksiat, seperti perbuatan orang yang belum mukallaf dan pencari nafkah lewat hiburan mubah. Ta'zir juga bisa tidak ada walau tanpa had dan kafarat, seperti dosa kecil dan ketergelinciran pertama dari orang yang tidak dikenal jahat, serta orang yang membunuh pezina muhshan yang ia dapati bersama keluarganya bila ia tidak mampu membuktikannya di depan hakim, walau secara lahir tetap diqishash. Ta'zir bisa berkumpul dengan kafarat, dengan had, atau dengan keduanya sekaligus.",
         "sikap": "author",
         "jenis": "idea",
         "dasar": [100003189, 100003190],

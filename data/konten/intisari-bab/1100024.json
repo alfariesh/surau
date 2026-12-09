@@ -1,19 +1,116 @@
 {
   "format": "surau-konten/1",
-  "jenis": "intisari-bab",
-  "lang": "id",
   "edition_id": 11,
   "section_id": 1100024,
+  "lang": "id",
   "versi": 1,
   "menggantikan": null,
-  "status": "draf",
+  "status": "siap",
+  "asal": {
+    "pembuat": "claude-code",
+    "model": "claude-opus-5-5",
+    "plugin": "surau-redaksi@0.2.3",
+    "skill": "intisari-bab@1",
+    "operator": "agen",
+    "dibuat": "2026-11-28T04:45:00+07:00"
+  },
+  "periksa": {
+    "mandiri": [
+      {
+        "ke": 1,
+        "nilai": "benar",
+        "catatan": "p343: doa malam pertama Rajab dari al-Ghunyah, ar-Raudhah, as-Subki, puasa Kamis pertama, dan zikir seratus kali setiap hari dengan lafal berbeda tiap sepuluh hari sesuai teks."
+      },
+      {
+        "ke": 2,
+        "nilai": "benar",
+        "catatan": "p343-p344: pahala per jumlah hari (satu, tiga, tujuh, delapan, dua puluh dicek) dari al-Ghunyah dan komentar penulis tentang hari kesembilan belas sesuai teks; catatan sumber tentang derajat riwayat tidak disalin."
+      },
+      {
+        "ke": 3,
+        "nilai": "benar",
+        "catatan": "p346: asy-Syafi'i qaul qadim, Izzuddin bin Abdussalam, bulan-bulan haram, dan koreksi penulis atas Ziyadat ar-Raudhah (yang di al-Bahr Muharram) sesuai teks; sikap penulis."
+      },
+      {
+        "ke": 4,
+        "nilai": "benar",
+        "catatan": "p346: kisah Tsauban, panggilan ar-Rajabiyyun, dan anjuran sedekah roti atau tasbih bagi yang tak mampu puasa sesuai teks; dasar disempitkan."
+      },
+      {
+        "ke": 5,
+        "nilai": "benar",
+        "catatan": "p348: Adam dan pertengahan Rajab, 'Uyun al-Majalis, Muqatil, dan Wahb (tujuh puluh kali) sesuai teks; dasar disempitkan."
+      },
+      {
+        "ke": 6,
+        "nilai": "benar",
+        "catatan": "p349-p350: puasa hari kedua puluh tujuh (enam puluh bulan), shalat malamnya, malam ar-Ragha'ib, dan kisah Isa dengan ahli ibadah enam ratus tahun sesuai teks."
+      },
+      {
+        "ke": 7,
+        "nilai": "benar",
+        "catatan": "p350-p351: lathifah huruf Rajab, nama al-Ashabb, al-Asham, Rajab, Rajam, dan pembagian tiga bulan sesuai teks."
+      }
+    ],
+    "independen": {
+      "penilai": "agen pemeriksa-konten (claude-sonnet-5-5), konteks segar",
+      "tanggal": "2026-12-09",
+      "draf_sha256": "a3793f014d9ba6b266d7dfd93bd655581959e070dfc4bc2916a9721b728c0498",
+      "nilai": [
+        {
+          "ke": 1,
+          "nilai": "benar",
+          "catatan": "Doa, nukilan ar-Raudhah, as-Subki, puasa Kamis pertama, dan zikir sesuai teks."
+        },
+        {
+          "ke": 2,
+          "nilai": "benar",
+          "catatan": "Rincian pahala per hari dan komentar penulis tentang hari ke-19 sesuai teks."
+        },
+        {
+          "ke": 3,
+          "nilai": "benar",
+          "catatan": "Qaul qadim asy-Syafi`i, ucapan Izzuddin, dan koreksi atas nukilan al-Bahr sesuai teks."
+        },
+        {
+          "ke": 4,
+          "nilai": "benar",
+          "catatan": "Kisah Tsauban, panggilan pada hari kiamat, dan pengganti bagi yang tak mampu sesuai teks."
+        },
+        {
+          "ke": 5,
+          "nilai": "benar",
+          "catatan": "Riwayat Adam, `Uyun al-Majalis, Muqatil, dan Wahb sesuai teks."
+        },
+        {
+          "ke": 6,
+          "nilai": "benar",
+          "catatan": "Hari ke-27, malam ar-Ragha`ib, dan kisah Isa sesuai teks."
+        },
+        {
+          "ke": 7,
+          "nilai": "benar",
+          "catatan": "Makna huruf dan nama-nama Rajab sesuai teks."
+        }
+      ],
+      "laporan": "Kurang dicatat; boleh terbit (pedoman redaksi lapis 3)"
+    },
+    "kode": {
+      "aturan": "konten@1",
+      "lolos": true,
+      "sumber_sha256": "6abc5fd28570ed9ad96e098f0f1ea5679bee5f2edd13c099fe771ff7d9477dfc",
+      "draf_sha256": "a3793f014d9ba6b266d7dfd93bd655581959e070dfc4bc2916a9721b728c0498",
+      "waktu": "2026-12-09T01:33:35.456Z"
+    }
+  },
+  "jenis": "intisari-bab",
   "isi": {
     "inti": "Ash-Shafuri menghimpun doa, riwayat pahala, dan pendapat ulama tentang bulan Rajab dan puasanya, kebanyakan dari al-Ghunyah dan kitab-kitab nasihat, disertai koreksinya atas sebuah nukilan tentang bulan haram terbaik.",
     "ringkasan": "Penulis membuka dengan doa malam pertama Rajab dari al-Ghunyah Syaikh Abdul Qadir al-Kailani, lalu menyusun faedah-faedah: riwayat pahala puasa Rajab menurut jumlah hari, kisah Tsauban di pekuburan, pendapat asy-Syafi'i dan Izzuddin bin Abdussalam tentang puasa Rajab, dan amalan bagi yang tidak mampu berpuasa. Ia menukil riwayat tentang pertengahan Rajab, malaikat di balik gunung Qaf, istighfar, hari kedua puluh tujuh, malam ar-Ragha'ib, dan kisah Nabi Isa as. dengan seorang ahli ibadah di dalam gunung. Ia menutup dengan lathifah tentang huruf dan nama-nama Rajab.",
     "gagasan": [
       {
         "judul": "Malam pertama Rajab termasuk malam terkabulnya doa, menurut kitab-kitab yang dinukil penulis",
-        "isi": "Ash-Shafuri menukil dari al-Ghunyah karya Syaikh Abdul Qadir al-Kailani sebuah doa untuk malam pertama Rajab yang memohon karunia Allah bagi hamba yang fakir kepada-Nya. Ia mencatat bahwa ar-Raudhah menghitung malam pertama Rajab di antara malam-malam yang doanya dikabulkan, dan menyebut dari as-Subki kisah seorang tokoh yang berdoa pada malam itu. Ia juga menukil dari Kitab al-Barakah riwayat tentang puasa Kamis pertama bulan Rajab, dan zikir tasbih seratus kali pada setiap sepuluh hari bulan itu.",
+        "isi": "Ash-Shafuri menukil dari al-Ghunyah karya Syaikh Abdul Qadir al-Kailani sebuah doa untuk malam pertama Rajab yang memohon karunia Allah bagi hamba yang fakir kepada-Nya. Ia mencatat bahwa ar-Raudhah menghitung malam pertama Rajab di antara malam-malam yang doanya dikabulkan, dan menyebut dari as-Subki kisah seorang tokoh yang berdoa pada malam itu. Ia juga menukil dari Kitab al-Barakah riwayat tentang puasa Kamis pertama bulan Rajab, dan zikir tasbih seratus kali setiap hari, dengan lafal yang berbeda pada tiap sepuluh hari bulan itu.",
         "sikap": "reported",
         "jenis": "idea",
         "dasar": [110000343],
@@ -49,7 +146,7 @@
         "isi": "Ash-Shafuri menukil kisah Tsauban ra.: Nabi saw. melewati pekuburan lalu menangis karena penghuninya diazab, dan bersabda bahwa seandainya mereka berpuasa sehari dan shalat semalam di bulan Rajab mereka tidak diazab. Ia menukil riwayat bahwa pada hari kiamat orang-orang yang berpuasa Rajab dipanggil lalu mengikuti cahaya menuju tempat yang disediakan, dan bahwa orang yang tidak mampu berpuasa Rajab dianjurkan bersedekah sepotong roti setiap hari, atau bila tidak mendapatkannya membaca tasbih tertentu.",
         "sikap": "reported",
         "jenis": "idea",
-        "dasar": [110000345, 110000346],
+        "dasar": [110000346],
         "soal": {
           "tanya": "Apa yang dianjurkan bagi orang yang tidak mampu berpuasa Rajab dalam riwayat yang dinukil penulis?",
           "jawab": "Bersedekah sepotong roti setiap hari, atau bila tidak ada, membaca tasbih tertentu."
@@ -60,7 +157,7 @@
         "isi": "Penulis menukil riwayat bahwa Nabi Adam as. bertanya tentang hari yang paling dicintai Allah, dan jawabannya pertengahan Rajab, sehingga siapa yang mendekatkan diri dengan puasa, shalat, dan sedekah pada hari itu akan diberi apa yang ia minta. Dari 'Uyun al-Majalis ia menukil bahwa pada malam pertengahan Rajab Nabi Musa as. diajak bicara dan Nabi Idris as. diangkat ke langit. Ia menukil pula Muqatil tentang bumi putih di balik gunung Qaf yang penuh malaikat yang memohonkan ampun bagi umat Nabi saw. setiap malam Rajab, dan Wahb bin Munabbih tentang istighfar tujuh puluh kali pagi dan petang.",
         "sikap": "reported",
         "jenis": "idea",
-        "dasar": [110000347, 110000348],
+        "dasar": [110000348],
         "soal": {
           "tanya": "Apa yang terjadi pada malam pertengahan Rajab menurut 'Uyun al-Majalis yang dinukil penulis?",
           "jawab": "Nabi Musa as. diajak bicara oleh Allah dan Nabi Idris as. diangkat ke langit."
@@ -91,60 +188,5 @@
     ],
     "kutipan": [],
     "istilah": []
-  },
-  "asal": {
-    "pembuat": "claude-code",
-    "model": "claude-opus-5-5",
-    "plugin": "surau-redaksi@0.2.3",
-    "skill": "intisari-bab@1",
-    "operator": "agen",
-    "dibuat": "2026-11-28T04:45:00+07:00"
-  },
-  "periksa": {
-    "mandiri": [
-      {
-        "ke": 1,
-        "nilai": "benar",
-        "catatan": "p343: doa malam pertama Rajab dari al-Ghunyah, ar-Raudhah tentang malam ijabah, as-Subki, Kamis pertama, dan zikir tiap sepuluh hari sesuai teks."
-      },
-      {
-        "ke": 2,
-        "nilai": "benar",
-        "catatan": "p343-p344: pahala per jumlah hari (satu, tiga, tujuh, delapan, dua puluh dicek) dari al-Ghunyah dan komentar penulis tentang hari kesembilan belas sesuai teks; catatan sumber tentang derajat riwayat tidak disalin."
-      },
-      {
-        "ke": 3,
-        "nilai": "benar",
-        "catatan": "p346: asy-Syafi'i qaul qadim, Izzuddin bin Abdussalam, bulan-bulan haram, dan koreksi penulis atas Ziyadat ar-Raudhah (yang di al-Bahr Muharram) sesuai teks; sikap penulis."
-      },
-      {
-        "ke": 4,
-        "nilai": "benar",
-        "catatan": "p345-p346: kisah Tsauban, panggilan ar-Rajabiyyun, dan anjuran sedekah roti atau tasbih bagi yang tak mampu puasa sesuai teks."
-      },
-      {
-        "ke": 5,
-        "nilai": "benar",
-        "catatan": "p347-p348: Adam dan pertengahan Rajab, 'Uyun al-Majalis (Musa diajak bicara, Idris diangkat), Muqatil, dan Wahb (tujuh puluh kali) sesuai teks."
-      },
-      {
-        "ke": 6,
-        "nilai": "benar",
-        "catatan": "p349-p350: puasa hari kedua puluh tujuh (enam puluh bulan), shalat malamnya, malam ar-Ragha'ib, dan kisah Isa dengan ahli ibadah enam ratus tahun sesuai teks."
-      },
-      {
-        "ke": 7,
-        "nilai": "benar",
-        "catatan": "p350-p351: lathifah huruf Rajab, nama al-Ashabb, al-Asham, Rajab, Rajam, dan pembagian tiga bulan sesuai teks."
-      }
-    ],
-    "independen": null,
-    "kode": {
-      "aturan": "konten@1",
-      "lolos": true,
-      "sumber_sha256": "6abc5fd28570ed9ad96e098f0f1ea5679bee5f2edd13c099fe771ff7d9477dfc",
-      "draf_sha256": "ae0509ee6b602b9199464dfb2c4b5ec9f93ac71cb89e65e483437e642098e81f",
-      "waktu": "2026-11-27T20:53:34.529Z"
-    }
   }
 }

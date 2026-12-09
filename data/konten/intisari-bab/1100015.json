@@ -1,12 +1,109 @@
 {
   "format": "surau-konten/1",
-  "jenis": "intisari-bab",
-  "lang": "id",
   "edition_id": 11,
   "section_id": 1100015,
+  "lang": "id",
   "versi": 1,
   "menggantikan": null,
-  "status": "draf",
+  "status": "siap",
+  "asal": {
+    "pembuat": "claude-code",
+    "model": "claude-opus-5-5",
+    "plugin": "surau-redaksi@0.2.3",
+    "skill": "intisari-bab@1",
+    "operator": "agen",
+    "dibuat": "2026-11-28T03:55:00+07:00"
+  },
+  "periksa": {
+    "mandiri": [
+      {
+        "ke": 1,
+        "nilai": "benar",
+        "catatan": "p188-p189: tafsir mayoritas ibadah = doa, catatan an-Naisaburi tentang tidak adanya perantara, riwayat pintu doa, doa paling mulia, senjata mukmin, dan doa yang disegerakan atau disimpan sesuai teks; isi ayat tidak diparafrasekan."
+      },
+      {
+        "ke": 2,
+        "nilai": "benar",
+        "catatan": "p189-p191: tujuh puluh doa dan amin malaikat, tiga doa mustajab, riwayat al-Bazzar soal orang berpuasa, doa Aisyah, malaikat penyeru malam, dan beda doa-permohonan sesuai; keterangan derajat sanad di teks tidak disalin."
+      },
+      {
+        "ke": 3,
+        "nilai": "benar",
+        "catatan": "p191-p193: shalat hajat, orang buta, dua kisah Musa, Wahb, Sufyan (Iblis), dan jawaban labbaik tiga kali bagi pendurhaka dalam dialog Musa (bukan ucapan Sufyan) sesuai teks."
+      },
+      {
+        "ke": 4,
+        "nilai": "benar",
+        "catatan": "p193-p196: syarat menurut ar-Razi, al-Ghazali, tiga nama pencipta, dan satu pendapat Ghafir (dunia), Ghafur (kubur), Ghaffar (kiamat) sesuai teks."
+      },
+      {
+        "ke": 5,
+        "nilai": "benar",
+        "catatan": "p197, p199: pernyataan penulis nama bukan yang dinamai dan dua alasannya, jawaban soal talak, keunggulan Adam, dan zikir sepuluh kali sesudah subuh sesuai; sikap author karena penulis sendiri menyebut pendapat lawan batil."
+      },
+      {
+        "ke": 6,
+        "nilai": "benar",
+        "catatan": "p199-p204: yang berdoa saat tersedak adalah si rahib sendiri; kisah pedagang, Zaid, tahanan al-Hajjaj, dan doa-doa lain sesuai teks."
+      },
+      {
+        "ke": 7,
+        "nilai": "benar",
+        "catatan": "p208-p215: pemikul Arsy dan Karkh (la hawla memberi kekuatan), Abu ad-Darda', Anas, definisi afiat dari Sahl, dan doa ampunan-afiat yang disebut paling utama sesuai teks; judul disesuaikan."
+      }
+    ],
+    "independen": {
+      "penilai": "agen pemeriksa-konten (claude-sonnet-5-5), konteks segar",
+      "tanggal": "2026-12-09",
+      "draf_sha256": "82059f7823af03b99807b80227d2c5ff5f4850227ed224a20f7a72875026a0bb",
+      "nilai": [
+        {
+          "ke": 1,
+          "nilai": "benar",
+          "catatan": "Tafsir ibadah sebagai doa dan riwayat keutamaan doa sesuai p188-189."
+        },
+        {
+          "ke": 2,
+          "nilai": "benar",
+          "catatan": "Doa mustajab, nama teragung, dan beda doa dengan permintaan sesuai p189-191."
+        },
+        {
+          "ke": 3,
+          "nilai": "benar",
+          "catatan": "Shalat hajat, kisah Musa, Wahb, dan Sufyan sesuai p191-193."
+        },
+        {
+          "ke": 4,
+          "nilai": "benar",
+          "catatan": "Syarat menurut ar-Razi dan uraian nama sesuai p193-196."
+        },
+        {
+          "ke": 5,
+          "nilai": "benar",
+          "catatan": "Sikap penulis tentang nama dan yang dinamai sesuai p197 dan p199."
+        },
+        {
+          "ke": 6,
+          "nilai": "benar",
+          "catatan": "Kisah-kisah keselamatan berkat doa sesuai p199-204."
+        },
+        {
+          "ke": 7,
+          "nilai": "benar",
+          "catatan": "Kisah zikir, doa penjagaan, dan afiat sesuai p208-215."
+        }
+      ],
+      "laporan": "Kurang dicatat; boleh terbit (pedoman redaksi lapis 3)"
+    },
+    "kode": {
+      "aturan": "konten@1",
+      "lolos": true,
+      "sumber_sha256": "0c0aa557b3e209ba3ae4a3f0dab0b89c6639b7a94b272a1ae0ba260269357201",
+      "draf_sha256": "82059f7823af03b99807b80227d2c5ff5f4850227ed224a20f7a72875026a0bb",
+      "waktu": "2026-12-09T01:31:45.628Z"
+    }
+  },
+  "jenis": "intisari-bab",
   "isi": {
     "inti": "Menurut riwayat, tafsir, dan kisah yang dihimpun ash-Shafuri, doa adalah ibadah yang tidak disia-siakan Allah, dan berdoa dengan nama-nama-Nya yang indah disebut membuka jalan keluar dari kesulitan.",
     "ringkasan": "Ash-Shafuri membuka bab dengan ayat dan tafsir yang menyamakan ibadah dengan doa, lalu menukil riwayat tentang keutamaan doa dan doa-doa yang dikabulkan. Ia menyebut shalat dan doa untuk hajat, kisah Nabi Musa as. tentang syarat doa, serta syarat dan makna nama-nama Allah yang indah, disertai masalah apakah nama sama dengan yang dinamai. Sesudahnya ia menukil banyak kisah orang yang selamat dari bahaya berkat doa, beberapa ramuan pengobatan dan penangkal, keutamaan zikir la hawla wa la quwwata illa billah, dan permohonan afiat sebagai doa yang paling utama.",
@@ -35,7 +132,7 @@
       },
       {
         "judul": "Doa tertolak bila hati tertuju kepada selain Allah, menurut kisah yang dinukil penulis",
-        "isi": "Penulis menukil riwayat shalat dua rakaat untuk hajat, shalat dua belas rakaat dengan bacaan tertentu, dan kisah orang buta yang diajari berwudhu, shalat dua rakaat, lalu berdoa dengan bertawasul kepada Nabi saw. Ia menukil kisah Nabi Musa as. tentang lelaki yang doanya tidak dikabulkan karena hanya mendoakan dirinya, dan lelaki yang menangis tetapi hatinya tertuju pada kambingnya. Wahb menyebut doa tanpa amal seperti busur tanpa tali. Sufyan ats-Tsauri berpesan agar dosa tidak menghalangi doa, sebab Allah mengabulkan permintaan Iblis, dan orang yang bermaksiat dijawab tiga kali karena bersandar pada kemurahan-Nya.",
+        "isi": "Penulis menukil riwayat shalat dua rakaat untuk hajat, shalat dua belas rakaat dengan bacaan tertentu, dan kisah orang buta yang diajari berwudhu, shalat dua rakaat, lalu berdoa dengan bertawasul kepada Nabi saw. Ia menukil kisah Nabi Musa as. tentang lelaki yang doanya tidak dikabulkan karena hanya mendoakan dirinya, dan lelaki yang menangis tetapi hatinya tertuju pada kambingnya. Wahb menyebut doa tanpa amal seperti busur tanpa tali. Sufyan ats-Tsauri berpesan agar dosa tidak menghalangi doa, sebab Allah mengabulkan permintaan Iblis. Dalam dialog Nabi Musa as., Allah menjawab labbaik tiga kali bagi orang yang bermaksiat karena ia bersandar pada kemurahan-Nya.",
         "sikap": "reported",
         "jenis": "idea",
         "dasar": [110000191, 110000192, 110000193],
@@ -46,7 +143,7 @@
       },
       {
         "judul": "Berdoa dengan nama Allah menuntut pengenalan maknanya, menurut ar-Razi yang dinukil penulis",
-        "isi": "Penulis menukil ar-Razi bahwa berdoa dengan nama-nama Allah yang indah punya syarat, yang terbaik menghadirkan keagungan ketuhanan dan kehinaan kehambaan serta mengetahui makna nama-nama itu. Ia lalu menguraikan makna sejumlah nama. Untuk al-Quddus ia menukil al-Ghazali yang enggan berkata bersih dari cacat karena kurang beradab. Al-Khaliq, al-Bari', dan al-Mushawwir, menurut al-Ghazali, tidak semakna, dengan perumpamaan pembuatan bangunan, sedangkan Allah tidak butuh siapa pun dalam ciptaan-Nya. Ia juga menukil perbedaan Ghafir, Ghafur, dan Ghaffar, salah satunya pengampun di dunia, di kubur, dan pada hari kiamat.",
+        "isi": "Penulis menukil ar-Razi bahwa berdoa dengan nama-nama Allah yang indah punya syarat, yang terbaik menghadirkan keagungan ketuhanan dan kehinaan kehambaan serta mengetahui makna nama-nama itu. Ia lalu menguraikan makna sejumlah nama. Untuk al-Quddus ia menukil al-Ghazali yang enggan berkata bersih dari cacat karena kurang beradab. Al-Khaliq, al-Bari', dan al-Mushawwir, menurut al-Ghazali, tidak semakna, dengan perumpamaan pembuatan bangunan, sedangkan Allah tidak butuh siapa pun dalam ciptaan-Nya. Ia juga menukil perbedaan Ghafir, Ghafur, dan Ghaffar; menurut satu pendapat, Ghafir di dunia, Ghafur di kubur, dan Ghaffar pada hari kiamat.",
         "sikap": "reported",
         "jenis": "idea",
         "dasar": [110000193, 110000194, 110000195, 110000196],
@@ -68,7 +165,7 @@
       },
       {
         "judul": "Banyak orang diselamatkan dari bahaya berkat doa, menurut kisah-kisah yang dinukil penulis",
-        "isi": "Penulis menukil kisah tawanan muslim yang berdoa saat seorang rahib tersedak, lalu air keluar dari batu dan kedua rahib masuk Islam, sementara tawanan itu disebut mati dalam kekafiran. Ia menukil kisah pedagang yang berseru Ya Mughits tiga kali hingga malaikat membunuh perampok, Zaid bin Haritsah yang diselamatkan dari orang munafik, dan tahanan al-Hajjaj yang belenggunya terlepas sesudah berzikir. Ia menyebut doa-doa yang dinukil dari Sa'id bin al-Musayyab, asy-Syafi'i di hadapan khalifah, Musa al-Kazhim yang dibebaskan Harun ar-Rasyid, dan pemuda yang selamat dengan doa Ya Qadim al-Ihsan lalu bertobat.",
+        "isi": "Penulis menukil kisah dua rahib yang dilayani tawanan muslim; ketika salah satunya tersedak, rahib itu berdoa dalam hati dengan dua ayat yang dihafal dari tawanan tersebut, lalu air keluar dari batu dan kedua rahib masuk Islam, sementara tawanan itu disebut mati dalam kekafiran. Ia menukil kisah pedagang yang berseru Ya Mughits tiga kali hingga malaikat membunuh perampok, Zaid bin Haritsah yang diselamatkan dari orang munafik, dan tahanan al-Hajjaj yang belenggunya terlepas sesudah berzikir. Ia menyebut doa-doa yang dinukil dari Sa'id bin al-Musayyab, asy-Syafi'i di hadapan khalifah, Musa al-Kazhim yang dibebaskan Harun ar-Rasyid, dan pemuda yang selamat dengan doa Ya Qadim al-Ihsan lalu bertobat.",
         "sikap": "reported",
         "jenis": "idea",
         "dasar": [110000199, 110000200, 110000201, 110000202, 110000203, 110000204],
@@ -78,7 +175,7 @@
         }
       },
       {
-        "judul": "Zikir la hawla dan permohonan afiat disebut pelindung utama, menurut riwayat yang dinukil",
+        "judul": "Zikir la hawla memberi kekuatan, memohon afiat doa utama, menurut riwayat dinukil",
         "isi": "Penulis menukil kisah para pemikul Arsy yang baru mampu memikulnya setelah mengucapkan la hawla wa la quwwata illa billah, dan penduduk kota Karkh yang menang atas delapan puluh ribu gajah dengan zikir yang sama. Ia menukil Abu ad-Darda' yang yakin rumahnya tidak terbakar karena doa pagi dan petang yang ia dengar dari Nabi saw., serta Anas yang tidak gentar kepada al-Hajjaj karena doa yang diajarkan beliau. Sahl bin Abdullah menyebut afiat berarti Allah tidak menyerahkan hamba kepada dirinya sendiri, dan riwayat yang dinukil menyebut memohon ampunan dan afiat di dunia dan akhirat sebagai doa yang paling utama.",
         "sikap": "reported",
         "jenis": "idea",
@@ -91,60 +188,5 @@
     ],
     "kutipan": [],
     "istilah": []
-  },
-  "asal": {
-    "pembuat": "claude-code",
-    "model": "claude-opus-5-5",
-    "plugin": "surau-redaksi@0.2.3",
-    "skill": "intisari-bab@1",
-    "operator": "agen",
-    "dibuat": "2026-11-28T03:55:00+07:00"
-  },
-  "periksa": {
-    "mandiri": [
-      {
-        "ke": 1,
-        "nilai": "benar",
-        "catatan": "p188-p189: tafsir mayoritas ibadah = doa, catatan an-Naisaburi tentang tidak adanya perantara, riwayat pintu doa, doa paling mulia, senjata mukmin, dan doa yang disegerakan atau disimpan sesuai teks; isi ayat tidak diparafrasekan."
-      },
-      {
-        "ke": 2,
-        "nilai": "benar",
-        "catatan": "p189-p191: tujuh puluh doa dan amin malaikat, tiga doa mustajab, riwayat al-Bazzar soal orang berpuasa, doa Aisyah, malaikat penyeru malam, dan beda doa-permohonan sesuai; keterangan derajat sanad di teks tidak disalin."
-      },
-      {
-        "ke": 3,
-        "nilai": "benar",
-        "catatan": "p191-p193: shalat hajat dua rakaat, dua belas rakaat, orang buta, dua kisah Musa, ucapan Wahb dan Sufyan, serta jawaban tiga kali bagi pendosa karena bersandar pada kemurahan Allah sesuai teks."
-      },
-      {
-        "ke": 4,
-        "nilai": "benar",
-        "catatan": "p193-p196: syarat menurut ar-Razi, keengganan al-Ghazali menyebut bersih dari cacat, beda al-Khaliq/al-Bari'/al-Mushawwir, dan pembagian Ghafir/Ghafur/Ghaffar (sebagai satu pendapat) sesuai teks."
-      },
-      {
-        "ke": 5,
-        "nilai": "benar",
-        "catatan": "p197, p199: pernyataan penulis nama bukan yang dinamai dan dua alasannya, jawaban soal talak, keunggulan Adam, dan zikir sepuluh kali sesudah subuh sesuai; sikap author karena penulis sendiri menyebut pendapat lawan batil."
-      },
-      {
-        "ke": 6,
-        "nilai": "benar",
-        "catatan": "p199-p204: kisah tawanan dan dua rahib (termasuk akhir buruk tawanan), pedagang dan perampok, Zaid bin Haritsah, tahanan al-Hajjaj, Ibnu al-Musayyab, asy-Syafi'i, al-Kazhim, dan pemuda Ya Qadim al-Ihsan sesuai; disajikan sebagai kisah yang dinukil."
-      },
-      {
-        "ke": 7,
-        "nilai": "benar",
-        "catatan": "p208-p215: pemikul Arsy, delapan puluh ribu gajah Karkh, Abu ad-Darda', Anas dan al-Hajjaj, definisi afiat dari Sahl, dan doa ampunan-afiat yang utama sesuai teks; resep pengobatan sengaja tidak dijadikan gagasan."
-      }
-    ],
-    "independen": null,
-    "kode": {
-      "aturan": "konten@1",
-      "lolos": true,
-      "sumber_sha256": "0c0aa557b3e209ba3ae4a3f0dab0b89c6639b7a94b272a1ae0ba260269357201",
-      "draf_sha256": "f614a8f4a886d314a740c941ad1e1b61827f8593b26f896ef5d2c1f6b9253724",
-      "waktu": "2026-11-27T20:47:30.802Z"
-    }
   }
 }

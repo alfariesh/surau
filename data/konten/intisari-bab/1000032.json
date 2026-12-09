@@ -5,7 +5,7 @@
   "lang": "id",
   "versi": 1,
   "menggantikan": null,
-  "status": "draf",
+  "status": "siap",
   "asal": {
     "pembuat": "claude-code",
     "model": "claude-opus-5-5",
@@ -47,7 +47,44 @@
         "catatan": "p393-p401: hak penerima gadai saat jatuh tempo, didahulukan atas kreditor lain, hakim memaksa dan menjual, biaya pada pemilik, larangan tindakan penggadai, perselisihan dibenarkan penggadai sesuai."
       }
     ],
-    "independen": null,
+    "independen": {
+      "penilai": "agen pemeriksa-konten (claude-sonnet-5-5), konteks segar",
+      "tanggal": "2026-12-09",
+      "draf_sha256": "2574f278987251e23290ec04df09351e711db97ffc334ded848a3e5cd610eab2",
+      "nilai": [
+        {
+          "ke": 1,
+          "nilai": "kurang",
+          "catatan": "Haramnya meminjam bagi yang tak berharap mampu membayar kehilangan batasan 'bukan orang terdesak'."
+        },
+        {
+          "ke": 2,
+          "nilai": "kurang",
+          "catatan": "Jawaban soal memakai alasan yang di teks khusus untuk peminjam yang masih kecil."
+        },
+        {
+          "ke": 3,
+          "nilai": "benar",
+          "catatan": "Kepemilikan, pengembalian, dan manfaat bersyarat sesuai."
+        },
+        {
+          "ke": 4,
+          "nilai": "kurang",
+          "catatan": "Dasar tidak memuat paragraf sebagian syarat barang gadai dan utang."
+        },
+        {
+          "ke": 5,
+          "nilai": "kurang",
+          "catatan": "Dasar tidak memuat paragraf klaim rusak, dan syaratnya tidak disebut."
+        },
+        {
+          "ke": 6,
+          "nilai": "benar",
+          "catatan": "Penjualan oleh hakim, biaya, larangan, dan sengketa sesuai."
+        }
+      ],
+      "laporan": "Tidak ada pembalikan makna; batasan dan dasar perlu dirapikan."
+    },
     "kode": {
       "aturan": "konten@1",
       "lolos": true,

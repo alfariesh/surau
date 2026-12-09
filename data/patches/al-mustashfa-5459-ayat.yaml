@@ -1,0 +1,276 @@
+# Patch ayat al-Mustashfa (ADR-133, ADR-134): kutipan {…} 2–3 kata yang disaring pencocok, dipastikan
+# kode dari rujukan [surah: ayat] yang tercetak sesudahnya. Tanpa teks kitab; ingest mencocokkan ulang setiap entri.
+shamela_book: 5459
+ayat:
+  - passage_id: 120000633
+    char_start: 1001
+    char_end: 1018
+    span_sha256: 2c11eb7e9e84c39b117f9afb6ed1f66144ebc4ac43aea84baf0560f58845568d
+    surah: 33
+    ayah_from: 57
+    ayah_to: 57
+    sumber: sitasi-cetak-2026-12-09
+  - passage_id: 120001436
+    char_start: 29
+    char_end: 52
+    span_sha256: b927181fb2f63c7e745ab36f782a998aa7b2ff47a8fc1c1417e7995ce64ad890
+    surah: 6
+    ayah_from: 90
+    ayah_to: 90
+    sumber: sitasi-cetak-2026-12-09
+  - passage_id: 120001601
+    char_start: 225
+    char_end: 246
+    span_sha256: 3343d22e8aaba5311047ba83cbb5d923dc1e559977e743e0f187147b9b09ae8a
+    surah: 12
+    ayah_from: 82
+    ayah_to: 82
+    sumber: sitasi-cetak-2026-12-09
+  - passage_id: 120001650
+    char_start: 667
+    char_end: 693
+    span_sha256: e946eaf0d4a3bb4a1d3775bba47868dd8a3c58adc9599948d16a487ca594b35d
+    surah: 9
+    ayah_from: 5
+    ayah_to: 5
+    sumber: sitasi-cetak-2026-12-09
+  - passage_id: 120001657
+    char_start: 539
+    char_end: 561
+    span_sha256: 77c985dc9f9a9c47a6341e62750e33fd8e93d91e2ddff48e8f4dfc8318d4f22c
+    surah: 2
+    ayah_from: 43
+    ayah_to: 43
+    sumber: sitasi-cetak-2026-12-09
+  - passage_id: 120001657
+    char_start: 898
+    char_end: 916
+    span_sha256: 77d7726af31cd140e291faa05ad57219d2147ace127d208c18e4d1c3cb849dab
+    surah: 2
+    ayah_from: 43
+    ayah_to: 43
+    sumber: sitasi-cetak-2026-12-09
+  - passage_id: 120001667
+    char_start: 279
+    char_end: 305
+    span_sha256: e946eaf0d4a3bb4a1d3775bba47868dd8a3c58adc9599948d16a487ca594b35d
+    surah: 9
+    ayah_from: 5
+    ayah_to: 5
+    sumber: sitasi-cetak-2026-12-09
+  - passage_id: 120001675
+    char_start: 1079
+    char_end: 1105
+    span_sha256: e946eaf0d4a3bb4a1d3775bba47868dd8a3c58adc9599948d16a487ca594b35d
+    surah: 9
+    ayah_from: 5
+    ayah_to: 5
+    sumber: sitasi-cetak-2026-12-09
+  - passage_id: 120001704
+    char_start: 413
+    char_end: 431
+    span_sha256: 77d7726af31cd140e291faa05ad57219d2147ace127d208c18e4d1c3cb849dab
+    surah: 2
+    ayah_from: 43
+    ayah_to: 43
+    sumber: sitasi-cetak-2026-12-09
+  - passage_id: 120001761
+    char_start: 868
+    char_end: 885
+    span_sha256: c8cba369f3e0320336c498b35c089b0679db987314e9b85d511918ee78b5493c
+    surah: 17
+    ayah_from: 78
+    ayah_to: 78
+    sumber: sitasi-cetak-2026-12-09
+  - passage_id: 120001761
+    char_start: 1627
+    char_end: 1647
+    span_sha256: cb42ff937fd8532a54cc8b385c8892799a787f941ff8a9d8529d68f9329ece3a
+    surah: 77
+    ayah_from: 46
+    ayah_to: 46
+    sumber: sitasi-cetak-2026-12-09
+  - passage_id: 120001763
+    char_start: 40
+    char_end: 54
+    span_sha256: 2795b476d3b59a139cc3c9640fe807ae568776da9a4d78025db2ba089860e724
+    surah: 2
+    ayah_from: 117
+    ayah_to: 117
+    sumber: sitasi-cetak-2026-12-09
+  - passage_id: 120001793
+    char_start: 635
+    char_end: 662
+    span_sha256: f842292472ba05dbf5d892e1d51806315577f436ed00c25e3ccb59cf0f4ffb58
+    surah: 2
+    ayah_from: 282
+    ayah_to: 282
+    sumber: sitasi-cetak-2026-12-09
+  - passage_id: 120001799
+    char_start: 362
+    char_end: 387
+    span_sha256: f8986649f21cbc603e099b0d9310df251c78f1dffea07851ebae3f100e029d44
+    surah: 17
+    ayah_from: 32
+    ayah_to: 32
+    sumber: sitasi-cetak-2026-12-09
+  - passage_id: 120001817
+    char_start: 80
+    char_end: 106
+    span_sha256: e946eaf0d4a3bb4a1d3775bba47868dd8a3c58adc9599948d16a487ca594b35d
+    surah: 9
+    ayah_from: 5
+    ayah_to: 5
+    sumber: sitasi-cetak-2026-12-09
+  - passage_id: 120001912
+    char_start: 174
+    char_end: 201
+    span_sha256: e9eaf6765b9a6ac54edf30ee50bf558172d7c6bdd1a75760c52dc2d8decbc19f
+    surah: 5
+    ayah_from: 38
+    ayah_to: 38
+    sumber: sitasi-cetak-2026-12-09
+  - passage_id: 120001933
+    char_start: 237
+    char_end: 261
+    span_sha256: 623a1f5c5e838c18056b003197ca27524895b824f6c62eb05e4afb91186af276
+    surah: 24
+    ayah_from: 2
+    ayah_to: 2
+    sumber: sitasi-cetak-2026-12-09
+  - passage_id: 120001933
+    char_start: 280
+    char_end: 307
+    span_sha256: e9eaf6765b9a6ac54edf30ee50bf558172d7c6bdd1a75760c52dc2d8decbc19f
+    surah: 5
+    ayah_from: 38
+    ayah_to: 38
+    sumber: sitasi-cetak-2026-12-09
+  - passage_id: 120001989
+    char_start: 960
+    char_end: 972
+    span_sha256: 900b5c484f583345f7b111cd7e1c39743d2c50aa524056a46d5f67d8a7ca65e3
+    surah: 39
+    ayah_from: 53
+    ayah_to: 53
+    sumber: sitasi-cetak-2026-12-09
+  - passage_id: 120001989
+    char_start: 995
+    char_end: 1017
+    span_sha256: 8c85c63acdf839fb8b36005a0bfc253903b507d7719e9b3363c5dce3fad374bd
+    surah: 24
+    ayah_from: 31
+    ayah_to: 31
+    sumber: sitasi-cetak-2026-12-09
+  - passage_id: 120002026
+    char_start: 58
+    char_end: 79
+    span_sha256: d3ebda9a83baab5193a42371f29113462952055213b54a4d0c079b6cf8ff6953
+    surah: 22
+    ayah_from: 77
+    ayah_to: 77
+    sumber: sitasi-cetak-2026-12-09
+  - passage_id: 120002038
+    char_start: 648
+    char_end: 667
+    span_sha256: f3decfe2525d69f43a52f96b4ab730301c00ee4a31612b6b3986add1928da63d
+    surah: 49
+    ayah_from: 9
+    ayah_to: 9
+    sumber: sitasi-cetak-2026-12-09
+  - passage_id: 120002048
+    char_start: 431
+    char_end: 457
+    span_sha256: c71161c4980557521fb86a915e1c1175079a9fe1da92cbe1a63b9198223e6203
+    surah: 9
+    ayah_from: 5
+    ayah_to: 5
+    sumber: sitasi-cetak-2026-12-09
+  - passage_id: 120002048
+    char_start: 477
+    char_end: 504
+    span_sha256: e9eaf6765b9a6ac54edf30ee50bf558172d7c6bdd1a75760c52dc2d8decbc19f
+    surah: 5
+    ayah_from: 38
+    ayah_to: 38
+    sumber: sitasi-cetak-2026-12-09
+  - passage_id: 120002048
+    char_start: 526
+    char_end: 550
+    span_sha256: 623a1f5c5e838c18056b003197ca27524895b824f6c62eb05e4afb91186af276
+    surah: 24
+    ayah_from: 2
+    ayah_to: 2
+    sumber: sitasi-cetak-2026-12-09
+  - passage_id: 120002048
+    char_start: 564
+    char_end: 584
+    span_sha256: 7536b6d13a9fb9b65b5d5375f4b468d2b8410f48c579dddbc405d75b6eb051b3
+    surah: 4
+    ayah_from: 11
+    ayah_to: 11
+    sumber: sitasi-cetak-2026-12-09
+  - passage_id: 120002054
+    char_start: 423
+    char_end: 443
+    span_sha256: 3faa54aba9f0797a0bf86d1f200864519fbb93857cc30635ef1901b0889b17d9
+    surah: 4
+    ayah_from: 92
+    ayah_to: 92
+    sumber: sitasi-cetak-2026-12-09
+  - passage_id: 120002089
+    char_start: 268
+    char_end: 294
+    span_sha256: c71161c4980557521fb86a915e1c1175079a9fe1da92cbe1a63b9198223e6203
+    surah: 9
+    ayah_from: 5
+    ayah_to: 5
+    sumber: sitasi-cetak-2026-12-09
+  - passage_id: 120002109
+    char_start: 53
+    char_end: 75
+    span_sha256: e8d856d0881994e518d31de0a29c08b48496981c1a3b8f6480e0df34e1ca7011
+    surah: 23
+    ayah_from: 14
+    ayah_to: 14
+    sumber: sitasi-cetak-2026-12-09
+  - passage_id: 120002133
+    char_start: 593
+    char_end: 613
+    span_sha256: 3faa54aba9f0797a0bf86d1f200864519fbb93857cc30635ef1901b0889b17d9
+    surah: 4
+    ayah_from: 92
+    ayah_to: 92
+    sumber: sitasi-cetak-2026-12-09
+  - passage_id: 120002154
+    char_start: 133
+    char_end: 147
+    span_sha256: 50c6ce0dc98b7e6391d537825c3d75dd51b73261ccb014876afb7a8a3492a2da
+    surah: 15
+    ayah_from: 31
+    ayah_to: 31
+    sumber: sitasi-cetak-2026-12-09
+  - passage_id: 120002188
+    char_start: 366
+    char_end: 386
+    span_sha256: 3faa54aba9f0797a0bf86d1f200864519fbb93857cc30635ef1901b0889b17d9
+    surah: 4
+    ayah_from: 92
+    ayah_to: 92
+    sumber: sitasi-cetak-2026-12-09
+  - passage_id: 120002198
+    char_start: 20
+    char_end: 41
+    span_sha256: 3343d22e8aaba5311047ba83cbb5d923dc1e559977e743e0f187147b9b09ae8a
+    surah: 12
+    ayah_from: 82
+    ayah_to: 82
+    sumber: sitasi-cetak-2026-12-09
+  - passage_id: 120002273
+    char_start: 211
+    char_end: 237
+    span_sha256: c71161c4980557521fb86a915e1c1175079a9fe1da92cbe1a63b9198223e6203
+    surah: 9
+    ayah_from: 5
+    ayah_to: 5
+    sumber: sitasi-cetak-2026-12-09

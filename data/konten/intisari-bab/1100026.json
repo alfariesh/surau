@@ -1,12 +1,109 @@
 {
   "format": "surau-konten/1",
-  "jenis": "intisari-bab",
-  "lang": "id",
   "edition_id": 11,
   "section_id": 1100026,
+  "lang": "id",
   "versi": 1,
   "menggantikan": null,
-  "status": "draf",
+  "status": "siap",
+  "asal": {
+    "pembuat": "claude-code",
+    "model": "claude-opus-5-5",
+    "plugin": "surau-redaksi@0.2.3",
+    "skill": "intisari-bab@1",
+    "operator": "agen",
+    "dibuat": "2026-11-28T04:55:00+07:00"
+  },
+  "periksa": {
+    "mandiri": [
+      {
+        "ke": 1,
+        "nilai": "benar",
+        "catatan": "p359: ucapan Ja'far dari al-Qazwini (hari tanggal lima sama dengan hari pertama tahun berikut), doa hilal, dan komentar penulis mengapa faedah itu ditaruh di bab Ramadhan sesuai teks; sikap penulis."
+      },
+      {
+        "ke": 2,
+        "nilai": "benar",
+        "catatan": "p359: niat setiap malam menurut dua imam, Abu Hanifah sampai zawal, Malik satu niat, ar-Raudhah, dan keraguan niat sesuai teks."
+      },
+      {
+        "ke": 3,
+        "nilai": "benar",
+        "catatan": "p359-p361: ucapan Ali, dua kegembiraan, pahala amal di Ramadhan, Ramadhan bermahkota, dan hati tahun sesuai teks."
+      },
+      {
+        "ke": 4,
+        "nilai": "benar",
+        "catatan": "p360: lathifah sumpah talak, jawaban Abu Hanifah, dan komentar penulis menurut asy-Syafi'i (keluar permukiman sebelum fajar; menahan diri, qadha, kafarat) sesuai teks; rincian urutan kafarat tidak disalin karena diragukan."
+      },
+      {
+        "ke": 5,
+        "nilai": "benar",
+        "catatan": "p361-p364: malaikat Sidratul Muntaha, pintu langit, munajat Musa, Ibnu al-Jauzi (Yusuf dan dua belas bulan), dan kisah Majusi sesuai teks."
+      },
+      {
+        "ke": 6,
+        "nilai": "benar",
+        "catatan": "p363, p365-p366: qadha puasa bukan shalat, Syarh al-Muhadzdzab, kisah Hawa, dan darah kuat-lemah bagi yang pertama kali haid sesuai teks; hanya dua batas darah kuat yang disebut, rumusan syarat ketiga di naskah diragukan sehingga tidak disalin."
+      },
+      {
+        "ke": 7,
+        "nilai": "benar",
+        "catatan": "p367-p370: tarawih dua puluh rakaat, menyegerakan berbuka, mengakhirkan sahur, kurma, keberkahan sahur, huruf dan nama Ramadhan, dan zakat fitrah satu sha' sesuai teks."
+      }
+    ],
+    "independen": {
+      "penilai": "agen pemeriksa-konten (claude-sonnet-5-5), konteks segar",
+      "tanggal": "2026-12-09",
+      "draf_sha256": "ef0d2a60b02087df03cc8efd56e9101e2dfdddbe0069a98a065d4e9665bee89a",
+      "nilai": [
+        {
+          "ke": 1,
+          "nilai": "benar",
+          "catatan": "Ucapan Ja`far, doa hilal, dan alasan penulis sesuai teks."
+        },
+        {
+          "ke": 2,
+          "nilai": "benar",
+          "catatan": "Perbedaan waktu niat dan masalah ragu sesuai teks."
+        },
+        {
+          "ke": 3,
+          "nilai": "benar",
+          "catatan": "Ucapan Ali, dua kegembiraan, dan riwayat pahala sesuai teks."
+        },
+        {
+          "ke": 4,
+          "nilai": "benar",
+          "catatan": "Kisah sumpah talak dan komentar penulis menurut asy-Syafi`i sesuai teks."
+        },
+        {
+          "ke": 5,
+          "nilai": "benar",
+          "catatan": "Riwayat malaikat, Musa, Ibnu al-Jauzi, dan kisah Majusi sesuai teks."
+        },
+        {
+          "ke": 6,
+          "nilai": "benar",
+          "catatan": "Qadha haid, Syarh al-Muhadzdzab, kisah Hawa, dan syarat darah kuat sesuai teks."
+        },
+        {
+          "ke": 7,
+          "nilai": "benar",
+          "catatan": "Tarawih, berbuka, sahur, makna Ramadhan, dan zakat fitrah sesuai teks."
+        }
+      ],
+      "laporan": "Kurang dicatat; boleh terbit (pedoman redaksi lapis 3)"
+    },
+    "kode": {
+      "aturan": "konten@1",
+      "lolos": true,
+      "sumber_sha256": "d928816113f75b080f954c493d45fd5d07b3a2430a9bdefc287af8b9c7ecfd98",
+      "draf_sha256": "ef0d2a60b02087df03cc8efd56e9101e2dfdddbe0069a98a065d4e9665bee89a",
+      "waktu": "2026-12-09T01:33:35.749Z"
+    }
+  },
+  "jenis": "intisari-bab",
   "isi": {
     "inti": "Ash-Shafuri menghimpun faedah, masalah fikih, dan riwayat tentang Ramadhan: melihat hilal, niat puasa, keutamaan amal di dalamnya, hukum haid, tarawih, berbuka, sahur, dan zakat fitrah.",
     "ringkasan": "Penulis membuka dengan faedah tentang hilal dan doa melihatnya, lalu masalah talak yang digantungkan pada melihat hilal dan masalah niat puasa. Ia menukil riwayat tentang pahala amal di bulan Ramadhan, sebuah lathifah tentang sumpah talak yang dijawab Abu Hanifah beserta komentarnya, dan banyak riwayat tentang malaikat, pintu langit, Nabi Musa as., serta kedudukan Ramadhan di antara bulan-bulan. Disusul masalah haid dan nifas, tarawih dan tayamum, faedah tentang berbuka dan sahur, makna nama Ramadhan, dan zakat fitrah.",
@@ -46,7 +143,7 @@
       },
       {
         "judul": "Sumpah talak menggauli istri siang Ramadhan dijawab Abu Hanifah, lalu dikomentari penulis",
-        "isi": "Penulis menyebut kisah seorang lelaki yang bersumpah talak akan menggauli istrinya di siang Ramadhan, sementara para ulama tidak menemukan jalan keluarnya, lalu Abu Hanifah menyarankan agar ia bepergian bersama istrinya dan menggaulinya dalam perjalanan. Penulis berkomentar bahwa menurut asy-Syafi'i hukum itu berlaku bila keduanya meninggalkan permukiman sebelum fajar; bila tidak, ia wajib menahan diri, mengqadha, dan membayar kafarat: membebaskan budak, bila tidak mampu memberi makan enam puluh orang miskin, bila tidak mampu berpuasa dua bulan berturut-turut.",
+        "isi": "Penulis menyebut kisah seorang lelaki yang bersumpah talak akan menggauli istrinya di siang Ramadhan, sementara para ulama tidak menemukan jalan keluarnya, lalu Abu Hanifah menyarankan agar ia bepergian bersama istrinya dan menggaulinya dalam perjalanan. Penulis berkomentar bahwa menurut asy-Syafi'i hukum itu berlaku bila keduanya meninggalkan permukiman sebelum fajar; bila tidak, ia wajib menahan diri, mengqadha, dan membayar kafarat.",
         "sikap": "author",
         "jenis": "idea",
         "dasar": [110000360],
@@ -68,7 +165,7 @@
       },
       {
         "judul": "Perempuan haid mengqadha puasa tetapi tidak shalat, menurut penjelasan penulis dan Syarh al-Muhadzdzab",
-        "isi": "Penulis menyebut bahwa perempuan haid mengqadha puasa tetapi tidak mengqadha shalat karena shalat banyak, dan menukil Syarh al-Muhadzdzab bahwa gugurnya shalat bagi perempuan haid adalah azimah, bukan rukhsah, sedangkan syariat lebih memperhatikan puasa sehingga mewajibkan qadhanya. Ia menukil pula kisah Hawa dari at-Tatarkhaniyyah. Dalam masalah-masalah yang ia sebut penting, ia merinci darah haid: darah yang kuat dihitung haid dan yang lemah istihadhah dengan tiga syarat, yaitu yang kuat tidak kurang dari sehari semalam, tidak lebih dari lima belas hari, dan yang lemah tidak kurang dari lima belas hari.",
+        "isi": "Penulis menyebut bahwa perempuan haid mengqadha puasa tetapi tidak mengqadha shalat karena shalat banyak, dan menukil Syarh al-Muhadzdzab bahwa gugurnya shalat bagi perempuan haid adalah azimah, bukan rukhsah, sedangkan syariat lebih memperhatikan puasa sehingga mewajibkan qadhanya. Ia menukil pula kisah Hawa dari at-Tatarkhaniyyah. Dalam masalah-masalah yang ia sebut penting, ia merinci bahwa bagi perempuan yang pertama kali haid dan melihat darah dua warna atau lebih, darah yang kuat dihitung haid dan yang lemah istihadhah dengan tiga syarat, di antaranya yang kuat tidak kurang dari sehari semalam dan tidak lebih dari lima belas hari.",
         "sikap": "author",
         "jenis": "idea",
         "dasar": [110000363, 110000365, 110000366],
@@ -79,7 +176,7 @@
       },
       {
         "judul": "Menyegerakan berbuka dan mengakhirkan sahur dicintai, menurut riwayat dan para ulama yang dinukil penulis",
-        "isi": "Penulis menukil para ulama bahwa yang dimaksud qiyam Ramadhan ialah shalat tarawih, dua puluh rakaat dengan salam setiap dua rakaat, dan menyebut beberapa masalah tarawih dan tayamum. Ia menukil sabda bahwa manusia tetap dalam kebaikan selama menyegerakan berbuka, anjuran berbuka dengan kurma atau air, dan keberkahan sahur. Ia menyebut bahwa huruf-huruf Ramadhan menunjuk ridha, ampunan, jaminan, kasih, dan anugerah Allah, bahwa Ramadhan dinamai demikian karena membakar dosa, dan menukil bahwa Ramadhan menggantung di antara langit dan bumi sampai ditunaikan zakat fitrah, yaitu satu sha' makanan pokok negeri.",
+        "isi": "Penulis menukil para ulama bahwa yang dimaksud qiyam Ramadhan ialah shalat tarawih, dua puluh rakaat dengan salam setiap dua rakaat, dan menyebut beberapa masalah tarawih dan tayamum. Ia menukil sabda bahwa manusia tetap dalam kebaikan selama menyegerakan berbuka, sabda bahwa menyegerakan berbuka dan mengakhirkan sahur termasuk hal yang dicintai Allah, anjuran berbuka dengan kurma atau air, dan keberkahan sahur. Ia menyebut bahwa huruf-huruf Ramadhan menunjuk ridha, ampunan, jaminan, kasih, dan anugerah Allah, bahwa Ramadhan dinamai demikian karena membakar dosa, dan menukil bahwa Ramadhan menggantung di antara langit dan bumi sampai ditunaikan zakat fitrah, yaitu satu sha' makanan pokok negeri.",
         "sikap": "reported",
         "jenis": "idea",
         "dasar": [110000367, 110000368, 110000369, 110000370],
@@ -91,60 +188,5 @@
     ],
     "kutipan": [],
     "istilah": []
-  },
-  "asal": {
-    "pembuat": "claude-code",
-    "model": "claude-opus-5-5",
-    "plugin": "surau-redaksi@0.2.3",
-    "skill": "intisari-bab@1",
-    "operator": "agen",
-    "dibuat": "2026-11-28T04:55:00+07:00"
-  },
-  "periksa": {
-    "mandiri": [
-      {
-        "ke": 1,
-        "nilai": "benar",
-        "catatan": "p359: ucapan Ja'far dari al-Qazwini (hari tanggal lima sama dengan hari pertama tahun berikut), doa hilal, dan komentar penulis mengapa faedah itu ditaruh di bab Ramadhan sesuai teks; sikap penulis."
-      },
-      {
-        "ke": 2,
-        "nilai": "benar",
-        "catatan": "p359: niat setiap malam menurut dua imam, Abu Hanifah sampai zawal, Malik satu niat, ar-Raudhah, dan keraguan niat sesuai teks."
-      },
-      {
-        "ke": 3,
-        "nilai": "benar",
-        "catatan": "p359-p361: ucapan Ali, dua kegembiraan, pahala amal di Ramadhan, Ramadhan bermahkota, dan hati tahun sesuai teks."
-      },
-      {
-        "ke": 4,
-        "nilai": "benar",
-        "catatan": "p360: lathifah sumpah talak, jawaban Abu Hanifah, dan komentar penulis menurut asy-Syafi'i (keluar permukiman sebelum fajar, urutan kafarat) sesuai teks; sikap penulis."
-      },
-      {
-        "ke": 5,
-        "nilai": "benar",
-        "catatan": "p361-p364: malaikat Sidratul Muntaha, pintu langit, munajat Musa, Ibnu al-Jauzi (Yusuf dan dua belas bulan), dan kisah Majusi sesuai teks."
-      },
-      {
-        "ke": 6,
-        "nilai": "benar",
-        "catatan": "p363, p365-p366: qadha puasa bukan shalat bagi haid, Syarh al-Muhadzdzab (azimah), kisah Hawa, dan tiga syarat darah kuat (sehari semalam, lima belas hari, lemah tidak kurang lima belas) sesuai teks."
-      },
-      {
-        "ke": 7,
-        "nilai": "benar",
-        "catatan": "p367-p370: tarawih dua puluh rakaat menurut para ulama, menyegerakan berbuka, kurma, sahur, huruf dan makna nama Ramadhan, dan zakat fitrah satu sha' sesuai teks; penilaian sanad ar-Ruyani tidak disalin."
-      }
-    ],
-    "independen": null,
-    "kode": {
-      "aturan": "konten@1",
-      "lolos": true,
-      "sumber_sha256": "d928816113f75b080f954c493d45fd5d07b3a2430a9bdefc287af8b9c7ecfd98",
-      "draf_sha256": "fb0fe8bf0b32ae63a5de681044c90c7fe0a45c900f86e4932f113177713358cc",
-      "waktu": "2026-11-27T20:53:34.531Z"
-    }
   }
 }

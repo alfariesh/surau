@@ -1,0 +1,192 @@
+{
+  "format": "surau-konten/1",
+  "edition_id": 11,
+  "section_id": 1100098,
+  "lang": "id",
+  "versi": 1,
+  "menggantikan": null,
+  "status": "siap",
+  "asal": {
+    "pembuat": "claude-code",
+    "model": "claude-sonnet-5-5",
+    "plugin": "surau-redaksi@0.1.1",
+    "skill": "intisari-bab@1",
+    "operator": "agen",
+    "dibuat": "2026-12-09T08:31:01+07:00"
+  },
+  "periksa": {
+    "mandiri": [
+      {
+        "ke": 1,
+        "nilai": "benar",
+        "catatan": "p1108: luas surga, ath-Thabari, perumpamaan tinta sesuai teks."
+      },
+      {
+        "ke": 2,
+        "nilai": "benar",
+        "catatan": "p1114-p1116: undangan, jamuan, pakaian, rukyat tanpa takyif, rida sesuai teks."
+      },
+      {
+        "ke": 3,
+        "nilai": "benar",
+        "catatan": "p1110 dan p1116: nama dan bahan surga, delapan dan tiga belas pintu, bacaan sesudah wudu sesuai teks."
+      },
+      {
+        "ke": 4,
+        "nilai": "benar",
+        "catatan": "p1111-p1112, p1114: pohon pakaian, bidadari, keelokan, pelayan, tidak membuang kotoran sesuai teks."
+      },
+      {
+        "ke": 5,
+        "nilai": "benar",
+        "catatan": "p1114-p1115: tiga golongan dan balasannya sesuai teks."
+      },
+      {
+        "ke": 6,
+        "nilai": "benar",
+        "catatan": "p1116: ziarah Jumat, bertanya kepada ulama, ulama kunci surga sesuai teks."
+      },
+      {
+        "ke": 7,
+        "nilai": "benar",
+        "catatan": "p1117: alasan urutan bab, zikir sesudah azan, penutup penulis sesuai teks."
+      }
+    ],
+    "independen": {
+      "penilai": "agen pemeriksa-konten (claude-sonnet-5-5), konteks segar",
+      "tanggal": "2026-12-09",
+      "draf_sha256": "69bd7fe021d21fd4420f559e8eebeee1ef6c9a4dd46068b3d023390e5c99ec5d",
+      "nilai": [
+        {
+          "ke": 1,
+          "nilai": "kurang",
+          "catatan": "Ungkapan seluas langit dan bumi adalah firman Allah dalam Al-Qur'an, tetapi disebut sebagai pendapat."
+        },
+        {
+          "ke": 2,
+          "nilai": "benar",
+          "catatan": "Undangan, jamuan, melihat Allah tanpa takyif, dan rida sesuai teks."
+        },
+        {
+          "ke": 3,
+          "nilai": "benar",
+          "catatan": "Nama dan bahan surga, jumlah pintu, dan bacaan sesudah wudu sesuai teks."
+        },
+        {
+          "ke": 4,
+          "nilai": "benar",
+          "catatan": "Makanan, pohon pakaian, pelayan, bidadari, dan bertambah elok sesuai teks."
+        },
+        {
+          "ke": 5,
+          "nilai": "benar",
+          "catatan": "Tiga golongan dan balasannya sesuai teks."
+        },
+        {
+          "ke": 6,
+          "nilai": "benar",
+          "catatan": "Ziarah Jumat, bertanya kepada ulama, dan ulama kunci surga sesuai teks."
+        },
+        {
+          "ke": 7,
+          "nilai": "benar",
+          "catatan": "Alasan urutan bab, zikir sesudah azan, dan harapan penulis sesuai teks."
+        }
+      ],
+      "laporan": "Kurang dicatat; boleh terbit (pedoman redaksi lapis 3)"
+    },
+    "kode": {
+      "aturan": "konten@1",
+      "lolos": true,
+      "sumber_sha256": "a73a59b532f54202a79398f18171f5095d800d2e8ab311cbfe0c9a2813a66aba",
+      "draf_sha256": "69bd7fe021d21fd4420f559e8eebeee1ef6c9a4dd46068b3d023390e5c99ec5d",
+      "waktu": "2026-12-09T01:32:27.699Z"
+    }
+  },
+  "jenis": "intisari-bab",
+  "isi": {
+    "inti": "Ash-Shafuri menutup kitabnya dengan gambaran surga: keluasan dan tingkatannya, kenikmatan penghuninya yang berpuncak pada memandang wajah Allah Swt., dan harapan masuk surga lewat kalimat tauhid.",
+    "ringkasan": "Penulis mengawali dengan luasnya surga yang disamakan dengan rahmat Allah Swt., lalu menukil riwayat tentang kunjungan penghuninya kepada Allah, tingkatan dan pintunya, serta kenikmatan di dalamnya. Ia menukil pula tiga golongan ahli ibadah menurut niatnya, menjelaskan mengapa bab surga diletakkan sesudah bab keutamaan umat, dan menutup dengan harapan agar hidupnya berakhir dengan tauhid.",
+    "gagasan": [
+      {
+        "judul": "Surga meluas sebanding rahmat Allah, menurut nukilan penulis",
+        "isi": "Penulis menukil pendapat bahwa keluasan surga disebut seluas langit dan bumi, dan menurut ath-Thabari surga diperintahkan meluas hingga sebesar rahmat Allah Swt., sehingga tidak berbatas. Disebutkan pula bahwa seandainya lautan menjadi tinta untuk menuliskan nikmat yang disiapkan bagi orang mukmin, lautan itu habis lebih dahulu.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [110001108],
+        "soal": {
+          "tanya": "Sampai sebesar apa surga diperintahkan meluas menurut nukilan dari ath-Thabari?",
+          "jawab": "Sebesar rahmat Allah, sehingga luasnya tidak berbatas."
+        }
+      },
+      {
+        "judul": "Memandang wajah Allah menjadi puncak kenikmatan, menurut riwayat yang dinukil penulis",
+        "isi": "Penulis menukil riwayat panjang bahwa penghuni surga diundang mengunjungi Allah Swt., dijamu, diberi pakaian dan wewangian, lalu diperlihatkan wajah-Nya tanpa digambarkan bagaimananya. Mereka bersujud, kemudian dinyatakan bahwa Allah telah rida kepada mereka. Dalam riwayat lain, derajat termulia ialah yang memandang-Nya pagi dan petang.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [110001114, 110001115, 110001116],
+        "soal": {
+          "tanya": "Bagaimana cara penghuni surga melihat Allah Swt. menurut riwayat yang dinukil penulis?",
+          "jawab": "Mereka melihat-Nya tanpa menggambarkan bagaimana keadaannya."
+        }
+      },
+      {
+        "judul": "Surga bertingkat dan berpintu banyak, menurut riwayat yang dinukil penulis",
+        "isi": "Penulis menyebut nama surga dengan bahan bangunannya, seperti Dar as-Salam, al-Ma'wa, al-Khuld, dan 'Adn. Pintunya disebut delapan dengan jarak sangat lebar, sedangkan al-Qurthubi menyebut tiga belas. Dari at-Tirmidzi dinukil bahwa bacaan tertentu sesudah wudu membuat kedelapan pintu itu dibukakan.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [110001110, 110001116],
+        "soal": {
+          "tanya": "Amalan apa yang disebut membuka kedelapan pintu surga menurut hadits yang dinukil penulis?",
+          "jawab": "Membaca syahadat dan doa tertentu sesudah berwudu."
+        }
+      },
+      {
+        "judul": "Penghuni surga dikisahkan dilayani dengan nikmat yang tidak berkurang, menurut nukilan penulis",
+        "isi": "Penulis menukil gambaran makanan yang tetap lezat sampai suapan terakhir, tubuh yang tidak membuang kotoran, pohon yang buahnya berubah menjadi pakaian, dan penghuni yang terus bertambah elok. Disebut pula bahwa yang paling rendah derajatnya dilayani ribuan pelayan, dan para bidadari disifati jernih serta berakhlak baik.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [110001111, 110001112, 110001114],
+        "soal": {
+          "tanya": "Apa yang terjadi pada penghuni surga seiring waktu menurut Abu Hurairah yang dinukil penulis?",
+          "jawab": "Mereka terus bertambah elok dan indah, bukan menua."
+        }
+      },
+      {
+        "judul": "Ibadah karena cinta mendapat kedudukan khusus, menurut kisah yang dinukil penulis",
+        "isi": "Dari Firdaus al-Arifin penulis menukil bahwa pada hari kiamat para wali dibagi tiga. Yang beramal demi surga dan yang beramal karena takut neraka sama-sama dibebaskan dari neraka, sedangkan yang beramal karena cinta dan rindu berjumpa dengan Allah Swt. disingkapkan hijab baginya.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [110001114, 110001115],
+        "soal": {
+          "tanya": "Apa yang diberikan kepada golongan yang beramal karena cinta menurut kisah itu?",
+          "jawab": "Hijab diangkat sehingga ia berjumpa dengan Tuhannya."
+        }
+      },
+      {
+        "judul": "Para ulama tetap dibutuhkan penghuni surga, menurut riwayat yang dinukil penulis",
+        "isi": "Penulis menukil riwayat Jabir ra. bahwa setiap Jumat penghuni surga menziarahi Allah Swt. dan diminta menyampaikan keinginan, lalu mereka bertanya kepada para ulama apa yang pantas diminta. Dari tafsir ar-Razi dinukil pula bahwa ulama adalah kunci surga dan pengganti para nabi.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [110001116],
+        "soal": {
+          "tanya": "Untuk apa penghuni surga mendatangi para ulama menurut riwayat Jabir?",
+          "jawab": "Untuk bertanya apa yang sebaiknya mereka minta kepada Allah."
+        }
+      },
+      {
+        "judul": "Kitab ditutup dengan harapan berakhir pada tauhid, menurut penulis sendiri",
+        "isi": "Penulis menjelaskan bahwa bab surga diletakkan sesudah bab keutamaan umat karena umat ini paling dahulu dan paling banyak penghuninya. Ia menutup dengan zikir sesudah azan serta sabda bahwa siapa yang akhir ucapannya kalimat tauhid masuk surga, lalu berharap Allah Swt. menutup hidupnya dan hidup kaum muslimin dengannya.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [110001117],
+        "soal": {
+          "tanya": "Mengapa Ash-Shafuri menutup kitabnya dengan zikir dan kalimat tauhid?",
+          "jawab": "Ia berharap hidupnya dan kaum muslimin ditutup dengan kalimat itu."
+        }
+      }
+    ],
+    "kutipan": [],
+    "istilah": []
+  }
+}

@@ -5,7 +5,7 @@
   "lang": "id",
   "versi": 1,
   "menggantikan": null,
-  "status": "draf",
+  "status": "siap",
   "asal": {
     "pembuat": "claude-code",
     "model": "claude-opus-5-5",
@@ -47,7 +47,44 @@
         "catatan": "p29: nazar mewajibkan, makruh bagi orang sakit dan lainnya bila khawatir sangat berat, haram dua hari raya, tasyrik, hari syak tanpa sebab, paruh kedua Sya'ban dengan pengecualiannya sesuai."
       }
     ],
-    "independen": null,
+    "independen": {
+      "penilai": "agen pemeriksa-konten (claude-sonnet-5-5), konteks segar",
+      "tanggal": "2026-12-09",
+      "draf_sha256": "0ab77880b6d4d1c2f616079e3911d608f389121b14580347a783da230880f2e5",
+      "nilai": [
+        {
+          "ke": 1,
+          "nilai": "benar",
+          "catatan": "Sesuai p2005-p2006."
+        },
+        {
+          "ke": 2,
+          "nilai": "benar",
+          "catatan": "Kisah, dua belas amalan, dan status haditsnya sesuai p2007-p2009."
+        },
+        {
+          "ke": 3,
+          "nilai": "kurang",
+          "catatan": "Zikir Ibnu Hajar disebut tanpa keutamaan yang dinyatakan sehingga kalimatnya menggantung."
+        },
+        {
+          "ke": 4,
+          "nilai": "benar",
+          "catatan": "Sesuai p2015-p2019; kutipan cocok."
+        },
+        {
+          "ke": 5,
+          "nilai": "kurang",
+          "catatan": "Isi sesuai, tetapi dasar tidak memuat p2024, p2026-p2028."
+        },
+        {
+          "ke": 6,
+          "nilai": "benar",
+          "catatan": "Makruh, haram, dan pengecualian sesuai p2029."
+        }
+      ],
+      "laporan": "4 benar, 2 kurang, 0 salah. Inti dan ringkasan tidak keliru."
+    },
     "kode": {
       "aturan": "konten@1",
       "lolos": true,

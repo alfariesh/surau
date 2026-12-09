@@ -6,7 +6,7 @@
   "section_id": 1100030,
   "versi": 1,
   "menggantikan": null,
-  "status": "draf",
+  "status": "siap",
   "isi": {
     "inti": "Ash-Shafuri menukil riwayat dan ucapan ulama tentang keutamaan lapar dan bahaya kenyang, lalu menjawab sendiri mengapa Nabi Musa as. tidak lapar dalam satu perjalanan tetapi lapar dalam perjalanan lain.",
     "ringkasan": "Penulis membuka dengan larangan berlebihan dan masalah fikih tentang budak mukatab, lalu menukil sabda-sabda tentang keutamaan lapar dan celaan kenyang serta keterangan kitab kedokteran tentang bahaya makan berlebihan. Ia menyebut adab dan doa makan, keutamaan adas, dan kisah Nabi Isa as. yang munajatnya terputus karena teringat roti. Sesudahnya ia menukil bahwa kenyang termasuk perkara yang dibenci dan pembagian bid'ah menurut Ibnu Abd as-Salam, lalu menjawab persoalan lapar Nabi Musa as. dengan jawaban para ulama dan jawabannya sendiri.",
@@ -106,7 +106,39 @@
         "catatan": "p399-p400: persoalan lapar Musa, jawaban-jawaban yang dinukil, dan jawaban penulis sendiri (qala mu'allifuhu ... wa 'indi jawab akhar) tentang kesesuaian dua kedudukan sesuai teks; sikap author tepat."
       }
     ],
-    "independen": null,
+    "independen": {
+      "penilai": "agen pemeriksa-konten (claude-sonnet-5-5), konteks segar",
+      "tanggal": "2026-12-09",
+      "draf_sha256": "8362cad3d35f22a23ebb8ec0e2c85e24221b1e51d3ee7775fd17173831086ad9",
+      "nilai": [
+        {
+          "ke": 1,
+          "nilai": "benar",
+          "catatan": "Masalah mukatab dan sabda tentang lapar sesuai teks."
+        },
+        {
+          "ke": 2,
+          "nilai": "benar",
+          "catatan": "Keterangan Zad al-Musafir, doa, dan adab makan sesuai teks."
+        },
+        {
+          "ke": 3,
+          "nilai": "benar",
+          "catatan": "Adas, kisah Isa, dan tafsir tentang Yusuf sesuai teks."
+        },
+        {
+          "ke": 4,
+          "nilai": "benar",
+          "catatan": "Ucapan al-Qurthubi dan lima pembagian bid'ah sesuai teks."
+        },
+        {
+          "ke": 5,
+          "nilai": "benar",
+          "catatan": "Jawaban para ulama dan jawaban penulis sendiri sesuai teks."
+        }
+      ],
+      "laporan": "Kurang dicatat; boleh terbit (pedoman redaksi lapis 3)"
+    },
     "kode": {
       "aturan": "konten@1",
       "lolos": true,

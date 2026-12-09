@@ -6,7 +6,7 @@
   "section_id": 1100027,
   "versi": 1,
   "menggantikan": null,
-  "status": "draf",
+  "status": "siap",
   "isi": {
     "inti": "Ash-Shafuri menghimpun nukilan para ulama tentang Lailatul Qadar: turunnya Al-Qur'an, ukuran seribu bulan, perbedaan pendapat tentang malamnya, kisah keutamaannya, dan beberapa masalah fikih yang berkaitan.",
     "ringkasan": "Penulis membuka dengan surah al-Qadr dan keterangan al-Qurthubi tentang turunnya Al-Qur'an, lalu menukil hitungan seribu bulan dan ucapan para ulama tentang keutamaan beramal pada malam itu. Ia menyebut kisah raja saleh Bani Israil yang dinukil Ka'b al-Ahbar sebagai sebab turunnya surah itu. Sesudahnya ia menukil perbedaan pendapat tentang malamnya, lalu menutup dengan tujuh faedah: salam Allah, turunnya malaikat dengan empat panji, amalan bacaan, catatan dari tulisan ayahnya, masalah nazar dan talak, serta puasa enam hari Syawal.",
@@ -106,7 +106,39 @@
         "catatan": "p374-p375: catatan dari tulisan ayah penulis (Ahad/Rabu 29, Senin 21, Selasa/Jumat 27, Kamis 25, Sabtu 23) dan masalah nazar serta talak dari al-Mawardi dicek satu per satu; sesuai."
       }
     ],
-    "independen": null,
+    "independen": {
+      "penilai": "agen pemeriksa-konten (claude-sonnet-5-5), konteks segar",
+      "tanggal": "2026-12-09",
+      "draf_sha256": "d5dce9a0c2d33eae523c3718401ef2fd3ec2dc15f40e31f97b48bb63a714618b",
+      "nilai": [
+        {
+          "ke": 1,
+          "nilai": "benar",
+          "catatan": "Nukilan al-Qurthubi, hitungan seribu bulan, Ibnu Abd as-Salam, dan Ibnu Mas'ud sesuai teks."
+        },
+        {
+          "ke": 2,
+          "nilai": "kurang",
+          "catatan": "Kisah sesuai, tetapi riwayat sebab turun yang lain di dasar 110000373 tidak disebut."
+        },
+        {
+          "ke": 3,
+          "nilai": "benar",
+          "catatan": "Perbedaan pendapat, hitungan huruf, hujah Ibnu Abbas, dan pahala empat rakaat sesuai teks."
+        },
+        {
+          "ke": 4,
+          "nilai": "benar",
+          "catatan": "Salam Allah, empat panji, dan amalan bacaan sesuai teks."
+        },
+        {
+          "ke": 5,
+          "nilai": "kurang",
+          "catatan": "Daftar hari tepat, tetapi masalah talak ikut dinisbahkan kepada al-Mawardi."
+        }
+      ],
+      "laporan": "Kurang dicatat; boleh terbit (pedoman redaksi lapis 3)"
+    },
     "kode": {
       "aturan": "konten@1",
       "lolos": true,

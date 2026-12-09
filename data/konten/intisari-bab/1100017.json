@@ -6,7 +6,7 @@
   "section_id": 1100017,
   "versi": 1,
   "menggantikan": null,
-  "status": "draf",
+  "status": "siap",
   "isi": {
     "inti": "Menurut riwayat, kisah, dan uraian fikih yang dihimpun ash-Shafuri, shalat beserta wudhu, azan, jamaah, dan shalat malam membawa keutamaan besar, sedangkan meninggalkan shalat diancam dengan keras.",
     "ringkasan": "Ash-Shafuri membuka bab dengan riwayat bahwa shalat mencegah perbuatan keji dan daftar panjang manfaat shalat. Ia lalu menguraikan keutamaan dan rukun wudhu, siwak, hikmah waktu-waktu shalat, serta ancaman bagi yang meninggalkannya. Sesudahnya ia menukil keutamaan sujud, azan dan para muazin Nabi saw., masjid, shalat berjamaah, dan takbiratul ihram. Bagian akhir membahas shalat malam, shalat di antara Maghrib dan Isya, shalat dhuha, khusyuk, zikir sesudah shalat, dan peringatan agar tidak mendahului imam atau shalat sebelum waktunya, diselingi banyak masalah fikih dan resep pengobatan.",
@@ -138,7 +138,49 @@
         "catatan": "p258-p275: kisah Ibrahim bin Adham dan Salamah, ucapan al-Fudhail, al-Hasan, Sufyan (lima bulan, satu dosa), Abu Yazid kecil, Syaqiq al-Balkhi, dan definisi khusyuk al-Ghazali sesuai; resep dan masalah fikih tidur sengaja tidak diangkat."
       }
     ],
-    "independen": null,
+    "independen": {
+      "penilai": "agen pemeriksa-konten (claude-sonnet-5-5), konteks segar",
+      "tanggal": "2026-12-09",
+      "draf_sha256": "a873fd0a6db3b263f079e9a2b64826cb662f8b27da53701a4b4b0f37771c0713",
+      "nilai": [
+        {
+          "ke": 1,
+          "nilai": "benar",
+          "catatan": "Dua kisah, manfaat shalat, dan waktu diwajibkannya sesuai p110000231-232."
+        },
+        {
+          "ke": 2,
+          "nilai": "benar",
+          "catatan": "Rukun wudhu, perbedaan mazhab, manfaat siwak, dan pendapat penulis sesuai p110000232-237."
+        },
+        {
+          "ke": 3,
+          "nilai": "benar",
+          "catatan": "Hikmah waktu, perumpamaan burung, ancaman, dan usia pengajaran sesuai p110000238-239."
+        },
+        {
+          "ke": 4,
+          "nilai": "benar",
+          "catatan": "Sujud Israfil, hikmah sujud, dan bilangan ibadah Iblis sesuai p110000241-243."
+        },
+        {
+          "ke": 5,
+          "nilai": "benar",
+          "catatan": "Keutamaan muazin, empat muazin, masalah azan, dan tiga rombongan sesuai p110000244-247."
+        },
+        {
+          "ke": 6,
+          "nilai": "benar",
+          "catatan": "Masjid dan pasar, penjelasan derajat jamaah, dan kisah Abu Bakar ra. sesuai p110000250-257."
+        },
+        {
+          "ke": 7,
+          "nilai": "benar",
+          "catatan": "Nukilan tentang shalat malam, dhuha, dan khusyuk sesuai p110000258-275."
+        }
+      ],
+      "laporan": "Kurang dicatat; boleh terbit (pedoman redaksi lapis 3)"
+    },
     "kode": {
       "aturan": "konten@1",
       "lolos": true,

@@ -1,0 +1,171 @@
+{
+  "format": "surau-konten/1",
+  "edition_id": 11,
+  "section_id": 1100069,
+  "lang": "id",
+  "versi": 1,
+  "menggantikan": null,
+  "status": "siap",
+  "asal": {
+    "pembuat": "claude-code",
+    "model": "claude-sonnet-5-5",
+    "plugin": "surau-redaksi@0.1.1",
+    "skill": "intisari-bab@1",
+    "operator": "agen",
+    "dibuat": "2026-12-09T08:27:12+07:00"
+  },
+  "periksa": {
+    "mandiri": [
+      {
+        "ke": 1,
+        "nilai": "benar",
+        "catatan": "p901 pengantar penulis: rida, perpindahan, larangan gelisah, teladan; sesuai teks."
+      },
+      {
+        "ke": 2,
+        "nilai": "benar",
+        "catatan": "p901 al-Qusyairi, as-Sulami, al-Qurthubi; p904 keadaan sahabat berbeda; isi ayat tidak ditulis."
+      },
+      {
+        "ke": 3,
+        "nilai": "benar",
+        "catatan": "p901 dua tahun menurut Qatadah; p902 wasiat, 12 hari, mimbar; p903 tujuh dinar."
+      },
+      {
+        "ke": 4,
+        "nilai": "benar",
+        "catatan": "p903-p904: sakarat, izin malaikat maut, kabar gembira, surga diharamkan bagi umat lain sesuai teks."
+      },
+      {
+        "ke": 5,
+        "nilai": "benar",
+        "catatan": "p904-p905 pemandian, kafan, shalat, usia; p921 tiga alasan dan sabda tempat kubur nabi."
+      },
+      {
+        "ke": 6,
+        "nilai": "benar",
+        "catatan": "p913 syair Umar, p921 Anas-Aisyah dan Mu'adz, p922 salam Nabi lewat Fatimah."
+      }
+    ],
+    "independen": {
+      "penilai": "agen pemeriksa-konten (claude-sonnet-5-5), konteks segar",
+      "tanggal": "2026-12-09",
+      "draf_sha256": "61a6dc483d54c0128c63789edeb0fde1825766b91d576af127319c523d2f6ae5",
+      "nilai": [
+        {
+          "ke": 1,
+          "nilai": "benar",
+          "catatan": "Rida, perpindahan ke negeri keselamatan, dan teladan orang terdahulu sesuai teks."
+        },
+        {
+          "ke": 2,
+          "nilai": "benar",
+          "catatan": "Nukilan al-Qusyairi, as-Sulami, dan al-Qurthubi sesuai."
+        },
+        {
+          "ke": 3,
+          "nilai": "benar",
+          "catatan": "Wasiat, dua belas hari, mimbar, dan tujuh dinar sesuai."
+        },
+        {
+          "ke": 4,
+          "nilai": "benar",
+          "catatan": "Izin malaikat maut dan kabar gembira sesuai."
+        },
+        {
+          "ke": 5,
+          "nilai": "benar",
+          "catatan": "Pemandian, kafan, tiga alasan penundaan, baiat, dan usia sesuai."
+        },
+        {
+          "ke": 6,
+          "nilai": "kurang",
+          "catatan": "Syair Abu Bakar tidak tercakup dalam dasar dan nukilan al-Qurthubi dari Shafiyyah hilang."
+        }
+      ],
+      "laporan": "Kurang dicatat; boleh terbit (pedoman redaksi lapis 3)"
+    },
+    "kode": {
+      "aturan": "konten@1",
+      "lolos": true,
+      "sumber_sha256": "3326feb42f10d888dcb2f412f1a1c0bb432385c26845460bd769267e90a69ec6",
+      "draf_sha256": "61a6dc483d54c0128c63789edeb0fde1825766b91d576af127319c523d2f6ae5",
+      "waktu": "2026-12-09T01:27:13.382Z"
+    }
+  },
+  "jenis": "intisari-bab",
+  "isi": {
+    "inti": "Ash-Shafuri menghimpun riwayat tentang wafat Nabi saw.: tanda dekatnya ajal, wasiat dan sakit beliau, detik wafat, pengurusan jenazah, pembaiatan Abu Bakar ra., serta ratapan para sahabat.",
+    "ringkasan": "Bab ini dibuka dengan pujian dan ajakan rida terhadap ketetapan kematian, disertai teladan keteguhan Abu Bakar ra. Penulis menukil tanda dekatnya ajal, wasiat Nabi saw. agar bertakwa, tawaran beliau untuk dibalas, sakitnya, sedekah dinar yang tersisa, dan kabar gembira bagi umat menjelang wafat. Sesudah itu disebutkan teguhnya Abu Bakar, pembaiatannya, pemandian, pengafanan, shalat dan pemakaman, syair ratapan, alasan penundaan pemakaman, serta kisah Mu'adz yang pulang dari Yaman.",
+    "gagasan": [
+      {
+        "judul": "Kematian disikapi dengan rida karena menjadi perpindahan ke negeri keselamatan, menurut penulis",
+        "isi": "Ash-Shafuri membuka bab dengan pujian bahwa kematian ditetapkan adil bagi yang tinggi maupun rendah, dan seandainya ada yang bisa ditebus darinya tentu Muhammad saw. Kemenangan disebut bagi yang rida dan berserah, sebab kematian ialah perpindahan dari negeri kehinaan ke negeri kemuliaan. Penulis mengajak agar tidak gelisah karena kematian atau tamak hidup kekal, sebab orang-orang terdahulu menjadi teladan.",
+        "sikap": "author",
+        "jenis": "advice",
+        "dasar": [110000900, 110000901],
+        "soal": {
+          "tanya": "Mengapa kematian tidak perlu disikapi dengan gelisah menurut pengantar penulis?",
+          "jawab": "Karena ia perpindahan menuju negeri keselamatan, dan orang terdahulu menjadi teladan."
+        }
+      },
+      {
+        "judul": "Abu Bakar ra. tetap teguh saat banyak orang terguncang, menurut riwayat yang dinukil",
+        "isi": "Al-Qusyairi dan as-Sulami disebut berkata bahwa mata hati menjadi sakit ketika Nabi saw. wafat, kecuali pada Abu Bakar ra. yang diteguhkan dengan ketenangan; ia menegaskan bahwa siapa menyembah Muhammad, maka Muhammad telah wafat. Al-Qurthubi disebut berkata bahwa orang-orang menyadari wafat itu saat Abu Bakar membacakan ayat, dan itu menunjukkan keberaniannya. Keadaan para sahabat disebut berbeda-beda menghadapi musibah itu.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [110000901, 110000904],
+        "soal": {
+          "tanya": "Apa yang ditegaskan Abu Bakar ra. kepada orang-orang saat Nabi saw. wafat menurut riwayat yang dinukil?",
+          "jawab": "Siapa yang menyembah Muhammad, maka Muhammad telah wafat."
+        }
+      },
+      {
+        "judul": "Nabi saw. berwasiat takwa dan membuka diri untuk dibalas, menurut riwayat yang dinukil",
+        "isi": "Penulis menukil bahwa Nabi saw. mengetahui dekatnya ajal, hidup dua tahun sesudahnya menurut Qatadah, dan sebulan sebelum wafat mewasiatkan takwa kepada para sahabat. Sakit beliau dua belas hari. Di mimbar beliau mempersilakan siapa yang pernah disakiti atau diambil hartanya untuk membalas. Disebutkan pula bahwa beliau menyedekahkan tujuh dinar yang tersisa karena tidak ingin menjumpai Allah dengannya.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [110000901, 110000902, 110000903],
+        "soal": {
+          "tanya": "Apa yang dilakukan Nabi saw. terhadap tujuh dinar yang ada padanya saat sakit menurut riwayat Ibnu Rajab?",
+          "jawab": "Beliau memintanya lalu menyedekahkannya agar tidak menjumpai Allah dengannya."
+        }
+      },
+      {
+        "judul": "Kabar gembira bagi umat membuat Nabi saw. menyambut kematian, menurut riwayat yang dinukil",
+        "isi": "Menjelang wafat beliau merasakan beratnya sakaratul maut dan memohon keringanan. Penulis menukil bahwa malaikat maut meminta izin masuk, padahal tidak pernah meminta izin kepada siapa pun sebelumnya. Nabi saw. berulang meminta kabar gembira tentang pembaca Al-Qur'an dan orang yang berpuasa sesudahnya. Setelah Jibril mengabarkan bahwa surga terlarang bagi umat lain sebelum beliau dan umatnya memasukinya, beliau menyambut malaikat maut.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [110000903, 110000904],
+        "soal": {
+          "tanya": "Kabar apa yang membuat Nabi saw. menyambut malaikat maut menurut riwayat yang dinukil?",
+          "jawab": "Surga terlarang bagi umat lain sebelum beliau dan umatnya memasukinya."
+        }
+      },
+      {
+        "judul": "Pemakaman dilakukan di tempat wafat setelah kekhalifahan disepakati, menurut riwayat yang dinukil",
+        "isi": "Ali ra. memandikan jenazah, dibantu al-Abbas, al-Fadhl, dan Usamah, lalu dikafani tiga kain putih; orang-orang menyalatkannya sendiri-sendiri tanpa imam. Al-Qurthubi disebut menjelaskan penundaan pemakaman karena perselisihan tentang wafatnya, tempat kuburnya, dan kekhalifahan. Abu Bakar ra. menyampaikan sabda bahwa nabi dikubur di tempat wafatnya, dan baiat kepadanya selesai sebelum pemakaman. Usia beliau enam puluh tiga tahun.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [110000904, 110000905, 110000921],
+        "soal": {
+          "tanya": "Apa tiga hal yang menyebabkan pemakaman Nabi saw. tertunda menurut al-Qurthubi yang dinukil penulis?",
+          "jawab": "Perselisihan tentang wafatnya, tempat pemakamannya, dan kekhalifahan."
+        }
+      },
+      {
+        "judul": "Kerinduan para sahabat dan keluarga terungkap dalam ratapan, menurut riwayat yang dinukil",
+        "isi": "Penulis menukil syair duka Abu Bakar dan Umar ra. Ia menukil Anas ra. mendengar Aisyah ra. meratapi kesederhanaan Nabi saw. yang memilih tikar dan bangun malam. Mu'adz ra. di Yaman bermimpi diberi tahu bahwa Rasulullah telah di bawah tanah, lalu pulang ke Madinah, pingsan mendengar kepastiannya, dan menziarahi kuburnya. Fatimah ra. menyampaikan salam Nabi saw. untuknya.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [110000913, 110000921, 110000922],
+        "soal": {
+          "tanya": "Siapa yang diutus ke Yaman lalu pulang setelah bermimpi tentang wafat Nabi saw.?",
+          "jawab": "Mu'adz ra., yang kemudian menziarahi kubur beliau di Madinah."
+        }
+      }
+    ],
+    "kutipan": [],
+    "istilah": []
+  }
+}

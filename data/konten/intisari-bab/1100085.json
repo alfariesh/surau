@@ -1,0 +1,87 @@
+{
+  "format": "surau-konten/1",
+  "edition_id": 11,
+  "section_id": 1100085,
+  "lang": "id",
+  "versi": 1,
+  "menggantikan": null,
+  "status": "siap",
+  "asal": {
+    "pembuat": "claude-code",
+    "model": "claude-sonnet-5-5",
+    "plugin": "surau-redaksi@0.1.1",
+    "skill": "intisari-bab@1",
+    "operator": "agen",
+    "dibuat": "2026-12-09T08:26:46+07:00"
+  },
+  "periksa": {
+    "mandiri": [
+      {
+        "ke": 1,
+        "nilai": "benar",
+        "catatan": "p1040-p1041: kabar gembira, selimut, doa ampunan, dan larangan menyakiti sesuai teks Arab."
+      },
+      {
+        "ke": 2,
+        "nilai": "benar",
+        "catatan": "p1041: ucapan Umar di mimbar, makam di Baqi', dan ziarah penulis sesuai teks; penilaian status riwayat tidak ditulis."
+      }
+    ],
+    "independen": {
+      "penilai": "agen pemeriksa-konten (claude-sonnet-5-5), konteks segar",
+      "tanggal": "2026-12-09",
+      "draf_sha256": "73205b933b02d1ba164dc337c1afc0d3c3118a228ab3e7f27655085672af651c",
+      "nilai": [
+        {
+          "ke": 1,
+          "nilai": "benar",
+          "catatan": "Kabar gembira, doa berselimut, ampunan, dan larangan menyakiti sesuai p110001040-041."
+        },
+        {
+          "ke": 2,
+          "nilai": "kurang",
+          "catatan": "Isi setia, tetapi judul tentang seruan Umar tidak mencakup makam yang menjadi soal dan merupakan pernyataan penulis sendiri."
+        }
+      ],
+      "laporan": "Kurang dicatat; boleh terbit (pedoman redaksi lapis 3)"
+    },
+    "kode": {
+      "aturan": "konten@1",
+      "lolos": true,
+      "sumber_sha256": "22c25a42708d64a1e5e06133ae6926d4cb821da59c20907693e4021163c73225",
+      "draf_sha256": "73205b933b02d1ba164dc337c1afc0d3c3118a228ab3e7f27655085672af651c",
+      "waktu": "2026-12-09T01:32:25.138Z"
+    }
+  },
+  "jenis": "intisari-bab",
+  "isi": {
+    "inti": "Ash-Shafuri menukil riwayat tentang kemuliaan al-Abbas ra., paman Nabi saw., mulai dari doa Nabi saw. untuknya sampai seruan Umar ra. agar ia dimuliakan.",
+    "ringkasan": "Penulis menukil riwayat bahwa Nabi saw. memberi kabar gembira kepada al-Abbas ra., menutupi ia dan putra-putranya dengan selimut sambil mendoakan perlindungan dari neraka, serta melarang menyakitinya. Penulis lalu menukil ucapan Umar ra. di mimbar agar umat meneladani sikap Nabi saw. kepada pamannya. Bab ditutup dengan keterangan wafat dan makam al-Abbas ra. yang pernah diziarahi penulis.",
+    "gagasan": [
+      {
+        "judul": "Nabi saw. mendoakan al-Abbas dan keluarganya, menurut riwayat yang dinukil penulis",
+        "isi": "Penulis menukil bahwa Nabi saw. memberi kabar gembira kepada pamannya: ia berada di antara seorang kekasih dan seorang khalil, dengan istana dari yakut. Beliau juga menutupi al-Abbas dan putra-putranya dengan selimut sambil memohon agar mereka dilindungi dari neraka, lalu pintu dan dinding disebut mengaminkan. Beliau mendoakan ampunan bagi al-Abbas, anak-anaknya, dan orang yang mencintai mereka, serta bersabda bahwa menyakiti pamannya berarti menyakiti beliau.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [110001040, 110001041],
+        "soal": {
+          "tanya": "Apa yang dilakukan Nabi saw. ketika mendoakan al-Abbas dan putra-putranya menurut riwayat itu?",
+          "jawab": "Beliau menutupi mereka dengan selimut dan memohon perlindungan dari neraka."
+        }
+      },
+      {
+        "judul": "Umar menyeru agar al-Abbas dimuliakan sebagai teladan dari Nabi, menurut nukilan penulis",
+        "isi": "Menurut nukilan penulis, Umar ra. berkata di mimbar bahwa Nabi saw. memandang al-Abbas seperti anak memandang ayahnya, lalu memuliakan dan mengagungkannya. Umar mengajak orang meneladani sikap itu dan menjadikan al-Abbas perantara kepada Allah Swt. dalam perkara yang menimpa mereka. Penulis kemudian menyebut al-Abbas dimakamkan di Baqi' dan bahwa ia sendiri pernah menziarahi makamnya, juga makam sahabat lain bernama al-Abbas bin Mirdas ra.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [110001041],
+        "soal": {
+          "tanya": "Di mana al-Abbas ra. dimakamkan menurut keterangan penulis?",
+          "jawab": "Ia dimakamkan di Baqi', dan penulis menyatakan pernah menziarahinya."
+        }
+      }
+    ],
+    "kutipan": [],
+    "istilah": []
+  }
+}

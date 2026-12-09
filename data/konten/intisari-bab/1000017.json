@@ -5,7 +5,7 @@
   "lang": "id",
   "versi": 1,
   "menggantikan": null,
-  "status": "draf",
+  "status": "siap",
   "asal": {
     "pembuat": "claude-code",
     "model": "claude-opus-5-5",
@@ -52,7 +52,49 @@
         "catatan": "p1685-p1701: tiga macam syahid dan contohnya, haram mandi dan shalat bagi dua yang terakhir, batas hidup stabil sesudah perang, talqin bagi yang baligh berbeda dengan asy-Syihab ar-Ramli sesuai teks."
       }
     ],
-    "independen": null,
+    "independen": {
+      "penilai": "agen pemeriksa-konten (claude-sonnet-5-5), konteks segar",
+      "tanggal": "2026-12-09",
+      "draf_sha256": "2ef9b9afd4f89118f041cee5bd10ce8e034b411a6fecd11630b86e7b678443f6",
+      "nilai": [
+        {
+          "ke": 1,
+          "nilai": "kurang",
+          "catatan": "Talqin oleh hadirin dikaitkan teks dengan keadaan ia tidak mampu mengucap sendiri, dan syarat ini hilang."
+        },
+        {
+          "ke": 2,
+          "nilai": "kurang",
+          "catatan": "Syarat pelaku mandi dan jawaban soal menyempit menjadi manusia mukallaf, padahal yang dimaksud golongan mukallaf termasuk anak belum mumayiz, orang gila, dan jin."
+        },
+        {
+          "ke": 3,
+          "nilai": "kurang",
+          "catatan": "Pengecualian tayamum (wajib dimandikan bila air bisa diratakan tanpa sentuhan dan pandangan) hilang."
+        },
+        {
+          "ke": 4,
+          "nilai": "kurang",
+          "catatan": "Judul menyebut kafan paling sempurna tiga lapis tanpa membatasi pada laki-laki."
+        },
+        {
+          "ke": 5,
+          "nilai": "kurang",
+          "catatan": "Kesimpulan bahwa yang paling utama menggabungkan dua cara membawa hilang, dan pembongkaran tidak hanya lima sebab."
+        },
+        {
+          "ke": 6,
+          "nilai": "kurang",
+          "catatan": "Sahnya shalat ghaib dan shalat di kubur tanpa batasan bahwa pelakunya sudah terkena kewajiban saat mayit wafat."
+        },
+        {
+          "ke": 7,
+          "nilai": "kurang",
+          "catatan": "Sebagian contoh yang disebut berasal dari paragraf yang tidak masuk dasar, dan cakupan syahid dunia saja tidak lengkap."
+        }
+      ],
+      "laporan": "0 benar, 7 kurang, 0 salah; makna pokok, bilangan, dan atribusi setia, kekurangan terutama batasan dan pengecualian yang hilang; kutipan gagasan 5 cocok; ringkasan sesuai garis besar."
+    },
     "kode": {
       "aturan": "konten@1",
       "lolos": true,

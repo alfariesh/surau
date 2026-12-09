@@ -1,0 +1,150 @@
+{
+  "format": "surau-konten/1",
+  "edition_id": 11,
+  "section_id": 1100080,
+  "lang": "id",
+  "versi": 1,
+  "menggantikan": null,
+  "status": "siap",
+  "asal": {
+    "pembuat": "claude-code",
+    "model": "claude-sonnet-5-5",
+    "plugin": "surau-redaksi@0.1.1",
+    "skill": "intisari-bab@1",
+    "operator": "agen",
+    "dibuat": "2026-12-09T08:32:22+07:00"
+  },
+  "periksa": {
+    "mandiri": [
+      {
+        "ke": 1,
+        "nilai": "benar",
+        "catatan": "p1000: tafsiran Ali Imran, at-Tin, dan al-'Ashr dikaitkan dengan empat sahabat; isi ayat tidak ditulis."
+      },
+      {
+        "ke": 2,
+        "nilai": "benar",
+        "catatan": "p1000: perumpamaan kota dan pintu, padanan nabi, anggota tubuh, dan rukun shalat sesuai teks."
+      },
+      {
+        "ke": 3,
+        "nilai": "benar",
+        "catatan": "p1002-p1003: tugas di pintu surga, mizan, pakaian, tongkat, kursi yakut sesuai teks."
+      },
+      {
+        "ke": 4,
+        "nilai": "benar",
+        "catatan": "p1003-p1005: panggilan di mimbar, pujian masing-masing, dan laknat bagi pembenci sesuai teks."
+      },
+      {
+        "ke": 5,
+        "nilai": "benar",
+        "catatan": "p1003-p1004: pendapat az-Zahr al-Fatih, riwayat Anas, dan kisah tetangga sesuai teks."
+      }
+    ],
+    "independen": {
+      "penilai": "agen pemeriksa-konten (claude-sonnet-5-5), konteks segar",
+      "tanggal": "2026-12-09",
+      "draf_sha256": "56dfe2510f208b463bd2bf63e440b6c4d28e1eea092d39d88b0a610e515bb4f7",
+      "nilai": [
+        {
+          "ke": 1,
+          "nilai": "benar",
+          "catatan": "Tafsiran ayat dan riwayat Ubay tentang al-'Ashr sesuai p1000."
+        },
+        {
+          "ke": 2,
+          "nilai": "benar",
+          "catatan": "Perumpamaan kota, padanan nabi, anggota badan, dan rukun shalat sesuai p1000."
+        },
+        {
+          "ke": 3,
+          "nilai": "benar",
+          "catatan": "Tugas pada hari kiamat dan kursi yakut sesuai p1002-p1003."
+        },
+        {
+          "ke": 4,
+          "nilai": "benar",
+          "catatan": "Kisah Anas dan pujian tiap sahabat sesuai p1003-p1005."
+        },
+        {
+          "ke": 5,
+          "nilai": "benar",
+          "catatan": "Nukilan az-Zahr al-Fatih, hadits Anas, dan kisah tetangga sesuai p1003-p1004."
+        }
+      ],
+      "laporan": "Kurang dicatat; boleh terbit (pedoman redaksi lapis 3)"
+    },
+    "kode": {
+      "aturan": "konten@1",
+      "lolos": true,
+      "sumber_sha256": "0bd8c70f947907d8f38af980a287b61ec01c363fc1a1a612ce296a2a0590efbd",
+      "draf_sha256": "56dfe2510f208b463bd2bf63e440b6c4d28e1eea092d39d88b0a610e515bb4f7",
+      "waktu": "2026-12-09T01:32:23.654Z"
+    }
+  },
+  "jenis": "intisari-bab",
+  "isi": {
+    "inti": "Ash-Shafuri menghimpun riwayat tentang keutamaan Abu Bakar, Umar, Utsman, dan Ali ra. bersama-sama, serta menekankan agar keempatnya dicintai tanpa dibeda-bedakan.",
+    "ringkasan": "Penulis mengawali dengan tafsiran yang mengaitkan beberapa ayat dengan keempat sahabat, lalu menukil perumpamaan tentang kedudukan mereka di sisi Nabi saw. dan peran mereka pada hari kiamat. Ia juga menukil kisah Nabi saw. memuji satu per satu di mimbar, disertai kecaman bagi pembencinya, dan menutup dengan riwayat dan kisah bahwa mencintai mereka membawa ampunan.",
+    "gagasan": [
+      {
+        "judul": "Keempat sahabat dikaitkan dengan isyarat beberapa surah, menurut tafsiran yang dinukil penulis",
+        "isi": "Penulis menukil penafsiran yang menghubungkan kata-kata dalam beberapa ayat dengan Abu Bakar, Umar, Utsman, dan Ali ra., misalnya kesabaran yang dimaknai sebagai cinta kepada mereka serta penyebutan tin dan zaitun yang dikaitkan dengan keempatnya. Ubay bin Ka'ab disebut meriwayatkan penjelasan serupa tentang surah al-'Ashr.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [110001000],
+        "soal": {
+          "tanya": "Siapa sahabat yang disebut meriwayatkan penjelasan surah al-'Ashr tentang keempat khalifah?",
+          "jawab": "Yang meriwayatkannya adalah Ubay bin Ka'ab."
+        }
+      },
+      {
+        "judul": "Tiap khalifah punya kedudukan khas di sisi Nabi, menurut perumpamaan yang dinukil penulis",
+        "isi": "Penulis menukil beberapa perumpamaan: Nabi saw. sebagai kota kedermawanan, keberanian, rasa malu, dan ilmu yang masing-masing berpintu Abu Bakar, Umar, Utsman, dan Ali ra.; setiap nabi punya padanan dalam umatnya; serta keempatnya laksana mata, lisan, hati, dan ruh beliau. Ada pula perumpamaan mereka dengan takbir pertama, bacaan, rukuk, dan sujud dalam shalat.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [110001000],
+        "soal": {
+          "tanya": "Kota apa yang pintunya disebut Ali ra. dalam perumpamaan yang dinukil penulis?",
+          "jawab": "Ali disebut pintu kota ilmu."
+        }
+      },
+      {
+        "judul": "Keempatnya diberi tugas pada hari kiamat, menurut riwayat yang dinukil penulis",
+        "isi": "Dalam riwayat Ibnu Abbas ra. yang dinukil penulis, Abu Bakar ditempatkan di pintu surga, Umar di dekat timbangan amal, Utsman diberi dua pakaian, dan Ali diberi tongkat Nabi Musa as. untuk menghalau orang dari telaga. Riwayat lain membagi tugas mereka di pintu surga, telaga, dan sirat. Penulis juga menukil gambaran mereka duduk di kursi yakut di bawah Arasy dan saling memberi minum.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [110001002, 110001003],
+        "soal": {
+          "tanya": "Di mana Umar ra. ditempatkan pada hari kiamat menurut riwayat Ibnu Abbas yang dinukil penulis?",
+          "jawab": "Di dekat mizan atau timbangan amal."
+        }
+      },
+      {
+        "judul": "Nabi memeluk dan memuji keempatnya satu per satu, menurut kisah Anas yang dinukil penulis",
+        "isi": "Penulis menukil kisah Anas bahwa Nabi saw. di mimbar memanggil satu per satu, memeluk dan mencium di antara kedua matanya. Abu Bakar dipuji karena membenarkan beliau saat orang mendustakan, Umar karena berkata benar walau pahit, Utsman karena malaikat pun malu kepadanya, dan Ali sebagai saudara, sepupu, serta menantu. Beliau mengecam keras orang yang membenci mereka.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [110001003, 110001004, 110001005],
+        "soal": {
+          "tanya": "Apa pujian Nabi saw. bagi Abu Bakar ra. dalam kisah Anas itu?",
+          "jawab": "Ia membenarkan beliau ketika orang-orang mendustakannya."
+        }
+      },
+      {
+        "judul": "Mencintai keempatnya dikaitkan dengan iman, menurut riwayat dan pendapat yang dinukil penulis",
+        "isi": "Penulis menukil dari penulis az-Zahr al-Fatih bahwa mencintai tiga khalifah pertama berarti mencintai Ali, sedangkan mencintai Ali saja sambil membenci ketiganya tidak mendapat bagian di surga. Ia juga menukil riwayat Anas bahwa cinta kepada keempatnya tidak berkumpul di hati orang munafik, serta kisah tetangga ahli maksiat yang dimuliakan karena selalu mendoakan keridaan bagi mereka sesudah shalat.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [110001003, 110001004],
+        "soal": {
+          "tanya": "Apa yang dibaca tetangga ahli maksiat itu sesudah shalat sehingga ia dimuliakan?",
+          "jawab": "Doa memohon keridaan Allah bagi keempat sahabat dan rahmat karena mencintai mereka."
+        }
+      }
+    ],
+    "kutipan": [],
+    "istilah": []
+  }
+}

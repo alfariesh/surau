@@ -1,0 +1,171 @@
+{
+  "format": "surau-konten/1",
+  "edition_id": 11,
+  "section_id": 1100093,
+  "lang": "id",
+  "versi": 1,
+  "menggantikan": null,
+  "status": "siap",
+  "asal": {
+    "pembuat": "claude-code",
+    "model": "claude-sonnet-5-5",
+    "plugin": "surau-redaksi@0.1.1",
+    "skill": "intisari-bab@1",
+    "operator": "agen",
+    "dibuat": "2026-12-09T08:30:16+07:00"
+  },
+  "periksa": {
+    "mandiri": [
+      {
+        "ke": 1,
+        "nilai": "benar",
+        "catatan": "p1077-p1078: bekal habis, tiga dirham, alasan, masuk Islam dengan keluarga sesuai teks."
+      },
+      {
+        "ke": 2,
+        "nilai": "benar",
+        "catatan": "p1078: Jibril, tanah Adam, dialog dengan Yusuf, tafsir ar-Razi sesuai teks."
+      },
+      {
+        "ke": 3,
+        "nilai": "benar",
+        "catatan": "p1078-p1080: makna huruf abjad dan basmalah, jawaban guru sesuai teks."
+      },
+      {
+        "ke": 4,
+        "nilai": "benar",
+        "catatan": "p1080: persalinan istri raja, pencurian, minuman pada usia 12, tuduhan sihir sesuai teks."
+      },
+      {
+        "ke": 5,
+        "nilai": "benar",
+        "catatan": "p1080: godaan Iblis, jawaban Isa, tiga malaikat sesuai teks."
+      },
+      {
+        "ke": 6,
+        "nilai": "benar",
+        "catatan": "p1078 dan p1081: saudara, tidak ada nabi di antara keduanya, umat tidak binasa sesuai teks."
+      }
+    ],
+    "independen": {
+      "penilai": "agen pemeriksa-konten (claude-sonnet-5-5), konteks segar",
+      "tanggal": "2026-12-09",
+      "draf_sha256": "2d8e3343aba0421be24e0dc77fb34e060d99e3dfd62afba7e6faaa4b7b04aaf9",
+      "nilai": [
+        {
+          "ke": 1,
+          "nilai": "benar",
+          "catatan": "Kisah Muhammad bin Jarir dan orang Yahudi sesuai p110001077-078."
+        },
+        {
+          "ke": 2,
+          "nilai": "benar",
+          "catatan": "Kehamilan Maryam dan uraian ar-Razi sesuai p110001078."
+        },
+        {
+          "ke": 3,
+          "nilai": "benar",
+          "catatan": "Makna huruf dan ucapan guru sesuai p110001078-080."
+        },
+        {
+          "ke": 4,
+          "nilai": "kurang",
+          "catatan": "Kalimat penutup lepas dari kisah persalinan dan kata gantinya membingungkan."
+        },
+        {
+          "ke": 5,
+          "nilai": "benar",
+          "catatan": "Dialog dengan Iblis dan akhirnya sesuai p110001080."
+        },
+        {
+          "ke": 6,
+          "nilai": "kurang",
+          "catatan": "Teks tidak menyatakan ketiadaan nabi sebagai sebab persaudaraan."
+        }
+      ],
+      "laporan": "Kurang dicatat; boleh terbit (pedoman redaksi lapis 3)"
+    },
+    "kode": {
+      "aturan": "konten@1",
+      "lolos": true,
+      "sumber_sha256": "7736d664873f2ac849e75a87302e3104399e4cb721a0ec7b84a81ce6a5b5e97b",
+      "draf_sha256": "2d8e3343aba0421be24e0dc77fb34e060d99e3dfd62afba7e6faaa4b7b04aaf9",
+      "waktu": "2026-12-09T01:32:26.590Z"
+    }
+  },
+  "jenis": "intisari-bab",
+  "isi": {
+    "inti": "Ash-Shafuri menukil kisah Nabi Isa as. dan Maryam, mulai dari kehamilan tanpa ayah, kecerdasan masa kecil, tanda-tanda mukjizat, hingga penolakannya terhadap rayuan Iblis.",
+    "ringkasan": "Penulis mengawali dengan penyebutan umat Muhammad saw. dalam Injil dan kisah seorang Yahudi yang masuk Islam karena menafkahi penuntut ilmu. Sesudah itu ia menuturkan kehamilan Maryam, keutamaannya, Isa yang menjelaskan makna huruf kepada gurunya, beberapa tanda pada masa kecilnya, pertemuannya dengan Iblis, dan sabda tentang kedudukan Isa di akhir umat.",
+    "gagasan": [
+      {
+        "judul": "Menafkahi penuntut ilmu mengantar seorang Yahudi pada Islam, menurut kisah yang dinukil penulis",
+        "isi": "Penulis menukil Muhammad bin Jarir tentang rombongan penuntut ilmu yang kehabisan bekal, lalu seorang Yahudi memberi mereka tiga dirham berkali-kali karena membaca bahwa nafkah terbaik adalah untuk penuntut ilmu. Kemudian ia dijumpai di Ka'bah setelah masuk Islam melalui mimpi bertemu Nabi saw., begitu juga tujuh belas orang di rumahnya.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [110001077, 110001078],
+        "soal": {
+          "tanya": "Mengapa orang Yahudi itu memberi bekal kepada para penuntut ilmu?",
+          "jawab": "Ia membaca bahwa nafkah paling utama adalah untuk para penuntut ilmu."
+        }
+      },
+      {
+        "judul": "Maryam dipilih mengandung Isa tanpa ayah, menurut nukilan penulis",
+        "isi": "Menurut kisah yang dinukil, Jibril datang kepada Maryam ketika ia mengambil air dan meniupkan sisa tanah Adam ke leher bajunya sehingga ia mengandung. Ketika dituduh, Maryam menjawab bahwa Allah pun menumbuhkan tanaman pertama tanpa benih. Ar-Razi menjelaskan keutamaan Maryam: disucikan dari haid, dari tuduhan, dan dari maksiat, serta diberi Isa tanpa ayah.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [110001078],
+        "soal": {
+          "tanya": "Bagaimana Maryam menjawab orang yang mempertanyakan kehamilannya tanpa benih?",
+          "jawab": "Ia menjawab bahwa Allah dahulu menumbuhkan tanaman tanpa benih."
+        }
+      },
+      {
+        "judul": "Isa kecil menjelaskan makna huruf sehingga mengungguli gurunya, menurut kisah yang dinukil penulis",
+        "isi": "Penulis menukil bahwa saat diantar belajar, Isa as. diminta mengucapkan huruf-huruf, lalu ia menanyakan maknanya dan menerangkannya, misalnya alif untuk Allah dan ba' untuk keindahan-Nya, sehingga guru itu menyatakan ia tidak memerlukan pengajar. Dari riwayat serupa dinukil pula makna huruf dalam basmalah.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [110001078, 110001079, 110001080],
+        "soal": {
+          "tanya": "Apa yang dikatakan guru Isa as. setelah mendengar penjelasannya tentang huruf?",
+          "jawab": "Anak itu tidak memerlukan seorang guru."
+        }
+      },
+      {
+        "judul": "Mukjizat tampak sejak Isa kecil, menurut kisah yang dinukil penulis",
+        "isi": "Penulis menukil kisah Isa as. membantu persalinan istri raja setelah menyebut ciri bayi di perutnya, menyingkap pencuri harta dengan mengangkat orang lumpuh ke pundak orang buta, serta memenuhi bejana pada pesta pernikahan ketika ia berusia dua belas tahun. Kaum raja itu justru menghalanginya beriman dengan menuduh Maryam sebagai tukang sihir.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [110001080],
+        "soal": {
+          "tanya": "Bagaimana Isa as. menyingkap pencurian harta menurut kisah itu?",
+          "jawab": "Ia menaruh orang lumpuh di pundak orang buta hingga pelakunya terungkap."
+        }
+      },
+      {
+        "judul": "Isa menolak dipertuhankan Iblis, menurut kisah al-Kalabadzi yang dinukil penulis",
+        "isi": "Penulis menukil al-Kalabadzi bahwa Iblis menggoda Isa as. dengan menyebutnya Allah karena menghidupkan orang mati dan menyembuhkan. Isa menjawab bahwa Allah yang menciptakannya dan ia menyembuhkan dengan izin-Nya. Setelah Isa menyucikan Allah, Jibril, Mikail, dan Israfil mengusir Iblis, sehingga ia takut kepada Isa sesudahnya.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [110001080],
+        "soal": {
+          "tanya": "Dengan izin siapa Isa as. menyembuhkan orang sakit menurut jawabannya kepada Iblis?",
+          "jawab": "Dengan izin Allah yang telah menciptakannya."
+        }
+      },
+      {
+        "judul": "Umat yang diapit Muhammad dan Isa tidak binasa, menurut riwayat yang dinukil penulis",
+        "isi": "Di akhir pasal penulis menukil dari Qut al-Qulub dan al-Qurthubi sabda bahwa umat yang diawali Nabi Muhammad saw. dan diakhiri al-Masih tidak akan binasa atau terhina. Sebelumnya ia juga menukil bahwa Nabi saw. menyebut Isa saudaranya, karena tidak ada nabi di antara keduanya.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [110001078, 110001081],
+        "soal": {
+          "tanya": "Mengapa Nabi saw. menyebut Isa as. saudaranya menurut riwayat yang dinukil penulis?",
+          "jawab": "Karena tidak ada nabi di antara beliau dan Isa."
+        }
+      }
+    ],
+    "kutipan": [],
+    "istilah": []
+  }
+}

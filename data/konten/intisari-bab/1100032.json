@@ -6,7 +6,7 @@
   "section_id": 1100032,
   "versi": 1,
   "menggantikan": null,
-  "status": "draf",
+  "status": "siap",
   "isi": {
     "inti": "Ash-Shafuri menguraikan lima rukun haji beserta larangan ihram dan fidyahnya, lalu berpendapat bahwa ziarah ke kubur Nabi saw. dianjurkan kapan saja dan menukil kisah serta keterangan tentang nama Muhammad.",
     "ringkasan": "Penulis menguraikan rukun pertama, ihram, dengan niat, sunah, larangan, dan fidyahnya, termasuk denda jimak. Lalu ia menjelaskan wukuf di Arafah dan masalah keliru hari atau tempat, thawaf ifadhah dengan syaratnya, sa'i antara Shafa dan Marwah, serta mencukur atau memendekkan rambut. Sesudahnya ia menukil anjuran minum Zamzam, menyatakan bahwa ziarah kubur Nabi saw. dianjurkan setiap waktu, menukil kisah Ahmad ar-Rifa'i di makam Nabi saw., keutamaan Raudhah dan shalat di tiga masjid, lalu keterangan tentang orang pertama yang bernama Muhammad dan Ahmad.",
@@ -138,7 +138,49 @@
         "catatan": "p419: penjagaan nama Muhammad dan Ahmad dari asy-Syifa, Muhammad bin Hathib, utusan ke al-Muqauqis, Mariyah dan Sirin, Ahmad bin al-Khalil tahun 170 sesuai teks."
       }
     ],
-    "independen": null,
+    "independen": {
+      "penilai": "agen pemeriksa-konten (claude-sonnet-5-5), konteks segar",
+      "tanggal": "2026-12-09",
+      "draf_sha256": "ae42e61d380ff72f8c1df4347e7f95373c47f76abc1cd9f2409710227dd7f785",
+      "nilai": [
+        {
+          "ke": 1,
+          "nilai": "benar",
+          "catatan": "Niat ihram, kasus anak dan budak, larangan, dan tiga pilihan fidyah sesuai p413-414."
+        },
+        {
+          "ke": 2,
+          "nilai": "benar",
+          "catatan": "Urutan denda jimak dan penyamaan liwath sesuai p414."
+        },
+        {
+          "ke": 3,
+          "nilai": "benar",
+          "catatan": "Waktu wukuf, keliru hari dan tempat beserta alasannya sesuai p414."
+        },
+        {
+          "ke": 4,
+          "nilai": "benar",
+          "catatan": "Syarat dan sunah thawaf, sa'i, dan cukur sesuai p414-416."
+        },
+        {
+          "ke": 5,
+          "nilai": "benar",
+          "catatan": "Nukilan Zamzam dan sikap penulis tentang ziarah sesuai p416."
+        },
+        {
+          "ke": 6,
+          "nilai": "benar",
+          "catatan": "Kisah ar-Rifa'i, penegasan penulis, Raudhah, dan tiga masjid sesuai p416-419."
+        },
+        {
+          "ke": 7,
+          "nilai": "benar",
+          "catatan": "Keterangan nama Muhammad dan Ahmad sesuai p419."
+        }
+      ],
+      "laporan": "Kurang dicatat; boleh terbit (pedoman redaksi lapis 3)"
+    },
     "kode": {
       "aturan": "konten@1",
       "lolos": true,

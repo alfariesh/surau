@@ -1,0 +1,192 @@
+{
+  "format": "surau-konten/1",
+  "edition_id": 11,
+  "section_id": 1100050,
+  "lang": "id",
+  "versi": 1,
+  "menggantikan": null,
+  "status": "siap",
+  "asal": {
+    "pembuat": "claude-code",
+    "model": "claude-sonnet-5-5",
+    "plugin": "surau-redaksi@0.1.1",
+    "skill": "intisari-bab@1",
+    "operator": "agen",
+    "dibuat": "2026-12-09T08:25:18+07:00"
+  },
+  "periksa": {
+    "mandiri": [
+      {
+        "ke": 1,
+        "nilai": "benar",
+        "catatan": "p580, p604: definisi al-Hasan, empat syarat, dan pengembalian ke ahli waris sesuai teks Arab."
+      },
+      {
+        "ke": 2,
+        "nilai": "benar",
+        "catatan": "p580, p605: nukilan Sahl serta perbandingan Iblis dan Adam sesuai."
+      },
+      {
+        "ke": 3,
+        "nilai": "benar",
+        "catatan": "p581-p589, p601: perampok, pemuda Baghdad, dan hujan di masa Musa sesuai."
+      },
+      {
+        "ke": 4,
+        "nilai": "benar",
+        "catatan": "p589, p602: teguran kepada al-Hasan dalam mimpi dan kepada Ibrahim sesuai."
+      },
+      {
+        "ke": 5,
+        "nilai": "benar",
+        "catatan": "p590, p600, p602-p603: bejana Ali, burung, lembaran Ibrahim, dan riwayat pendosa sesuai."
+      },
+      {
+        "ke": 6,
+        "nilai": "benar",
+        "catatan": "p597-p598: nukilan an-Naisaburi, siwak dan kapak, gaharu dan api sesuai."
+      },
+      {
+        "ke": 7,
+        "nilai": "benar",
+        "catatan": "p605-p607: al-Ghazali tentang najis basah, Ibnu Mas'ud, riwayat bertahap, dan isyarat hati sesuai."
+      }
+    ],
+    "independen": {
+      "penilai": "agen pemeriksa-konten (claude-sonnet-5-5), konteks segar",
+      "tanggal": "2026-12-09",
+      "draf_sha256": "6cd59e45a4beb8fd6ba8d37ed2dabf2239eecff3337c3c610fb7c8bcfcfc77a1",
+      "nilai": [
+        {
+          "ke": 1,
+          "nilai": "benar",
+          "catatan": "Pengertian tobat nasuha, empat syarat, dan pengembalian ke ahli waris sesuai p580 dan p604."
+        },
+        {
+          "ke": 2,
+          "nilai": "benar",
+          "catatan": "Ucapan Sahl serta perbandingan Iblis dan Adam sesuai p580 dan p605."
+        },
+        {
+          "ke": 3,
+          "nilai": "benar",
+          "catatan": "Kisah perampok, pemuda Baghdad, dan hujan bagi Bani Israil sesuai sumbernya."
+        },
+        {
+          "ke": 4,
+          "nilai": "benar",
+          "catatan": "Teguran kepada al-Hasan al-Bashri dan Ibrahim as. sesuai p589 dan p602."
+        },
+        {
+          "ke": 5,
+          "nilai": "benar",
+          "catatan": "Ucapan Ali ra., kisah burung, lembaran Ibrahim, dan pendosa yang berharap sesuai sumber."
+        },
+        {
+          "ke": 6,
+          "nilai": "kurang",
+          "catatan": "Hikmah menurut an-Naisaburi ialah mukmin yang bertobat itu makin memberatkan hati Iblis, bukan sikapnya menjadi lebih keras."
+        },
+        {
+          "ke": 7,
+          "nilai": "benar",
+          "catatan": "Nukilan al-Ghazali, Ibnu Mas'ud, dan riwayat batas tobat sesuai p605-p607."
+        }
+      ],
+      "laporan": "Kurang dicatat; boleh terbit (pedoman redaksi lapis 3)"
+    },
+    "kode": {
+      "aturan": "konten@1",
+      "lolos": true,
+      "sumber_sha256": "2060317a771c0985271a5849977d343174f79c1622cfbb7d8db22dde3e616953",
+      "draf_sha256": "6cd59e45a4beb8fd6ba8d37ed2dabf2239eecff3337c3c610fb7c8bcfcfc77a1",
+      "waktu": "2026-12-09T01:25:26.687Z"
+    }
+  },
+  "jenis": "intisari-bab",
+  "isi": {
+    "inti": "Ash-Shafuri menghimpun pengertian dan syarat tobat, kisah pendosa yang diterima kembali, luasnya rahmat Allah, serta hikmah di balik godaan Iblis.",
+    "ringkasan": "Bab dibuka dengan pengertian tobat nasuha dari al-Hasan al-Bashri dan adab hamba mengakui dosanya. Penulis lalu menukil banyak kisah orang yang bertobat dan diterima, disertai pembahasan hukum seperti syarat sahnya tobat. Ia juga memuat tanya jawab tentang hikmah Iblis, gambaran luasnya rahmat Allah, dan riwayat bahwa kesempatan bertobat terbuka sampai menjelang ruh sampai di kerongkongan.",
+    "gagasan": [
+      {
+        "judul": "Tobat yang sah memiliki syarat yang jelas, menurut penjelasan yang dimuat penulis",
+        "isi": "Penulis menukil dari al-Hasan al-Bashri ra. bahwa tobat nasuha mencakup penyesalan hati, istigfar lisan, meninggalkan dosa, dan tekad tidak mengulanginya. Dalam pembahasan hukum ia menyebut empat syarat: menyesal, berhenti, bertekad tidak kembali, dan mengembalikan hak orang yang dizalimi bila berkaitan. Bila pemilik harta sudah wafat, hartanya dikembalikan kepada ahli warisnya.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [110000580, 110000604],
+        "soal": {
+          "tanya": "Kepada siapa harta rampasan dikembalikan bila pemiliknya sudah meninggal?",
+          "jawab": "Harta itu dikembalikan kepada ahli warisnya."
+        }
+      },
+      {
+        "judul": "Hamba patut mengakui keburukan sebagai perbuatannya sendiri, menurut nukilan penulis",
+        "isi": "Ash-Shafuri menukil dari Sahl ra. bahwa orang yang berbuat baik hendaknya mengakui taufik Allah, sedangkan orang yang berbuat buruk mengakui bahwa dirinyalah yang zalim, bukan berdalih dengan takdir. Ia juga menukil bahwa Iblis binasa karena tidak mengakui kesalahannya dan tidak memandang tobat perlu, sedangkan Adam beruntung karena mengakui dosanya, bertobat, dan tidak putus asa.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [110000580, 110000605],
+        "soal": {
+          "tanya": "Mengapa Adam beruntung menurut keterangan yang dinukil penulis?",
+          "jawab": "Karena ia mengakui dosanya, memandang tobat wajib, dan tidak berputus asa."
+        }
+      },
+      {
+        "judul": "Pendosa yang kembali dengan tulus diterima, menurut kisah yang dinukil penulis",
+        "isi": "Penulis menukil kisah perampok jalanan yang bertobat setelah melihat burung memberi makan ular buta, lalu kawan-kawannya ikut bertobat. Ia juga menukil pemuda Baghdad yang berhenti berbuat jahat setelah mendengar syair tentang maut dan tangisan perempuan yang meminta makan bagi anak yatim, lalu mendapati catatan dosanya putih. Dalam kisah lain, hujan turun bagi Bani Israil setelah seorang pendosa bertobat diam-diam.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [110000581, 110000583, 110000584, 110000585, 110000589, 110000601],
+        "soal": {
+          "tanya": "Apa yang didapati pemuda Baghdad pada catatan dosanya?",
+          "jawab": "Catatan itu putih, tidak berisi satu keburukan pun."
+        }
+      },
+      {
+        "judul": "Orang berdosa tidak patut dibuat putus asa, menurut kisah yang dinukil penulis",
+        "isi": "Ash-Shafuri menukil kisah al-Hasan al-Bashri yang menolak mendatangi pemuda pendosa saat sekarat, lalu ditegur dalam mimpi karena membuat hamba Allah putus asa dari rahmat-Nya. Ia juga menukil bahwa Ibrahim as. ditegur karena berulang kali mendoakan keburukan atas orang durhaka, sebab Allah Maha Penyayang dan menerima tobat mereka.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [110000589, 110000602],
+        "soal": {
+          "tanya": "Mengapa al-Hasan al-Bashri ditegur dalam kisah yang dinukil penulis?",
+          "jawab": "Karena ia membuat hamba Allah berputus asa dari rahmat-Nya."
+        }
+      },
+      {
+        "judul": "Rahmat Allah jauh lebih luas daripada dosa, menurut riwayat yang dinukil penulis",
+        "isi": "Penulis menukil Ali ra. yang membandingkan rahmat dengan hujan yang memenuhi bejana bagus maupun buruk. Ia menukil kisah burung yang mengambil pasir dengan paruhnya ke laut untuk menggambarkan kecilnya dosa umat di hadapan rahmat Allah. Dinukil pula pesan dalam lembaran Nabi Ibrahim as. bahwa yang bertobat diterima, serta riwayat pendosa yang diampuni karena harapannya tidak putus.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [110000590, 110000600, 110000602, 110000603],
+        "soal": {
+          "tanya": "Dengan apa Ali ra. menggambarkan cakupan rahmat Allah?",
+          "jawab": "Dengan hujan yang memenuhi bejana yang bagus maupun yang buruk."
+        }
+      },
+      {
+        "judul": "Godaan Iblis memiliki hikmah bagi orang mukmin, menurut ulama yang dinukil penulis",
+        "isi": "Ash-Shafuri menukil an-Naisaburi bahwa orang mukmin yang pernah dijerumuskan lalu bertobat menjadi lebih keras terhadap Iblis. Maksiat diibaratkan mengambil sebatang siwak dari pohon, sedangkan kekafiran seperti kapak yang hendak menebangnya dan dicegah Allah. Dinukil pula bahwa tanpa setan keutamaan orang mukmin tidak tampak, sebagaimana harum gaharu tidak tampak tanpa api.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [110000597, 110000598],
+        "soal": {
+          "tanya": "Dengan apa kekafiran diibaratkan dalam perumpamaan pohon itu?",
+          "jawab": "Dengan kapak yang hendak menebang pohon."
+        }
+      },
+      {
+        "judul": "Tobat hendaknya disegerakan sebelum ajal, menurut riwayat dan ulama yang dinukil penulis",
+        "isi": "Penulis menukil al-Ghazali bahwa tobat wajib disegerakan, seperti najis basah yang masih mudah dibersihkan. Ia menukil Ibnu Mas'ud ra. bahwa pintu tobat tidak ditutup sampai kiamat. Ia juga menukil riwayat bahwa batas tobat diringankan bertahap dari setahun sebelum wafat hingga sebelum ruh sampai di kerongkongan, bahkan penyesalan hati saat lisan tidak mampu pun diampuni.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [110000605, 110000606, 110000607],
+        "soal": {
+          "tanya": "Dengan apa tobat yang disegerakan diumpamakan menurut al-Ghazali?",
+          "jawab": "Dengan membersihkan najis yang masih basah, yang mudah dihilangkan."
+        }
+      }
+    ],
+    "kutipan": [],
+    "istilah": []
+  }
+}

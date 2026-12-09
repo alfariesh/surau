@@ -1,0 +1,192 @@
+{
+  "format": "surau-konten/1",
+  "edition_id": 11,
+  "section_id": 1100070,
+  "lang": "id",
+  "versi": 1,
+  "menggantikan": null,
+  "status": "siap",
+  "asal": {
+    "pembuat": "claude-code",
+    "model": "claude-sonnet-5-5",
+    "plugin": "surau-redaksi@0.1.1",
+    "skill": "intisari-bab@1",
+    "operator": "agen",
+    "dibuat": "2026-12-09T08:32:22+07:00"
+  },
+  "periksa": {
+    "mandiri": [
+      {
+        "ke": 1,
+        "nilai": "benar",
+        "catatan": "p0927-p0930: dagang, nikah, harta dipersaksikan, perempuan pertama beriman, peneguhan sesuai teks."
+      },
+      {
+        "ke": 2,
+        "nilai": "benar",
+        "catatan": "p0930-p0932: salam, rumah qashab, marahnya Nabi dan alasannya sesuai teks."
+      },
+      {
+        "ke": 3,
+        "nilai": "benar",
+        "catatan": "p0934 dan p0940-p0941: pujian Atha, keutamaan, dirham diberi wewangian, riwayat hadis sesuai teks."
+      },
+      {
+        "ke": 4,
+        "nilai": "benar",
+        "catatan": "p0938-p0941: tanya-jawab Ibrahim dan Yusuf, firasat ditutup sesuai teks; isi ayat tidak ditulis."
+      },
+      {
+        "ke": 5,
+        "nilai": "benar",
+        "catatan": "p0942-p0946: Hafshah, hijrah Ummu Salamah, doa musibah, Ummu Habibah dan an-Najasyi sesuai teks."
+      },
+      {
+        "ke": 6,
+        "nilai": "benar",
+        "catatan": "p0947-p0950: giliran Saudah, Zainab dengan Zaid lalu Nabi, sedekah dan kerja tangan sesuai teks."
+      },
+      {
+        "ke": 7,
+        "nilai": "benar",
+        "catatan": "p0951-p0956: Maimunah, tawanan Juwairiyah, pilihan Shafiyyah, daftar istri lain sesuai teks."
+      }
+    ],
+    "independen": {
+      "penilai": "agen pemeriksa-konten (claude-sonnet-5-5), konteks segar",
+      "tanggal": "2026-12-09",
+      "draf_sha256": "ffaed44a892ed5e5d443969e1fbbd21cad738e4cdb445938a76cd90b5f964ba5",
+      "nilai": [
+        {
+          "ke": 1,
+          "nilai": "benar",
+          "catatan": "Dagang, pernikahan, persaksian harta, dan peneguhan sesuai."
+        },
+        {
+          "ke": 2,
+          "nilai": "benar",
+          "catatan": "Salam, rumah surga, dan pembelaan atas Khadijah sesuai."
+        },
+        {
+          "ke": 3,
+          "nilai": "benar",
+          "catatan": "Pujian Atha, sabda keutamaan, dan dirham diwangikan sesuai."
+        },
+        {
+          "ke": 4,
+          "nilai": "benar",
+          "catatan": "Tanya-jawab tabir dan firasat sesuai."
+        },
+        {
+          "ke": 5,
+          "nilai": "kurang",
+          "catatan": "Judul menyebut Hafshah teguh diuji tanpa dukungan isi, dan musibah Ummu Salamah tidak dijelaskan sebagai wafat suaminya."
+        },
+        {
+          "ke": 6,
+          "nilai": "kurang",
+          "catatan": "Judul menyebut Saudah dikenang karena sedekah, tetapi isi tidak menyebut sedekahnya."
+        },
+        {
+          "ke": 7,
+          "nilai": "benar",
+          "catatan": "Juwairiyah, Shafiyyah, Maimunah, dan istri lain sesuai."
+        }
+      ],
+      "laporan": "Kurang dicatat; boleh terbit (pedoman redaksi lapis 3)"
+    },
+    "kode": {
+      "aturan": "konten@1",
+      "lolos": true,
+      "sumber_sha256": "9db989333f17379f857dbfc833f33506ebc44dd534735534d474947495206be7",
+      "draf_sha256": "ffaed44a892ed5e5d443969e1fbbd21cad738e4cdb445938a76cd90b5f964ba5",
+      "waktu": "2026-12-09T01:32:23.374Z"
+    }
+  },
+  "jenis": "intisari-bab",
+  "isi": {
+    "inti": "Ash-Shafuri menuturkan keutamaan para Ummul Mukminin ra. satu per satu, dengan porsi terbesar pada Khadijah dan Aisyah, disertai kisah pernikahan, keteguhan iman, dan amal mereka.",
+    "ringkasan": "Penulis membahas Khadijah, Aisyah, Hafshah, Ummu Salamah, Ummu Habibah, Saudah, Zainab binti Jahsy, Maimunah, Juwairiyah, dan Shafiyyah ra. Ia menukil riwayat tentang pengorbanan harta, salam dan kabar surga, pembelaan atas Aisyah, kesabaran dalam hijrah, serta sedekah, lalu menutup dengan keterangan tentang istri-istri lain dan jumlahnya. Di beberapa tempat ia mengoreksi keterangan penulis lain.",
+    "gagasan": [
+      {
+        "judul": "Khadijah menyerahkan hartanya dan meneguhkan Nabi, menurut riwayat yang dinukil penulis",
+        "isi": "Penulis menukil kisah Khadijah ra. mempercayakan dagangannya kepada Nabi saw., lalu menikah dengan beliau. Ketika orang mencela kemiskinan beliau, ia mempersaksikan bahwa seluruh hartanya milik beliau. Ia disebut perempuan pertama yang beriman, dan setiap kali Nabi saw. disakiti, Allah melapangkan kesedihan beliau melaluinya.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [110000927, 110000928, 110000929, 110000930],
+        "soal": {
+          "tanya": "Apa yang dilakukan Khadijah ketika orang mencela kemiskinan Nabi saw.?",
+          "jawab": "Ia mempersaksikan bahwa seluruh hartanya milik Nabi saw."
+        }
+      },
+      {
+        "judul": "Kedudukan Khadijah ditandai salam dan kabar rumah surga, menurut riwayat yang dinukil",
+        "isi": "Penulis menukil bahwa Jibril menyampaikan salam dari Allah Swt. kepada Khadijah ra. dan kabar gembira sebuah rumah di surga tanpa keributan dan kepayahan. Aisyah ra. meriwayatkan bahwa Nabi saw. marah ketika Khadijah disebut dengan nada merendahkan, karena Khadijah beriman saat orang lain mengingkari beliau.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [110000930, 110000931, 110000932],
+        "soal": {
+          "tanya": "Mengapa Nabi saw. membela Khadijah menurut riwayat Aisyah yang dinukil penulis?",
+          "jawab": "Karena Khadijah beriman dan membenarkan beliau saat orang lain mendustakan."
+        }
+      },
+      {
+        "judul": "Aisyah menonjol dalam ilmu dan kemurahan hati, menurut nukilan penulis",
+        "isi": "Penulis menukil pujian Atha bahwa Aisyah ra. orang yang paling paham fikih dan berilmu, serta sabda tentang keutamaannya atas para perempuan. Disebutkan pula bahwa ia mewangikan dirham yang akan disedekahkan, karena menurutnya dirham itu jatuh ke tangan Allah sebelum ke tangan peminta.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [110000933, 110000934, 110000940, 110000941],
+        "soal": {
+          "tanya": "Mengapa Aisyah mewangikan dirham sedekahnya menurut kisah yang dinukil penulis?",
+          "jawab": "Karena dirham itu jatuh ke tangan Allah sebelum diterima peminta."
+        }
+      },
+      {
+        "judul": "Pembebasan Aisyah lewat wahyu menepis keraguan, menurut jawaban yang dimuat penulis",
+        "isi": "Terkait peristiwa berita bohong, penulis memuat tanya-jawab: mengapa tabir tidak disingkapkan bagi Nabi saw. seperti bagi Ibrahim as. Jawabannya, penyingkapan tabir masih menyisakan keraguan pada orang-orang munafik, sedangkan penegasan lewat wahyu lebih kuat. Dinukil pula bahwa firasat ditutup sebagai kesempurnaan ujian.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [110000938, 110000939, 110000940, 110000941],
+        "soal": {
+          "tanya": "Mengapa pembebasan Aisyah lewat wahyu dinilai lebih kuat daripada penyingkapan tabir?",
+          "jawab": "Karena penyingkapan tabir masih menyisakan keraguan pada orang-orang munafik."
+        }
+      },
+      {
+        "judul": "Hafshah, Ummu Salamah, dan Ummu Habibah teguh diuji, menurut nukilan penulis",
+        "isi": "Penulis menukil bahwa Jibril meminta Nabi saw. mempertahankan Hafshah karena banyak berpuasa dan salat malam. Ummu Salamah dipisahkan dari suami dan anaknya saat hijrah, lalu kelak mendapat ganti sesudah berdoa ketika tertimpa musibah. Ummu Habibah tetap berislam ketika suaminya berpindah agama, kemudian dinikahkan oleh an-Najasyi.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [110000942, 110000943, 110000944, 110000945, 110000946],
+        "soal": {
+          "tanya": "Apa yang terjadi pada Ummu Habibah setelah suaminya berpindah agama?",
+          "jawab": "Ia tetap berislam, lalu dinikahkan dengan Nabi saw. melalui an-Najasyi."
+        }
+      },
+      {
+        "judul": "Saudah dan Zainab binti Jahsy dikenang karena sedekah, menurut riwayat yang dinukil",
+        "isi": "Penulis menukil bahwa Saudah ra. menghibahkan gilirannya kepada Aisyah agar tetap menjadi istri Nabi saw. Zainab binti Jahsy menerima pernikahan dengan Zaid karena taat, kemudian dinikahkan dengan Nabi saw. dengan wahyu. Aisyah menyebut tidak pernah melihat perempuan yang lebih banyak sedekahnya daripada Zainab, yang bekerja dengan tangannya sendiri.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [110000947, 110000948, 110000949, 110000950],
+        "soal": {
+          "tanya": "Apa pujian Aisyah ra. terhadap Zainab binti Jahsy?",
+          "jawab": "Tidak ada perempuan yang dilihatnya lebih banyak kebaikan dan sedekahnya."
+        }
+      },
+      {
+        "judul": "Pernikahan Juwairiyah dan Shafiyyah membawa pembebasan dan pilihan iman, menurut nukilan penulis",
+        "isi": "Penulis menukil bahwa setelah Nabi saw. menikahi Juwairiyah, kaum muslimin memerdekakan tawanan dari kaumnya. Shafiyyah diberi pilihan antara merdeka dan kembali kepada kaumnya atau masuk Islam, lalu memilih Allah dan Rasul-Nya. Disebut pula Maimunah, yang dahulu bernama Barrah, dan keterangan tentang istri-istri lain beserta jumlahnya.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [110000951, 110000952, 110000954, 110000956],
+        "soal": {
+          "tanya": "Apa dampak pernikahan Juwairiyah bagi kaumnya menurut riwayat yang dinukil?",
+          "jawab": "Kaum muslimin memerdekakan tawanan dari kaumnya karena hubungan ipar itu."
+        }
+      }
+    ],
+    "kutipan": [],
+    "istilah": []
+  }
+}

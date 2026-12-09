@@ -6,7 +6,7 @@
   "section_id": 1100016,
   "versi": 1,
   "menggantikan": null,
-  "status": "draf",
+  "status": "siap",
   "isi": {
     "inti": "Menurut riwayat dan kisah yang dihimpun ash-Shafuri, takwa ditempuh dengan melawan hawa nafsu, menjaga diri dari zina, dan memperbanyak kebaikan seperti sedekah dan berbakti kepada orang tua.",
     "ringkasan": "Ash-Shafuri membuka bab takwa dengan ayat dan riwayat, lalu nasihat Luqman tentang lima sifat orang bertakwa. Ia menukil banyak kisah tentang melawan hawa nafsu, beberapa tafsir tentang makna takwa, dan contoh kesungguhan ibadah orang-orang terdahulu. Bagian berikutnya berisi ancaman zina dari berbagai riwayat, pembahasan tentang burhan yang dilihat Nabi Yusuf as., dan kisah orang yang meninggalkan maksiat karena takut kepada Allah. Bab ditutup dengan riwayat perbandingan amal kebaikan dengan shalat sunah, wasiat Nabi saw. kepada Abu Dzar, dan mimpi tentang amal yang menolong umat.",
@@ -138,7 +138,49 @@
         "catatan": "p225-p228: bilangan riwayat Anas (200, 2.000, 10.000, 30.000 rakaat, seribu tahun) dicek ulang, wasiat kepada Abu Dzar dan riwayat penglihatan Nabi saw. sesuai; penilaian derajat di teks tidak disalin."
       }
     ],
-    "independen": null,
+    "independen": {
+      "penilai": "agen pemeriksa-konten (claude-sonnet-5-5), konteks segar",
+      "tanggal": "2026-12-09",
+      "draf_sha256": "4206278113ba7077196970cb59255d0121ffb8452c0eca81e18abb4e0d502721",
+      "nilai": [
+        {
+          "ke": 1,
+          "nilai": "kurang",
+          "catatan": "Sifat ketiga dalam jawaban Luqman tidak disebut, sehingga isi dan jawaban soal tidak lengkap."
+        },
+        {
+          "ke": 2,
+          "nilai": "benar",
+          "catatan": "Kisah-kisah melawan hawa nafsu sesuai p110000218-220."
+        },
+        {
+          "ke": 3,
+          "nilai": "benar",
+          "catatan": "Tafsir takwa, pembagian al-Ghazali, dan bilangan ibadah sesuai p110000220."
+        },
+        {
+          "ke": 4,
+          "nilai": "benar",
+          "catatan": "Kisah, ancaman, dan enam hukuman zina sesuai p110000221-222."
+        },
+        {
+          "ke": 5,
+          "nilai": "kurang",
+          "catatan": "Pendapat ar-Razi tentang keinginan Yusuf as. kehilangan intinya, yaitu keinginan untuk menolak perempuan itu."
+        },
+        {
+          "ke": 6,
+          "nilai": "benar",
+          "catatan": "Kisah pandai besi, riwayat, dan perumpamaan tanaman sesuai p110000224-225."
+        },
+        {
+          "ke": 7,
+          "nilai": "benar",
+          "catatan": "Perbandingan amal, wasiat kepada Abu Dzar, dan penglihatan Nabi saw. sesuai p110000225-227."
+        }
+      ],
+      "laporan": "Kurang dicatat; boleh terbit (pedoman redaksi lapis 3)"
+    },
     "kode": {
       "aturan": "konten@1",
       "lolos": true,

@@ -5,7 +5,7 @@
   "lang": "id",
   "versi": 1,
   "menggantikan": null,
-  "status": "draf",
+  "status": "siap",
   "asal": {
     "pembuat": "claude-code",
     "model": "claude-opus-5-5",
@@ -24,7 +24,7 @@
       {
         "ke": 2,
         "nilai": "benar",
-        "catatan": "p1084-p1086: fatwa ikat kepala, ucapan awam batil, perhiasan, perlengkapan, dan pemberian malam pengantin sesuai; sikap reported."
+        "catatan": "Diperbaiki sesudah periksa independen dan dicek ulang ke paragraf dasar."
       },
       {
         "ke": 3,
@@ -49,22 +49,64 @@
       {
         "ke": 7,
         "nilai": "benar",
-        "catatan": "p1119-p1143: seratus cambukan, pengasingan setahun, sangkaan halal, dua belas syarat, pembuktian, pencabutan pengakuan sesuai."
+        "catatan": "Diperbaiki sesudah periksa independen dan dicek ulang ke paragraf dasar."
       }
     ],
-    "independen": null,
+    "independen": {
+      "penilai": "agen pemeriksa-konten (claude-sonnet-5-5), konteks segar",
+      "tanggal": "2026-12-09",
+      "draf_sha256": "8ba0b1a85d313e58830f43d11897badb724132c4663e247f7c44218a731318c4",
+      "nilai": [
+        {
+          "ke": 1,
+          "nilai": "kurang",
+          "catatan": "Klaim bahwa istri dapat memfasakh dengan izin kadi tidak tercakup dalam dasar."
+        },
+        {
+          "ke": 2,
+          "nilai": "benar",
+          "catatan": "Setia pada paragraf dasar; atribusi dan sikap tepat."
+        },
+        {
+          "ke": 3,
+          "nilai": "benar",
+          "catatan": "Setia pada paragraf dasar; atribusi dan sikap tepat."
+        },
+        {
+          "ke": 4,
+          "nilai": "benar",
+          "catatan": "Setia pada paragraf dasar; atribusi dan sikap tepat."
+        },
+        {
+          "ke": 5,
+          "nilai": "benar",
+          "catatan": "Setia pada paragraf dasar; atribusi dan sikap tepat."
+        },
+        {
+          "ke": 6,
+          "nilai": "kurang",
+          "catatan": "Dikatakan orang murtad dibiarkan cukup dengan dua syahadat, padahal untuk kekufuran karena mengingkari perkara ijmak harus disertai pengakuan atas yang diingkari atau berlepas dari agama lain; paragraf istitabah juga tidak ada di dasar."
+        },
+        {
+          "ke": 7,
+          "nilai": "kurang",
+          "catatan": "Syubhat karena pendapat ulama disebut tanpa batasan bahwa ulama itu yang khilafnya diperhitungkan, dan paragrafnya tidak ada di dasar."
+        }
+      ],
+      "laporan": "4 benar, 3 kurang, 0 salah."
+    },
     "kode": {
       "aturan": "konten@1",
       "lolos": true,
       "sumber_sha256": "8ba6646e228afee515fe422da7c98e6267be2c26d988d86d1799daf9cf4d12e4",
-      "draf_sha256": "44ce4613561b08c7dc4f228f35f040cf5dbad534830f3bf5c2347fd8fe6115d8",
-      "waktu": "2026-11-27T20:47:49.659Z"
+      "draf_sha256": "8ba0b1a85d313e58830f43d11897badb724132c4663e247f7c44218a731318c4",
+      "waktu": "2026-12-09T01:44:01.625Z"
     }
   },
   "jenis": "intisari-bab",
   "isi": {
     "inti": "Menurut Syaikh Nawawi, istri boleh memfasakh nikah suami yang tidak mampu memberi nafkah pokok lewat kadi, lalu ia beralih ke jinayah, kisas, diat, riddah, dan had zina dengan syarat-syarat yang ia rinci.",
-    "ringkasan": "Penulis membuka dengan hak istri memfasakh nikah karena suami tidak mampu memberi nafkah, pakaian, tempat tinggal, atau mahar, beserta prosedurnya di depan kadi, lalu fatwa tentang pemberian suami yang tidak menjadi milik istri tanpa lafaz. Ia kemudian memulai bab jinayah: besarnya dosa membunuh, tiga macam pembunuhan, syarat kisas, pembunuhan bersama, dan diat beserta sebab memberat dan meringankannya. Sesudah itu bab riddah: definisi, contoh perbuatan yang membuat murtad, dan istitabah. Bagian ditutup dengan bab hudud: had zina bagi yang belum dan sudah menikah, syaratnya, cara pembuktian, dan gugurnya had karena pencabutan pengakuan.",
+    "ringkasan": "Penulis membuka dengan hak istri memfasakh nikah karena suami tidak mampu memberi nafkah, pakaian, tempat tinggal, atau mahar, beserta prosedurnya di depan kadi, lalu fatwa tentang pemberian suami yang tidak menjadi milik istri tanpa lafaz atau niat hadiah. Ia kemudian memulai bab jinayah: besarnya dosa membunuh, tiga macam pembunuhan, syarat kisas, pembunuhan bersama, dan diat beserta sebab memberat dan meringankannya. Sesudah itu bab riddah: definisi, contoh perbuatan yang membuat murtad, dan istitabah. Bagian ditutup dengan bab hudud: had zina bagi yang belum dan sudah bersetubuh dalam nikah sah, syaratnya, cara pembuktian, dan gugurnya had karena pencabutan pengakuan.",
     "gagasan": [
       {
         "judul": "Istri boleh memfasakh nikah suami yang tidak mampu memberi nafkah pokok, menurut penulis",
@@ -78,7 +120,7 @@
         }
       },
       {
-        "judul": "Pemberian suami tanpa lafaz tetap milik suami, menurut fatwa yang dinukil penulis",
+        "judul": "Penyerahan tanpa lafaz atau niat hadiah tidak memberi istri milik, menurut fatwa",
         "isi": "Penulis menukil jawaban seorang ulama tentang suami yang menyerahkan ikat kepala berhias emas, perak, dan mutiara kepada istrinya tanpa menyebut titipan atau hibah: barang itu amanah di tangan istri, dan suami boleh mengambilnya kapan pun karena tidak ada lafaz yang memindahkan kepemilikannya. Anggapan orang awam bahwa segala yang dinikmati perempuan menjadi miliknya disebut ucapan batil tanpa dasar. Perhiasan yang dibelikan suami untuk istri tidak menjadi miliknya karena dipakaikan, perlengkapan yang diberikan ayah kepada anaknya tidak menjadi milik anak itu tanpa ijab dan kabul, dan pemberian malam pengantin tidak dimiliki kecuali dengan lafaz atau niat hadiah.",
         "sikap": "reported",
         "jenis": "idea",
@@ -134,7 +176,7 @@
       },
       {
         "judul": "Had zina gugur karena syubhat dan pencabutan pengakuan, menurut penulis",
-        "isi": "Penulis menyebut had zina bagi orang merdeka mukalaf yang belum menikah sah adalah seratus cambukan berturut-turut dan diasingkan setahun sejauh jarak qashar atau lebih, dengan enam syarat pengasingan, sedangkan bagi yang muhshan adalah rajam; keduanya dijalankan imam atau wakilnya. Had tidak berlaku bila ada sangkaan halal, misalnya orang yang baru masuk Islam atau jauh dari ulama, atau ada pendapat ulama yang membolehkan, dan ia merinci dua belas syarat wajibnya had. Zina terbukti dengan pengakuan yang rinci walau sekali, berbeda dengan Abu Hanifah, atau dengan saksi yang merinci, dan had karena pengakuan gugur bila pengakuan itu dicabut, tetapi tidak yang terbukti dengan saksi.",
+        "isi": "Penulis menyebut had zina bagi orang merdeka mukalaf yang belum pernah bersetubuh dalam nikah sah adalah seratus cambukan berturut-turut dan diasingkan setahun sejauh jarak qashar atau lebih, dengan enam syarat pengasingan, sedangkan bagi yang muhshan adalah rajam; keduanya dijalankan imam atau wakilnya. Had tidak berlaku bila ada sangkaan halal, misalnya orang yang baru masuk Islam atau jauh dari ulama, atau ada pendapat ulama yang membolehkan, dan ia merinci dua belas syarat wajibnya had. Zina terbukti dengan pengakuan yang rinci walau sekali, berbeda dengan Abu Hanifah, atau dengan saksi yang merinci, dan had karena pengakuan gugur bila pengakuan itu dicabut, tetapi tidak yang terbukti dengan saksi.",
         "sikap": "author",
         "jenis": "idea",
         "dasar": [100003119, 100003120, 100003121, 100003124, 100003140, 100003143],

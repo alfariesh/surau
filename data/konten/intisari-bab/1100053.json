@@ -1,0 +1,192 @@
+{
+  "format": "surau-konten/1",
+  "edition_id": 11,
+  "section_id": 1100053,
+  "lang": "id",
+  "versi": 1,
+  "menggantikan": null,
+  "status": "siap",
+  "asal": {
+    "pembuat": "claude-code",
+    "model": "claude-sonnet-5-5",
+    "plugin": "surau-redaksi@0.1.1",
+    "skill": "intisari-bab@1",
+    "operator": "agen",
+    "dibuat": "2026-12-09T08:22:10+07:00"
+  },
+  "periksa": {
+    "mandiri": [
+      {
+        "ke": 1,
+        "nilai": "benar",
+        "catatan": "p625: sabda tentang hamba sahaya, rincian nafkah, tindakan hakim, pakan hewan, perahan, dan madu lebah sesuai."
+      },
+      {
+        "ke": 2,
+        "nilai": "benar",
+        "catatan": "p625-p627: tujuh istana, empat puluh langkah, pahala tiap langkah, doa malaikat, dan ganti surga sesuai."
+      },
+      {
+        "ke": 3,
+        "nilai": "benar",
+        "catatan": "p627: doa menghadap penguasa, tambahan yang dinilai baik penulis, dan riwayat hati raja sesuai."
+      },
+      {
+        "ke": 4,
+        "nilai": "benar",
+        "catatan": "p627-p629: Musa dan burung, Umar dan pipit, ar-Rifa'i dan kucing, serta anjing kehausan sesuai."
+      },
+      {
+        "ke": 5,
+        "nilai": "benar",
+        "catatan": "p629: teguran menajamkan pisau, kasih kepada kambing, dan tiga anjuran an-Nawawi sesuai."
+      },
+      {
+        "ke": 6,
+        "nilai": "benar",
+        "catatan": "p629-p630: keledai, binatang buas, Nuh dan singa, semut, dan ucapan ar-Rafi'i sesuai."
+      },
+      {
+        "ke": 7,
+        "nilai": "benar",
+        "catatan": "p630-p631: riwayat wol, nukilan ad-Damiri, dan ucapan asy-Syibli sesuai."
+      }
+    ],
+    "independen": {
+      "penilai": "agen pemeriksa-konten (claude-sonnet-5-5), konteks segar",
+      "tanggal": "2026-12-09",
+      "draf_sha256": "593927406b9387f0342f6e53dff7f3bd7dfb9927f2af190d6377ac9af7faf0b1",
+      "nilai": [
+        {
+          "ke": 1,
+          "nilai": "benar",
+          "catatan": "Nafkah hamba sahaya, tindakan hakim, dan hak hewan sesuai p625."
+        },
+        {
+          "ke": 2,
+          "nilai": "benar",
+          "catatan": "Riwayat menuntun orang buta dan ganti penglihatan sesuai p625-p627."
+        },
+        {
+          "ke": 3,
+          "nilai": "benar",
+          "catatan": "Doa, tambahan yang dinilai baik penulis, dan riwayat hati raja sesuai p627."
+        },
+        {
+          "ke": 4,
+          "nilai": "benar",
+          "catatan": "Kisah Musa as., Umar ra., ar-Rifa'i, dan pemberi minum anjing sesuai p627-p629."
+        },
+        {
+          "ke": 5,
+          "nilai": "benar",
+          "catatan": "Teguran Nabi saw. dan anjuran an-Nawawi sesuai p629."
+        },
+        {
+          "ke": 6,
+          "nilai": "benar",
+          "catatan": "Kisah keledai, binatang buas, Nuh as., semut, dan ucapan ar-Rafi'i sesuai p629-p630."
+        },
+        {
+          "ke": 7,
+          "nilai": "benar",
+          "catatan": "Riwayat pakaian wol, ad-Damiri, dan asy-Syibli sesuai p630-p631."
+        }
+      ],
+      "laporan": "Kurang dicatat; boleh terbit (pedoman redaksi lapis 3)"
+    },
+    "kode": {
+      "aturan": "konten@1",
+      "lolos": true,
+      "sumber_sha256": "4b21731a19c56dea61ab1d2abff6aca2f38365b8ff654f43cfcf348601b39cd1",
+      "draf_sha256": "593927406b9387f0342f6e53dff7f3bd7dfb9927f2af190d6377ac9af7faf0b1",
+      "waktu": "2026-12-09T01:22:11.026Z"
+    }
+  },
+  "jenis": "intisari-bab",
+  "isi": {
+    "inti": "Ash-Shafuri menerangkan dan menukil bahwa kasih sayang kepada makhluk Allah meliputi nafkah hamba sahaya dan hewan, menuntun orang buta, serta tidak menyiksa binatang.",
+    "ringkasan": "Pasal ini dibuka dengan kewajiban berbuat baik kepada hamba sahaya dan hewan beserta rincian nafkahnya, lalu keutamaan menuntun orang buta. Sesudah itu penulis menukil doa saat menghadapi penguasa dan riwayat bahwa hati para raja berada di tangan Allah. Ia kemudian menuturkan banyak kisah tentang kasih sayang kepada burung, kambing, kucing, dan anjing, serta teguran atas menyakiti hewan, dan menutup dengan faedah tentang pakaian wol dan tasawuf.",
+    "gagasan": [
+      {
+        "judul": "Hamba sahaya dan hewan wajib dicukupi kebutuhannya, menurut penjelasan penulis",
+        "isi": "Ash-Shafuri menukil sabda bahwa hamba sahaya adalah saudara yang diberi makan dan pakaian seperti yang dipakai tuannya serta dibantu bila dibebani. Ia lalu menerangkan bahwa nafkahnya wajib atas tuan, dan bila tuan enggan, hakim dapat menjual hartanya atau memaksanya menjual, menyewakan, atau memerdekakannya. Hewan pun wajib diberi makan atau dilepas merumput, tidak diperah sampai membahayakan anaknya, dan lebah disisakan sebagian madunya.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [110000625],
+        "soal": {
+          "tanya": "Apa yang dilakukan hakim bila tuan yang tidak berharta enggan menafkahi hamba sahayanya, menurut penulis?",
+          "jawab": "Hakim memerintahkan menjual, menyewakan, atau memerdekakannya, dan melakukannya bila tuan tetap enggan."
+        }
+      },
+      {
+        "judul": "Menuntun orang buta berpahala besar, menurut riwayat yang dinukil penulis",
+        "isi": "Penulis menukil riwayat tentang tujuh istana bagi orang yang menuntun tunanetra tujuh langkah, dan riwayat bahwa menuntun orang buta empat puluh langkah mewajibkan surga. Ia juga menukil bahwa setiap langkah menuntunnya ke masjid, rumah, atau keperluannya bernilai pembebasan budak, dan malaikat mendoakan pelakunya sampai mereka berpisah. Ia menambah riwayat bahwa kehilangan penglihatan diganti Allah dengan surga.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [110000625, 110000626, 110000627],
+        "soal": {
+          "tanya": "Berapa lama malaikat mendoakan orang yang menuntun tunanetra menurut riwayat yang dinukil penulis?",
+          "jawab": "Sampai ia berpisah dengan orang yang dituntunnya."
+        }
+      },
+      {
+        "judul": "Hati penguasa berada di tangan Allah, menurut riwayat yang dinukil penulis",
+        "isi": "Ash-Shafuri menukil doa-doa yang dibaca saat takut atau menghadap penguasa, dan ia sendiri menilai baik tambahan ucapan Musa as. ketika menuju Fir'aun. Ia menukil riwayat bahwa Allah memegang hati para raja: bila hamba taat, hati mereka dibalikkan menjadi penyayang, dan bila bermaksiat menjadi keras. Karena itu, dalam riwayat tersebut, orang diarahkan menyibukkan diri dengan zikir dan merendahkan diri, bukan mendoakan keburukan atas raja.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [110000627],
+        "soal": {
+          "tanya": "Apa yang dianjurkan sebagai pengganti mendoakan keburukan atas raja dalam riwayat yang dinukil penulis?",
+          "jawab": "Menyibukkan diri dengan zikir dan merendahkan diri kepada Allah."
+        }
+      },
+      {
+        "judul": "Kasih sayang kepada binatang mendatangkan rahmat, menurut kisah yang dinukil penulis",
+        "isi": "Penulis menukil kisah Nabi Musa as. yang bersedia memberikan tubuhnya agar burung kecil selamat dari burung pemburu, yang ternyata keduanya malaikat. Ia menuturkan Umar ra. yang membeli lalu melepaskan burung pipit dan dikasihi di kuburnya, Syekh Ahmad ar-Rifa'i yang memotong lengan bajunya agar kucing tidak terganggu, serta orang yang diampuni karena memberi minum anjing kehausan.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [110000627, 110000628, 110000629],
+        "soal": {
+          "tanya": "Apa yang dilakukan Syekh Ahmad ar-Rifa'i agar kucing yang tidur di lengan bajunya tidak terganggu?",
+          "jawab": "Ia memotong lengan bajunya, lalu memasangnya kembali sesudah kucing itu pergi."
+        }
+      },
+      {
+        "judul": "Penyembelihan hendaknya dilakukan dengan belas kasih, menurut nukilan penulis",
+        "isi": "Ash-Shafuri menukil teguran Nabi saw. kepada orang yang menajamkan pisau di depan kambing yang sudah dibaringkan, dan sabda bahwa orang yang mengasihani kambing dikasihani Allah. Ia menukil an-Nawawi yang menganjurkan menawarkan air sebelum menyembelih, tidak menyembelih satu hewan di hadapan yang lain, dan tidak menajamkan pisau di depannya.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [110000629],
+        "soal": {
+          "tanya": "Apa saja yang dianjurkan an-Nawawi sebelum dan ketika menyembelih menurut nukilan penulis?",
+          "jawab": "Menawarkan air, tidak menyembelih di hadapan hewan lain, dan tidak menajamkan pisau di depannya."
+        }
+      },
+      {
+        "judul": "Menyakiti hewan tanpa hak mendapat teguran, menurut kisah yang dinukil penulis",
+        "isi": "Penulis menukil kisah keledai yang menegur pemukul kepalanya, nabi yang dibalas tamparan oleh binatang buas, dan Nabi Nuh as. yang disuruh berdamai dengan singa yang sakit. Ia menukil kisah Nabi Musa as. yang membakar semut lalu ditegur mengapa tidak satu semut saja, serta ucapan ar-Rafi'i bahwa membakar hewan termasuk dosa besar.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [110000629, 110000630],
+        "soal": {
+          "tanya": "Bagaimana ar-Rafi'i menilai perbuatan membakar hewan menurut nukilan penulis?",
+          "jawab": "Ia menilainya termasuk dosa besar."
+        }
+      },
+      {
+        "judul": "Pakaian wol dikaitkan dengan tawaduk dan tasawuf, menurut riwayat yang dinukil penulis",
+        "isi": "Ash-Shafuri menukil riwayat yang menganjurkan pakaian wol karena menumbuhkan tafakur dan hikmah serta menjadi cahaya di akhirat. Ia menukil ad-Damiri bahwa tasawuf dibangun atas sifat para nabi, seperti kemurahan Nabi Ibrahim as. dan kesabaran Nabi Ayyub as., lalu menukil asy-Syibli bahwa sufi mengenakan wol di atas kejernihan, menempuh jalan Nabi saw., dan membelakangi dunia.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [110000630, 110000631],
+        "soal": {
+          "tanya": "Bagaimana asy-Syibli menggambarkan seorang sufi menurut nukilan penulis?",
+          "jawab": "Mengenakan wol di atas kejernihan hati, menempuh jalan Nabi, dan meletakkan dunia di belakangnya."
+        }
+      }
+    ],
+    "kutipan": [],
+    "istilah": []
+  }
+}

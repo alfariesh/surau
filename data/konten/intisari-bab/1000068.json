@@ -5,7 +5,7 @@
   "lang": "id",
   "versi": 1,
   "menggantikan": null,
-  "status": "draf",
+  "status": "siap",
   "asal": {
     "pembuat": "claude-code",
     "model": "claude-opus-5-5",
@@ -29,7 +29,7 @@
       {
         "ke": 3,
         "nilai": "benar",
-        "catatan": "p3207-p3225: jihad sekali setahun, hujah rinci dan global, ilmu sampai fatwa, menolong yang terdesak, amar makruf, salam jamaah, dan hafalan per jarak 'adwa sesuai teks."
+        "catatan": "Diperbaiki sesudah periksa independen dan dicek ulang ke paragraf dasar."
       },
       {
         "ke": 4,
@@ -44,7 +44,7 @@
       {
         "ke": 6,
         "nilai": "benar",
-        "catatan": "p3267-p3283: tujuh hal kesetaraan, rincian hadiah termasuk syarat wilayah, suap, pembatalan putusan, dan putusan dengan pengetahuan kecuali had hak Allah sesuai teks."
+        "catatan": "Diperbaiki sesudah periksa independen dan dicek ulang ke paragraf dasar."
       },
       {
         "ke": 7,
@@ -52,13 +52,55 @@
         "catatan": "p3288-p3305: syarat putusan atas yang tidak hadir, sumpah istizhar, meneruskan ke hakim lain bila diminta, lima hal dalam perkara, dan mengambil hak sendiri tanpa fitnah sesuai teks."
       }
     ],
-    "independen": null,
+    "independen": {
+      "penilai": "agen pemeriksa-konten (claude-sonnet-5-5), konteks segar",
+      "tanggal": "2026-12-09",
+      "draf_sha256": "3d0324e3ae294bba15f0c1d9f7921267bfcf2876dd8f5de7f8f2b7d194d2bc3a",
+      "nilai": [
+        {
+          "ke": 1,
+          "nilai": "kurang",
+          "catatan": "Kalimat tentang bolehnya menyerah kepada penyerang Muslim digandeng dengan kalimat tentang perempuan sehingga terbaca hanya berlaku bagi perempuan."
+        },
+        {
+          "ke": 2,
+          "nilai": "benar",
+          "catatan": "Setia pada paragraf dasar; atribusi dan sikap tepat."
+        },
+        {
+          "ke": 3,
+          "nilai": "kurang",
+          "catatan": "Kewajiban menolong orang yang kelaparan atau tanpa pakaian disebut tanpa batasan bahwa kebutuhannya tidak tercukupi dari sumber lain."
+        },
+        {
+          "ke": 4,
+          "nilai": "kurang",
+          "catatan": "Larangan anak bersafar tanpa izin orang tua tidak menyebut bahwa orang tua yang dimaksud adalah yang Muslim."
+        },
+        {
+          "ke": 5,
+          "nilai": "benar",
+          "catatan": "Setia pada paragraf dasar; atribusi dan sikap tepat."
+        },
+        {
+          "ke": 6,
+          "nilai": "kurang",
+          "catatan": "Rincian tujuh hal kesamaan tidak ada di dasar, dan larangan memutus dengan pengetahuan pada had hak Allah disebut tanpa pengecualiannya."
+        },
+        {
+          "ke": 7,
+          "nilai": "benar",
+          "catatan": "Setia pada paragraf dasar; atribusi dan sikap tepat."
+        }
+      ],
+      "laporan": "3 benar, 4 kurang, 0 salah."
+    },
     "kode": {
       "aturan": "konten@1",
       "lolos": true,
       "sumber_sha256": "aa25c73fbb2463a6b4b7255029a40d915b52fdcde59af7ba26f17c46167b1d81",
-      "draf_sha256": "81c6de3c5d395c0f92ddc7c9232fc7af2e15ec995a6b6af1a25aa3c98530bab3",
-      "waktu": "2026-11-27T20:37:35.475Z"
+      "draf_sha256": "3d0324e3ae294bba15f0c1d9f7921267bfcf2876dd8f5de7f8f2b7d194d2bc3a",
+      "waktu": "2026-12-09T01:44:01.634Z"
     }
   },
   "jenis": "intisari-bab",
@@ -90,7 +132,7 @@
       },
       {
         "judul": "Ilmu syariat sampai derajat fatwa termasuk fardu kifayah, menurut penulis",
-        "isi": "Menurut penulis, jihad adalah fardu kifayah paling sedikit sekali setahun bila orang kafir berada di negeri mereka, dan kewajiban itu gugur dari yang lain bila sudah dilakukan orang yang mencukupi. Fardu kifayah lain antara lain menegakkan hujah ilmiah akidah secara rinci, sedangkan secara global fardu ain; menuntut ilmu syariat melebihi kebutuhan ibadah dan muamalah sampai derajat fatwa; menolong orang terpelihara yang terdesak lapar atau tanpa pakaian bagi yang memiliki lebih dari cukup setahun; amar makruf nahi mungkar pada perkara yang disepakati atau diyakini pelakunya; menjawab salam dari jamaah; dan adanya penghafal Al-Qur'an di setiap jarak 'adwa.",
+        "isi": "Menurut penulis, jihad adalah fardu kifayah paling sedikit sekali setahun bila orang kafir berada di negeri mereka, dan kewajiban itu gugur dari yang lain bila sudah dilakukan orang yang mencukupi. Fardu kifayah lain antara lain menegakkan hujah ilmiah akidah secara rinci, sedangkan secara global fardu ain; menuntut ilmu syariat melebihi kebutuhan ibadah dan muamalah sampai derajat fatwa; menolong orang terpelihara yang terdesak lapar atau tanpa pakaian bagi yang memiliki lebih dari cukup setahun; amar makruf nahi mungkar pada perkara yang disepakati atau diyakini pelakunya; menjawab salam yang ditujukan kepada sekelompok orang; dan adanya penghafal Al-Qur'an di setiap jarak 'adwa.",
         "sikap": "author",
         "jenis": "idea",
         "dasar": [100003207, 100003208, 100003210, 100003211, 100003217, 100003225],
@@ -123,7 +165,7 @@
       },
       {
         "judul": "Hakim dilarang menerima hadiah dari pihak yang berperkara, menurut penulis",
-        "isi": "Menurut penulis, hakim wajib menyamakan dua pihak dalam tujuh hal, antara lain tempat duduk, mendengar ucapan, pandangan, izin masuk, berdiri, menjawab salam, dan wajah ramah. Hadiah dari orang yang berperkara atau diduga segera berperkara haram diterima secara mutlak; hadiah di wilayahnya dari orang yang tidak biasa memberi sebelum ia menjabat juga haram, sedangkan yang biasa memberi boleh selama tidak menambah. Suap untuk memutus dengan batil atau menahan putusan yang benar haram diterima dan diberikan. Hakim wajib membatalkan putusan yang menyalahi nash, ijmak, atau pendapat yang lemah dalam mazhab, tidak memutus menyalahi pengetahuannya, dan boleh memutus dengan pengetahuannya kecuali dalam had dan ta'zir hak Allah.",
+        "isi": "Menurut penulis, hakim wajib menyamakan dua pihak dalam tujuh hal, antara lain tempat duduk, mendengar ucapan, pandangan, izin masuk, berdiri, menjawab salam, dan wajah ramah. Hadiah dari orang yang berperkara atau diduga segera berperkara haram diterima secara mutlak; hadiah di wilayahnya dari orang yang tidak biasa memberi sebelum ia menjabat juga haram, sedangkan yang biasa memberi boleh selama tidak menambah. Suap untuk memutus dengan batil atau menahan putusan yang benar haram diterima dan diberikan. Hakim wajib membatalkan putusan yang menyalahi nash atau ijmak, atau memakai pendapat yang lemah dalam mazhab, tidak memutus menyalahi pengetahuannya, dan boleh memutus dengan pengetahuannya kecuali dalam had dan ta'zir hak Allah.",
         "sikap": "author",
         "jenis": "idea",
         "dasar": [100003267, 100003277, 100003278, 100003280, 100003281, 100003283],

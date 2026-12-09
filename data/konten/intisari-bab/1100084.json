@@ -1,0 +1,192 @@
+{
+  "format": "surau-konten/1",
+  "edition_id": 11,
+  "section_id": 1100084,
+  "lang": "id",
+  "versi": 1,
+  "menggantikan": null,
+  "status": "siap",
+  "asal": {
+    "pembuat": "claude-code",
+    "model": "claude-sonnet-5-5",
+    "plugin": "surau-redaksi@0.1.1",
+    "skill": "intisari-bab@1",
+    "operator": "agen",
+    "dibuat": "2026-12-09T08:29:14+07:00"
+  },
+  "periksa": {
+    "mandiri": [
+      {
+        "ke": 1,
+        "nilai": "benar",
+        "catatan": "p1033: Ali dan Nabi menunggu, Jibril, nama putra Harun, adzan-iqamah sesuai teks."
+      },
+      {
+        "ke": 2,
+        "nilai": "benar",
+        "catatan": "p1034-p1035: dua kambing, awal siang hari ketujuh, nama, cukur dan sedekah, tidak gugur karena ditunda sesuai teks."
+      },
+      {
+        "ke": 3,
+        "nilai": "benar",
+        "catatan": "p1035: hari ketujuh, sebelum sepuluh tahun, wajib menurut dua imam, sunah menurut Abu Hanifah dan Malik, nukilan Makhul sesuai teks Arab."
+      },
+      {
+        "ke": 4,
+        "nilai": "benar",
+        "catatan": "p1035-p1036: khutbah, baiat, racun, Yazid, tahun 50 usia 47 di Baqi' sesuai teks."
+      },
+      {
+        "ke": 5,
+        "nilai": "benar",
+        "catatan": "p1036: tanggal, usia 56, gerhana, dan pohon Ummu Ma'bad sesuai teks."
+      },
+      {
+        "ke": 6,
+        "nilai": "benar",
+        "catatan": "p1036, p1038: apel terbelah, digendong, terbaik dari segi kerabat sesuai teks."
+      },
+      {
+        "ke": 7,
+        "nilai": "benar",
+        "catatan": "p1038: riwayat tentang anak, ciuman, dan tiga anak perempuan sesuai teks."
+      }
+    ],
+    "independen": {
+      "penilai": "agen pemeriksa-konten (claude-sonnet-5-5), konteks segar",
+      "tanggal": "2026-12-09",
+      "draf_sha256": "81df00f4918251a7be65611ae834f933009e51541d056bee6b14bc2c1066abe5",
+      "nilai": [
+        {
+          "ke": 1,
+          "nilai": "benar",
+          "catatan": "Penamaan lewat Jibril serta adzan dan iqamah sesuai p110001033."
+        },
+        {
+          "ke": 2,
+          "nilai": "kurang",
+          "catatan": "Isi setia, tetapi hukum akikah ini diuraikan penulis sendiri, bukan nukilan."
+        },
+        {
+          "ke": 3,
+          "nilai": "benar",
+          "catatan": "Hukum khitan dan nukilan Makhul sesuai p110001035."
+        },
+        {
+          "ke": 4,
+          "nilai": "benar",
+          "catatan": "Khutbah, baiat, racun, dan wafat al-Hasan sesuai p110001035-036."
+        },
+        {
+          "ke": 5,
+          "nilai": "benar",
+          "catatan": "Tanggal, usia, gerhana, dan kisah pohon sesuai p110001036."
+        },
+        {
+          "ke": 6,
+          "nilai": "kurang",
+          "catatan": "Isi setia, tetapi judul tidak mencakup kisah apel yang justru menjadi soalnya."
+        },
+        {
+          "ke": 7,
+          "nilai": "benar",
+          "catatan": "Riwayat tentang anak sesuai p110001038."
+        }
+      ],
+      "laporan": "Kurang dicatat; boleh terbit (pedoman redaksi lapis 3)"
+    },
+    "kode": {
+      "aturan": "konten@1",
+      "lolos": true,
+      "sumber_sha256": "671c44bc70aad7318cbe20d990fc17c62bcefb478e0cfa856095f0f5b88244f7",
+      "draf_sha256": "81df00f4918251a7be65611ae834f933009e51541d056bee6b14bc2c1066abe5",
+      "waktu": "2026-12-09T01:32:24.835Z"
+    }
+  },
+  "jenis": "intisari-bab",
+  "isi": {
+    "inti": "Ash-Shafuri menghimpun riwayat tentang al-Hasan dan al-Husain ra., mulai dari penamaan keduanya, kecintaan Nabi saw. kepada mereka, hingga wafat dan keturunannya.",
+    "ringkasan": "Penulis mengawali dengan kelahiran dan penamaan al-Hasan dan al-Husain, lalu menyisipkan kisah tentang nama keduanya yang dikenal Adam. Ia membahas hukum akikah dan khitan, menukil khutbah serta wafat al-Hasan dan al-Husain beserta keturunan mereka, kemudian menutup dengan kisah kasih sayang Nabi saw. kepada keduanya dan riwayat tentang anak.",
+    "gagasan": [
+      {
+        "judul": "Nama al-Hasan dan al-Husain diberikan atas petunjuk Allah, menurut riwayat yang dinukil penulis",
+        "isi": "Menurut an-Nasafi yang dinukil penulis, Ali ra. enggan menamai putranya dan Nabi saw. pun tidak ingin mendahului Allah Swt. Jibril lalu menyampaikan agar mereka dinamai seperti dua putra Harun, Syabbar dan Syabbir, yang berarti Hasan dan Husain. Penulis juga menukil anjuran mengazani telinga kanan bayi dan mengiqamati telinga kirinya ketika lahir.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [110001033],
+        "soal": {
+          "tanya": "Kepada nama siapa al-Hasan dan al-Husain disamakan menurut riwayat an-Nasafi?",
+          "jawab": "Kepada nama dua putra Harun, yaitu Syabbar dan Syabbir."
+        }
+      },
+      {
+        "judul": "Akikah dan penamaan dianjurkan pada hari ketujuh, menurut keterangan yang dinukil penulis",
+        "isi": "Penulis menyebut akikah anak laki-laki disunahkan dua ekor kambing, walau seekor sudah mencukupi pokok sunahnya seperti pada anak perempuan. Dianjurkan menyembelihnya pada awal siang hari ketujuh, memberi nama yang baik seperti Abdullah atau Abdurrahman, mencukur rambut, lalu bersedekah emas atau perak seberat rambut itu. Penundaan tidak menggugurkan akikah, tetapi jangan sampai baligh.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [110001034, 110001035],
+        "soal": {
+          "tanya": "Apa yang disedekahkan setelah rambut bayi dicukur menurut keterangan itu?",
+          "jawab": "Emas atau perak seberat rambut yang dicukur."
+        }
+      },
+      {
+        "judul": "Hukum khitan diperselisihkan antara wajib dan sunah, menurut para imam yang dinukil penulis",
+        "isi": "Penulis menyatakan khitan dianjurkan pada hari ketujuh dan tidak wajib sebelum usia sepuluh tahun karena rasa sakitnya. Sesudah baligh, menurut dua imam khitan itu wajib, sedangkan Abu Hanifah dan Malik memandangnya dianjurkan. Ia juga menukil Makhul bahwa Nabi Ibrahim as. mengkhitan Ishaq pada usia tujuh hari dan Ismail pada usia tujuh belas tahun.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [110001035],
+        "soal": {
+          "tanya": "Bagaimana pendapat Abu Hanifah dan Malik tentang khitan sebagaimana dinukil penulis?",
+          "jawab": "Keduanya memandang khitan sebagai perkara yang dianjurkan."
+        }
+      },
+      {
+        "judul": "Al-Hasan dibaiat lalu wafat karena diracun, menurut nukilan penulis",
+        "isi": "Penulis menukil dari al-Fushul al-Muhimmah khutbah al-Hasan sesudah wafat ayahnya yang mengenang jasa Ali, lalu orang-orang membaiatnya. Setelah ia menyerahkan urusan kepada Mu'awiyah, istrinya disebut meracuninya dengan imbalan, tetapi Yazid kemudian tidak menikahinya. Al-Hasan wafat pada tahun lima puluh dalam usia empat puluh tujuh dan dimakamkan di Baqi'.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [110001035, 110001036],
+        "soal": {
+          "tanya": "Di mana al-Hasan ra. dimakamkan menurut nukilan penulis?",
+          "jawab": "Di Baqi', dekat neneknya, Fathimah binti Asad."
+        }
+      },
+      {
+        "judul": "Wafat al-Husain disertai tanda-tanda alam, menurut nukilan penulis",
+        "isi": "Penulis menukil an-Nasafi bahwa al-Husain terbunuh pada hari Jumat tanggal sepuluh Muharram tahun enam puluh satu dalam usia lima puluh enam tahun, dan pada hari itu terjadi gerhana matahari. Dari Rabi' al-Abrar ia menukil kisah pohon yang diberkahi di sisi kemah Ummu Ma'bad, yang daunnya rontok dan memancarkan darah pada hari terbunuhnya al-Husain.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [110001036],
+        "soal": {
+          "tanya": "Kapan al-Husain ra. terbunuh menurut keterangan yang dinukil penulis?",
+          "jawab": "Hari Jumat, sepuluh Muharram tahun enam puluh satu."
+        }
+      },
+      {
+        "judul": "Nabi memuji garis keluarga al-Hasan dan al-Husain, menurut kisah yang dinukil penulis",
+        "isi": "Penulis menukil kisah Nabi saw. mendudukkan keduanya di bahu beliau, lalu di masjid menyebut mereka yang terbaik dari segi kakek-nenek, ayah-ibu, serta paman dan bibi. Ia juga menukil kisah persaingan tulisan keduanya yang diselesaikan dengan apel surga yang terbelah, sehingga masing-masing mendapat separuhnya.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [110001036, 110001038],
+        "soal": {
+          "tanya": "Bagaimana persaingan tulisan al-Hasan dan al-Husain diselesaikan dalam kisah itu?",
+          "jawab": "Apel surga terbelah dua dan jatuh pada tulisan keduanya."
+        }
+      },
+      {
+        "judul": "Anak digambarkan sebagai wewangian surga, menurut riwayat yang dinukil penulis",
+        "isi": "Di akhir bab penulis menukil riwayat bahwa bau anak berasal dari bau surga, anak adalah kegembiraan di dunia dan cahaya di akhirat, serta anjuran memperbanyak mencium anak. Disebut pula bahwa orang yang memiliki tiga anak perempuan patut dibantu karena ia bersama Nabi saw. di surga.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [110001038],
+        "soal": {
+          "tanya": "Apa yang disebut tentang orang yang memiliki tiga anak perempuan?",
+          "jawab": "Ia patut dibantu karena akan bersama Nabi saw. di surga."
+        }
+      }
+    ],
+    "kutipan": [],
+    "istilah": []
+  }
+}

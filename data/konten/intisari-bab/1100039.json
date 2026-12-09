@@ -6,7 +6,7 @@
   "section_id": 1100039,
   "versi": 1,
   "menggantikan": null,
-  "status": "draf",
+  "status": "siap",
   "isi": {
     "inti": "Ash-Shafuri menukil penjelasan ulama tentang macam-macam tetangga dan hak-haknya, keutamaan bersabar atas gangguan tetangga, serta keutamaan sedekah kepada kerabat dan sedekah tersembunyi.",
     "ringkasan": "Ash-Shafuri membuka pasal dengan ayat tentang tetangga dan menukil pembagian tetangga beserta hak masing-masing, juga makna batin yang disebut Sahl bin Abdullah. Ia menukil kisah al-Hasan bin Ali ra. dengan tetangga Yahudinya, ucapan al-Hasan al-Bashri, dan sabda tentang hak tetangga. Sesudah beberapa kisah, ia beralih ke keutamaan sedekah kepada kerabat, sedekah tersembunyi, celaan meminta tanpa kebutuhan, perkara yang disebut mewariskan kefakiran, dan kisah Sa'id bin al-'Ash.",
@@ -74,7 +74,29 @@
         "catatan": "p495-p497: sedekah kepada kerabat, sedekah tersembunyi, meminta haram kecuali darurat menurut al-Ihya, perkara yang mewariskan kefakiran, empat puluh hari penimbunan, dan delapan puluh ribu dinar Sa'id sesuai teks."
       }
     ],
-    "independen": null,
+    "independen": {
+      "penilai": "agen pemeriksa-konten (claude-sonnet-5-5), konteks segar",
+      "tanggal": "2026-12-09",
+      "draf_sha256": "d6b6134869cfd93fd32b989fadda8828b2bb4af1d26c07a6c523e16e7eecb3dc",
+      "nilai": [
+        {
+          "ke": 1,
+          "nilai": "kurang",
+          "catatan": "Makna batin Sahl juga mencakup ibnu sabil, bukan hanya tetangga dan teman."
+        },
+        {
+          "ke": 2,
+          "nilai": "benar",
+          "catatan": "Kisah al-Hasan, ucapan al-Hasan al-Bashri, dan hak tetangga sesuai teks."
+        },
+        {
+          "ke": 3,
+          "nilai": "benar",
+          "catatan": "Sedekah kerabat dan tersembunyi, meminta, menimbun, dan wasiat Sa'id sesuai teks."
+        }
+      ],
+      "laporan": "Kurang dicatat; boleh terbit (pedoman redaksi lapis 3)"
+    },
     "kode": {
       "aturan": "konten@1",
       "lolos": true,

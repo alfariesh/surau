@@ -6,7 +6,7 @@
   "section_id": 1100034,
   "versi": 1,
   "menggantikan": null,
-  "status": "draf",
+  "status": "siap",
   "isi": {
     "inti": "Ash-Shafuri menghimpun riwayat, kisah, dan masalah fikih tentang berbakti kepada orang tua dan silaturahmi, dan berpendapat bahwa ketaatan kepada ibu lebih wajib karena menolak kerusakan didahulukan.",
     "ringkasan": "Penulis membuka dengan kisah Sa'd bin Abi Waqqash dan ibunya serta masalah izin orang tua untuk berjihad. Ia menukil kisah bakti Abu Yazid al-Bisthami, alasan ibu mendapat tiga perempat bakti, dan kisah sapi Bani Israil. Sesudahnya ia menukil wasiat kepada Nabi Musa as., kisah-kisah akibat durhaka, fatwa an-Nawawi tentang mengutamakan istri, dan jawaban Imam Malik yang ia tafsirkan sendiri. Bab ditutup dengan kisah-kisah balasan bakti, nasihat bagi anak yang durhaka, kisah lelaki yang lumpuh karena doa ayahnya, serta keterangan tentang silaturahmi dan bertambahnya umur.",
@@ -138,7 +138,49 @@
         "catatan": "p440-p450: kisah lelaki lumpuh karena doa ayah, pemuda dan mata ibunya, dua puluh tahun tambahan umur, dan tiga hari menjadi tiga puluh tahun menurut adh-Dhahhak sesuai teks."
       }
     ],
-    "independen": null,
+    "independen": {
+      "penilai": "agen pemeriksa-konten (claude-sonnet-5-5), konteks segar",
+      "tanggal": "2026-12-09",
+      "draf_sha256": "373283fd554a28e3f3bec216e83f8a5be842b81b3efdff1cfa49b1481680eb32",
+      "nilai": [
+        {
+          "ke": 1,
+          "nilai": "benar",
+          "catatan": "Kisah ibu Sa'd, Asma', dan masalah izin jihad sesuai teks."
+        },
+        {
+          "ke": 2,
+          "nilai": "benar",
+          "catatan": "Kisah Abu Yazid, al-Khawwash, dan tiga perempat bakti sesuai teks dan sikap nukilan tepat."
+        },
+        {
+          "ke": 3,
+          "nilai": "benar",
+          "catatan": "Kisah sapi Bani Israil dan alat para khalifah sesuai teks."
+        },
+        {
+          "ke": 4,
+          "nilai": "benar",
+          "catatan": "Wasiat kepada Musa, dua kisah, dan fatwa an-Nawawi sesuai teks."
+        },
+        {
+          "ke": 5,
+          "nilai": "kurang",
+          "catatan": "Nukilan ar-Raudhah tentang hibah kehilangan batasannya."
+        },
+        {
+          "ke": 6,
+          "nilai": "kurang",
+          "catatan": "Nukilan an-Nawawi kehilangan penegasan bahwa tuntutan orang tua tetap ada."
+        },
+        {
+          "ke": 7,
+          "nilai": "kurang",
+          "catatan": "Penafsiran lain tentang makna bertambahnya umur tidak disebut."
+        }
+      ],
+      "laporan": "Kurang dicatat; boleh terbit (pedoman redaksi lapis 3)"
+    },
     "kode": {
       "aturan": "konten@1",
       "lolos": true,

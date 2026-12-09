@@ -6,7 +6,7 @@
   "section_id": 1100028,
   "versi": 1,
   "menggantikan": null,
-  "status": "draf",
+  "status": "siap",
   "isi": {
     "inti": "Ash-Shafuri menghimpun riwayat dan kisah tentang keutamaan hari Arafah, dua hari raya, takbir, dan kurban, disertai penjelasan para ulama dan beberapa masalah fikih yang berkaitan.",
     "ringkasan": "Penulis membuka dengan ayat yang turun di Arafah dan penjelasannya tentang beda sempurna dan lengkap, lalu menukil banyak riwayat tentang pahala puasa Arafah dan hikmah penghapusan dosa dua tahun. Ia menyebut kisah-kisah tentang Iblis yang menyesal pada hari Arafah, dakwah Nabi saw. ke Thaif, dan doa orang saleh. Sesudahnya ia menukil kisah penyembelihan Ismail as., keterangan tentang takbir dan nama hari raya, kisah hidangan Nabi Isa as., keutamaan kurban, lalu menutup dengan masalah fikih dan dua faedah akhir tahun.",
@@ -138,7 +138,49 @@
         "catatan": "p384-p386: kurban sebagai tunggangan, tetes darah pertama, lima malam, masalah talak hari paling utama, larangan suami, dan makruh puasa Arafah di Arafah sesuai teks."
       }
     ],
-    "independen": null,
+    "independen": {
+      "penilai": "agen pemeriksa-konten (claude-sonnet-5-5), konteks segar",
+      "tanggal": "2026-12-09",
+      "draf_sha256": "38ca2a851a5046724b3d118ad9cd3c51ae4b85858c736df9129d790b155fea06",
+      "nilai": [
+        {
+          "ke": 1,
+          "nilai": "benar",
+          "catatan": "Kisah turunnya ayat dan beda sempurna dengan lengkap sesuai teks."
+        },
+        {
+          "ke": 2,
+          "nilai": "benar",
+          "catatan": "Hikmah dua tahun, bantahan az-Zarkasyi, dan ganti pahala sesuai teks."
+        },
+        {
+          "ke": 3,
+          "nilai": "benar",
+          "catatan": "Kisah Ibnu Jarud dan al-Abbas bin Mirdas sesuai teks."
+        },
+        {
+          "ke": 4,
+          "nilai": "kurang",
+          "catatan": "Dua rincian pelaku keliru dirumuskan: gadis disebut budak, dan yang diampuni dalam kisah terakhir adalah ayah seorang lelaki."
+        },
+        {
+          "ke": 5,
+          "nilai": "benar",
+          "catatan": "Empat nabi dan kisah penyembelihan sesuai teks."
+        },
+        {
+          "ke": 6,
+          "nilai": "kurang",
+          "catatan": "Waktu takbir ditulis tanpa menyebut bahwa itu untuk Idul Adha."
+        },
+        {
+          "ke": 7,
+          "nilai": "benar",
+          "catatan": "Riwayat kurban, zikir hari raya, dan masalah fikih sesuai teks."
+        }
+      ],
+      "laporan": "Kurang dicatat; boleh terbit (pedoman redaksi lapis 3)"
+    },
     "kode": {
       "aturan": "konten@1",
       "lolos": true,

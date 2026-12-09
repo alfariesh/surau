@@ -5,7 +5,7 @@
   "lang": "id",
   "versi": 1,
   "menggantikan": null,
-  "status": "draf",
+  "status": "siap",
   "asal": {
     "pembuat": "claude-code",
     "model": "claude-opus-5-5",
@@ -37,7 +37,34 @@
         "catatan": "p253-p256: nazar lajaj, pilihan nazar atau kafarat sumpah beserta isinya, alasan kemiripan, bukan ibadah wajib kafarat tanpa khilaf, penerima cukup tidak menolak, makruh sesuai."
       }
     ],
-    "independen": null,
+    "independen": {
+      "penilai": "agen pemeriksa-konten (claude-sonnet-5-5), konteks segar",
+      "tanggal": "2026-12-09",
+      "draf_sha256": "1b49e59928fac346546049d87fe14d246249158a56424a4581cd5252873e27a2",
+      "nilai": [
+        {
+          "ke": 1,
+          "nilai": "kurang",
+          "catatan": "Isi sesuai, tetapi dasar tidak memuat paragraf tiga rukun (100002244) dan paragraf pengecualian wajib tertentu (100002248)."
+        },
+        {
+          "ke": 2,
+          "nilai": "kurang",
+          "catatan": "'Keuntungan yang ia dapat' ambigu sehingga tampak sama dengan kasus sah (keuntungan peminjam)."
+        },
+        {
+          "ke": 3,
+          "nilai": "kurang",
+          "catatan": "'Wajib dipenuhi seketika dengan waktu yang longgar' terdengar bertentangan."
+        },
+        {
+          "ke": 4,
+          "nilai": "kurang",
+          "catatan": "Syarat penerima nazar berlaku untuk kedua jenis nazar, tetapi diletakkan seolah khusus lajaj."
+        }
+      ],
+      "laporan": "0 benar, 4 kurang, 0 salah; tidak ada pembalikan makna."
+    },
     "kode": {
       "aturan": "konten@1",
       "lolos": true,

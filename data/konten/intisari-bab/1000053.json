@@ -5,7 +5,7 @@
   "lang": "id",
   "versi": 1,
   "menggantikan": null,
-  "status": "draf",
+  "status": "siap",
   "asal": {
     "pembuat": "claude-code",
     "model": "claude-opus-5-5",
@@ -52,7 +52,49 @@
         "catatan": "p875-p884: sebab perwalian kadi, keengganan tiga kali, nukilan asy-Syarqawi, wakil menjaga maslahat sesuai."
       }
     ],
-    "independen": null,
+    "independen": {
+      "penilai": "agen pemeriksa-konten (claude-sonnet-5-5), konteks segar",
+      "tanggal": "2026-12-09",
+      "draf_sha256": "4b3707efad966b15bf03017485ec55239c62f14cf5c69cfd26f7717dcda70fe6",
+      "nilai": [
+        {
+          "ke": 1,
+          "nilai": "benar",
+          "catatan": "Sesuai paragraf dasar."
+        },
+        {
+          "ke": 2,
+          "nilai": "kurang",
+          "catatan": "Syarat \"mendapati muslimah layak\" ditulis sebagai sebab makruh tersendiri, padahal syarat tambahan bagi kemakruhan."
+        },
+        {
+          "ke": 3,
+          "nilai": "kurang",
+          "catatan": "Larangan mengumpulkan dua perempuan ditulis tanpa syarat hubungan nasab atau susuan, dan judulnya sulit dipahami."
+        },
+        {
+          "ke": 4,
+          "nilai": "kurang",
+          "catatan": "Batasan saksi tak dikenal kefasikannya dinisbahkan ke an-Nawawi dan az-Ziyadi, padahal keduanya disebut untuk adil lahir."
+        },
+        {
+          "ke": 5,
+          "nilai": "kurang",
+          "catatan": "Masa tunggu setahun bagi saksi yang bertobat ditulis tanpa syaratnya."
+        },
+        {
+          "ke": 6,
+          "nilai": "benar",
+          "catatan": "Sesuai paragraf dasar."
+        },
+        {
+          "ke": 7,
+          "nilai": "kurang",
+          "catatan": "Dasar tidak memuat paragraf hak wali mujbir mewakilkan tanpa izin."
+        }
+      ],
+      "laporan": "Tidak ada makna terbalik; beberapa syarat perlu dilengkapi."
+    },
     "kode": {
       "aturan": "konten@1",
       "lolos": true,

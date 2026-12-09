@@ -1,0 +1,171 @@
+{
+  "format": "surau-konten/1",
+  "edition_id": 11,
+  "section_id": 1100054,
+  "lang": "id",
+  "versi": 1,
+  "menggantikan": null,
+  "status": "siap",
+  "asal": {
+    "pembuat": "claude-code",
+    "model": "claude-sonnet-5-5",
+    "plugin": "surau-redaksi@0.1.1",
+    "skill": "intisari-bab@1",
+    "operator": "agen",
+    "dibuat": "2026-12-09T08:21:39+07:00"
+  },
+  "periksa": {
+    "mandiri": [
+      {
+        "ke": 1,
+        "nilai": "benar",
+        "catatan": "p633: sabda memuliakan orang beruban, kisah Mi'raj dengan Nuh, dan catatan penulis tentang Ibrahim sesuai."
+      },
+      {
+        "ke": 2,
+        "nilai": "benar",
+        "catatan": "p634: orang terbaik, tahapan usia 40 ke atas, dan anak tujuh tahun diperintah shalat sesuai."
+      },
+      {
+        "ke": 3,
+        "nilai": "benar",
+        "catatan": "p634-p636: kisah Yahya bin Aktsam (kata mimpi dibetulkan), kisah mimpi kedua, dan baik sangka sesuai."
+      },
+      {
+        "ke": 4,
+        "nilai": "benar",
+        "catatan": "p636: khatib dan upah dari penguasa, harta haram, bacaan tasbih, dan nasihat tentang dunia sesuai."
+      },
+      {
+        "ke": 5,
+        "nilai": "benar",
+        "catatan": "p636: Ibrahim gelisah karena uban, wahyu tentang wibawa, dan Ishaq serupa Ibrahim sesuai."
+      },
+      {
+        "ke": 6,
+        "nilai": "benar",
+        "catatan": "p636-p639: pendapat tentang hakim, syair, sabda tentang orang tua, dan nukilan an-Nasafi sesuai."
+      }
+    ],
+    "independen": {
+      "penilai": "agen pemeriksa-konten (claude-sonnet-5-5), konteks segar",
+      "tanggal": "2026-12-09",
+      "draf_sha256": "f0f833cb14974935ae9801e1c953863d089a45e99732c89cbff4893c41035bf9",
+      "nilai": [
+        {
+          "ke": 1,
+          "nilai": "benar",
+          "catatan": "Riwayat memuliakan orang beruban dan kisah Nuh as. sesuai p633."
+        },
+        {
+          "ke": 2,
+          "nilai": "kurang",
+          "catatan": "Rangkaian usia 7 sampai 100 disebut tahapan usia anak dan kalimatnya menggantung."
+        },
+        {
+          "ke": 3,
+          "nilai": "benar",
+          "catatan": "Dua kisah mimpi, anjuran baik sangka, dan ucapan Ibnu Mas'ud sesuai p634-p636."
+        },
+        {
+          "ke": 4,
+          "nilai": "benar",
+          "catatan": "Kisah khatib, harta haram, tasbih, dan nasihat tentang dunia sesuai p636."
+        },
+        {
+          "ke": 5,
+          "nilai": "kurang",
+          "catatan": "Urutan kisah Ishaq tertukar: keraguan orang muncul sesudah ia lahir, baru Allah menjadikannya serupa."
+        },
+        {
+          "ke": 6,
+          "nilai": "benar",
+          "catatan": "Pendapat sebagian ulama, syair, sabda, dan kisah an-Nasafi sesuai p636-p639."
+        }
+      ],
+      "laporan": "Kurang dicatat; boleh terbit (pedoman redaksi lapis 3)"
+    },
+    "kode": {
+      "aturan": "konten@1",
+      "lolos": true,
+      "sumber_sha256": "761a73ba6ca7979e42581a6a484db24f734f4e83de59410881a801e31f586e60",
+      "draf_sha256": "f0f833cb14974935ae9801e1c953863d089a45e99732c89cbff4893c41035bf9",
+      "waktu": "2026-12-09T01:21:39.446Z"
+    }
+  },
+  "jenis": "intisari-bab",
+  "isi": {
+    "inti": "Ash-Shafuri menghimpun riwayat dan kisah tentang memuliakan orang tua yang beruban, keutamaan panjang umur dalam ketaatan, baik sangka kepada Allah, serta kewibawaan uban.",
+    "ringkasan": "Pasal ini dibuka dengan riwayat bahwa memuliakan muslim yang beruban termasuk mengagungkan Allah, disertai keterangan penulis tentang Nabi Nuh as. Ia lalu menukil keutamaan panjang umur dan tahapannya, kisah orang beruban yang diampuni karena baik sangka, serta peringatan tentang harta haram. Sesudah faedah dan nasihat tentang dunia, bab menuturkan kisah awal mula uban pada Nabi Ibrahim as. dan ditutup dengan keutamaan pandangan orang tua serta kisah pengampunan di pintu surga.",
+    "gagasan": [
+      {
+        "judul": "Orang beruban patut dimuliakan, menurut riwayat yang dinukil penulis",
+        "isi": "Ash-Shafuri menukil sabda bahwa memuliakan muslim yang beruban termasuk mengagungkan Allah. Ia menukil dari an-Nasafi kisah Mi'raj ketika Jibril menyuruh Nabi saw. menghampiri dan memberi salam kepada Nabi Nuh as., bukan karena Nuh lebih utama, melainkan karena usianya yang tua. Penulis menambahkan bahwa orang pertama yang beruban ialah Nabi Ibrahim as., sehingga Nuh dituakan karena panjang umurnya, bukan karena putih rambutnya.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [110000633],
+        "soal": {
+          "tanya": "Mengapa Nabi saw. disuruh menghampiri Nabi Nuh as. menurut kisah yang dinukil penulis dari an-Nasafi?",
+          "jawab": "Karena usia tua Nuh, bukan karena ia lebih utama."
+        }
+      },
+      {
+        "judul": "Panjang umur dalam ketaatan bernilai tinggi, menurut riwayat yang dinukil penulis",
+        "isi": "Penulis menukil sabda bahwa orang terbaik ialah yang paling panjang umurnya dan paling baik amalnya. Ia menukil riwayat tentang keringanan bagi muslim pada tiap sepuluh tahun sejak usia empat puluh, seperti terhindar dari gila, kusta, dan belang pada usia empat puluh, lalu diberi kemampuan kembali kepada Allah pada usia enam puluh. Ia juga menyebut tahapan usia anak, dari diperintah shalat pada usia tujuh tahun ketika sudah bisa membedakan, dan bahwa mengajarinya wajib atas orang tuanya.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [110000634],
+        "soal": {
+          "tanya": "Pada usia berapa anak yang sudah bisa membedakan baik dan buruk diperintah shalat menurut pasal ini?",
+          "jawab": "Pada usia tujuh tahun, dan mengajarinya menjadi kewajiban ayah dan ibunya."
+        }
+      },
+      {
+        "judul": "Uban dalam Islam menjadi sebab ampunan, menurut kisah yang dinukil penulis",
+        "isi": "Ash-Shafuri menukil kisah Yahya bin Aktsam yang sesudah wafatnya menuturkan bahwa ia diampuni setelah menyebut riwayat bahwa Allah malu menyiksa orang beruban dalam Islam. Ia menukil kisah serupa tentang orang yang dahulu mendatangi penguasa lalu selamat karena menyebut riwayat tentang sangkaan hamba kepada Allah. Ia menyambungnya dengan anjuran agar tidak mati kecuali dalam keadaan berbaik sangka, serta ucapan Ibnu Mas'ud bahwa Allah memberi sesuai sangkaan baik itu.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [110000634, 110000635, 110000636],
+        "soal": {
+          "tanya": "Apa yang disebut orang dalam kisah mimpi tentang penguasa sehingga ia selamat menurut kisah yang dinukil penulis?",
+          "jawab": "Riwayat bahwa Allah sesuai dengan sangkaan hamba-Nya kepada-Nya."
+        }
+      },
+      {
+        "judul": "Harta haram dan cinta dunia diperingatkan, menurut nukilan penulis",
+        "isi": "Penulis menukil kisah seorang khatib yang amalnya datang membantunya menjawab dua malaikat; amal itu menyatakan tidak akan datang seandainya ia memakan upah khutbah dari penguasa, padahal ia membagikannya. Ia menukil riwayat bahwa surga diharamkan atas tubuh yang diberi makan haram, bacaan tasbih antara fajar dan shalat Subuh bagi orang yang rezekinya sempit, serta nasihat al-Hasan al-Bashri dan Ibnu Abbas ra. tentang cinta dunia dan pembagiannya.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [110000636],
+        "soal": {
+          "tanya": "Mengapa amal sang khatib tetap datang membantunya menurut kisah yang dinukil penulis?",
+          "jawab": "Karena ia tidak memakan upah khutbah dari penguasa, melainkan membagikannya."
+        }
+      },
+      {
+        "judul": "Uban adalah pakaian kewibawaan, menurut riwayat yang dinukil penulis",
+        "isi": "Ash-Shafuri menukil riwayat bahwa Nabi Ibrahim as. orang pertama yang gelisah melihat uban, lalu diwahyukan bahwa uban adalah pakaian wibawa dan cahaya Islam, hingga ia meminta tambahan wibawa dan pagi harinya rambut serta jenggotnya memutih. Ia menukil pula keterangan al-Hanathi bahwa Ishaq lahir serupa dengan Ibrahim setelah orang meragukan nasabnya, lalu uban dijadikan pembeda di antara keduanya.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [110000636],
+        "soal": {
+          "tanya": "Apa fungsi uban pada Nabi Ibrahim as. menurut keterangan al-Hanathi yang dinukil penulis?",
+          "jawab": "Uban menjadi pembeda antara Ibrahim dan Ishaq yang rupanya serupa."
+        }
+      },
+      {
+        "judul": "Pandangan orang tua dinilai lebih matang, menurut nukilan penulis",
+        "isi": "Penulis menukil pendapat sebagian ulama bahwa hakim seharusnya orang tua yang memahami kemaslahatan rakyat karena pandangannya lebih sempurna daripada pandangan pemuda, disertai syair tentang cacatnya urusan yang diatur anak muda tanpa orang tua. Ia menukil sabda bahwa orang tua di kaumnya seperti nabi di umatnya, lalu menutup dengan nukilan an-Nasafi tentang orang tua yang malu membaca dosanya di pintu surga, kemudian ingatan akan dosa itu dicabut dari hatinya.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [110000636, 110000637, 110000638, 110000639],
+        "soal": {
+          "tanya": "Mengapa sebagian ulama memandang hakim seharusnya orang tua menurut nukilan penulis?",
+          "jawab": "Karena pandangan orang tua lebih sempurna daripada pandangan pemuda."
+        }
+      }
+    ],
+    "kutipan": [],
+    "istilah": []
+  }
+}

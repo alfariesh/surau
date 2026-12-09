@@ -1,0 +1,171 @@
+{
+  "format": "surau-konten/1",
+  "edition_id": 11,
+  "section_id": 1100087,
+  "lang": "id",
+  "versi": 1,
+  "menggantikan": null,
+  "status": "siap",
+  "asal": {
+    "pembuat": "claude-code",
+    "model": "claude-sonnet-5-5",
+    "plugin": "surau-redaksi@0.1.1",
+    "skill": "intisari-bab@1",
+    "operator": "agen",
+    "dibuat": "2026-12-09T08:29:17+07:00"
+  },
+  "periksa": {
+    "mandiri": [
+      {
+        "ke": 1,
+        "nilai": "benar",
+        "catatan": "p1048: sebab umat terbaik, urutan, dan perbandingan dengan umat lain sesuai teks; isi ayat tidak ditulis."
+      },
+      {
+        "ke": 2,
+        "nilai": "benar",
+        "catatan": "p1048: kisah Ummu Hani', sujud tiga kali, malaikat memohonkan ampun sesuai teks."
+      },
+      {
+        "ke": 3,
+        "nilai": "benar",
+        "catatan": "p1049-p1050: umur pendek, permohonan tambahan, tujuh pesan Jibril sesuai teks."
+      },
+      {
+        "ke": 4,
+        "nilai": "benar",
+        "catatan": "p1050-p1051: azan, doa ke masjid, Jumat, puasa bulan haram sesuai teks."
+      },
+      {
+        "ke": 5,
+        "nilai": "benar",
+        "catatan": "p1052-p1053: dua riwayat, objek tafakur masing-masing sesuai teks."
+      },
+      {
+        "ke": 6,
+        "nilai": "benar",
+        "catatan": "p1055: tangisan, jawaban, rahmat mendahului murka, hukuman di dunia sesuai teks."
+      }
+    ],
+    "independen": {
+      "penilai": "agen pemeriksa-konten (claude-sonnet-5-5), konteks segar",
+      "tanggal": "2026-12-09",
+      "draf_sha256": "bdf2481e30567d24b8f9e0e51e16c1fdaab01c140b89be39ca4f88b719e1a5eb",
+      "nilai": [
+        {
+          "ke": 1,
+          "nilai": "benar",
+          "catatan": "Penjelasan ar-Razi sesuai p110001048."
+        },
+        {
+          "ke": 2,
+          "nilai": "kurang",
+          "catatan": "Tawa Nabi digabung dengan kerinduan surga sebagai sebab."
+        },
+        {
+          "ke": 3,
+          "nilai": "benar",
+          "catatan": "Nukilan ath-Thusi dan pesan Jibril sesuai p110001049-050."
+        },
+        {
+          "ke": 4,
+          "nilai": "benar",
+          "catatan": "Azan, doa menuju masjid, Jumat, dan puasa sesuai p110001050-051."
+        },
+        {
+          "ke": 5,
+          "nilai": "kurang",
+          "catatan": "Soal menyebut 'setara' padahal teks mengatakan lebih baik."
+        },
+        {
+          "ke": 6,
+          "nilai": "benar",
+          "catatan": "Tangisan menjelang wafat dan riwayat rahmat sesuai p110001055."
+        }
+      ],
+      "laporan": "Kurang dicatat; boleh terbit (pedoman redaksi lapis 3)"
+    },
+    "kode": {
+      "aturan": "konten@1",
+      "lolos": true,
+      "sumber_sha256": "bd6512803e3a3e52e50b1cf47ea2d774ff2974c70bb8ca7b6c024d4c79daa4cf",
+      "draf_sha256": "bdf2481e30567d24b8f9e0e51e16c1fdaab01c140b89be39ca4f88b719e1a5eb",
+      "waktu": "2026-12-09T01:32:25.748Z"
+    }
+  },
+  "jenis": "intisari-bab",
+  "isi": {
+    "inti": "Ash-Shafuri menghimpun riwayat tentang keutamaan umat Nabi Muhammad saw. yang dirahmati, mulai dari amar makruf, syafaat beliau, hingga pahala yang dilipatgandakan.",
+    "ringkasan": "Penulis mengawali dengan pendapat ar-Razi tentang sebab umat ini disebut terbaik, lalu menukil riwayat syafaat Nabi saw. dan doa para malaikat. Ia menyebut umur umat yang pendek diimbangi pahala berlipat, menuturkan keutamaan amal seperti azan dan hari Jumat serta tafakur, kemudian menutup dengan riwayat tentang luasnya rahmat Allah Swt. bagi mereka.",
+    "gagasan": [
+      {
+        "judul": "Umat ini diunggulkan karena amar makruf dan nahi mungkar, menurut ar-Razi yang dinukil penulis",
+        "isi": "Penulis menukil ar-Razi bahwa umat ini disebut terbaik karena menyuruh yang makruf dan melarang yang mungkar. Disebutkan perintah didahulukan karena lebih ringan, dan amal itu didahulukan atas iman karena iman dimiliki semua umat. Menurut penjelasan itu, umat ini menegakkannya terhadap kekafiran dengan pedang, sedangkan umat lain dengan lisan.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [110001048],
+        "soal": {
+          "tanya": "Mengapa amar makruf nahi mungkar disebut lebih dahulu daripada iman menurut penjelasan itu?",
+          "jawab": "Karena iman dimiliki semua umat, sedangkan amar makruf menjadi keunggulan umat ini."
+        }
+      },
+      {
+        "judul": "Nabi diberi syafaat bagi umatnya secara bertahap, menurut riwayat yang dinukil penulis",
+        "isi": "Dalam riwayat yang dinukil penulis, Nabi saw. tertawa dalam tidurnya karena dikabari bahwa seluruh umatnya dianugerahkan kepadanya dan surga merindukan mereka. Sa'd bin Abi Waqqash ra. juga meriwayatkan beliau berdoa dan bersujud syukur tiga kali, setiap kali diberi sepertiga umatnya. Para malaikat di Arasy disebut memohonkan ampun bagi para pendosa dari umat ini.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [110001048],
+        "soal": {
+          "tanya": "Berapa kali Nabi saw. bersujud syukur dalam riwayat Sa'd bin Abi Waqqash yang dinukil penulis?",
+          "jawab": "Tiga kali, setiap kali diberi sepertiga umatnya."
+        }
+      },
+      {
+        "judul": "Umur pendek umat diimbangi pahala berlipat, menurut ath-Thusi yang dinukil penulis",
+        "isi": "Penulis menukil ath-Thusi bahwa termasuk rahmat bagi umat ini adalah hidup di akhir zaman dengan umur pendek tetapi pahala berlipat. Nabi saw. disebut berulang kali memohon tambahan pahala bagi mereka. Ia juga menukil riwayat tentang tujuh pesan yang dibawa Jibril, antara lain pengampunan bagi yang bertobat dan penyucian lewat penyakit bagi yang terus berdosa.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [110001049, 110001050],
+        "soal": {
+          "tanya": "Apa yang dilakukan terhadap orang yang terus-menerus berdosa menurut pesan yang dinukil penulis?",
+          "jawab": "Ia diuji dengan berbagai penyakit sampai disucikan."
+        }
+      },
+      {
+        "judul": "Amal ringan umat ini berpahala besar, menurut riwayat yang dinukil penulis",
+        "isi": "Penulis menukil riwayat tentang pahala sangat besar bagi muazin yang ikhlas, keutamaan hari Jumat sebagai hari raya paling utama, dan puasa Kamis, Jumat, serta Sabtu pada bulan haram. Ia juga menukil doa yang dibaca ketika keluar menuju masjid beserta balasannya, yang menurut Samurah bin Jundab ia dengar berkali-kali dari Nabi saw.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [110001050, 110001051],
+        "soal": {
+          "tanya": "Hari apa yang disebut hari raya umat paling utama menurut riwayat yang dinukil penulis?",
+          "jawab": "Hari Jumat disebut hari raya paling utama bagi umat."
+        }
+      },
+      {
+        "judul": "Tafakur sesaat dinilai berbeda menurut yang direnungkan, dalam riwayat yang dinukil penulis",
+        "isi": "Penulis menukil kisah al-Miqdad: Abu Hurairah meriwayatkan tafakur sesaat lebih baik daripada ibadah setahun, sedangkan Ibnu Abbas menyebut tujuh puluh tahun. Nabi saw. membenarkan keduanya, karena tafakur Abu Hurairah tentang penciptaan langit dan bumi, sedangkan tafakur Ibnu Abbas tentang kematian dan kedahsyatannya.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [110001052, 110001053],
+        "soal": {
+          "tanya": "Apa yang direnungkan Ibnu Abbas ra. sehingga tafakurnya disebut setara tujuh puluh tahun ibadah?",
+          "jawab": "Ia merenungkan kematian dan kedahsyatannya."
+        }
+      },
+      {
+        "judul": "Rahmat Allah bagi umat Muhammad disebut mendahului murka-Nya, menurut riwayat yang dinukil penulis",
+        "isi": "Penulis menukil riwayat bahwa Nabi saw. menangis menjelang wafat karena khawatir umatnya disiksa, lalu dikabari bahwa kasih sayang Allah Swt. kepada mereka lebih besar daripada kasih sayang beliau. Dalam riwayat lain dinukil bahwa rahmat Allah mendahului murka-Nya, umat ini dirahmati, dan hukumannya disegerakan di dunia berupa gempa dan fitnah.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [110001055],
+        "soal": {
+          "tanya": "Apa yang dikhawatirkan Nabi saw. ketika menangis menjelang wafat?",
+          "jawab": "Bahwa Allah Swt. akan menyiksa umat beliau."
+        }
+      }
+    ],
+    "kutipan": [],
+    "istilah": []
+  }
+}

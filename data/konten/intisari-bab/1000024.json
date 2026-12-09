@@ -5,7 +5,7 @@
   "lang": "id",
   "versi": 1,
   "menggantikan": null,
-  "status": "draf",
+  "status": "siap",
   "asal": {
     "pembuat": "claude-code",
     "model": "claude-opus-5-5",
@@ -52,7 +52,49 @@
         "catatan": "p130-p152: lima wajib dan urutan ifrad, tamattu', qiran sesuai; isi meringkas sunah haji dan rincian miqat sangat padat."
       }
     ],
-    "independen": null,
+    "independen": {
+      "penilai": "agen pemeriksa-konten (claude-sonnet-5-5), konteks segar",
+      "tanggal": "2026-12-09",
+      "draf_sha256": "641c6bc0c2e02811892447158714ce4e531eec27fe50d04a87c00490b414f7c4",
+      "nilai": [
+        {
+          "ke": 1,
+          "nilai": "kurang",
+          "catatan": "'Sebelum sempat menunaikannya' terbaca sebagai haji, padahal yang dimaksud tanggungan (tabi'at); judul juga melepas syarat wafat itu."
+        },
+        {
+          "ke": 2,
+          "nilai": "benar",
+          "catatan": "Kewajiban sekali, kelonggaran, alasan, dan pengecualian sesuai p53-p56; kutipan tepat."
+        },
+        {
+          "ke": 3,
+          "nilai": "kurang",
+          "catatan": "Soal tentang harta haram tidak terjawab dari isi, dan dasar tidak memuat tingkat ketiga serta unsur kemampuan ketiga sampai keenam."
+        },
+        {
+          "ke": 4,
+          "nilai": "benar",
+          "catatan": "Perwakilan mayat dan orang lumpuh, syarat wakil, dan dua jenis sewa sesuai p72-p75."
+        },
+        {
+          "ke": 5,
+          "nilai": "kurang",
+          "catatan": "Dasar tidak memuat paragraf rukun thawaf, sa'i, dan rambut (termasuk batas tiga helai di 100002103)."
+        },
+        {
+          "ke": 6,
+          "nilai": "kurang",
+          "catatan": "Kalimat tahalul perempuan haid rancu, soal Hajar Aswad tidak ada di isi, dan dasar melewatkan syarat aurat, posisi kiri, serta syarat kesembilan."
+        },
+        {
+          "ke": 7,
+          "nilai": "kurang",
+          "catatan": "Cakupan thawaf wada' tidak lengkap: juga wajib bagi yang hendak pulang ke rumah atau tempat menetapnya."
+        }
+      ],
+      "laporan": "2 benar, 5 kurang, 0 salah."
+    },
     "kode": {
       "aturan": "konten@1",
       "lolos": true,

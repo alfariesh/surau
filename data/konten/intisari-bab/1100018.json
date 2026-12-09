@@ -1,12 +1,109 @@
 {
   "format": "surau-konten/1",
-  "jenis": "intisari-bab",
-  "lang": "id",
   "edition_id": 11,
   "section_id": 1100018,
+  "lang": "id",
   "versi": 1,
   "menggantikan": null,
-  "status": "draf",
+  "status": "siap",
+  "asal": {
+    "pembuat": "claude-code",
+    "model": "claude-opus-5-5",
+    "plugin": "surau-redaksi@0.2.3",
+    "skill": "intisari-bab@1",
+    "operator": "agen",
+    "dibuat": "2026-11-28T05:10:00+07:00"
+  },
+  "periksa": {
+    "mandiri": [
+      {
+        "ke": 1,
+        "nilai": "benar",
+        "catatan": "p281-p283: Ka'ab bin Lu'ayy dan hari 'Arubah, enam ratus ribu dibebaskan tiap jam, pengunggulan malam Jumat atas lailatul qadar dari al-Ghunyah, dan pesan kepada Umar sesuai teks; sikap nukilan; status riwayat tidak disebut."
+      },
+      {
+        "ke": 2,
+        "nilai": "benar",
+        "catatan": "p284-p287: amalan Jumat; riwayat cahaya bagi pembaca al-Kahfi hari Jumat (p285) dipisah dari riwayat delapan hari yang tidak menyebut Jumat (p286); Dajjal dan Ali Imran sesuai teks."
+      },
+      {
+        "ke": 3,
+        "nilai": "benar",
+        "catatan": "p288-p290: malaikat, kisah Musa, jamuan, penciptaan pada Ahad; perbedaan ahli bahasa/an-Nawawi dan ar-Rafi'i adalah soal awal pekan; Senin sesuai teks."
+      },
+      {
+        "ke": 4,
+        "nilai": "benar",
+        "catatan": "p290-p292: Selasa (Habil, Yahya, Jirjis; bekam), Rabu (Fir'aun, Qarun, kaum Hud dan Shalih; minum obat), Kamis (bepergian pagi), pernikahan pada Jumat, dan Sabtu bagi Yahudi sesuai teks."
+      },
+      {
+        "ke": 5,
+        "nilai": "benar",
+        "catatan": "p293, p303: kota di udara, kisah Isa dan kijang, ucapan asy-Syafi'i, serta penjelasan penulis bahwa mandi Jumat untuk shalat (menghilangkan bau) dan mandi id untuk berhias, waktu fajar vs pertengahan malam, sesuai teks; sikap penulis."
+      },
+      {
+        "ke": 6,
+        "nilai": "benar",
+        "catatan": "p294-p299: wewangian samar warna jelas bau dari ar-Raudhah, berhias di setiap perkumpulan selain istisqa, pakaian putih, Ihya soal hitam, Syarh al-Muhadzdzab soal semua warna, sorban, dan syair Imam Malik sesuai teks."
+      },
+      {
+        "ke": 7,
+        "nilai": "benar",
+        "catatan": "p301-p305: saat ijabah, larangan bepergian dengan pengecualian (shalat Jumat di jalan, atau dirugikan/kesepian karena tertinggal rombongan), urutan kurban, ancaman, dan jumlah jamaah sesuai teks."
+      }
+    ],
+    "independen": {
+      "penilai": "agen pemeriksa-konten (claude-sonnet-5-5), konteks segar",
+      "tanggal": "2026-12-09",
+      "draf_sha256": "45544e0fac39fe27552811a8f7c9a3aed6962052f63f2c4bd06e4ad81ed193ac",
+      "nilai": [
+        {
+          "ke": 1,
+          "nilai": "benar",
+          "catatan": "Asal nama Jumat, pembebasan dari neraka, al-Ghunyah, dan riwayat Umar sesuai p281-282."
+        },
+        {
+          "ke": 2,
+          "nilai": "benar",
+          "catatan": "Riwayat al-Kahfi, Dajjal, dan Ali Imran sesuai p285-287."
+        },
+        {
+          "ke": 3,
+          "nilai": "kurang",
+          "catatan": "Objek penciptaan hari Ahad tidak disebut."
+        },
+        {
+          "ke": 4,
+          "nilai": "benar",
+          "catatan": "Peristiwa dan anjuran per hari sesuai p290-292."
+        },
+        {
+          "ke": 5,
+          "nilai": "benar",
+          "catatan": "Riwayat, kisah kijang, dan beda mandi Jumat dengan mandi hari raya sesuai p293 dan p303."
+        },
+        {
+          "ke": 6,
+          "nilai": "kurang",
+          "catatan": "Ringkasan syair menghilangkan syarat 'sedang engkau pendosa'."
+        },
+        {
+          "ke": 7,
+          "nilai": "kurang",
+          "catatan": "Pendapat al-Baghawi disederhanakan sehingga pokoknya hilang."
+        }
+      ],
+      "laporan": "Kurang dicatat; boleh terbit (pedoman redaksi lapis 3)"
+    },
+    "kode": {
+      "aturan": "konten@1",
+      "lolos": true,
+      "sumber_sha256": "866f71168eb803aa53ab8075cbf2fcb54c54271c79908829a9512eae46d06231",
+      "draf_sha256": "45544e0fac39fe27552811a8f7c9a3aed6962052f63f2c4bd06e4ad81ed193ac",
+      "waktu": "2026-12-09T01:31:41.528Z"
+    }
+  },
+  "jenis": "intisari-bab",
   "isi": {
     "inti": "Ash-Shafuri menyusun puluhan faedah tentang hari Jumat dan malamnya: riwayat keutamaannya, amalan dan bacaan, keistimewaan hari-hari sepekan, adab mandi, wewangian, dan pakaian, serta masalah fikih shalat Jumat.",
     "ringkasan": "Penulis membuka dengan asal nama Jumat dan riwayat tentang ampunan dan pembebasan dari neraka pada hari dan malamnya. Ia menukil amalan shalat, doa, dan bacaan surah al-Kahfi pada hari Jumat, lalu riwayat tentang malaikat, hari-hari para nabi, jamuan penghuni surga, dan peristiwa pada setiap hari dalam sepekan. Disusul faedah tentang mandi Jumat, memotong kuku, wewangian, pakaian putih, sorban, dan syair Imam Malik, kemudian waktu terkabulnya doa, shalawat, dan masalah fikih: larangan bepergian, keutamaan datang awal, ancaman meninggalkan Jumat, serta jumlah jamaah.",
@@ -24,7 +121,7 @@
       },
       {
         "judul": "Membaca al-Kahfi pada hari Jumat memberi cahaya, menurut riwayat yang dinukil penulis",
-        "isi": "Penulis menukil sejumlah riwayat tentang shalat, doa, dan zikir pada hari dan malam Jumat beserta pahala yang dijanjikan di dalamnya. Ia menukil sabda bahwa pembaca surah al-Kahfi pada hari Jumat diberi cahaya dan terjaga delapan hari dari setiap fitnah, lalu menguraikan sifat-sifat Dajjal yang ia nukil dari berbagai keterangan dan anjuran membaca awal al-Kahfi bagi yang diuji dengannya. Ia juga menukil dari sebagian gurunya bahwa orang yang membaca Ali Imran pada hari Jumat, matahari terbenam membawa dosa-dosanya.",
+        "isi": "Penulis menukil sejumlah riwayat tentang shalat, doa, dan zikir pada hari dan malam Jumat beserta pahala yang dijanjikan di dalamnya. Ia menukil sabda bahwa pembaca surah al-Kahfi pada hari Jumat diberi cahaya dari tempat ia membaca sampai Makkah, dan riwayat lain bahwa pembaca al-Kahfi terjaga delapan hari dari setiap fitnah, lalu menguraikan sifat-sifat Dajjal yang ia nukil dari berbagai keterangan dan anjuran membaca awal al-Kahfi bagi yang diuji dengannya. Ia juga menukil dari sebagian gurunya bahwa orang yang membaca Ali Imran pada hari Jumat, matahari terbenam membawa dosa-dosanya.",
         "sikap": "reported",
         "jenis": "idea",
         "dasar": [110000284, 110000285, 110000286, 110000287],
@@ -35,7 +132,7 @@
       },
       {
         "judul": "Penghuni surga dijamu setiap hari dan Jumat berisi ridha Allah, menurut riwayat yang dinukil",
-        "isi": "Penulis menukil riwayat tentang malaikat besar di bawah Arasy yang memohonkan ampun bagi orang yang shalat Jumat, dan kisah Nabi Musa as. yang diberi tahu bahwa dua rakaat umat Nabi Muhammad saw. pada hari Jumat lebih baik daripada ibadah kaumnya. Ia menukil bahwa penghuni surga diundang ke jamuan para nabi pada hari-hari sepekan, lalu pada hari Jumat ke jamuan Tuhan semesta alam berupa ridha-Nya. Ia lalu menyebut peristiwa tiap hari: Ahad hari permulaan penciptaan menurut ahli bahasa, sedangkan ar-Rafi'i menyebut Sabtu; Senin hari kelahiran dan wafat Nabi saw. sehingga dianjurkan puasa dan bepergian saat hilal bertambah.",
+        "isi": "Penulis menukil riwayat tentang malaikat besar di bawah Arasy yang memohonkan ampun bagi orang yang shalat Jumat, dan kisah Nabi Musa as. yang diberi tahu bahwa dua rakaat umat Nabi Muhammad saw. pada hari Jumat lebih baik daripada ibadah kaumnya. Ia menukil bahwa penghuni surga diundang ke jamuan para nabi pada hari-hari sepekan, lalu pada hari Jumat ke jamuan Tuhan semesta alam berupa ridha-Nya. Ia lalu menyebut peristiwa tiap hari: penciptaan disebut terjadi pada hari Ahad, yang menurut ahli bahasa dan an-Nawawi awal pekan, sedangkan ar-Rafi'i memastikan awal pekan adalah Sabtu; Senin hari kelahiran dan wafat Nabi saw. sehingga dianjurkan puasa dan bepergian saat hilal bertambah.",
         "sikap": "reported",
         "jenis": "idea",
         "dasar": [110000288, 110000289, 110000290],
@@ -79,7 +176,7 @@
       },
       {
         "judul": "Waktu terkabulnya doa dan syarat shalat Jumat diperselisihkan ulama yang dinukil penulis",
-        "isi": "Penulis menukil pendapat bahwa saat terkabulnya doa ada menjelang terbenam matahari, sedangkan ar-Raudhah menyebut waktunya antara duduknya khatib di mimbar sampai selesai shalat. Ia menyebut haramnya bepergian sesudah fajar bagi orang yang wajib Jumat kecuali bila ia bisa shalat Jumat di jalan atau tertinggal rombongan, dan riwayat bahwa yang datang pada jam pertama seperti berkurban unta, lalu sapi, kambing, ayam, dan telur. Ia menukil ancaman bagi yang meninggalkan Jumat tanpa uzur, dan perbedaan al-Baghawi yang mensyaratkan empat puluh orang dengan Abu Hanifah yang tidak mensyaratkannya.",
+        "isi": "Penulis menukil pendapat bahwa saat terkabulnya doa ada menjelang terbenam matahari, sedangkan ar-Raudhah menyebut waktunya antara duduknya khatib di mimbar sampai selesai shalat. Ia menyebut haramnya bepergian sesudah fajar bagi orang yang wajib Jumat kecuali bila ia bisa shalat Jumat di jalan, atau akan dirugikan atau merasa kesepian karena tertinggal rombongan, dan riwayat bahwa yang datang pada jam pertama seperti berkurban unta, lalu sapi, kambing, ayam, dan telur. Ia menukil ancaman bagi yang meninggalkan Jumat tanpa uzur, dan perbedaan al-Baghawi yang mensyaratkan empat puluh orang dengan Abu Hanifah yang tidak mensyaratkannya.",
         "sikap": "reported",
         "jenis": "idea",
         "dasar": [110000301, 110000302, 110000303, 110000304, 110000305],
@@ -91,60 +188,5 @@
     ],
     "kutipan": [],
     "istilah": []
-  },
-  "asal": {
-    "pembuat": "claude-code",
-    "model": "claude-opus-5-5",
-    "plugin": "surau-redaksi@0.2.3",
-    "skill": "intisari-bab@1",
-    "operator": "agen",
-    "dibuat": "2026-11-28T05:10:00+07:00"
-  },
-  "periksa": {
-    "mandiri": [
-      {
-        "ke": 1,
-        "nilai": "benar",
-        "catatan": "p281-p283: Ka'ab bin Lu'ayy dan hari 'Arubah, enam ratus ribu dibebaskan tiap jam, pengunggulan malam Jumat atas lailatul qadar dari al-Ghunyah, dan pesan kepada Umar sesuai teks; sikap nukilan; status riwayat tidak disebut."
-      },
-      {
-        "ke": 2,
-        "nilai": "benar",
-        "catatan": "p284-p287: amalan shalat dan doa Jumat, al-Kahfi (cahaya, terjaga delapan hari dari fitnah), uraian Dajjal, dan ucapan sebagian guru penulis tentang Ali Imran sesuai teks; angka delapan hari dicek."
-      },
-      {
-        "ke": 3,
-        "nilai": "benar",
-        "catatan": "p288-p290: malaikat bertanduk, kisah Musa (dua rakaat lebih baik), jamuan para nabi lalu jamuan ridha pada Jumat, Ahad menurut ahli bahasa vs Sabtu menurut ar-Rafi'i, dan Senin sesuai teks."
-      },
-      {
-        "ke": 4,
-        "nilai": "benar",
-        "catatan": "p290-p292: Selasa (Habil, Yahya, Jirjis; bekam), Rabu (Fir'aun, Qarun, kaum Hud dan Shalih; minum obat), Kamis (bepergian pagi), pernikahan pada Jumat, dan Sabtu bagi Yahudi sesuai teks."
-      },
-      {
-        "ke": 5,
-        "nilai": "benar",
-        "catatan": "p293, p303: kota di udara, kisah Isa dan kijang, ucapan asy-Syafi'i, serta penjelasan penulis bahwa mandi Jumat untuk shalat (menghilangkan bau) dan mandi id untuk berhias, waktu fajar vs pertengahan malam, sesuai teks; sikap penulis."
-      },
-      {
-        "ke": 6,
-        "nilai": "benar",
-        "catatan": "p294-p299: wewangian samar warna jelas bau dari ar-Raudhah, berhias di setiap perkumpulan selain istisqa, pakaian putih, Ihya soal hitam, Syarh al-Muhadzdzab soal semua warna, sorban, dan syair Imam Malik sesuai teks."
-      },
-      {
-        "ke": 7,
-        "nilai": "benar",
-        "catatan": "p301-p305: saat ijabah (menjelang maghrib vs antara duduk khatib dan selesai shalat menurut ar-Raudhah), larangan bepergian sesudah fajar dengan pengecualiannya, urutan unta-sapi-kambing-ayam-telur, ancaman, dan empat puluh orang vs Abu Hanifah sesuai teks; derajat riwayat di sumber tidak disalin."
-      }
-    ],
-    "independen": null,
-    "kode": {
-      "aturan": "konten@1",
-      "lolos": true,
-      "sumber_sha256": "866f71168eb803aa53ab8075cbf2fcb54c54271c79908829a9512eae46d06231",
-      "draf_sha256": "9e9e7a4ee0b8461f189f4954e29bccd1ea9a274590d611045773d7e6f2dc072f",
-      "waktu": "2026-11-27T20:53:34.521Z"
-    }
   }
 }

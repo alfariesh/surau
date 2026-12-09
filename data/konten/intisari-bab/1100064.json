@@ -1,0 +1,192 @@
+{
+  "format": "surau-konten/1",
+  "edition_id": 11,
+  "section_id": 1100064,
+  "lang": "id",
+  "versi": 1,
+  "menggantikan": null,
+  "status": "siap",
+  "asal": {
+    "pembuat": "claude-code",
+    "model": "claude-sonnet-5-5",
+    "plugin": "surau-redaksi@0.1.1",
+    "skill": "intisari-bab@1",
+    "operator": "agen",
+    "dibuat": "2026-12-09T08:23:11+07:00"
+  },
+  "periksa": {
+    "mandiri": [
+      {
+        "ke": 1,
+        "nilai": "benar",
+        "catatan": "p717-p718: pendapat keluarga Nabi, al-Azhari, asy-Syifa, dan hukum shalawat selain Nabi sesuai teks."
+      },
+      {
+        "ke": 2,
+        "nilai": "benar",
+        "catatan": "p718: pertanyaan, jawaban ulama, dan pendapat penyusun sesuai teks."
+      },
+      {
+        "ke": 3,
+        "nilai": "benar",
+        "catatan": "p721, p724, p726: malaikat di kubur, sepuluh kali, Jumat, Jibril, lembaran Kamis sesuai teks."
+      },
+      {
+        "ke": 4,
+        "nilai": "benar",
+        "catatan": "p722-p723: doa terhalang, hajat, paling kikir, majelis penyesalan, salah jalan sesuai teks."
+      },
+      {
+        "ke": 5,
+        "nilai": "benar",
+        "catatan": "p728: an-Nawawi, al-Khathib, dan kisah tetangga sesuai teks."
+      },
+      {
+        "ke": 6,
+        "nilai": "benar",
+        "catatan": "p718, p720, p726, p728: unta, pemakan riba, kapal, rusa sesuai teks."
+      },
+      {
+        "ke": 7,
+        "nilai": "benar",
+        "catatan": "p726-p728: dua saudara Balkh, adab nama Muhammad, musyawarah, ucapan Abu Bakar sesuai teks."
+      }
+    ],
+    "independen": {
+      "penilai": "agen pemeriksa-konten (claude-sonnet-5-5), konteks segar",
+      "tanggal": "2026-12-09",
+      "draf_sha256": "5e572e03f28371dd6e8974c8f1fe20efbdee278b8bfb4671e679314cdcd28196",
+      "nilai": [
+        {
+          "ke": 1,
+          "nilai": "kurang",
+          "catatan": "Jawaban 'setiap orang bertakwa' tidak disebut sebagai jawaban Nabi."
+        },
+        {
+          "ke": 2,
+          "nilai": "kurang",
+          "catatan": "Kalimat terakhir kacau: yang 'mungkin terjadi' ialah tambahan derajat, bukan permohonannya."
+        },
+        {
+          "ke": 3,
+          "nilai": "benar",
+          "catatan": "Riwayat balasan, hari Jumat, Jibril, dan malaikat pencatat sesuai teks."
+        },
+        {
+          "ke": 4,
+          "nilai": "benar",
+          "catatan": "Riwayat celaan dan anjuran mendahulukan shalawat sesuai teks."
+        },
+        {
+          "ke": 5,
+          "nilai": "benar",
+          "catatan": "Nukilan al-Adzkar dan kisah tetangga sesuai paragraf 110000728."
+        },
+        {
+          "ke": 6,
+          "nilai": "kurang",
+          "catatan": "Kisah rusa tidak berisi pertolongan karena shalawat."
+        },
+        {
+          "ke": 7,
+          "nilai": "benar",
+          "catatan": "Kisah Balkh, adab nama Muhammad, dan ucapan Abu Bakar sesuai teks."
+        }
+      ],
+      "laporan": "Kurang dicatat; boleh terbit (pedoman redaksi lapis 3)"
+    },
+    "kode": {
+      "aturan": "konten@1",
+      "lolos": true,
+      "sumber_sha256": "6e0b30e276b5b56e28ddee2e567014c11cc7c096f058f44cd8dbf45bbb5ff048",
+      "draf_sha256": "5e572e03f28371dd6e8974c8f1fe20efbdee278b8bfb4671e679314cdcd28196",
+      "waktu": "2026-12-09T01:23:11.986Z"
+    }
+  },
+  "jenis": "intisari-bab",
+  "isi": {
+    "inti": "Ash-Shafuri menghimpun pendapat, riwayat, dan kisah tentang shalawat dan salam kepada Nabi saw., maknanya, siapa keluarga beliau, keutamaan memperbanyaknya, serta celaan bagi yang meninggalkannya.",
+    "ringkasan": "Penulis membuka bab dengan ayat tentang shalawat, lalu membahas pendapat tentang shalawat atas selain Nabi dan siapa keluarga beliau. Ia menjawab bagaimana perintah bershalawat dipenuhi, kemudian menukil riwayat pahala berlipat, sampainya shalawat kepada Nabi saw., kaitannya dengan doa, hari Jumat, dan mengeraskan suara. Bab diselingi kisah orang yang tertolong karena shalawat, adab terhadap nama Muhammad, dan penutup dari Abu Bakar ra.",
+    "gagasan": [
+      {
+        "judul": "Ulama berbeda pendapat tentang siapa keluarga Nabi saw., menurut nukilan penulis",
+        "isi": "Ash-Shafuri menukil beberapa pendapat: keluarga beliau ialah Bani Hasyim dan Bani al-Muththalib; seluruh pengikut agamanya sampai kiamat, yang menurut al-Azhari lebih dekat kepada kebenaran; keturunan beliau; atau para istri beliau menurut riwayat dari Ibnu Abbas. Dari asy-Syifa ia menukil jawaban bahwa keluarga Muhammad ialah setiap orang yang bertakwa. Ia juga menukil pendapat yang tidak membolehkan atau memakruhkan shalawat atas selain Nabi.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [110000717, 110000718],
+        "soal": {
+          "tanya": "Pendapat mana yang dinilai al-Azhari lebih dekat kepada kebenaran tentang keluarga Nabi saw.?",
+          "jawab": "Bahwa mereka adalah para pengikut agama beliau sampai hari kiamat."
+        }
+      },
+      {
+        "judul": "Doa meminta shalawat sudah memenuhi perintah, menurut pendapat penulis",
+        "isi": "Menjawab pertanyaan mengapa orang hanya meminta Allah bershalawat padahal diperintah bershalawat, penulis mengutip beberapa lafaz dari ulama, lalu berpendapat sendiri bahwa hamba yang berdoa demikian sudah melaksanakan perintah. Sebab shalawat manusia berarti kerendahan diri dan doa. Menurutnya, memohon tambahan ketinggian derajat bagi Nabi saw. mungkin terjadi dan termasuk jalan terbesar mendapat ampunan.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [110000718],
+        "soal": {
+          "tanya": "Apa arti shalawat dari manusia menurut penulis?",
+          "jawab": "Shalawat manusia berarti kerendahan diri dan doa kepada Allah."
+        }
+      },
+      {
+        "judul": "Shalawat berpahala berlipat dan disampaikan kepada Nabi saw., menurut riwayat yang dinukil",
+        "isi": "Penulis menukil riwayat bahwa malaikat di kubur beliau menyebut nama orang yang bershalawat beserta nama ayahnya, dan Allah membalas sepuluh kali untuk satu shalawat. Ia menukil riwayat tentang balasan berlipat bagi shalawat hari Jumat, salam yang sampai lewat Jibril lalu dijawab beliau, serta lembaran dan pena yang dibawa malaikat untuk mencatat orang yang paling banyak bershalawat pada hari Kamis dan malam Jumat.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [110000721, 110000724, 110000726],
+        "soal": {
+          "tanya": "Apa yang dilakukan Nabi saw. ketika salam sampai lewat Jibril menurut riwayat yang dinukil?",
+          "jawab": "Beliau membalas salam orang yang mengucapkannya."
+        }
+      },
+      {
+        "judul": "Meninggalkan shalawat dicela dalam riwayat yang dinukil penulis",
+        "isi": "Ash-Shafuri menukil sabda bahwa doa terhalang dari langit sampai dibacakan shalawat, sehingga permohonan hajat dianjurkan diawali shalawat. Ia juga menukil bahwa orang yang mendengar nama beliau disebut tetapi tidak bershalawat adalah yang paling kikir, majelis tanpa shalawat menjadi penyesalan, dan orang yang demikian salah jalan menuju surga.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [110000722, 110000723],
+        "soal": {
+          "tanya": "Siapa yang disebut paling kikir dalam riwayat yang dinukil penulis?",
+          "jawab": "Orang yang mendengar nama Nabi saw. disebut tetapi tidak bershalawat."
+        }
+      },
+      {
+        "judul": "Mengeraskan shalawat dianjurkan, menurut nukilan penulis dari an-Nawawi dan kisah",
+        "isi": "Penulis menukil dari kitab al-Adzkar karya an-Nawawi bahwa dianjurkan mengeraskan suara dalam bershalawat, dan bahwa hal itu ditegaskan al-Khathib al-Baghdadi serta lainnya. Ia menukil kisah tetangga yang banyak menzalimi dirinya, lalu terlihat di surga karena mengeraskan shalawat di majelis ahli hadits, sehingga orang-orang yang bersamanya juga diampuni.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [110000728],
+        "soal": {
+          "tanya": "Siapa ulama yang disebut penulis sebagai penegas anjuran mengeraskan shalawat selain an-Nawawi?",
+          "jawab": "Al-Khathib al-Baghdadi dan ulama lainnya."
+        }
+      },
+      {
+        "judul": "Shalawat membawa pertolongan dalam kesempitan, menurut kisah yang dinukil penulis",
+        "isi": "Penulis menukil kisah orang dituduh mencuri unta lalu unta itu bersaksi ia tidak bersalah setelah ia bershalawat, kisah ayah pemakan riba yang rupanya dipulihkan karena rajin bershalawat, dan kisah penumpang kapal yang diajari Nabi saw. lewat mimpi sebuah shalawat hingga angin reda. Penulis juga menukil kisah rusa yang menepati janji sehingga pemburunya masuk Islam.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [110000718, 110000720, 110000726, 110000728],
+        "soal": {
+          "tanya": "Apa yang terjadi setelah para penumpang kapal membaca shalawat yang diajarkan dalam mimpi?",
+          "jawab": "Angin kencang mereda dengan izin Allah."
+        }
+      },
+      {
+        "judul": "Nama dan peninggalan Nabi saw. dimuliakan, menurut riwayat dan kisah yang dinukil",
+        "isi": "Ash-Shafuri menukil kisah dua saudara di Balkh: adik memilih tiga helai rambut Nabi saw. sebagai bagian warisnya, sedangkan kakak mengambil seluruh harta lalu menjadi miskin. Ia menukil riwayat agar anak bernama Muhammad dimuliakan, diberi tempat lapang di majelis, dan tidak dicela wajahnya, serta dilibatkan dalam musyawarah. Penutup memuat ucapan Abu Bakar ra. tentang keutamaan salam kepada Nabi saw.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [110000726, 110000728],
+        "soal": {
+          "tanya": "Apa yang dipilih adik dalam kisah warisan di Balkh yang dinukil penulis?",
+          "jawab": "Tiga helai rambut Nabi saw. sebagai bagian warisannya."
+        }
+      }
+    ],
+    "kutipan": [],
+    "istilah": []
+  }
+}

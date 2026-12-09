@@ -6,7 +6,7 @@
   "section_id": 1100041,
   "versi": 1,
   "menggantikan": null,
-  "status": "draf",
+  "status": "siap",
   "isi": {
     "inti": "Ash-Shafuri menukil penafsiran ulama yang mengaitkan kenikmatan dengan qana'ah dan azab dengan tamak, kisah Musa dan Khidir, serta sikap Umar ra. yang menolak pakaian lembut karena mengingat hidup Nabi saw.",
     "ringkasan": "Ash-Shafuri membuka pasal dengan beberapa ayat yang oleh sejumlah ulama, menurut nukilannya dari ar-Risalah al-Qusyairiyyah, dikaitkan dengan qana'ah dan tamak. Ia menukil kisah Khidir dan Musa as. yang mendapat makanan berbeda karena yang satu menerima dan yang lain berharap upah. Ia menutup dengan dialog Umar ra. dan putrinya Hafshah ra. tentang pakaian lembut, serta sabda bahwa orang terbaik ialah yang mengambil bagian dari dunia dan akhirat.",
@@ -58,7 +58,24 @@
         "catatan": "p516: dialog Umar dan Hafshah tentang hidup Nabi saw. dan sabda tentang orang terbaik yang mengambil bagian dunia dan akhirat sesuai teks."
       }
     ],
-    "independen": null,
+    "independen": {
+      "penilai": "agen pemeriksa-konten (claude-sonnet-5-5), konteks segar",
+      "tanggal": "2026-12-09",
+      "draf_sha256": "71597991449308da12c7baaea4721863f5e31e53a31aa090e9100bcd8f49759b",
+      "nilai": [
+        {
+          "ke": 1,
+          "nilai": "benar",
+          "catatan": "Penafsiran qana'ah dan tamak serta dua riwayat Musa dan Khidir sesuai teks."
+        },
+        {
+          "ke": 2,
+          "nilai": "benar",
+          "catatan": "Dialog Umar dan Hafshah serta sabda penutup sesuai teks; judul kurang kata 'yang' sebelum 'dinukil'."
+        }
+      ],
+      "laporan": "Kurang dicatat; boleh terbit (pedoman redaksi lapis 3)"
+    },
     "kode": {
       "aturan": "konten@1",
       "lolos": true,

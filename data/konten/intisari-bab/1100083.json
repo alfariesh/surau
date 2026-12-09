@@ -1,0 +1,192 @@
+{
+  "format": "surau-konten/1",
+  "edition_id": 11,
+  "section_id": 1100083,
+  "lang": "id",
+  "versi": 1,
+  "menggantikan": null,
+  "status": "siap",
+  "asal": {
+    "pembuat": "claude-code",
+    "model": "claude-sonnet-5-5",
+    "plugin": "surau-redaksi@0.1.1",
+    "skill": "intisari-bab@1",
+    "operator": "agen",
+    "dibuat": "2026-12-09T08:28:32+07:00"
+  },
+  "periksa": {
+    "mandiri": [
+      {
+        "ke": 1,
+        "nilai": "benar",
+        "catatan": "p1023-p1024: mahar shalawat atau pokok agama, penglihatan istana, taburan sesuai teks."
+      },
+      {
+        "ke": 2,
+        "nilai": "benar",
+        "catatan": "p1024 dan p1026: pengiringan malaikat, Baitul Ma'mur, dan mahar 400 mitsqal perak sesuai teks."
+      },
+      {
+        "ke": 3,
+        "nilai": "benar",
+        "catatan": "p1026: sunah 500 dirham, batas terendah tiga pendapat, kisah Umar dan perempuan sesuai teks."
+      },
+      {
+        "ke": 4,
+        "nilai": "benar",
+        "catatan": "p1026-p1027: syafaat sebagai mahar dan pembagian tebusan sesuai teks; isi ayat tidak ditulis."
+      },
+      {
+        "ke": 5,
+        "nilai": "benar",
+        "catatan": "p1028: lapar, tiga hari, pilihan akhirat, pemimpin wanita zamannya sesuai teks."
+      },
+      {
+        "ke": 6,
+        "nilai": "benar",
+        "catatan": "p1029: anak-anak Nabi, kelahiran, usia 28, enam bulan, dan imam jenazah sesuai teks."
+      },
+      {
+        "ke": 7,
+        "nilai": "benar",
+        "catatan": "p1030-p1031: doa dari Shahih Muslim dan dua sujud sesudah Witir sesuai teks."
+      }
+    ],
+    "independen": {
+      "penilai": "agen pemeriksa-konten (claude-sonnet-5-5), konteks segar",
+      "tanggal": "2026-12-09",
+      "draf_sha256": "c6f65bea78040537e0e256508e4837b884c4e8b0c80c9e79833cab403e97e2d8",
+      "nilai": [
+        {
+          "ke": 1,
+          "nilai": "benar",
+          "catatan": "Mahar Hawa dan penglihatan Adam sesuai p1023-p1024."
+        },
+        {
+          "ke": 2,
+          "nilai": "benar",
+          "catatan": "Iring-iringan, akad di Baitul Ma'mur, dan khutbah sesuai p1024 dan p1026."
+        },
+        {
+          "ke": 3,
+          "nilai": "benar",
+          "catatan": "Batas mahar dan kisah Umar sesuai p1026."
+        },
+        {
+          "ke": 4,
+          "nilai": "kurang",
+          "catatan": "Isi sesuai, tetapi kata 'diperlihatkan' pada judul keliru pilih sehingga judulnya janggal."
+        },
+        {
+          "ke": 5,
+          "nilai": "kurang",
+          "catatan": "Judul memberi Fathimah pilihan atas akhirat yang di teks diucapkan Nabi, dan soal bertumpu pada hal yang tidak ada di isi."
+        },
+        {
+          "ke": 6,
+          "nilai": "benar",
+          "catatan": "Daftar anak, kelahiran, dan wafat sesuai p1029."
+        },
+        {
+          "ke": 7,
+          "nilai": "benar",
+          "catatan": "Doa dan dua sujud sesudah Witir sesuai p1030-p1031."
+        }
+      ],
+      "laporan": "Kurang dicatat; boleh terbit (pedoman redaksi lapis 3)"
+    },
+    "kode": {
+      "aturan": "konten@1",
+      "lolos": true,
+      "sumber_sha256": "caae7a1191ef0d07c8815af9cdedfb6f93bd94d129690a2bf03fef22c961c237",
+      "draf_sha256": "c6f65bea78040537e0e256508e4837b884c4e8b0c80c9e79833cab403e97e2d8",
+      "waktu": "2026-12-09T01:32:24.532Z"
+    }
+  },
+  "jenis": "intisari-bab",
+  "isi": {
+    "inti": "Ash-Shafuri menukil kisah pernikahan Adam as. dengan Hawa yang disandingkan dengan pernikahan Ali ra. dan Fathimah ra., beserta persoalan mahar dan doa yang diajarkan kepada Fathimah.",
+    "ringkasan": "Penulis mengawali dengan kisah Adam as. dan Hawa di surga, lalu beralih ke malam pengantin dan akad Ali ra. dengan Fathimah ra. yang disaksikan para malaikat. Ia membahas batas mahar menurut para ulama, menukil kisah tentang kesederhanaan Fathimah ra., menyebut anak-anak Nabi saw. dan wafat Fathimah, serta menutup dengan doa dan zikir yang diajarkan kepadanya.",
+    "gagasan": [
+      {
+        "judul": "Mahar Hawa disebut shalawat kepada Muhammad, menurut kisah yang dinukil penulis",
+        "isi": "Penulis menukil al-Kisa'i dan lainnya bahwa Hawa diciptakan dari tulang rusuk kiri Adam, dan Adam diminta menunaikan maharnya berupa shalawat kepada Muhammad saw. tiga kali; pendapat lain menyebut mengajarinya pokok agama. Adam lalu diperlihatkan rupa Fathimah, Ali, serta al-Hasan dan al-Husain di istana surga, dan pernikahannya diberi taburan surga.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [110001023, 110001024],
+        "soal": {
+          "tanya": "Apa yang disebut sebagai mahar Adam untuk Hawa menurut kisah itu?",
+          "jawab": "Shalawat tiga kali kepada Muhammad, atau mengajari Hawa pokok agama menurut pendapat lain."
+        }
+      },
+      {
+        "judul": "Akad Ali dan Fathimah diiringi para malaikat, menurut riwayat yang dinukil penulis",
+        "isi": "Dalam riwayat yang dinukil penulis, pada malam pengantin Nabi saw. menaikkan keduanya ke atas bagal, lalu Jibril datang bersama tujuh puluh ribu malaikat mengiringkan Fathimah. Disebutkan pula akad dilangsungkan di Baitul Ma'mur oleh malaikat, dan Nabi saw. berkhutbah menikahkan Fathimah dengan mahar empat ratus mitsqal perak jika Ali rida.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [110001024, 110001026],
+        "soal": {
+          "tanya": "Berapa mahar yang disebut Nabi saw. dalam khutbah pernikahan Fathimah?",
+          "jawab": "Empat ratus mitsqal perak, jika Ali meridainya."
+        }
+      },
+      {
+        "judul": "Batas mahar diperselisihkan para ulama, menurut nukilan penulis",
+        "isi": "Penulis menukil dari ar-Raudhah bahwa disunahkan mahar tidak melebihi mahar istri dan putri Nabi saw., yaitu lima ratus dirham. Tentang batas terendah, disebutkan menurut dua imam apa saja yang sah dijual, menurut Malik seperempat dinar, dan menurut Abu Hanifah sepuluh dirham. Ia juga menukil ar-Razi tentang bolehnya mahar yang besar, dengan kisah Umar ra. menarik larangannya setelah dibantah seorang perempuan.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [110001026],
+        "soal": {
+          "tanya": "Berapa batas mahar terendah menurut Abu Hanifah yang dinukil penulis?",
+          "jawab": "Sepuluh dirham menurut Abu Hanifah."
+        }
+      },
+      {
+        "judul": "Fathimah diperlihatkan meminta syafaat bagi umat, menurut kisah yang dinukil penulis",
+        "isi": "Penulis menukil an-Nasafi bahwa Fathimah meminta maharnya berupa syafaat bagi umat pada hari kiamat. Ketika Nabi saw. bersedih memikirkan umatnya, Fathimah meminta Abu Bakar, Ali, al-Hasan, dan al-Husain menjadi tebusan bagi golongan-golongan umat dari neraka, lalu ia sendiri bagi kaum perempuan, hingga datang kabar bahwa umat akan diperlakukan sesuai kehendaknya.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [110001026, 110001027],
+        "soal": {
+          "tanya": "Golongan mana yang tebusannya ditanggung Fathimah sendiri dalam kisah itu?",
+          "jawab": "Kaum perempuan dari umat Nabi Muhammad saw."
+        }
+      },
+      {
+        "judul": "Fathimah dikenang karena kesederhanaan dan pilihannya pada akhirat, menurut kisah yang dinukil penulis",
+        "isi": "Penulis menukil dari al-Ihya bahwa Fathimah mengeluh lapar, lalu Nabi saw. menyatakan beliau sendiri tidak makan tiga hari dan mengutamakan akhirat daripada dunia. Beliau menghiburnya bahwa ia telah dinikahkan dengan pemimpin di dunia dan akhirat, dan bahwa ia pemimpin perempuan pada zamannya, seperti Asiyah dan Maryam pada zaman masing-masing.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [110001028],
+        "soal": {
+          "tanya": "Apa alasan Nabi saw. tidak meminta makanan kepada Allah dalam kisah itu?",
+          "jawab": "Karena beliau lebih mengutamakan akhirat daripada dunia."
+        }
+      },
+      {
+        "judul": "Fathimah putri bungsu yang wafat enam bulan sesudah Nabi, menurut nukilan penulis",
+        "isi": "Penulis menukil daftar anak Nabi saw., semuanya dari Khadijah kecuali Ibrahim dari Mariyah. Menurut al-Fushul al-Muhimmah, Fathimah lahir lima tahun sebelum kenabian ketika Quraisy membangun Ka'bah, wafat pada usia dua puluh delapan tahun, enam bulan setelah Nabi saw., dan Abu Bakar mengimami shalat jenazahnya atas permintaan Ali.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [110001029],
+        "soal": {
+          "tanya": "Kapan Fathimah ra. wafat menurut keterangan yang dinukil penulis?",
+          "jawab": "Enam bulan setelah wafatnya Nabi saw., pada tahun kesebelas."
+        }
+      },
+      {
+        "judul": "Doa dan zikir ringan diajarkan kepada Fathimah, menurut riwayat yang dinukil penulis",
+        "isi": "Penulis menukil dari Shahih Muslim doa yang diajarkan Nabi saw. kepada Fathimah untuk memohon perlindungan, pelunasan utang, dan dijauhkan dari kefakiran. Ketika Fathimah meminta ikut berjihad, beliau mengajarkan sesuatu yang ringan: dua sujud sesudah Witir dengan zikir tertentu lima kali, yang dalam riwayat itu disebut membawa ampunan.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [110001030, 110001031],
+        "soal": {
+          "tanya": "Apa yang diminta Fathimah sebelum diajari dua sujud sesudah Witir?",
+          "jawab": "Ia meminta dapat ikut berjihad setelah mendengar keutamaannya."
+        }
+      }
+    ],
+    "kutipan": [],
+    "istilah": []
+  }
+}

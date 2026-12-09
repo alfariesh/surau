@@ -5,7 +5,7 @@
   "lang": "id",
   "versi": 1,
   "menggantikan": null,
-  "status": "draf",
+  "status": "siap",
   "asal": {
     "pembuat": "claude-code",
     "model": "claude-opus-5-5",
@@ -52,7 +52,49 @@
         "catatan": "p469, p482, p485, p488, p498, p557: aurat laki-laki dan perempuan merdeka, mengetahui waktu walau ijtihad, tidak sah tanpa ijtihad, waktu zuhur, tujuh waktu zuhur, awal waktu lebih utama kecuali ibrad sesuai."
       }
     ],
-    "independen": null,
+    "independen": {
+      "penilai": "agen pemeriksa-konten (claude-sonnet-5-5), konteks segar",
+      "tanggal": "2026-12-09",
+      "draf_sha256": "8a770885eb881175b78256bec42347cbe14571c08d226f6301849e34c6551cc0",
+      "nilai": [
+        {
+          "ke": 1,
+          "nilai": "kurang",
+          "catatan": "Isi setia, tetapi batasan bahwa campuran suci pengubah air adalah yang air bisa dihindarkan darinya hilang, dan 'berubah parah' janggal."
+        },
+        {
+          "ke": 2,
+          "nilai": "kurang",
+          "catatan": "Isi setia, tetapi dasar tidak memuat paragraf lafaz niat sunah (p152) serta awal batas wajah, tangan, dan kaki."
+        },
+        {
+          "ke": 3,
+          "nilai": "benar",
+          "catatan": "Setia; sebaiknya dasar ditambah p262 (telapak tangan bagian dalam tanpa penghalang)."
+        },
+        {
+          "ke": 4,
+          "nilai": "kurang",
+          "catatan": "Angka dan hitungan setia, tetapi dasar tidak memuat umumnya nifas 40 hari (p320, juga jawaban soal), fardu mandi, serta larangan lima dan delapan."
+        },
+        {
+          "ke": 5,
+          "nilai": "kurang",
+          "catatan": "Syarat kabar dokter adil tanpa alternatif pengetahuan kedokteran sendiri, dan 'sebab syar'i tidak diulang' tanpa pengecualian jabirah."
+        },
+        {
+          "ke": 6,
+          "nilai": "kurang",
+          "catatan": "Pemaafan darah kehilangan syarat tidak bercampur benda asing."
+        },
+        {
+          "ke": 7,
+          "nilai": "kurang",
+          "catatan": "Taklid kepada mujtahid sebagai cara sah mengetahui waktu hilang, dan batas akhir zuhur tanpa pengecualian bayangan istiwa'."
+        }
+      ],
+      "laporan": "1 benar, 6 kurang, 0 salah. Inti dan ringkasan tidak ditemukan keliru; kutipan gagasan 7 sesuai rentang offset. Kekurangan berupa batasan yang hilang dan dasar yang belum lengkap."
+    },
     "kode": {
       "aturan": "konten@1",
       "lolos": true,

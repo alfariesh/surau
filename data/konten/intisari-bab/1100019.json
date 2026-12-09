@@ -6,7 +6,7 @@
   "section_id": 1100019,
   "versi": 1,
   "menggantikan": null,
-  "status": "draf",
+  "status": "siap",
   "isi": {
     "inti": "Ash-Shafuri menghimpun riwayat tentang keutamaan orang fakir, masalah fikih penerima zakat, tafsir ancaman bagi penimbun harta, dan kisah-kisah tentang akibat menahan zakat.",
     "ringkasan": "Penulis membuka dengan ayat tentang penerima sedekah, lalu menukil riwayat tentang banyaknya orang fakir di surga, pertemuan mukmin kaya dan fakir di pintu surga, dan doa agar hidup sebagai orang miskin. Ia menyebut masalah fikih tentang penerima zakat yang menolak, menukil penjelasan para mufasir tentang ancaman bagi penimbun emas dan perak, lalu menyebut kisah-kisah tentang orang yang menahan zakat, termasuk kisah Tsa'labah. Ia menutup dengan ancaman bagi yang tidak berzakat dan perbandingan zakat dengan jizyah.",
@@ -122,7 +122,44 @@
         "catatan": "p310: ancaman ular api dan ternak, harta binasa karena menahan zakat, zakat jembatan Islam, dan lathifah penulis tentang zakat dan jizyah sesuai teks; sikap penulis untuk tesis lathifah."
       }
     ],
-    "independen": null,
+    "independen": {
+      "penilai": "agen pemeriksa-konten (claude-sonnet-5-5), konteks segar",
+      "tanggal": "2026-12-09",
+      "draf_sha256": "4c847c0a07c9d6aae156a8a1c725d5505891ece288249ca5cffa866c235e5360",
+      "nilai": [
+        {
+          "ke": 1,
+          "nilai": "benar",
+          "catatan": "Riwayat fakir lebih dahulu masuk surga, doa, dan penjelasan al-Qurthubi sesuai p110000307-308."
+        },
+        {
+          "ke": 2,
+          "nilai": "benar",
+          "catatan": "Masalah penolakan zakat dan fatwa an-Nawawi sesuai p110000308."
+        },
+        {
+          "ke": 3,
+          "nilai": "benar",
+          "catatan": "Alasan tiga anggota badan, pendapat ar-Razi, dan faedah kata ganti sesuai p110000308."
+        },
+        {
+          "ke": 4,
+          "nilai": "benar",
+          "catatan": "Dua kisah kubur dan kaitannya dengan pendapat ar-Razi sesuai p110000308."
+        },
+        {
+          "ke": 5,
+          "nilai": "benar",
+          "catatan": "Kisah Tsa'labah, catatan ar-Razi, dan dua kemungkinan sesuai p110000308-310."
+        },
+        {
+          "ke": 6,
+          "nilai": "benar",
+          "catatan": "Ancaman, riwayat, dan lathifah jizyah sesuai p110000310."
+        }
+      ],
+      "laporan": "Kurang dicatat; boleh terbit (pedoman redaksi lapis 3)"
+    },
     "kode": {
       "aturan": "konten@1",
       "lolos": true,

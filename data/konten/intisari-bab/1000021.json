@@ -5,7 +5,7 @@
   "lang": "id",
   "versi": 1,
   "menggantikan": null,
-  "status": "draf",
+  "status": "siap",
   "asal": {
     "pembuat": "claude-code",
     "model": "claude-opus-5-5",
@@ -52,7 +52,49 @@
         "catatan": "p1986-p2000: sepuluh sunah dan contoh tiga belas makruh, urutan kurma basah, kurma kering, air, manis, halwa sesuai teks."
       }
     ],
-    "independen": null,
+    "independen": {
+      "penilai": "agen pemeriksa-konten (claude-sonnet-5-5), konteks segar",
+      "tanggal": "2026-12-09",
+      "draf_sha256": "c758800684d0738200cc1e9b055254f447cc9099518c2bd6d045518b5b78a50c",
+      "nilai": [
+        {
+          "ke": 1,
+          "nilai": "kurang",
+          "catatan": "Kalimat tentang al-Qalyubi kabur: tidak tegas bahwa perukyat tetap wajib puasa walau hisab menyatakan mustahil."
+        },
+        {
+          "ke": 2,
+          "nilai": "benar",
+          "catatan": "Syarat, niat, penentuan, dan taklid Malik sesuai p1914-p1919."
+        },
+        {
+          "ke": 3,
+          "nilai": "kurang",
+          "catatan": "Menyebut sepuluh pembatal tetapi melahirkan terlewat, dan paragraf daftarnya tidak ada di dasar."
+        },
+        {
+          "ke": 4,
+          "nilai": "kurang",
+          "catatan": "'Menduga' untuk keadaan pertama rancu dengan 'kuat dugaan'; teks maksudnya kekhawatiran lemah."
+        },
+        {
+          "ke": 5,
+          "nilai": "benar",
+          "catatan": "Pelaku wajib, syarat, urutan, dan empat kafarat sesuai p1950-p1966."
+        },
+        {
+          "ke": 6,
+          "nilai": "benar",
+          "catatan": "Empat macam berbuka, fidyah, penundaan, dan mayit sesuai p1967-p1980."
+        },
+        {
+          "ke": 7,
+          "nilai": "kurang",
+          "catatan": "Sebelas butir didaftar untuk sepuluh sunah, dan banyak paragraf sunah tidak ada di dasar."
+        }
+      ],
+      "laporan": "3 benar, 4 kurang, 0 salah. Kutipan cocok."
+    },
     "kode": {
       "aturan": "konten@1",
       "lolos": true,

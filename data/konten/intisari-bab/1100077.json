@@ -1,0 +1,150 @@
+{
+  "format": "surau-konten/1",
+  "edition_id": 11,
+  "section_id": 1100077,
+  "lang": "id",
+  "versi": 1,
+  "menggantikan": null,
+  "status": "siap",
+  "asal": {
+    "pembuat": "claude-code",
+    "model": "claude-sonnet-5-5",
+    "plugin": "surau-redaksi@0.1.1",
+    "skill": "intisari-bab@1",
+    "operator": "agen",
+    "dibuat": "2026-12-09T08:27:12+07:00"
+  },
+  "periksa": {
+    "mandiri": [
+      {
+        "ke": 1,
+        "nilai": "benar",
+        "catatan": "p978-p979: cinta, wazir, terbaik kecuali nabi, matahari-bulan, berdiri bersama Jibril."
+      },
+      {
+        "ke": 2,
+        "nilai": "benar",
+        "catatan": "p979: batu masjid, tiga sifat, pertama masuk surga setelah Nabi."
+      },
+      {
+        "ke": 3,
+        "nilai": "benar",
+        "catatan": "p979-p981: harapan umat, malaikat, dua kisah, pahala jenazah di p979-p980."
+      },
+      {
+        "ke": 4,
+        "nilai": "benar",
+        "catatan": "p981: masa khilafah, tahun 13, suara, sanjungan Ali sesuai teks."
+      },
+      {
+        "ke": 5,
+        "nilai": "benar",
+        "catatan": "p982-p983: mimpi ayam, Fairuz, tahun 23, mimpi tiga bulan."
+      }
+    ],
+    "independen": {
+      "penilai": "agen pemeriksa-konten (claude-sonnet-5-5), konteks segar",
+      "tanggal": "2026-12-09",
+      "draf_sha256": "ebd73b3300639cbc302ea8d3f3c4a537407e516023c9f04747ef3229f6a0e6a9",
+      "nilai": [
+        {
+          "ke": 1,
+          "nilai": "benar",
+          "catatan": "Cinta, pembantu dunia akhirat, perumpamaan, dan berdiri menyambut sesuai."
+        },
+        {
+          "ke": 2,
+          "nilai": "benar",
+          "catatan": "Batu masjid, sifat tiga sahabat, dan ucapan Ali sesuai."
+        },
+        {
+          "ke": 3,
+          "nilai": "benar",
+          "catatan": "Harapan kebaikan, malaikat, dua kisah, dan pahala jenazah sesuai."
+        },
+        {
+          "ke": 4,
+          "nilai": "benar",
+          "catatan": "Masa khilafah, wafat, izin di kubur, dan sanjungan Ali sesuai."
+        },
+        {
+          "ke": 5,
+          "nilai": "benar",
+          "catatan": "Mimpi, penikaman, masa khilafah, dan mimpi tiga bulan sesuai."
+        }
+      ],
+      "laporan": "Kurang dicatat; boleh terbit (pedoman redaksi lapis 3)"
+    },
+    "kode": {
+      "aturan": "konten@1",
+      "lolos": true,
+      "sumber_sha256": "f1ab0084e49cb23d80473f8d98c9cd5f5d00058d82f27bbcf92cb27cfc30dcf2",
+      "draf_sha256": "ebd73b3300639cbc302ea8d3f3c4a537407e516023c9f04747ef3229f6a0e6a9",
+      "waktu": "2026-12-09T01:27:14.451Z"
+    }
+  },
+  "jenis": "intisari-bab",
+  "isi": {
+    "inti": "Ash-Shafuri menghimpun riwayat tentang keutamaan Abu Bakar dan Umar ra. bersama-sama, kepemimpinan keduanya, pahala mencintai mereka, serta wafat dan pemakaman keduanya di sisi Nabi saw.",
+    "ringkasan": "Bab ini dibuka dengan riwayat tentang cinta Nabi saw. kepada Abu Bakar dan Umar serta kedudukan keduanya sebagai pembantu beliau. Penulis lalu menukil isyarat tentang kekhalifahan, pahala bagi pencinta keduanya, dan kisah tentang akibat mencela mereka. Sesudah itu disebut ucapan ayah Abu Bakar, masa kekhalifahan dan wafat Abu Bakar, firasat Abu Bakar tentang Umar, penikaman Umar, serta mimpi Aisyah tentang tiga bulan yang jatuh di rumahnya.",
+    "gagasan": [
+      {
+        "judul": "Keduanya disebut pembantu Nabi di dunia dan akhirat, menurut riwayat dinukil",
+        "isi": "Penulis menukil sabda bahwa Nabi saw. mencintai keduanya, bahwa Allah mencintai orang yang mencintai mereka, dan bahwa keduanya pembantu beliau di dunia dan akhirat. Mereka disebut sebaik-baik penghuni langit dan bumi selain para nabi dan rasul, serta seperti matahari dan bulan di antara bintang. Nabi saw. pernah berdiri menyambut keduanya karena Jibril berdiri.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [110000978, 110000979],
+        "soal": {
+          "tanya": "Mengapa Nabi saw. berdiri ketika Abu Bakar dan Umar masuk masjid menurut riwayat yang dinukil?",
+          "jawab": "Karena Jibril berdiri ketika keduanya masuk, maka beliau ikut berdiri."
+        }
+      },
+      {
+        "judul": "Isyarat kepemimpinan sesudah Nabi menempatkan Abu Bakar dan Umar di depan, menurut riwayat dinukil",
+        "isi": "Saat membangun masjid, Nabi saw. menyuruh Abu Bakar, Umar, lalu Utsman meletakkan batu berurutan dan menyebut mereka para khalifah sesudahnya. Ketika Ali ra. bertanya siapa pemimpin sesudah beliau, beliau menyifati Abu Bakar amanah dan zuhud, Umar kuat dan tidak takut celaan dalam urusan Allah, serta Ali pembimbing ke jalan lurus. Ali juga disebut menyatakan keduanya yang pertama masuk surga sesudah Nabi.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [110000979],
+        "soal": {
+          "tanya": "Sifat apa yang disebut bagi Umar ketika Ali bertanya tentang pemimpin sesudah Nabi saw.?",
+          "jawab": "Amanah, kuat, dan tidak takut celaan dalam urusan Allah."
+        }
+      },
+      {
+        "judul": "Mencintai Abu Bakar dan Umar diharapkan membawa kebaikan, menurut riwayat dan kisah yang dinukil",
+        "isi": "Penulis menukil sabda bahwa Nabi saw. mengharapkan kebaikan bagi umatnya karena cinta kepada keduanya, dan bahwa malaikat memohonkan ampun bagi pencinta mereka serta melaknat pembenci. Ia menukil dua kisah: seorang pencaci yang ditemukan mati setelah mimpi tetangganya, dan seseorang yang dibawa singa tetapi tidak dimangsa anak-anaknya karena mencintai keduanya. Di sela-selanya disebut pahala mengurus jenazah.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [110000979, 110000980, 110000981],
+        "soal": {
+          "tanya": "Apa yang dilakukan malaikat di langit terhadap pencinta dan pembenci Abu Bakar dan Umar?",
+          "jawab": "Memohonkan ampun bagi pencinta dan melaknat pembenci keduanya."
+        }
+      },
+      {
+        "judul": "Abu Bakar dimakamkan di sisi Nabi pada usia 63, menurut yang dinukil",
+        "isi": "Masa kekhalifahannya disebut dua tahun tiga bulan dua belas malam, dengan pendapat lain, dan ia wafat pada tahun 13 Hijriah. Al-'Ala'i disebut mengisahkan bahwa saat jenazahnya dibawa ke kubur Nabi saw. untuk meminta izin, terdengar suara agar sang kekasih dimasukkan kepada kekasih. Ath-Thabari disebut menukil sanjungan Ali kepadanya sebagai orang pertama masuk Islam dan paling kuat keyakinannya.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [110000981],
+        "soal": {
+          "tanya": "Pada tahun Hijriah berapa Abu Bakar ra. wafat menurut keterangan yang dinukil penulis?",
+          "jawab": "Pada tahun 13 Hijriah dalam usia 63 tahun."
+        }
+      },
+      {
+        "judul": "Umar ditikam menjelang shalat dan dimakamkan di sisi sahabatnya, menurut riwayat yang dinukil",
+        "isi": "Umar bermimpi dipatuk ayam jantan tiga kali dan menganggapnya tanda ajal. Fairuz, budak al-Mughirah, menikamnya di mihrab sebelum ia memulai shalat pada tahun 23 Hijriah; kekhalifahannya sepuluh tahun lebih. Aisyah ra. bermimpi tiga bulan jatuh di rumahnya, yang ditakwil Abu Bakar bahwa orang terbaik akan dimakamkan di sana; kemudian Nabi saw., Abu Bakar, dan Umar dikuburkan di situ.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [110000982, 110000983],
+        "soal": {
+          "tanya": "Bagaimana Abu Bakar menakwil mimpi Aisyah tentang tiga bulan yang jatuh di rumahnya?",
+          "jawab": "Orang-orang terbaik di bumi akan dikuburkan di rumahnya."
+        }
+      }
+    ],
+    "kutipan": [],
+    "istilah": []
+  }
+}

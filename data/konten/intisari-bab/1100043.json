@@ -6,7 +6,7 @@
   "section_id": 1100043,
   "versi": 1,
   "menggantikan": null,
-  "status": "draf",
+  "status": "siap",
   "isi": {
     "inti": "Ash-Shafuri menghimpun riwayat dan kisah tentang menepati janji, menjaga amanah, kesetiaan suami istri, keutamaan menikah, celaan khianat dan perbuatan kaum Luth, serta kisah Nabi Adam as. dan Hawa.",
     "ringkasan": "Ash-Shafuri membuka bab dengan ayat tentang menunaikan amanah dan menepati janji, lalu menukil kisah Nabi saw. dan Nabi Ismail as. yang menunggu orang yang berjanji, serta penjelasan tiga tanda munafik. Ia menukil kisah Nabi Yusuf as. dan Zulaikha, kisah kesetiaan istri, keutamaan menikah, dan larangan memisahkan suami istri. Sesudah itu ia menukil kisah khianat, kisah kaum Luth beserta hukumnya, dan aneka riwayat tentang perempuan dan keluarga. Bab ditutup dengan kisah-kisah menjaga amanah dan kisah Nabi Adam as. dan Hawa sampai bertemu kembali.",
@@ -138,7 +138,49 @@
         "catatan": "p541-p545, p554: amanah di dasar neraka, anak fasik menjaga titipan, seribu dan sepuluh ribu dinar, Dzun Nun, amanah dipilih Adam, ucapan Ibnu Abbas, dan Adam-Hawa bertemu sesuai teks."
       }
     ],
-    "independen": null,
+    "independen": {
+      "penilai": "agen pemeriksa-konten (claude-sonnet-5-5), konteks segar",
+      "tanggal": "2026-12-09",
+      "draf_sha256": "299fbcd0563b7b9be789cf81745828154eb0dcb52a1ef2230d9adba8075e1b61",
+      "nilai": [
+        {
+          "ke": 1,
+          "nilai": "benar",
+          "catatan": "Kisah penantian Nabi, Ismail, dan Abu al-Wafa sesuai teks."
+        },
+        {
+          "ke": 2,
+          "nilai": "benar",
+          "catatan": "Riwayat tiga tanda munafik dan amanah agama sesuai teks."
+        },
+        {
+          "ke": 3,
+          "nilai": "benar",
+          "catatan": "Nazar Yusuf, Zulaikha, dan mimpinya sesuai teks."
+        },
+        {
+          "ke": 4,
+          "nilai": "benar",
+          "catatan": "Kisah dua perempuan, janda setia, anjuran menikah, dan talak sesuai teks."
+        },
+        {
+          "ke": 5,
+          "nilai": "benar",
+          "catatan": "Kisah khianat, jawaban tentang istri nabi, kaum Luth, dan hukumnya sesuai teks."
+        },
+        {
+          "ke": 6,
+          "nilai": "kurang",
+          "catatan": "Peringatan Umar dan Ali diperlunak dengan frasa begitu saja yang tidak ada di teks."
+        },
+        {
+          "ke": 7,
+          "nilai": "benar",
+          "catatan": "Kisah-kisah amanah, ucapan Ibnu Abbas, dan Adam-Hawa sesuai teks."
+        }
+      ],
+      "laporan": "Kurang dicatat; boleh terbit (pedoman redaksi lapis 3)"
+    },
     "kode": {
       "aturan": "konten@1",
       "lolos": true,

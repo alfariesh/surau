@@ -5,7 +5,7 @@
   "lang": "id",
   "versi": 1,
   "menggantikan": null,
-  "status": "draf",
+  "status": "siap",
   "asal": {
     "pembuat": "claude-code",
     "model": "claude-opus-5-5",
@@ -52,7 +52,49 @@
         "catatan": "p942-p943: pembenaran suami, takzir, dua hakam, satu talak saja sesuai."
       }
     ],
-    "independen": null,
+    "independen": {
+      "penilai": "agen pemeriksa-konten (claude-sonnet-5-5), konteks segar",
+      "tanggal": "2026-12-09",
+      "draf_sha256": "658858d0b660ae7a6d3e5e6a1bfcc90f7fbac1c0b71fdf298b877057dda321f5",
+      "nilai": [
+        {
+          "ke": 1,
+          "nilai": "benar",
+          "catatan": "Sesuai p931."
+        },
+        {
+          "ke": 2,
+          "nilai": "benar",
+          "catatan": "Sesuai p932."
+        },
+        {
+          "ke": 3,
+          "nilai": "benar",
+          "catatan": "Sesuai p933-p936."
+        },
+        {
+          "ke": 4,
+          "nilai": "benar",
+          "catatan": "Sesuai p936."
+        },
+        {
+          "ke": 5,
+          "nilai": "kurang",
+          "catatan": "Cara qadha tidak menyebut bahwa malam penggantinya diambil dari jatah istri baru dan bahwa hitungan 12/84 malam mengandaikan tiga istri lain."
+        },
+        {
+          "ke": 6,
+          "nilai": "kurang",
+          "catatan": "Pisah ranjang saat nusyuz nyata disebut 'boleh', padahal teks menyatakan dianjurkan."
+        },
+        {
+          "ke": 7,
+          "nilai": "benar",
+          "catatan": "Sesuai p942-p943."
+        }
+      ],
+      "laporan": "5 benar, 2 kurang, 0 salah."
+    },
     "kode": {
       "aturan": "konten@1",
       "lolos": true,

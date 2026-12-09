@@ -6,7 +6,7 @@
   "section_id": 1100002,
   "versi": 1,
   "menggantikan": null,
-  "status": "draf",
+  "status": "siap",
   "isi": {
     "inti": "Daftar isi yang disusun ash-Shafuri menunjukkan kitabnya bergerak dari ikhlas, akidah, dan zikir, melalui ibadah dan akhlak, menuju keutamaan Nabi saw., para sahabat, para nabi, dan surga.",
     "ringkasan": "Ash-Shafuri menyusun sendiri daftar bab, kitab, dan pasal karyanya. Daftar dibuka dengan bab ikhlas, kitab akidah serta keutamaan zikir dan Al-Qur'an, lalu bab cinta, mengingat mati, sabar, ridha, adab, doa, takwa, shalat, Jumat, dan zakat. Berikutnya kitab puasa dan bulan-bulan utama, haji, jihad, bakti kepada orang tua, kedermawanan, zuhud, tawakal, pernikahan, takut, tobat, akal, dan ilmu. Bagian akhir memuat keutamaan Nabi saw., para sahabat, umat-umat dan para nabi, lalu ditutup dengan bab surga.",
@@ -74,7 +74,29 @@
         "catatan": "p110000005 akhir dan p110000006: manaqib Nabi saw., maulid, nasab, susuan, shalawat, isra, wafat, sahabat dan Ummahatul Mukminin, sepuluh sahabat, Fatimah, Hawa dan Adam, Hasan Husain, Abbas, Hamzah, umat dan nabi, Ibrahim, Musa, Isa, Khidhir, Ilyas, kunyah, amal yang mengharamkan atas neraka, surga sesuai teks."
       }
     ],
-    "independen": null,
+    "independen": {
+      "penilai": "agen pemeriksa-konten (claude-sonnet-5-5), konteks segar",
+      "tanggal": "2026-12-09",
+      "draf_sha256": "b066b5710f6c1f169dd648d25b44de4bfd624f74695f9c5af74f84577a3e6035",
+      "nilai": [
+        {
+          "ke": 1,
+          "nilai": "benar",
+          "catatan": "Urutan bab awal sesuai p110000005."
+        },
+        {
+          "ke": 2,
+          "nilai": "kurang",
+          "catatan": "Soal menanyakan bulan, tetapi jawabannya ikut mencantumkan hari dan malam (Lailatulqadar, Arafah, hari raya, Asyura)."
+        },
+        {
+          "ke": 3,
+          "nilai": "benar",
+          "catatan": "Bagian akhir daftar sesuai p110000005-6."
+        }
+      ],
+      "laporan": "Kurang dicatat; boleh terbit (pedoman redaksi lapis 3)"
+    },
     "kode": {
       "aturan": "konten@1",
       "lolos": true,

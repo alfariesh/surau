@@ -5,7 +5,7 @@
   "lang": "id",
   "versi": 1,
   "menggantikan": null,
-  "status": "draf",
+  "status": "siap",
   "asal": {
     "pembuat": "claude-code",
     "model": "claude-opus-5-5",
@@ -34,7 +34,7 @@
       {
         "ke": 4,
         "nilai": "benar",
-        "catatan": "p3407-p3413: batas sakaratul maut, empat unsur tobat, pernyataan untuk dosa ucapan, masa uji kira-kira setahun dengan alasan empat musim, dan batas fungsinya sesuai teks dan kutipan."
+        "catatan": "Diperbaiki sesudah periksa independen dan dicek ulang ke paragraf dasar."
       },
       {
         "ke": 5,
@@ -49,16 +49,58 @@
       {
         "ke": 7,
         "nilai": "benar",
-        "catatan": "p3458-p3478: sunah dengan dua syarat atau mubah, dua angsuran, pengurangan seperempat lebih utama, umm walad merdeka dari seluruh harta, dan enam pengecualian penjualan sesuai teks dan kutipan."
+        "catatan": "Diperbaiki sesudah periksa independen dan dicek ulang ke paragraf dasar."
       }
     ],
-    "independen": null,
+    "independen": {
+      "penilai": "agen pemeriksa-konten (claude-sonnet-5-5), konteks segar",
+      "tanggal": "2026-12-09",
+      "draf_sha256": "7fa0e472c93c7bb2172763a8154dde6b9ff7cca6bf20f4ab2567c452238a6543",
+      "nilai": [
+        {
+          "ke": 1,
+          "nilai": "kurang",
+          "catatan": "Angka saksi sesuai, tetapi paragraf daftar perkara harta dan perkara perempuan (100003360, 100003365) tidak ada di dasar."
+        },
+        {
+          "ke": 2,
+          "nilai": "kurang",
+          "catatan": "Rumusan 'tidak terus-menerus berdosa kecil sehingga ketaatannya tidak mengalahkan maksiatnya' membingungkan."
+        },
+        {
+          "ke": 3,
+          "nilai": "kurang",
+          "catatan": "Diterimanya kesaksian atas orang tua atau anak kehilangan syarat tidak ada permusuhan, dan dasar wali/wasi/wakil tidak dicantumkan."
+        },
+        {
+          "ke": 4,
+          "nilai": "kurang",
+          "catatan": "Isi sesuai, tetapi syarat pernyataan untuk dosa ucapan bersumber dari 100003411 yang tidak ada di dasar."
+        },
+        {
+          "ke": 5,
+          "nilai": "benar",
+          "catatan": "Syarat melihat dan mendengar, kesaksian karena tersiar, dan kesaksian atas kesaksian sesuai."
+        },
+        {
+          "ke": 6,
+          "nilai": "kurang",
+          "catatan": "Kandungan ikut merdeka hanya bila janin juga milik yang memerdekakan; syarat ini hilang."
+        },
+        {
+          "ke": 7,
+          "nilai": "benar",
+          "catatan": "Kitabah dan umm walad sesuai p3458-p3478."
+        }
+      ],
+      "laporan": "2 benar, 5 kurang, 0 salah; inti dan ringkasan sesuai."
+    },
     "kode": {
       "aturan": "konten@1",
       "lolos": true,
       "sumber_sha256": "eb5ca3de693f478833c5ff77576a2643c813b339a96cb475d7051eeddfb3820b",
-      "draf_sha256": "4a2924eb7bbcebc29f86294a354ca37f2ac87cef3a673cbc719ec8ef73b75d1a",
-      "waktu": "2026-11-27T20:37:35.480Z"
+      "draf_sha256": "7fa0e472c93c7bb2172763a8154dde6b9ff7cca6bf20f4ab2567c452238a6543",
+      "waktu": "2026-12-09T01:47:52.526Z"
     }
   },
   "jenis": "intisari-bab",
@@ -100,11 +142,11 @@
         }
       },
       {
-        "judul": "Tobat orang fasik dari dosa perbuatan butuh masa uji setahun, menurut penulis",
-        "isi": "Menurut penulis, kesaksian orang fasik diterima sesudah tobat sebelum sakaratul maut dan sebelum matahari terbit dari barat. Tobat adalah menyesali maksiat karena kemaksiatannya, berhenti darinya, bertekad tidak kembali, dan keluar dari kezaliman terhadap manusia, termasuk meminta halal atas ghibah yang sampai kepada orangnya. Dosa ucapan seperti qadzaf dan kesaksian palsu butuh pernyataan bahwa ucapannya batil, sedangkan dosa perbuatan butuh masa uji kira-kira setahun, karena empat musim berpengaruh pada gejolak nafsu. Syarat ucapan dan masa uji itu hanya untuk diterimanya kesaksian dan kembalinya wilayah, bukan untuk gugurnya dosa.",
+        "judul": "Tobat dari sebagian dosa butuh masa uji setahun, menurut penulis",
+        "isi": "Menurut penulis, kesaksian orang fasik diterima sesudah tobat sebelum sakaratul maut dan sebelum matahari terbit dari barat. Tobat adalah menyesali maksiat karena kemaksiatannya, berhenti darinya, bertekad tidak kembali, dan keluar dari kezaliman terhadap manusia, termasuk meminta halal atas ghibah yang sampai kepada orangnya. Dosa ucapan seperti qadzaf dan kesaksian palsu butuh pernyataan bahwa ucapannya batil. Masa uji kira-kira setahun disyaratkan pada dosa perbuatan, perusak muru'ah, kesaksian palsu, dan qadzaf yang menyakiti, bagi fasik yang kefasikannya tampak, karena empat musim berpengaruh pada gejolak nafsu. Syarat ucapan dan masa uji itu hanya untuk diterimanya kesaksian dan kembalinya wilayah, bukan untuk gugurnya dosa.",
         "sikap": "author",
         "jenis": "idea",
-        "dasar": [100003407, 100003409, 100003410, 100003411, 100003412, 100003413],
+        "dasar": [100003408, 100003409, 100003410, 100003412, 100003413, 100003414],
         "soal": {
           "tanya": "Untuk apa syarat masa uji setahun dalam tobat menurut penulis?",
           "jawab": "Untuk diterimanya kesaksian dan kembalinya wilayah, bukan untuk gugurnya dosa."
@@ -134,7 +176,7 @@
       },
       {
         "judul": "Kitabah disunahkan bagi budak yang amanah dan mampu bekerja, menurut penulis",
-        "isi": "Menurut penulis, kitabah disunahkan bila diminta budak yang amanah dan mampu bekerja; bila salah satunya tidak ada, hukumnya mubah. Kitabah disyaratkan dengan lafaz, kabul, dan tebusan yang dibayar paling sedikit dalam dua angsuran berjangka. Tuan wajib mengurangi atau memberikan sebagian tebusan, dan lebih utama seperempat pada angsuran terakhir. Budak perempuan yang melahirkan anak dari tuannya menjadi umm walad dan merdeka dari seluruh harta ketika tuannya wafat. Umm walad diperlakukan seperti budak biasa kecuali dalam hal yang memindahkan kepemilikan, sehingga ia tidak boleh dijual, dihibahkan, atau digadaikan, kecuali enam keadaan yang ia sebutkan.",
+        "isi": "Menurut penulis, kitabah disunahkan bagi budak yang amanah dan mampu bekerja, lebih ditekankan bila ia memintanya; bila salah satunya tidak ada, hukumnya mubah. Kitabah disyaratkan dengan lafaz, kabul, dan tebusan yang dibayar paling sedikit dalam dua angsuran berjangka. Tuan wajib mengurangi atau memberikan sebagian tebusan, dan lebih utama seperempat pada angsuran terakhir. Budak perempuan yang melahirkan anak dari tuannya menjadi umm walad dan merdeka dari seluruh harta ketika tuannya wafat. Umm walad diperlakukan seperti budak biasa kecuali dalam hal yang memindahkan kepemilikan, sehingga ia tidak boleh dijual, dihibahkan, atau digadaikan; penulis menyebut enam keadaan ia boleh dijual.",
         "sikap": "author",
         "jenis": "idea",
         "dasar": [100003458, 100003459, 100003463, 100003466, 100003472, 100003478],

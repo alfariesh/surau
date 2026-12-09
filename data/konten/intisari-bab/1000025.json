@@ -5,7 +5,7 @@
   "lang": "id",
   "versi": 1,
   "menggantikan": null,
-  "status": "draf",
+  "status": "siap",
   "asal": {
     "pembuat": "claude-code",
     "model": "claude-opus-5-5",
@@ -24,7 +24,7 @@
       {
         "ke": 2,
         "nilai": "benar",
-        "catatan": "p178-p179: fidyah kecuali akad nikah, dosa kecil kecuali buruan dan jima' merusak, syarat jima' yang merusak, dua dari tiga untuk tahallul awal sesuai."
+        "catatan": "Diperbaiki sesudah periksa independen dan dicek ulang ke paragraf dasar."
       },
       {
         "ke": 3,
@@ -34,12 +34,12 @@
       {
         "ke": 4,
         "nilai": "benar",
-        "catatan": "p190-p207: makna tartib, sembilan sebab, puasa tiga dan tujuh hari, uzur penggembala dan siqayah sesuai."
+        "catatan": "Diperbaiki sesudah periksa independen dan dicek ulang ke paragraf dasar."
       },
       {
         "ke": 5,
         "nilai": "benar",
-        "catatan": "p214-p221: ihshar dan jima' merusak, urutan unta, sapi, tujuh kambing, makanan, puasa per mud, wajib melanjutkan dan qadha segera, beda fasid dan batil sesuai."
+        "catatan": "Diperbaiki sesudah periksa independen dan dicek ulang ke paragraf dasar."
       },
       {
         "ke": 6,
@@ -52,13 +52,55 @@
         "catatan": "p227-p240: ziarah sebagai ibadah agung, tiga hasta, nukilan as-Subki dan Imam Malik, salam kepada Abu Bakar dan Umar, delapan tiang, pamitan sesuai; ayat di p232 tidak dikutip."
       }
     ],
-    "independen": null,
+    "independen": {
+      "penilai": "agen pemeriksa-konten (claude-sonnet-5-5), konteks segar",
+      "tanggal": "2026-12-09",
+      "draf_sha256": "67eb1f7da2e7bc3d46c5c6eff81fe4e726e4bb5b43cab455210f3bc8044a57e8",
+      "nilai": [
+        {
+          "ke": 1,
+          "nilai": "kurang",
+          "catatan": "Isi sesuai, tetapi paragraf larangan menghilangkan rambut (100002172) tidak ada di dasar."
+        },
+        {
+          "ke": 2,
+          "nilai": "benar",
+          "catatan": "Fidyah, dosa, jima' perusak haji, dan tahallul awal sesuai p2178."
+        },
+        {
+          "ke": 3,
+          "nilai": "kurang",
+          "catatan": "Isi sesuai, tetapi dasar tidak memuat paragraf sebab kuku, minyak rambut, pendahuluan jima', dan jima' ulang."
+        },
+        {
+          "ke": 4,
+          "nilai": "kurang",
+          "catatan": "Waktu puasa sudah dibatasi dengan benar, tetapi syarat dam tamattu' dan qiran hilang dan dasar beberapa sebab belum dicantumkan."
+        },
+        {
+          "ke": 5,
+          "nilai": "kurang",
+          "catatan": "Sebab ihshar dipersempit menjadi musuh atau penahanan zalim."
+        },
+        {
+          "ke": 6,
+          "nilai": "kurang",
+          "catatan": "Larangan mengambil tanaman yang tumbuh sendiri tidak menyebut pengecualian untuk pakan ternak dan obat."
+        },
+        {
+          "ke": 7,
+          "nilai": "benar",
+          "catatan": "Adab ziarah, salam, delapan tiang, dan pamitan sesuai p2227-p2240."
+        }
+      ],
+      "laporan": "2 benar, 5 kurang, 0 salah pada isi draf terbaru (draf berubah saat diperiksa; versi sebelumnya ke 4 dinilai salah soal waktu puasa)."
+    },
     "kode": {
       "aturan": "konten@1",
       "lolos": true,
       "sumber_sha256": "0f043fe264a262b7ef8b0912dc5984c7f0328eb0ba4ecc07deadd987ab3fc226",
-      "draf_sha256": "5127aa76e23c24a531f08f4d2435211f7ba4281563282b2161b084e10cd5f70f",
-      "waktu": "2026-11-27T20:40:40.724Z"
+      "draf_sha256": "67eb1f7da2e7bc3d46c5c6eff81fe4e726e4bb5b43cab455210f3bc8044a57e8",
+      "waktu": "2026-12-09T01:50:21.973Z"
     }
   },
   "jenis": "intisari-bab",
@@ -79,7 +121,7 @@
       },
       {
         "judul": "Haji hanya rusak karena jima' sebelum tahallul awal, menurut penulis",
-        "isi": "Menurut penulis, semua larangan itu mewajibkan fidyah kecuali akad nikah, karena akadnya tidak sah sehingga seperti tidak ada. Semuanya dosa kecil kecuali membunuh buruan dan jima' yang merusak, yang termasuk dosa besar. Haji tidak rusak oleh larangan apa pun kecuali jima', walau tanpa keluar mani, oleh orang yang mumayyiz, sengaja, tahu, dan atas pilihannya sendiri, sebelum tahallul awal. Tahallul awal tercapai dengan dua dari tiga: melempar jumrah Aqabah, menghilangkan rambut, dan thawaf ifadhah yang diikuti sa'i; sesudahnya semua larangan halal kecuali yang berkaitan dengan perempuan.",
+        "isi": "Menurut penulis, semua larangan itu mewajibkan fidyah kecuali akad nikah, karena akadnya tidak sah sehingga seperti tidak ada; tidak ada pula dam pada pandangan syahwat dan ciuman berpenghalang walau keluar mani, dan onani baru berfidyah bila keluar mani. Semuanya dosa kecil kecuali membunuh buruan dan jima' yang merusak, yang termasuk dosa besar. Haji tidak rusak oleh larangan apa pun kecuali jima', walau tanpa keluar mani, oleh orang yang mumayyiz, sengaja, tahu, dan atas pilihannya sendiri, sebelum tahallul awal. Tahallul awal tercapai dengan dua dari tiga: melempar jumrah Aqabah, menghilangkan rambut, dan thawaf ifadhah yang diikuti sa'i; sesudahnya semua larangan halal kecuali yang berkaitan dengan perempuan.",
         "sikap": "author",
         "jenis": "idea",
         "dasar": [100002178, 100002179],
@@ -100,19 +142,19 @@
         }
       },
       {
-        "judul": "Sembilan sebab dam berurutan diganti puasa sepuluh hari, menurut penulis",
-        "isi": "Kelompok kedua, menurut penulis, dam berurutan dan ukuran tetap, artinya baru boleh berpindah ke pengganti bila tidak mampu yang pertama. Sebabnya sembilan: melewati miqat tanpa ihram, tidak bermalam di Muzdalifah, tidak bermalam di Mina sebagian besar malam tasyrik, meninggalkan tiga kerikil atau lebih, meninggalkan thawaf wada', tamattu' dengan empat syarat, qiran dengan dua syarat, luput wukuf, dan menyalahi nazar. Wajibnya menyembelih; bila tidak mampu, puasa sepuluh hari, tiga di masa haji sebelum hari nahr dan tujuh di negerinya. Orang yang punya uzur, seperti penggembala dan petugas siqayah, tidak terkena dam karena tidak bermalam.",
+        "judul": "Dam berurutan diganti puasa bila tidak mampu menyembelih, menurut penulis",
+        "isi": "Kelompok kedua, menurut penulis, dam berurutan dan ukuran tetap: baru boleh berpindah ke pengganti bila tidak mampu yang pertama. Sebabnya sembilan: melewati miqat tanpa ihram, tidak bermalam di Muzdalifah, tidak bermalam di Mina pada malam-malam tasyrik, meninggalkan tiga kerikil atau lebih, meninggalkan thawaf wada', tamattu', qiran, luput wukuf, dan menyalahi nazar. Wajibnya menyembelih; bila tidak mampu, puasa sepuluh hari, tiga lebih dulu dan tujuh di negerinya. Tiga hari itu di masa haji pada kasus seperti tamattu' dan qiran, sesudah hari tasyrik bila tidak mabit atau tidak melempar, dan sebagian sebab lain punya waktu tersendiri. Orang beruzur, seperti petugas siqayah dan penggembala yang keluar siang hari, tidak terkena dam mabit.",
         "sikap": "author",
         "jenis": "idea",
-        "dasar": [100002190, 100002191, 100002195, 100002200, 100002204, 100002207],
+        "dasar": [100002190, 100002191, 100002195, 100002204, 100002207, 100002209],
         "soal": {
-          "tanya": "Bagaimana puasa pengganti dam berurutan dibagi menurut penulis?",
-          "jawab": "Sepuluh hari: tiga hari di masa haji sebelum hari nahr dan tujuh hari di negerinya."
+          "tanya": "Bila tidak mampu menyembelih, bagaimana puasa pengganti dam berurutan dibagi menurut penulis?",
+          "jawab": "Sepuluh hari: tiga hari lebih dulu, pada waktu yang bergantung sebabnya, dan tujuh hari di negerinya."
         }
       },
       {
         "judul": "Haji yang rusak tetap dilanjutkan, sedangkan yang batal tidak, menurut penulis",
-        "isi": "Kelompok ketiga, menurut penulis, dam berurutan dan penilaian harga, untuk dua sebab. Pertama terhalang (ihshar) oleh musuh atau penahanan zalim; ia bertahalul dengan menyembelih kambing lalu mencukur dengan niat tahallul, atau mencukur saja bila tidak mendapat dam. Kedua jima' yang merusak nusuk: wajib unta, bila tidak mampu sapi, lalu tujuh kambing, lalu nilainya dengan harga Makkah dibelikan makanan untuk fakir miskin tanah haram, lalu puasa sehari untuk setiap mud. Yang merusak nusuk wajib melanjutkannya dan mengqadha segera walau nusuknya sunah. Haji batal karena murtad dan tidak dilanjutkan; dalam haji fasid dan batil berbeda, tidak seperti ibadah lain.",
+        "isi": "Kelompok ketiga, menurut penulis, dam berurutan dan penilaian harga, untuk dua sebab. Pertama terhalang (ihshar) oleh musuh atau penahanan zalim; ia bertahalul dengan menyembelih kambing lalu mencukur dengan niat tahallul, atau mencukur saja bila tidak mendapat dam maupun makanan. Kedua jima' yang merusak nusuk: wajib unta, bila tidak mampu sapi, lalu tujuh kambing. Bila dam tidak mampu, baik pada ihshar maupun jima', nilainya dengan harga Makkah dibelikan makanan untuk fakir miskin tanah haram, lalu puasa sehari untuk setiap mud. Yang merusak nusuk wajib melanjutkannya dan mengqadha segera walau nusuknya sunah. Haji yang batal karena murtad tidak dilanjutkan.",
         "sikap": "author",
         "jenis": "idea",
         "dasar": [100002214, 100002216, 100002219, 100002220, 100002221],

@@ -1,0 +1,150 @@
+{
+  "format": "surau-konten/1",
+  "edition_id": 11,
+  "section_id": 1100095,
+  "lang": "id",
+  "versi": 1,
+  "menggantikan": null,
+  "status": "siap",
+  "asal": {
+    "pembuat": "claude-code",
+    "model": "claude-sonnet-5-5",
+    "plugin": "surau-redaksi@0.1.1",
+    "skill": "intisari-bab@1",
+    "operator": "agen",
+    "dibuat": "2026-12-09T08:32:21+07:00"
+  },
+  "periksa": {
+    "mandiri": [
+      {
+        "ke": 1,
+        "nilai": "benar",
+        "catatan": "p1096: aduan Abu Hurairah lalu doa Nabi; sesuai teks."
+      },
+      {
+        "ke": 2,
+        "nilai": "benar",
+        "catatan": "p1097: judul tidak lagi membingkai semuanya sebagai ketajaman ilmu."
+      },
+      {
+        "ke": 3,
+        "nilai": "benar",
+        "catatan": "p1097-1098: pemberi perintah, jumlah cambukan berzikir, dan syarat doa dilengkapi."
+      },
+      {
+        "ke": 4,
+        "nilai": "benar",
+        "catatan": "p1099-1100: alur Abu Bakar kembali kepada al-Ghazali ditambahkan."
+      },
+      {
+        "ke": 5,
+        "nilai": "benar",
+        "catatan": "p1099-1101: al-Bukhari dibuang dari daftar wafat; soal tidak lagi menyebut akhir pasal."
+      }
+    ],
+    "independen": {
+      "penilai": "agen pemeriksa-konten (claude-sonnet-5-5), konteks segar",
+      "tanggal": "2026-12-09",
+      "draf_sha256": "fea9b00b3d55530687de1457580d2be5d8e1b4ed095dae6f361ea66a91a65487",
+      "nilai": [
+        {
+          "ke": 1,
+          "nilai": "benar",
+          "catatan": "Nama asli, doa untuk ibu Abu Hurairah, dan asal julukan Abu Dzar sesuai p110001096."
+        },
+        {
+          "ke": 2,
+          "nilai": "benar",
+          "catatan": "Ketiga kisah (apel, shalat sesudah ashar, wasiat jenazah) sesuai p110001097."
+        },
+        {
+          "ke": 3,
+          "nilai": "kurang",
+          "catatan": "Kisah algojo muncul tanpa pengantar dan terputus sebelum penglihatannya dikembalikan."
+        },
+        {
+          "ke": 4,
+          "nilai": "kurang",
+          "catatan": "Alur kembali ke laut dan pembandingan 'dialah lautan, bukan engkau' hilang sehingga julukan lautan ilmu kurang terpahami."
+        },
+        {
+          "ke": 5,
+          "nilai": "benar",
+          "catatan": "Daftar wafat, kedua mimpi, dan alasan penutup sesuai p110001099-1101."
+        }
+      ],
+      "laporan": "Kurang dicatat; boleh terbit (pedoman redaksi lapis 3)"
+    },
+    "kode": {
+      "aturan": "konten@1",
+      "lolos": true,
+      "sumber_sha256": "cf74b70c0fc5dd65904cc779b6f31f9631adc02d284c7bd1c0d1fd31a910c576",
+      "draf_sha256": "fea9b00b3d55530687de1457580d2be5d8e1b4ed095dae6f361ea66a91a65487",
+      "waktu": "2026-12-09T01:44:06.311Z"
+    }
+  },
+  "jenis": "intisari-bab",
+  "isi": {
+    "inti": "Ash-Shafuri menyebutkan nama asli tokoh yang dikenal dengan julukan, lalu riwayat singkat para imam, ahli hadits, dan ulama yang banyak disebut dalam kitabnya.",
+    "ringkasan": "Penulis mendaftar nama asli para sahabat dan wali yang masyhur dengan julukan, kemudian menukil kisah para imam mazhab, ujian yang dialami Imam Ahmad bin Hanbal, serta keterangan wafat para ahli hadits dan fuqaha. Ia juga menukil kisah tentang al-Ghazali, menuturkan mimpinya sendiri melihat an-Nawawi, lalu menutup dengan menyatakan bahwa penyebutan mereka dimaksudkan untuk mengharap berkah dan karena cinta.",
+    "gagasan": [
+      {
+        "judul": "Julukan para tokoh disertai nama aslinya, menurut daftar yang disusun penulis",
+        "isi": "Penulis menyebut nama asli para sahabat dan wali yang dikenal dengan julukan, misalnya Abu Bakar bernama Abdullah, Abu Dzar bernama Jundub, dan Abu Hurairah bernama Abdurrahman. Pada sebagian tokoh ia menambahkan kisah, seperti Abu Hurairah yang mengadukan ucapan ibunya tentang Nabi saw., lalu beliau berdoa dan ia mendapati ibunya sudah bersyahadat, serta asal julukan Abu Dzar yang dikaitkan dengan semut kecil di timbangan.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [110001096],
+        "soal": {
+          "tanya": "Apa yang terjadi pada ibu Abu Hurairah setelah Nabi saw. mendoakannya?",
+          "jawab": "Ia keluar sambil mengucapkan syahadat dan masuk Islam."
+        }
+      },
+      {
+        "judul": "Kisah-kisah tentang para imam mazhab, menurut nukilan penulis",
+        "isi": "Penulis menukil kisah Imam Abu Hanifah menjawab pertanyaan seorang perempuan yang melemparkan apel kepadanya dengan membelah apel itu, kisah Imam Malik yang shalat dua rakaat atas ajakan anak kecil walau mazhabnya melarang shalat sesudah ashar, serta wasiat Imam asy-Syafi'i agar jenazahnya dilewatkan di depan rumah Nafisah, lalu Nafisah menyalatkannya.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [110001097],
+        "soal": {
+          "tanya": "Mengapa Imam Malik shalat dua rakaat atas ajakan anak kecil dalam kisah itu?",
+          "jawab": "Ia takut termasuk golongan yang disebut dalam ayat yang diingatnya."
+        }
+      },
+      {
+        "judul": "Imam Ahmad bertahan dalam ujian cambuk, menurut kisah yang dinukil penulis",
+        "isi": "Penulis menukil kisah bahwa asy-Syafi'i bermimpi diperintah Nabi saw. menyampaikan pesan kepada Ahmad agar tidak mengatakan Al-Qur'an makhluk ketika diuji. Saat dicambuk, Ahmad mengucapkan zikir pada empat cambukan pertama dan menegaskan Al-Qur'an adalah kalam Allah, bukan makhluk. Algojo itu menjadi buta karena doanya, lalu ia mendoakan agar penglihatannya dikembalikan bila algojo itu jujur.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [110001097, 110001098],
+        "soal": {
+          "tanya": "Keyakinan apa yang dipertahankan Imam Ahmad ketika dicambuk menurut kisah itu?",
+          "jawab": "Bahwa Al-Qur'an adalah kalam Allah, bukan makhluk."
+        }
+      },
+      {
+        "judul": "Al-Ghazali digambarkan sebagai lautan ilmu, menurut kisah yang dinukil penulis",
+        "isi": "Penulis menukil cerita al-Qadhi Abu Bakar bahwa seekor binatang laut menanyakan kepada Abu Bakar masa idah perempuan yang suaminya diubah bentuk. Ia tidak tahu, lalu kembali bertanya kepada al-Ghazali dan menyampaikan jawabannya. Al-Ghazali menjawab: bila diubah menjadi hewan, berlaku idah talak karena ruhnya masih ada; bila menjadi benda mati, berlaku idah wafat karena ruhnya telah berpisah. Binatang itu lalu mengakui jawaban itu berasal dari sang lautan ilmu.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [110001099, 110001100],
+        "soal": {
+          "tanya": "Idah apa yang berlaku menurut jawaban al-Ghazali bila suami diubah menjadi benda mati?",
+          "jawab": "Idah wafat, karena ruhnya telah meninggalkan badan."
+        }
+      },
+      {
+        "judul": "Penulis menyebut para ulama untuk mengharap berkah, menurut penutup pasalnya",
+        "isi": "Ash-Shafuri mencatat nama dan wafat banyak ahli hadits dan fuqaha, antara lain Muslim, al-Baihaqi, dan an-Nawawi. Ia mengaku bermimpi membacakan al-Fatihah kepada an-Nawawi, lalu menukil mimpi ayahnya tentang tulisan cahaya di langit berupa perkataan an-Nawawi. Penulis menyatakan penyebutan tokoh-tokoh itu karena tabarruk dan cinta, sebab seseorang bersama orang yang dicintainya.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [110001099, 110001100, 110001101],
+        "soal": {
+          "tanya": "Mengapa Ash-Shafuri menyebut para tokoh itu dalam kitabnya, menurut pernyataannya sendiri?",
+          "jawab": "Untuk mengharap berkah dan karena cinta kepada mereka."
+        }
+      }
+    ],
+    "kutipan": [],
+    "istilah": []
+  }
+}

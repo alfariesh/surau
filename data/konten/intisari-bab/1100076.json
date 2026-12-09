@@ -1,0 +1,150 @@
+{
+  "format": "surau-konten/1",
+  "edition_id": 11,
+  "section_id": 1100076,
+  "lang": "id",
+  "versi": 1,
+  "menggantikan": null,
+  "status": "siap",
+  "asal": {
+    "pembuat": "claude-code",
+    "model": "claude-sonnet-5-5",
+    "plugin": "surau-redaksi@0.1.1",
+    "skill": "intisari-bab@1",
+    "operator": "agen",
+    "dibuat": "2026-12-09T08:27:12+07:00"
+  },
+  "periksa": {
+    "mandiri": [
+      {
+        "ke": 1,
+        "nilai": "benar",
+        "catatan": "p971: tulisan Ali, kafan, penjelasan ath-Thabrani, jawaban tentang pelita di surga."
+      },
+      {
+        "ke": 2,
+        "nilai": "benar",
+        "catatan": "p972: istana, al-Faruq, cinta, riwayat Aisyah, mimpi Ali dan kurma sesuai teks."
+      },
+      {
+        "ke": 3,
+        "nilai": "benar",
+        "catatan": "p972-p974: al-Haqqah, saudari Fathimah dan Sa'id, wudu, doa Nabi, syahadat dan takbir."
+      },
+      {
+        "ke": 4,
+        "nilai": "benar",
+        "catatan": "p974: dialog, thawaf, perlawanan, Zuhur terang-terangan sesuai teks."
+      },
+      {
+        "ke": 5,
+        "nilai": "benar",
+        "catatan": "p975-p976: kisah Dijlah (dinukil) dan pujian penulis. Angka hadits dihapus karena susunan teksnya tidak memastikan jumlah yang ada dalam dua Shahih."
+      }
+    ],
+    "independen": {
+      "penilai": "agen pemeriksa-konten (claude-sonnet-5-5), konteks segar",
+      "tanggal": "2026-12-09",
+      "draf_sha256": "6a1e500c0bbd3395a27d7f1b8211192292e3608aac443c1e4603fece818e7cfd",
+      "nilai": [
+        {
+          "ke": 1,
+          "nilai": "benar",
+          "catatan": "Tulisan Ali, kafan, penjelasan ath-Thabrani, dan jawaban soal pelita sesuai teks."
+        },
+        {
+          "ke": 2,
+          "nilai": "kurang",
+          "catatan": "Isi sesuai, tetapi keterangan istana dari emas berada di paragraf yang tidak masuk dasar."
+        },
+        {
+          "ke": 3,
+          "nilai": "benar",
+          "catatan": "Bacaan al-Haqqah, kisah di rumah saudarinya, wudu, dan syahadat sesuai teks."
+        },
+        {
+          "ke": 4,
+          "nilai": "benar",
+          "catatan": "Dialog, thawaf, perlawanan, dan shalat Zuhur terang-terangan sesuai teks."
+        },
+        {
+          "ke": 5,
+          "nilai": "benar",
+          "catatan": "Kisah Dijlah dan pujian penulis sesuai teks."
+        }
+      ],
+      "laporan": "Kurang dicatat; boleh terbit (pedoman redaksi lapis 3)"
+    },
+    "kode": {
+      "aturan": "konten@1",
+      "lolos": true,
+      "sumber_sha256": "dcc1fe3de96c94c4868b87f413ca82d3073d85f3cc83bfdba9013e15c7a80c8d",
+      "draf_sha256": "6a1e500c0bbd3395a27d7f1b8211192292e3608aac443c1e4603fece818e7cfd",
+      "waktu": "2026-12-09T01:40:39.201Z"
+    }
+  },
+  "jenis": "intisari-bab",
+  "isi": {
+    "inti": "Ash-Shafuri menghimpun riwayat tentang Umar bin al-Khaththab ra.: gelar pelita penghuni surga, keutamaannya, kisah keislamannya, keberaniannya menampakkan agama, dan pujian penutup atas jasanya.",
+    "ringkasan": "Bab ini dibuka dengan riwayat Ali ra. bahwa Umar adalah pelita penghuni surga, lalu istana yang disediakan baginya dan berbagai sabda tentang kedudukannya. Penulis menukil mimpi Ali tentang kurma, lalu dua kisah keislaman Umar: tersentuh bacaan Al-Qur'an dan peristiwa di rumah saudarinya. Sesudah itu dinukil keberaniannya menampakkan Islam di Makkah, beberapa riwayat sampingan tentang musim dingin, kisah pasukan menyeberangi Sungai Dijlah, dan pujian penutup dari penulis.",
+    "gagasan": [
+      {
+        "judul": "Umar ra. disebut pelita penghuni surga, menurut riwayat Ali yang dinukil penulis",
+        "isi": "Ketika Ali menyampaikan sabda itu, Umar memintanya menuliskan pernyataan tersebut lalu berpesan agar diletakkan di kafannya. Ath-Thabrani disebut menjelaskan bahwa Quraisy semula dalam gelap syirik dan melalui keislaman Umar mereka keluar menuju cahaya Islam. Atas pertanyaan untuk apa pelita di surga yang tanpa gelap, dijawab bahwa penghuninya mengambil manfaat dari petunjuknya seperti penghuni dunia memanfaatkan pelita.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [110000971],
+        "soal": {
+          "tanya": "Apa yang diminta Umar ra. setelah mendengar dirinya disebut pelita penghuni surga?",
+          "jawab": "Ia meminta Ali menuliskannya lalu diletakkan dalam kain kafannya."
+        }
+      },
+      {
+        "judul": "Kemuliaan Umar di akhirat dan kedekatannya dengan Nabi dinukil penulis dari berbagai riwayat",
+        "isi": "Penulis menukil sabda tentang istana emas di surga untuk Umar, panggilan al-Faruq pada hari kiamat, dan bahwa mencintai Umar berarti mencintai Nabi saw. Dinukil pula ucapan bahwa Umar salah satu kebaikan Abu Bakar. Ali ra. bermimpi diberi kurma oleh Nabi saw., lalu Umar memberinya kurma dengan cara serupa dan berkata bahwa orang mukmin memandang dengan cahaya Allah.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [110000972],
+        "soal": {
+          "tanya": "Apa yang dikatakan Nabi saw. kepada Aisyah ra. tentang kebaikan Umar sebanyak bintang?",
+          "jawab": "Umar adalah salah satu kebaikan Abu Bakar."
+        }
+      },
+      {
+        "judul": "Bacaan Al-Qur'an melunakkan hati Umar hingga bersyahadat, menurut kisah yang dinukil",
+        "isi": "Umar disebut mendengar Nabi saw. membaca surah al-Haqqah, mengiranya syair lalu perkataan dukun, dan bacaan berikutnya menepis sangkaan itu hingga Islam masuk ke hatinya. Dalam kisah Anas ra., Umar berniat membunuh Nabi, mendatangi saudarinya yang sudah Islam, memukul, lalu membaca surah Thaha setelah berwudu. Ia kemudian mendatangi Nabi saw. dan bersyahadat, sementara kaum muslimin bertakbir.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [110000972, 110000973, 110000974],
+        "soal": {
+          "tanya": "Apa yang dilakukan Umar sebelum membaca lembaran surah Thaha menurut kisah yang dinukil?",
+          "jawab": "Ia berwudu terlebih dahulu, baru mengambil lembaran itu."
+        }
+      },
+      {
+        "judul": "Umar mengajak menampakkan Islam secara terbuka di Makkah, menurut riwayat yang dinukil",
+        "isi": "Setelah Islam, Umar mempertanyakan mengapa agama disembunyikan padahal mereka benar; Nabi saw. menjawab bahwa jumlah mereka sedikit. Umar bersumpah akan menampakkan iman di setiap majelis yang dulu didudukinya, lalu thawaf sambil bersyahadat dan melawan kaum musyrik yang menyerangnya. Nabi saw. kemudian keluar bersama Umar dan Hamzah, thawaf, dan shalat Zuhur secara terang-terangan.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [110000974],
+        "soal": {
+          "tanya": "Apa jawaban Nabi saw. ketika Umar bertanya mengapa agama masih disembunyikan?",
+          "jawab": "Jumlah kaum muslimin saat itu masih sedikit."
+        }
+      },
+      {
+        "judul": "Jasa Umar menegakkan agama dipuji penulis pada penutup bab",
+        "isi": "Penulis menukil kisah pasukan Umar yang menyeberangi Sungai Dijlah tanpa perahu dan kaki kuda mereka tidak basah. Penulis lalu memuji Umar sebagai orang yang menegakkan rukun agama, meruntuhkan kekufuran, berpakaian rasa malu, banyak beramal, dan digelari al-Faruq oleh Nabi saw.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [110000975, 110000976],
+        "soal": {
+          "tanya": "Sungai apa yang diseberangi pasukan Umar tanpa perahu menurut kisah yang dinukil?",
+          "jawab": "Sungai Dijlah, tanpa kaki kuda mereka basah."
+        }
+      }
+    ],
+    "kutipan": [],
+    "istilah": []
+  }
+}

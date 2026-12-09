@@ -5,7 +5,7 @@
   "lang": "id",
   "versi": 1,
   "menggantikan": null,
-  "status": "draf",
+  "status": "siap",
   "asal": {
     "pembuat": "claude-code",
     "model": "claude-opus-5-5",
@@ -22,7 +22,19 @@
         "catatan": "p2403: tiga keadaan bertentangan, tanggal lebih dahulu kecuali barang di tangan salah satunya, dan penisbahan kepada asy-Syabramallisi sesuai teks."
       }
     ],
-    "independen": null,
+    "independen": {
+      "penilai": "agen pemeriksa-konten (claude-sonnet-5-5), konteks segar",
+      "tanggal": "2026-12-09",
+      "draf_sha256": "52277ff29ab5d55e0e6fdd188c5f15ff44fbbc66f535e14fef0164c024a5d40a",
+      "nilai": [
+        {
+          "ke": 1,
+          "nilai": "kurang",
+          "catatan": "Isi sesuai, tetapi dasar tidak memuat paragraf awal kasusnya."
+        }
+      ],
+      "laporan": "Setia pada teks; dasar kurang satu paragraf."
+    },
     "kode": {
       "aturan": "konten@1",
       "lolos": true,

@@ -5,7 +5,7 @@
   "lang": "id",
   "versi": 1,
   "menggantikan": null,
-  "status": "draf",
+  "status": "siap",
   "asal": {
     "pembuat": "claude-code",
     "model": "claude-opus-5-5",
@@ -47,7 +47,44 @@
         "catatan": "p39-p41: melihat Allah tanpa cara, tempatnya surga tanpa khilaf, Jumat dan hari raya, khusus pagi dan petang, ucapan Abu Yazid sesuai."
       }
     ],
-    "independen": null,
+    "independen": {
+      "penilai": "agen pemeriksa-konten (claude-sonnet-5-5), konteks segar",
+      "tanggal": "2026-12-09",
+      "draf_sha256": "f4079044ec487e8d92f8064477925294a02003d8a43b240bdb462721709f6b06",
+      "nilai": [
+        {
+          "ke": 1,
+          "nilai": "benar",
+          "catatan": "Sumber, pengakuan penulis, dan kutipan sesuai p3-p6."
+        },
+        {
+          "ke": 2,
+          "nilai": "benar",
+          "catatan": "Sembilan macam nama, makna Allah, nukilan al-Bandaniji, dan alasan urutan sesuai."
+        },
+        {
+          "ke": 3,
+          "nilai": "kurang",
+          "catatan": "Isi dan angka sesuai, tetapi judul menggeneralisasi urutan khilafah ke seluruh sahabat."
+        },
+        {
+          "ke": 4,
+          "nilai": "kurang",
+          "catatan": "Isi sesuai, tetapi keterangan objek fikih berasal dari p28 yang tidak ada di dasar."
+        },
+        {
+          "ke": 5,
+          "nilai": "kurang",
+          "catatan": "Hukum iman muqallid dipangkas: batasan penting soal kemantapan dan ketidakmampuan bernalar hilang."
+        },
+        {
+          "ke": 6,
+          "nilai": "benar",
+          "catatan": "Rukyah, tempat, waktu, dan ucapan Abu Yazid sesuai p40-p41."
+        }
+      ],
+      "laporan": "3 benar, 3 kurang, 0 salah; inti dan ringkasan sesuai sumber."
+    },
     "kode": {
       "aturan": "konten@1",
       "lolos": true,

@@ -6,7 +6,7 @@
   "section_id": 1100025,
   "versi": 1,
   "menggantikan": null,
-  "status": "draf",
+  "status": "siap",
   "isi": {
     "inti": "Ash-Shafuri menghimpun riwayat tentang keutamaan bulan Sya'ban dan malam nisfunya, tata cara shalat tasbih yang ia nukil dari beberapa kitab, serta masalah puasa sesudah pertengahan Sya'ban.",
     "ringkasan": "Penulis menukil riwayat tentang shalat dan puasa di awal Sya'ban, bulan yang disebut paling dicintai Nabi saw. dan dilalaikan manusia di antara Rajab dan Ramadhan. Ia lalu menukil riwayat tentang malam nisfu Sya'ban, pintu-pintu rahmat yang dibuka, dan orang-orang yang dikecualikan dari ampunan, disusul kisah Nabi Isa as. dengan seorang ahli ibadah. Sesudah itu ia menjelaskan shalat tasbih dari beberapa kitab, hikmah disembunyikannya beberapa perkara, dan masalah puasa sesudah pertengahan Sya'ban beserta cara memadukan riwayat Aisyah ra.",
@@ -122,7 +122,44 @@
         "catatan": "p356: masalah haram puasa sesudah pertengahan Sya'ban bagi yang tidak terbiasa, pendapat Malik, dan pemaduan dua riwayat Aisyah sesuai teks; penilaian at-Tirmidzi di sumber tidak disalin."
       }
     ],
-    "independen": null,
+    "independen": {
+      "penilai": "agen pemeriksa-konten (claude-sonnet-5-5), konteks segar",
+      "tanggal": "2026-12-09",
+      "draf_sha256": "f548290cc55a627da18fa90f9af548a32da741cc563671c779702b5675aa2020",
+      "nilai": [
+        {
+          "ke": 1,
+          "nilai": "benar",
+          "catatan": "Riwayat Aisyah, Usamah, dan asal nama Sya'ban sesuai teks."
+        },
+        {
+          "ke": 2,
+          "nilai": "benar",
+          "catatan": "Pengecualian ampunan dan seruan malaikat di tujuh pintu sesuai teks."
+        },
+        {
+          "ke": 3,
+          "nilai": "benar",
+          "catatan": "Kisah Isa dan ahli ibadah empat ratus tahun sesuai teks."
+        },
+        {
+          "ke": 4,
+          "nilai": "benar",
+          "catatan": "Tata cara 75 tasbih dan nukilan tentang salam sesuai teks."
+        },
+        {
+          "ke": 5,
+          "nilai": "benar",
+          "catatan": "Perkara yang disembunyikan dan nukilan an-Nasafi sesuai teks."
+        },
+        {
+          "ke": 6,
+          "nilai": "benar",
+          "catatan": "Hukum yang disebut penulis, pendapat Malik, dan pemaduan riwayat Aisyah sesuai teks."
+        }
+      ],
+      "laporan": "Kurang dicatat; boleh terbit (pedoman redaksi lapis 3)"
+    },
     "kode": {
       "aturan": "konten@1",
       "lolos": true,

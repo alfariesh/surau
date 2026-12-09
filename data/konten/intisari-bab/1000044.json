@@ -5,7 +5,7 @@
   "lang": "id",
   "versi": 1,
   "menggantikan": null,
-  "status": "draf",
+  "status": "siap",
   "asal": {
     "pembuat": "claude-code",
     "model": "claude-opus-5-5",
@@ -22,7 +22,19 @@
         "catatan": "p2554-p2555: wadah yang tidak biasa dikembalikan ikut hadiah, kertas surat, amanah dan haram dipakai bila biasa dikembalikan, pengecualian makan, dan sunah segera mengembalikan sesuai teks."
       }
     ],
-    "independen": null,
+    "independen": {
+      "penilai": "agen pemeriksa-konten (claude-sonnet-5-5), konteks segar",
+      "tanggal": "2026-12-09",
+      "draf_sha256": "73225943986c02c243dd5e2d649d2dae319f068d006907c6deb1b55ed8082351",
+      "nilai": [
+        {
+          "ke": 1,
+          "nilai": "benar",
+          "catatan": "Status wadah, surat, dan sunah mengembalikan sesuai p2554-p2555."
+        }
+      ],
+      "laporan": "1 benar, 0 kurang, 0 salah."
+    },
     "kode": {
       "aturan": "konten@1",
       "lolos": true,

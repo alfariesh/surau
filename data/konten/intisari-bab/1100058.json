@@ -1,0 +1,150 @@
+{
+  "format": "surau-konten/1",
+  "edition_id": 11,
+  "section_id": 1100058,
+  "lang": "id",
+  "versi": 1,
+  "menggantikan": null,
+  "status": "siap",
+  "asal": {
+    "pembuat": "claude-code",
+    "model": "claude-sonnet-5-5",
+    "plugin": "surau-redaksi@0.1.1",
+    "skill": "intisari-bab@1",
+    "operator": "agen",
+    "dibuat": "2026-12-09T08:21:24+07:00"
+  },
+  "periksa": {
+    "mandiri": [
+      {
+        "ke": 1,
+        "nilai": "benar",
+        "catatan": "p657-p659: riwayat Syam, tiang Kitab, Damaskus, masjid, pembangun, Gua Darah, dan Ka'b sesuai teks."
+      },
+      {
+        "ke": 2,
+        "nilai": "benar",
+        "catatan": "p660-p662: pembukaan, an-Nawawi, sabda habib Allah, dan perbandingan kalim-kekasih sesuai teks."
+      },
+      {
+        "ke": 3,
+        "nilai": "benar",
+        "catatan": "p663: pertanyaan, jawaban dan keberatan penulis (muallif), jawaban kedua, dan riwayat Muslim sesuai teks."
+      },
+      {
+        "ke": 4,
+        "nilai": "benar",
+        "catatan": "p663-p667: Yahudi dan Taurat, serigala, rusa, Abu Jahal, Tubba' dan Abu Ayyub sesuai teks."
+      },
+      {
+        "ke": 5,
+        "nilai": "benar",
+        "catatan": "p668-p670: daftar mukjizat, unta, kekhususan risalah, dan rujukan sesuai teks Arab (p670 tanpa terjemahan)."
+      }
+    ],
+    "independen": {
+      "penilai": "agen pemeriksa-konten (claude-sonnet-5-5), konteks segar",
+      "tanggal": "2026-12-09",
+      "draf_sha256": "0f6e6c08e90683350bb5af66587d72b01b1ec197da3c031729605447601d4098",
+      "nilai": [
+        {
+          "ke": 1,
+          "nilai": "benar",
+          "catatan": "Isi dan soal sesuai paragraf 110000657 dan 110000659."
+        },
+        {
+          "ke": 2,
+          "nilai": "kurang",
+          "catatan": "'Bab kedua' tidak ada dalam teks dan frasa soal 'boleh dipastikan' kaku."
+        },
+        {
+          "ke": 3,
+          "nilai": "kurang",
+          "catatan": "Alasan pokok jawaban pertama (beliau sudah melihat Tuhan di dunia) hilang."
+        },
+        {
+          "ke": 4,
+          "nilai": "benar",
+          "catatan": "Kisah-kisah dan jalur surat Tubba' sesuai teks."
+        },
+        {
+          "ke": 5,
+          "nilai": "benar",
+          "catatan": "Daftar mukjizat, kekhususan risalah, dan rujukan kitab sesuai teks."
+        }
+      ],
+      "laporan": "Kurang dicatat; boleh terbit (pedoman redaksi lapis 3)"
+    },
+    "kode": {
+      "aturan": "konten@1",
+      "lolos": true,
+      "sumber_sha256": "2cfab102e4cf34f084741025c4dd074255c192c759d5826d733feddf46d05e2d",
+      "draf_sha256": "0f6e6c08e90683350bb5af66587d72b01b1ec197da3c031729605447601d4098",
+      "waktu": "2026-12-09T01:21:24.666Z"
+    }
+  },
+  "jenis": "intisari-bab",
+  "isi": {
+    "inti": "Ash-Shafuri menghimpun riwayat tentang keutamaan negeri Syam dan Damaskus, lalu membuka bab keutamaan Nabi Muhammad saw. dengan riwayat, kisah, dan mukjizat beliau.",
+    "ringkasan": "Penulis menukil riwayat dan ucapan ulama tentang keutamaan Syam, Damaskus, masjidnya, dan tempat-tempat di sekitarnya. Sesudah itu ia membuka bab keutamaan Nabi saw., membahas kekhususan beliau, sifat-sifatnya, dan kedudukannya di atas para nabi. Ia menukil kisah orang yang beriman karena nama beliau, hewan yang berbicara, permusuhan Abu Jahal, kisah Tubba', mukjizat yang beragam, dan menutup dengan rujukan kitab serta pujian atas akhlak beliau.",
+    "gagasan": [
+      {
+        "judul": "Syam dan Damaskus dipuji sebagai negeri pilihan, menurut riwayat yang dinukil penulis",
+        "isi": "Ash-Shafuri menukil riwayat bahwa Syam adalah negeri pilihan yang dijamin beserta penduduknya, dan tiang Kitab diletakkan di sana, yang ditakwil bahwa iman berada di Syam ketika fitnah terjadi. Ia menukil riwayat bahwa Damaskus tempat tinggal terbaik kaum muslimin pada hari itu, ucapan tentang pahala shalat di masjidnya, serta pendapat berbeda tentang siapa pembangunnya. Ia juga menukil kisah tentang Gua Darah sebagai tempat dikabulkannya hajat dan ucapan Ka'b al-Ahbar tentang keistimewaan penduduk kota-kota Syam.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [110000657, 110000659],
+        "soal": {
+          "tanya": "Kota mana yang disebut sebagai tempat tinggal terbaik kaum muslimin dalam riwayat Abu ad-Darda' yang dinukil penulis?",
+          "jawab": "Damaskus, sebuah kota di negeri bernama al-Ghuthah."
+        }
+      },
+      {
+        "judul": "Nabi saw. diutamakan di atas para nabi, menurut riwayat yang dinukil penulis",
+        "isi": "Penulis membuka bab kedua dengan menyatakan keutamaan beliau bagaikan lautan tak bertepi. Ia menukil pandangan an-Nawawi bahwa membicarakan kekhususan Nabi saw. dibolehkan, bahkan dianjurkan. Ia juga menukil sabda bahwa beliau habib Allah, pembawa panji pujian, dan pemberi syafaat pertama tanpa menyombongkannya, serta perbandingan an-Nasafi antara Musa as. sebagai kalim yang beramal demi rida Tuannya dan kekasih yang ridanya diupayakan Tuannya.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [110000660, 110000661, 110000662],
+        "soal": {
+          "tanya": "Apa pendapat an-Nawawi yang dinukil penulis tentang membicarakan kekhususan Nabi saw.?",
+          "jawab": "Boleh dipastikan, bahkan dianjurkan."
+        }
+      },
+      {
+        "judul": "Syafaat dan kerinduan Nabi saw. ditimbang penulis ketika membahas Musa",
+        "isi": "Atas pertanyaan mengapa Musa as. mendahului ke bawah Arasy padahal Nabi saw. orang pertama yang bangkit dari kubur, penulis menukil jawaban bahwa Musa bergegas karena rindu melihat Tuhan. Penulis merasa jawaban itu kurang memuaskan, sebab ma'rifat dan rindu Nabi saw. lebih sempurna. Ada jawaban lain: beliau bangkit dalam keadaan aman, bersiap memberi syafaat bagi umatnya. Penulis juga menukil riwayat Muslim tentang tangisan beliau memikirkan umat.",
+        "sikap": "author",
+        "jenis": "idea",
+        "dasar": [110000663],
+        "soal": {
+          "tanya": "Mengapa penulis kurang puas dengan jawaban bahwa Nabi saw. tidak serindu Musa as. untuk melihat Tuhan?",
+          "jawab": "Karena ma'rifat dan cinta Nabi saw. lebih sempurna sehingga kerinduannya pasti lebih besar."
+        }
+      },
+      {
+        "judul": "Nama dan mukjizat beliau membawa orang kepada iman, menurut kisah yang dinukil penulis",
+        "isi": "Penulis menukil kisah orang Yahudi yang terus mendapati nama Muhammad saw. bertambah dalam Taurat lalu masuk Islam, kisah serigala yang membawa seorang penggembala beriman, dan kisah rusa yang menepati janji kepada Nabi saw. Ia juga menukil kisah Abu Jahal yang tetap berpaling setelah melihat tanda yang dimintanya, lalu terbunuh pada hari Badar, serta kisah Tubba' yang beriman dan menulis surat untuk Nabi saw. yang kelak sampai kepada beliau lewat Abu Ayyub al-Anshari.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [110000663, 110000664, 110000665, 110000666, 110000667],
+        "soal": {
+          "tanya": "Melalui siapa surat Tubba' akhirnya sampai kepada Nabi saw. dalam kisah yang dinukil penulis?",
+          "jawab": "Melalui Abu Ayyub al-Anshari, keturunan orang yang menyimpan surat itu."
+        }
+      },
+      {
+        "judul": "Mukjizat dan keistimewaan risalah beliau diuraikan dari berbagai riwayat yang dinukil penulis",
+        "isi": "Ash-Shafuri menyebut terbelahnya bulan, matahari yang dikembalikan untuk Ali, air memancar dari jari, batang kurma yang merindukan beliau, kerikil bertasbih, dan unta yang mengadu lalu dibeli dan dimerdekakan. Ia menyebut risalah beliau umum bagi seluruh mukalaf, syariat sebelumnya dihapus, bumi dijadikan masjid dan alat bersuci, harta rampasan dibolehkan, serta beliau diberi syafaat umum. Ia menunjuk kitab asy-Syifa dan asy-Syamail bagi yang ingin menambah.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [110000668, 110000669, 110000670],
+        "soal": {
+          "tanya": "Kitab apa saja yang ditunjuk penulis bagi yang ingin mendalami keutamaan Nabi saw.?",
+          "jawab": "Antara lain asy-Syifa karya al-Qadhi Iyadh, asy-Syamail, dan al-Khasais."
+        }
+      }
+    ],
+    "kutipan": [],
+    "istilah": []
+  }
+}

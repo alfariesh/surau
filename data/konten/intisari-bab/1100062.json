@@ -1,0 +1,108 @@
+{
+  "format": "surau-konten/1",
+  "edition_id": 11,
+  "section_id": 1100062,
+  "lang": "id",
+  "versi": 1,
+  "menggantikan": null,
+  "status": "siap",
+  "asal": {
+    "pembuat": "claude-code",
+    "model": "claude-sonnet-5-5",
+    "plugin": "surau-redaksi@0.1.1",
+    "skill": "intisari-bab@1",
+    "operator": "agen",
+    "dibuat": "2026-12-09T08:22:02+07:00"
+  },
+  "periksa": {
+    "mandiri": [
+      {
+        "ke": 1,
+        "nilai": "benar",
+        "catatan": "p685: ucapan Ibnu Abbas, sabda pemilihan, dan silsilah dari Fathimah (ibu Abdullah) sampai Adnan sesuai teks."
+      },
+      {
+        "ke": 2,
+        "nilai": "benar",
+        "catatan": "p685-p686: seribu nama via an-Nawawi/Ibn al-Arabi/sufi dan daftar Ka'b sesuai teks."
+      },
+      {
+        "ke": 3,
+        "nilai": "benar",
+        "catatan": "p686: api padam/menyala, lima puluh hari, dan penuntun gajah buta sesuai teks."
+      }
+    ],
+    "independen": {
+      "penilai": "agen pemeriksa-konten (claude-sonnet-5-5), konteks segar",
+      "tanggal": "2026-12-09",
+      "draf_sha256": "f1c1ce4ef2ebf08ac5847a596c40d0ed3e5e8868a4e07c3b7524e160482d7dce",
+      "nilai": [
+        {
+          "ke": 1,
+          "nilai": "benar",
+          "catatan": "Pemilihan keturunan, ucapan Ibnu Abbas, dan silsilah sesuai paragraf 110000685."
+        },
+        {
+          "ke": 2,
+          "nilai": "benar",
+          "catatan": "Seribu nama dan daftar sebutan Ka'b sesuai teks."
+        },
+        {
+          "ke": 3,
+          "nilai": "kurang",
+          "catatan": "Isi isyarat padamnya api dikaburkan menjadi 'isyarat bagi umatnya'."
+        }
+      ],
+      "laporan": "Kurang dicatat; boleh terbit (pedoman redaksi lapis 3)"
+    },
+    "kode": {
+      "aturan": "konten@1",
+      "lolos": true,
+      "sumber_sha256": "a3bb80a9eebfde90f94c5a8a11ec1e6cac269d17e5b79141f5a977cde7fc3155",
+      "draf_sha256": "f1c1ce4ef2ebf08ac5847a596c40d0ed3e5e8868a4e07c3b7524e160482d7dce",
+      "waktu": "2026-12-09T01:22:03.409Z"
+    }
+  },
+  "jenis": "intisari-bab",
+  "isi": {
+    "inti": "Ash-Shafuri menukil riwayat bahwa Nabi Muhammad saw. berasal dari keturunan pilihan, menguraikan silsilah beliau, menyebut banyak namanya, serta menyinggung waktu dan tempat kelahirannya.",
+    "ringkasan": "Penulis menukil keterangan Ibnu Abbas ra. dan sabda tentang pemilihan Bani Adam, bangsa Arab, Bani Hasyim, lalu Nabi saw. Sesudah itu ia merunut silsilah beliau sampai Adnan, menukil keterangan bahwa beliau memiliki banyak nama dengan sebutan berbeda di tiap golongan makhluk, serta mengakhiri pasal dengan tanda pada malam kelahiran dan waktu kelahiran di Makkah.",
+    "gagasan": [
+      {
+        "judul": "Nabi saw. berasal dari keturunan terbaik, menurut riwayat yang dinukil penulis",
+        "isi": "Ash-Shafuri menukil ucapan Ibnu Abbas ra. bahwa tidak ada kabilah Arab yang tidak memiliki hubungan nasab dengan beliau. Ia juga menukil sabda bahwa Allah memilih Bani Adam dari makhluk-Nya, lalu bangsa Arab, kemudian Bani Hasyim, lalu beliau. Setelah itu ia merunut nama-nama dari sisi ibu ayah beliau hingga bersambung ke Fihr, Kinanah, Mudhar, dan Adnan.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [110000685],
+        "soal": {
+          "tanya": "Apa urutan pilihan yang disebut dalam sabda yang dinukil penulis tentang asal Nabi saw.?",
+          "jawab": "Bani Adam, bangsa Arab, Bani Hasyim, lalu beliau sendiri."
+        }
+      },
+      {
+        "judul": "Banyaknya nama Nabi saw. dinukil penulis dari kaum sufi dan Ka'b",
+        "isi": "Penulis menukil an-Nawawi yang meriwayatkan dari Abu Bakar bin al-Arabi, dari sebagian sufi, bahwa Nabi saw. memiliki seribu nama. Ia juga menukil Ka'b al-Ahbar bahwa beliau disebut dengan nama berbeda oleh penghuni surga, penghuni neraka, malaikat, para nabi, setan, jin, dan makhluk lain, sedangkan di kalangan orang beriman beliau disebut Muhammad.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [110000685],
+        "soal": {
+          "tanya": "Dengan nama apa Nabi saw. disebut di kalangan orang beriman menurut Ka'b al-Ahbar?",
+          "jawab": "Muhammad, sementara golongan lain menyebut dengan nama berbeda."
+        }
+      },
+      {
+        "judul": "Kelahiran beliau disertai padamnya api, menurut keterangan yang dinukil penulis",
+        "isi": "Dari al-Aqaiq penulis menukil bahwa pada malam kelahiran Nabi saw. api-api padam sebagai isyarat bagi umatnya, sedangkan pada malam kelahiran Isa as. api menyala sebagai isyarat atas orang yang menjadikannya tuhan selain Allah. Kelahiran Nabi saw. terjadi di Makkah lima puluh hari setelah kedatangan pasukan bergajah, dan Aisyah dinukil melihat penuntun gajah itu dalam keadaan buta meminta-minta.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [110000686],
+        "soal": {
+          "tanya": "Berapa hari setelah kedatangan pasukan bergajah Nabi saw. lahir menurut keterangan yang dinukil penulis?",
+          "jawab": "Lima puluh hari, dan kelahirannya di Makkah."
+        }
+      }
+    ],
+    "kutipan": [],
+    "istilah": []
+  }
+}

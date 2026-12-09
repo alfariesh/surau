@@ -1,0 +1,192 @@
+{
+  "format": "surau-konten/1",
+  "edition_id": 11,
+  "section_id": 1100068,
+  "lang": "id",
+  "versi": 1,
+  "menggantikan": null,
+  "status": "siap",
+  "asal": {
+    "pembuat": "claude-code",
+    "model": "claude-sonnet-5-5",
+    "plugin": "surau-redaksi@0.1.1",
+    "skill": "intisari-bab@1",
+    "operator": "agen",
+    "dibuat": "2026-12-09T08:27:12+07:00"
+  },
+  "periksa": {
+    "mandiri": [
+      {
+        "ke": 1,
+        "nilai": "benar",
+        "catatan": "p747 dan p763, p780-p781: waktu menurut an-Nawawi dengan perbedaan, lima kendaraan, Buraq lari lalu tunduk, tangisan tentang umat sesuai teks."
+      },
+      {
+        "ke": 2,
+        "nilai": "benar",
+        "catatan": "p782: tiga seruan dan nasihat zuhud; p783, p785: balasan pejuang, lalai shalat, zakat, pezina, khatib; bakti orang tua sesuai teks."
+      },
+      {
+        "ke": 3,
+        "nilai": "benar",
+        "catatan": "p787 imam para nabi; p816-p818 tangga dan Adam; p833-p834 Yahya, Isa, Yusuf, Idris, Harun, Musa; p847 Ibrahim."
+      },
+      {
+        "ke": 4,
+        "nilai": "benar",
+        "catatan": "p849, p851 Sidrah dan alasan namanya; p856-p857 batas Jibril, Israfil, Ruh; p859 Rafraf sampai Arasy dan keteguhan."
+      },
+      {
+        "ke": 5,
+        "nilai": "benar",
+        "catatan": "p865: dua pandangan melihat Allah dan pendapat Ahmad; p865-p866 lima puluh menjadi lima lewat Musa; hikmah pada p866."
+      },
+      {
+        "ke": 6,
+        "nilai": "benar",
+        "catatan": "p870-p871 surga, al-Kautsar, istana dan tujuan; p872, p875 dialog karunia para nabi sesuai teks."
+      },
+      {
+        "ke": 7,
+        "nilai": "benar",
+        "catatan": "p878: kafilah, Baitul Maqdis, murtad, Abu Bakar, soal tudung Musa; p879 keenam jawaban jalal dan jamal."
+      }
+    ],
+    "independen": {
+      "penilai": "agen pemeriksa-konten (claude-sonnet-5-5), konteks segar",
+      "tanggal": "2026-12-09",
+      "draf_sha256": "aa59fea98593ea34ff621961403720ca82129a145161b8a352861f4a7e16a1af",
+      "nilai": [
+        {
+          "ke": 1,
+          "nilai": "kurang",
+          "catatan": "Isi sesuai teks, tetapi penegasan sumber bahwa pendapat pertama (Rajab) yang benar tidak disebut."
+        },
+        {
+          "ke": 2,
+          "nilai": "benar",
+          "catatan": "Tiga seruan, balasan amal, nasihat zuhud, dan bakti orang tua sesuai teks."
+        },
+        {
+          "ke": 3,
+          "nilai": "benar",
+          "catatan": "Imam para nabi, tangga, pintu langit, dan nabi di tiap langit sesuai teks."
+        },
+        {
+          "ke": 4,
+          "nilai": "benar",
+          "catatan": "Sidratul Muntaha, batas Jibril, Israfil, Ruh, Rafraf, dan Arasy sesuai teks."
+        },
+        {
+          "ke": 5,
+          "nilai": "benar",
+          "catatan": "Dua pandangan tentang melihat Allah dan keringanan shalat sesuai teks."
+        },
+        {
+          "ke": 6,
+          "nilai": "benar",
+          "catatan": "Surga, al-Kautsar, dan dialog karunia para nabi sesuai teks."
+        },
+        {
+          "ke": 7,
+          "nilai": "kurang",
+          "catatan": "Isi sesuai teks, tetapi frasa judul 'menurut penulis yang menukil' janggal."
+        }
+      ],
+      "laporan": "Kurang dicatat; boleh terbit (pedoman redaksi lapis 3)"
+    },
+    "kode": {
+      "aturan": "konten@1",
+      "lolos": true,
+      "sumber_sha256": "33a99ddd7e1a695888ef984f387a9f566c91886855338472f42eaf860f1e4e0a",
+      "draf_sha256": "aa59fea98593ea34ff621961403720ca82129a145161b8a352861f4a7e16a1af",
+      "waktu": "2026-12-09T01:27:13.094Z"
+    }
+  },
+  "jenis": "intisari-bab",
+  "isi": {
+    "inti": "Ash-Shafuri menghimpun riwayat tentang Mi'raj Nabi saw.: lima kendaraan, pemandangan di perjalanan, pertemuan dengan para nabi, kewajiban shalat, kunjungan surga, dan pembenaran Abu Bakar ra.",
+    "ringkasan": "Pasal ini dibuka dengan perbedaan pendapat tentang waktu Mi'raj, lalu perjalanan Nabi saw. dengan lima kendaraan: Buraq, tangga, sayap malaikat, sayap Jibril, dan Rafraf. Penulis menukil pemandangan balasan amal di jalan, shalat bersama para nabi, pertemuan di tiap langit, dan Sidratul Muntaha. Sesudah itu disebutkan kedekatan Nabi saw. dengan Allah, kewajiban shalat yang diringankan menjadi lima, kunjungan ke surga, dan perbandingan karunia dengan para nabi. Pasal ditutup dengan pendustaan kaum Quraisy, pembenaran Abu Bakar ra., syair pujian, dan doa memohon syafaat.",
+    "gagasan": [
+      {
+        "judul": "Mi'raj ditempuh dengan lima kendaraan, dimulai dengan Buraq, menurut riwayat yang dinukil penulis",
+        "isi": "Ash-Shafuri menukil perbedaan tentang waktu Mi'raj; an-Nawawi dalam ar-Raudhah disebut menetapkan malam 27 Rajab di Makkah, tetapi karya an-Nawawi yang lain menyebut bulan berbeda. Disebutkan lima kendaraan Nabi saw. Yang pertama Buraq dari Makkah ke Baitul Maqdis. Jibril membangunkan beliau, Buraq semula lari lalu tunduk setelah Jibril menegurnya, dan ia memohon agar tidak dilupakan dalam syafaat. Nabi saw. menangis memikirkan apakah umatnya akan berkendara pada hari kiamat, lalu Jibril menenangkannya.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [110000747, 110000763, 110000780, 110000781],
+        "soal": {
+          "tanya": "Apa kendaraan pertama Nabi saw. dalam Mi'raj menurut riwayat yang dinukil penulis, dan ke mana tujuannya?",
+          "jawab": "Buraq, dari Makkah ke Baitul Maqdis."
+        }
+      },
+      {
+        "judul": "Godaan jalan dan balasan amal diperlihatkan kepada Nabi saw., menurut riwayat yang dinukil penulis",
+        "isi": "Nabi saw. tidak menoleh kepada tiga seruan, yang dijelaskan Jibril sebagai seruan Yahudi, Nasrani, dan dunia. Beliau melihat para pejuang yang menuai di hari menanam, serta balasan bagi orang yang berat mengerjakan shalat, tidak berzakat, berzina, atau berkhutbah tanpa mengamalkan ucapannya. Penulis menyisipkan nasihat seorang arif bahwa zuhud berarti hati tidak mencintai dunia walau memilikinya, serta riwayat tentang berbakti kepada kedua orang tua.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [110000782, 110000783, 110000785, 110000787],
+        "soal": {
+          "tanya": "Menurut nasihat arif yang dinukil penulis, kapan orang yang memiliki harta tetap disebut zuhud?",
+          "jawab": "Ketika hatinya tidak mencintai harta yang ia miliki itu."
+        }
+      },
+      {
+        "judul": "Para nabi diimami di Baitul Maqdis dan dijumpai di setiap langit, menurut riwayat",
+        "isi": "Di Masjidil Aqsha Nabi saw. mengimami para nabi, lalu naik. Penulis menukil sifat tangga bertingkat yang dipenuhi malaikat dan pintu langit yang dibukakan setelah Jibril menjawab siapa yang bersamanya. Beliau berjumpa Adam as. di langit pertama, Yahya dan Isa as. di langit kedua, Yusuf as. di langit ketiga, Idris as. di langit keempat, Harun as. di langit kelima, Musa as. di langit keenam, dan Ibrahim as. di langit ketujuh.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [110000787, 110000816, 110000818, 110000833, 110000834, 110000847],
+        "soal": {
+          "tanya": "Nabi siapa yang dijumpai Nabi saw. di langit keenam dan ketujuh menurut riwayat yang dinukil?",
+          "jawab": "Musa as. di langit keenam dan Ibrahim as. di langit ketujuh."
+        }
+      },
+      {
+        "judul": "Jibril berhenti di batasnya, sedangkan Nabi saw. terus maju, menurut riwayat yang dinukil",
+        "isi": "Penulis menukil gambaran Sidratul Muntaha sebagai pohon besar di atas bukit kasturi, yang dinamai demikian karena ilmu makhluk berakhir di sana, di samping pendapat lain. Setelah itu Jibril berkata bahwa bila melampaui tempatnya ia akan terbakar cahaya. Israfil dan Ruh pun disebut memiliki batas serupa. Nabi saw. kemudian menembus hijab-hijab dengan Rafraf sampai ke Arasy, lalu memohon keteguhan dan dikuatkan.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [110000849, 110000851, 110000856, 110000857, 110000859],
+        "soal": {
+          "tanya": "Mengapa Jibril tidak melanjutkan perjalanan bersama Nabi saw. menurut riwayat yang dinukil penulis?",
+          "jawab": "Karena bila melampaui tempatnya, ia akan terbakar oleh cahaya."
+        }
+      },
+      {
+        "judul": "Shalat lima waktu ditetapkan setelah diringankan dari lima puluh, menurut riwayat yang dinukil penulis",
+        "isi": "Penulis menukil bahwa Nabi saw. didekatkan kepada Allah. Al-'Ala'i menukil bahwa beliau melihat Tuhannya dengan hati, lalu disebutkan bahwa pendapat yang benar adalah dengan mata kepala, dan Imam Ahmad memegang pendapat Ibnu Abbas ra. itu. Diwajibkan lima puluh shalat sehari semalam; atas saran Musa as. beliau berulang memohon keringanan hingga menjadi lima, masing-masing bernilai sepuluh. Dijelaskan hikmahnya agar tampak diterimanya syafaat beliau.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [110000865, 110000866, 110000867],
+        "soal": {
+          "tanya": "Berapa shalat yang semula diwajibkan dan berapa yang akhirnya ditetapkan menurut riwayat yang dinukil?",
+          "jawab": "Semula lima puluh, akhirnya lima shalat yang bernilai lima puluh."
+        }
+      },
+      {
+        "judul": "Nabi saw. diperlihatkan surga dan keistimewaannya di antara para nabi, menurut riwayat yang dinukil",
+        "isi": "Jibril membawa beliau ke surga agar mengetahui apa yang disediakan baginya, sehingga bertambah zuhud di dunia. Disebutkan istana dari mutiara dan yakut, telaga al-Kautsar, serta pohon dan istana bagi beliau dan umatnya. Penulis juga menukil dialog tentang karunia para nabi sebelumnya, seperti surga bagi Adam, bahtera bagi Nuh, dan Taurat bagi Musa as., yang masing-masing dijawab dengan karunia bagi Nabi saw. dan umatnya.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [110000870, 110000871, 110000872, 110000875],
+        "soal": {
+          "tanya": "Untuk apa Jibril memperlihatkan surga kepada Nabi saw. menurut riwayat yang dinukil penulis?",
+          "jawab": "Agar beliau mengetahui apa yang disediakan baginya dan bertambah zuhud di dunia."
+        }
+      },
+      {
+        "judul": "Abu Bakar ra. segera membenarkan Mi'raj ketika kaum Quraisy mendustakannya, menurut penulis yang menukil",
+        "isi": "Sekembalinya, Nabi saw. mengabarkan perjalanan itu. Beliau menyebut kafilah yang dijumpainya dan menggambarkan Baitul Maqdis yang ditampakkan kepadanya, tetapi banyak orang murtad. Abu Bakar ra. membenarkan beliau, bahkan menyatakan membenarkan hal yang lebih jauh, yaitu berita dari langit. Penulis lalu menukil jawaban mengapa Musa as. bertudung sesudah bermunajat sedangkan Nabi saw. tidak, di antaranya karena Musa menerima penampakan keagungan dan Nabi saw. keindahan.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [110000878, 110000879],
+        "soal": {
+          "tanya": "Apa alasan Abu Bakar ra. membenarkan kabar Mi'raj menurut riwayat yang dinukil penulis?",
+          "jawab": "Ia sudah membenarkan hal yang lebih jauh, yaitu berita dari langit."
+        }
+      }
+    ],
+    "kutipan": [],
+    "istilah": []
+  }
+}

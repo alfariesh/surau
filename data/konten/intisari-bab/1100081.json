@@ -1,0 +1,171 @@
+{
+  "format": "surau-konten/1",
+  "edition_id": 11,
+  "section_id": 1100081,
+  "lang": "id",
+  "versi": 1,
+  "menggantikan": null,
+  "status": "siap",
+  "asal": {
+    "pembuat": "claude-code",
+    "model": "claude-sonnet-5-5",
+    "plugin": "surau-redaksi@0.1.1",
+    "skill": "intisari-bab@1",
+    "operator": "agen",
+    "dibuat": "2026-12-09T08:27:08+07:00"
+  },
+  "periksa": {
+    "mandiri": [
+      {
+        "ke": 1,
+        "nilai": "benar",
+        "catatan": "p1007-p1008: sepuluh nama, teman nabi, dan sifat utama sesuai teks."
+      },
+      {
+        "ke": 2,
+        "nilai": "benar",
+        "catatan": "p1009: rahib Bushra, Abu Bakar, ikatan oleh Naufal, dan tiga gelar sesuai teks."
+      },
+      {
+        "ke": 3,
+        "nilai": "benar",
+        "catatan": "p1010: usia keislaman dua pendapat, pedang pertama, tiang Islam, salam Jibril, usia 67 sesuai teks."
+      },
+      {
+        "ke": 4,
+        "nilai": "benar",
+        "catatan": "p1011-p1012: imam shalat, tawadhu, 400 dinar peserta Badar, 30.000 budak, wasiat kebun, salam Jibril sesuai teks Arab."
+      },
+      {
+        "ke": 5,
+        "nilai": "benar",
+        "catatan": "p1013-p1015: usia 17, setara seribu penunggang, terakhir wafat, permohonan ampun untuk Zaid sesuai teks."
+      },
+      {
+        "ke": 6,
+        "nilai": "benar",
+        "catatan": "p1016: Badar, nasihat, angan-angan Umar, wafat tahun 18 usia 58 karena wabah Amawas sesuai teks."
+      }
+    ],
+    "independen": {
+      "penilai": "agen pemeriksa-konten (claude-sonnet-5-5), konteks segar",
+      "tanggal": "2026-12-09",
+      "draf_sha256": "29c3a1604d7dc2013fac06e162b67d630aa2ea6159089cfb9eda5d4f08812845",
+      "nilai": [
+        {
+          "ke": 1,
+          "nilai": "benar",
+          "catatan": "Daftar sepuluh sahabat dan sifatnya sesuai p1007-p1008."
+        },
+        {
+          "ke": 2,
+          "nilai": "benar",
+          "catatan": "Kisah rahib, Abu Bakar, Naufal, dan gelar sesuai p1009."
+        },
+        {
+          "ke": 3,
+          "nilai": "benar",
+          "catatan": "Nasab, usia, dan kisah az-Zubair sesuai p1010."
+        },
+        {
+          "ke": 4,
+          "nilai": "benar",
+          "catatan": "Imam shalat, sedekah, dan kabar surga sesuai p1011-p1012."
+        },
+        {
+          "ke": 5,
+          "nilai": "benar",
+          "catatan": "Keterangan Sa'd dan Sa'id sesuai p1013-p1015."
+        },
+        {
+          "ke": 6,
+          "nilai": "benar",
+          "catatan": "Kisah Abu Ubaidah dan angan-angan Umar sesuai p1016."
+        }
+      ],
+      "laporan": "Kurang dicatat; boleh terbit (pedoman redaksi lapis 3)"
+    },
+    "kode": {
+      "aturan": "konten@1",
+      "lolos": true,
+      "sumber_sha256": "33d76dc9eb319bf4e15f3d9a4fe63424db5f3cb2c850ae0fed4c72af35c96dac",
+      "draf_sha256": "29c3a1604d7dc2013fac06e162b67d630aa2ea6159089cfb9eda5d4f08812845",
+      "waktu": "2026-12-09T01:32:23.947Z"
+    }
+  },
+  "jenis": "intisari-bab",
+  "isi": {
+    "inti": "Ash-Shafuri menghimpun riwayat tentang sepuluh sahabat yang dikabarkan masuk surga, lalu memaparkan keutamaan, keislaman, dan wafat sebagian mereka.",
+    "ringkasan": "Penulis mengawali dengan riwayat Aisyah ra. tentang sepuluh sahabat di surga beserta teman masing-masing dan sifat utama mereka. Sesudah itu ia menukil kisah Thalhah, az-Zubair, Abdurrahman bin Auf, Sa'd bin Abi Waqqash, Sa'id bin Zaid, dan Abu Ubaidah ra., mulai dari sebab masuk Islam, sedekah, pujian Nabi saw., sampai wafat mereka. Di tengahnya penulis menukil pula riwayat tentang wabah.",
+    "gagasan": [
+      {
+        "judul": "Sepuluh sahabat dikabarkan di surga, menurut riwayat yang dinukil penulis",
+        "isi": "Penulis menukil riwayat Aisyah ra. bahwa Nabi saw. menyebut sepuluh sahabat di surga, masing-masing ditemani seorang nabi; misalnya Abu Bakar ditemani Ibrahim as. dan Utsman ditemani Nabi saw. Riwayat lain menyebut sifat utama mereka: Abu Bakar paling penyayang, Umar paling kuat dalam agama, Utsman paling pemalu, Ali paling pandai memutuskan perkara, serta Thalhah dan az-Zubair sebagai pembela setia beliau. Disebutkan pula bahwa mencintai mereka membawa selamat.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [110001007, 110001008],
+        "soal": {
+          "tanya": "Sifat apa yang disebut paling menonjol pada Utsman ra. dalam riwayat yang dinukil penulis?",
+          "jawab": "Utsman ra. disebut paling besar rasa malunya."
+        }
+      },
+      {
+        "judul": "Thalhah masuk Islam setelah mendengar ucapan rahib, menurut kisah yang dinukil penulis",
+        "isi": "Ash-Shafuri menukil bahwa di pasar Bushra seorang rahib memberi tahu Thalhah ra. tentang kemunculan nabi terakhir. Sepulangnya ke Mekah, ia menemui Abu Bakar ra., yang mengajaknya mengikuti Nabi saw. Ia dan Abu Bakar pernah diikat bersama oleh Naufal bin Khuwailid lalu diselamatkan. Thalhah juga digelari al-Khair, al-Jud, dan al-Fayyadh, antara lain karena kedermawanannya.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [110001009],
+        "soal": {
+          "tanya": "Dari siapa Thalhah ra. pertama kali mendengar kabar tentang nabi terakhir dalam kisah itu?",
+          "jawab": "Dari seorang rahib yang ditemuinya di pasar Bushra."
+        }
+      },
+      {
+        "judul": "Az-Zubair orang pertama yang menghunus pedang di jalan Allah, menurut nukilan penulis",
+        "isi": "Penulis menyebut az-Zubair ra. putra Shafiyyah, bibi Nabi saw., dan masuk Islam pada usia enam belas tahun, atau delapan tahun menurut pendapat lain. Ia disebut orang pertama yang menghunus pedang dalam Islam. Nabi saw. menyebutnya salah satu tiang Islam, dan ketika ia menjaga beliau, disampaikan salam Jibril serta janji akan menjaga wajahnya dari percikan api neraka. Penulis menyebut pula usia wafatnya enam puluh tujuh tahun.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [110001010],
+        "soal": {
+          "tanya": "Apa hubungan kekerabatan az-Zubair ra. dengan Nabi saw. menurut penulis?",
+          "jawab": "Ibunya, Shafiyyah, adalah bibi Nabi saw."
+        }
+      },
+      {
+        "judul": "Abdurrahman bin Auf bersedekah besar dan dikabarkan surga, menurut riwayat yang dinukil penulis",
+        "isi": "Menurut riwayat yang dinukil penulis, Abdurrahman ra. pernah mengimami shalat sementara Nabi saw. mendapati satu rakaat bersamanya, dan ia tidak membedakan diri dari budaknya. Ia menyediakan empat ratus dinar bagi setiap peserta Badar, membagikan hartanya kepada kaum fakir, memerdekakan tiga puluh ribu budak, dan berwasiat sebuah kebun bagi para istri Nabi saw. Dalam kisah itu Jibril menyampaikan bahwa sedekahnya diterima dan ia diberi kabar gembira surga.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [110001011, 110001012],
+        "soal": {
+          "tanya": "Berapa budak yang dimerdekakan Abdurrahman bin Auf ra. menurut riwayat yang dinukil penulis?",
+          "jawab": "Tiga puluh ribu budak."
+        }
+      },
+      {
+        "judul": "Sa'd dan Sa'id mendapat kedudukan khusus, menurut riwayat yang dinukil penulis",
+        "isi": "Penulis menukil bahwa Sa'd bin Abi Waqqash ra. masuk Islam pada usia tujuh belas tahun, disebut setara seribu penunggang kuda, dan merupakan yang terakhir wafat dari sepuluh sahabat itu. Tentang Sa'id bin Zaid ra., ia meminta Nabi saw. memohonkan ampun bagi ayahnya, Zaid, dan beliau mengabulkannya serta menyebut Zaid akan dibangkitkan sebagai satu umat tersendiri.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [110001013, 110001014, 110001015],
+        "soal": {
+          "tanya": "Apa permintaan Sa'id bin Zaid ra. kepada Nabi saw. dalam riwayat itu?",
+          "jawab": "Agar beliau memohonkan ampun bagi ayahnya, Zaid."
+        }
+      },
+      {
+        "judul": "Umar mengangankan orang seperti Abu Ubaidah, menurut kisah yang dinukil penulis",
+        "isi": "Ash-Shafuri menukil bahwa Abu Ubaidah ra. membunuh ayahnya yang kafir pada perang Badar dan menasihati para sahabatnya agar menutup keburukan lama dengan kebaikan baru. Ketika Umar ra. mengajak orang menyebut angan-angan, ia sendiri mengangankan rumah penuh orang seperti Abu Ubaidah. Abu Ubaidah wafat karena wabah Amawas pada tahun delapan belas Hijrah dalam usia lima puluh delapan tahun.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [110001016],
+        "soal": {
+          "tanya": "Apa angan-angan Umar ra. menurut kisah yang dinukil penulis?",
+          "jawab": "Rumah yang penuh dengan orang-orang seperti Abu Ubaidah bin al-Jarrah."
+        }
+      }
+    ],
+    "kutipan": [],
+    "istilah": []
+  }
+}

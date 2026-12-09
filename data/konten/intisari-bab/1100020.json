@@ -1,19 +1,116 @@
 {
   "format": "surau-konten/1",
-  "jenis": "intisari-bab",
-  "lang": "id",
   "edition_id": 11,
   "section_id": 1100020,
+  "lang": "id",
   "versi": 1,
   "menggantikan": null,
-  "status": "draf",
+  "status": "siap",
+  "asal": {
+    "pembuat": "claude-code",
+    "model": "claude-opus-5-5",
+    "plugin": "surau-redaksi@0.2.3",
+    "skill": "intisari-bab@1",
+    "operator": "agen",
+    "dibuat": "2026-11-28T04:35:00+07:00"
+  },
+  "periksa": {
+    "mandiri": [
+      {
+        "ke": 1,
+        "nilai": "benar",
+        "catatan": "p312: ucapan al-Ghazali, timah cair, mata yang dikecualikan (disebut antara lain), kisah panah, amrad, dan lathifah Yusuf sesuai teks."
+      },
+      {
+        "ke": 2,
+        "nilai": "benar",
+        "catatan": "p312-p313: firasat asy-Syafi'i (tukang kayu) dan Ahmad (pandai besi), jawaban lelaki itu, dan komentar penulis (pekerjaan tukang kayu lebih tersembunyi dan jaraknya lebih jauh) sesuai teks; sikap penulis."
+      },
+      {
+        "ke": 3,
+        "nilai": "benar",
+        "catatan": "p313: Abu Bakar dan batu (dari Ihya), sumpah Ibnu Mas'ud, kesalahan di lisan, ucapan Isa (sembilan dari sepuluh dalam diam), dan Luqman dengan hati dan lidah sesuai teks."
+      },
+      {
+        "ke": 4,
+        "nilai": "benar",
+        "catatan": "p313-p316: asy-Syafi'i, Ma'ruf, Malik bin Dinar, ifrit heran pada cepatnya malaikat mencatat dan manusia mendiktekan (p314), Luqman dan Dawud sesuai teks."
+      },
+      {
+        "ke": 5,
+        "nilai": "benar",
+        "catatan": "p317: lima diam imam (urutannya dicek), kaidah asy-Syafi'i tentang orang diam, gadis dan wali mujbir sesuai teks."
+      },
+      {
+        "ke": 6,
+        "nilai": "benar",
+        "catatan": "p317-p318: pemuda Uhud, ucapan Isa, malaikat menjauh satu mil, dusta untuk mendamaikan tidak dicatat (judul diperjelas), pahala ishlah, dan al-Qusyairi sesuai teks."
+      },
+      {
+        "ke": 7,
+        "nilai": "benar",
+        "catatan": "p319-p320: kisah Sulaiman, ar-Razi, dan Abdul Qadir; perbandingan janji kepada ibu dan janji kepada Allah ditulis utuh sesuai teks."
+      }
+    ],
+    "independen": {
+      "penilai": "agen pemeriksa-konten (claude-sonnet-5-5), konteks segar",
+      "tanggal": "2026-12-09",
+      "draf_sha256": "dadee082b9a0f829cab16df3827a3f7eb9b41f282af6bf53c695f98aeccd0b96",
+      "nilai": [
+        {
+          "ke": 1,
+          "nilai": "benar",
+          "catatan": "Ucapan al-Ghazali, riwayat tentang mata, dan kisah panah sesuai p312."
+        },
+        {
+          "ke": 2,
+          "nilai": "kurang",
+          "catatan": "Alasan 'jaraknya lebih jauh' tidak bisa dipahami pembaca."
+        },
+        {
+          "ke": 3,
+          "nilai": "benar",
+          "catatan": "Nukilan tentang bahaya lisan dan kisah Luqman sesuai p313."
+        },
+        {
+          "ke": 4,
+          "nilai": "benar",
+          "catatan": "Nukilan asy-Syafi'i, ifrit, dan Luqman sesuai p313-316."
+        },
+        {
+          "ke": 5,
+          "nilai": "kurang",
+          "catatan": "Kata 'antara lain' keliru karena kelima tempat disebut semua."
+        },
+        {
+          "ke": 6,
+          "nilai": "benar",
+          "catatan": "Riwayat dusta, ukuran mil, dan mendamaikan sesuai p317-318."
+        },
+        {
+          "ke": 7,
+          "nilai": "benar",
+          "catatan": "Kisah Sulaiman, ar-Razi, dan Abdul Qadir sesuai p319-320."
+        }
+      ],
+      "laporan": "Kurang dicatat; boleh terbit (pedoman redaksi lapis 3)"
+    },
+    "kode": {
+      "aturan": "konten@1",
+      "lolos": true,
+      "sumber_sha256": "f8a78183804fad6eb79b0e06827c34eb56466a8c8db0ce416aba950e23b52eb2",
+      "draf_sha256": "dadee082b9a0f829cab16df3827a3f7eb9b41f282af6bf53c695f98aeccd0b96",
+      "waktu": "2026-12-09T01:31:41.804Z"
+    }
+  },
+  "jenis": "intisari-bab",
   "isi": {
     "inti": "Menurut ash-Shafuri, zakat anggota badan ialah menahannya dari yang haram; ia menghimpun nukilan tentang menjaga telinga, mata, dan lisan, keutamaan diam, bahaya dusta, dan berkah kejujuran.",
     "ringkasan": "Penulis membuka dengan ucapan al-Ghazali tentang bahaya ucapan yang didengar, riwayat tentang menjaga mata, dan kisah orang yang terkena panah karena memandang. Ia menyebut firasat asy-Syafi'i dan Ahmad beserta komentarnya, lalu menukil banyak ucapan tentang bahaya lisan dan meninggalkan perkara yang tidak berguna. Disusul faedah fikih tentang diam dalam shalat dan diamnya gadis saat dinikahkan, riwayat tentang dusta dan mendamaikan manusia, keutamaan jujur, dan kisah-kisah, termasuk kejujuran Syaikh Abdul Qadir al-Kailani yang membuat para perampok bertaubat.",
     "gagasan": [
       {
         "judul": "Ucapan yang didengar lebih berbahaya daripada makanan, menurut al-Ghazali yang dinukil penulis",
-        "isi": "Penulis menukil al-Ghazali bahwa bahaya ucapan yang masuk ke telinga lebih berat daripada makanan di perut, karena makanan dibuang sedangkan ucapan bisa menetap seumur hidup, dan pendengar adalah sekutu pembicara. Ia menukil riwayat tentang timah cair bagi yang menguping pembicaraan orang yang tidak suka, dan bahwa setiap mata menangis pada hari kiamat kecuali mata yang menundukkan pandangan dari yang haram. Ia menyebut kisah orang di thawaf yang terkena panah tak bertuan karena memandang seorang pemuda tampan, masalah haramnya memandang amrad, dan lathifah tentang Yusuf yang selamat karena menjaga matanya.",
+        "isi": "Penulis menukil al-Ghazali bahwa bahaya ucapan yang masuk ke telinga lebih berat daripada makanan di perut, karena makanan dibuang sedangkan ucapan bisa menetap seumur hidup, dan pendengar adalah sekutu pembicara. Ia menukil riwayat tentang timah cair bagi yang menguping pembicaraan orang yang tidak suka, dan bahwa setiap mata menangis pada hari kiamat kecuali, antara lain, mata yang menundukkan pandangan dari yang haram, yang berjaga di jalan Allah, dan yang menangis karena takut kepada Allah. Ia menyebut kisah orang di thawaf yang terkena panah tak bertuan karena memandang seorang pemuda tampan, masalah haramnya memandang amrad, dan lathifah tentang Yusuf yang selamat karena menjaga matanya.",
         "sikap": "reported",
         "jenis": "idea",
         "dasar": [110000312],
@@ -46,7 +143,7 @@
       },
       {
         "judul": "Meninggalkan perkara yang tidak berguna menerangi hati, menurut asy-Syafi'i dan ulama yang dinukil",
-        "isi": "Ash-Shafuri menukil asy-Syafi'i, yang ia sebut imamnya, bahwa orang yang ingin hatinya diterangi hendaknya meninggalkan pembicaraan yang tidak berguna, dan bahwa tiga hal menambah akal: duduk bersama ulama, bersama orang saleh, dan meninggalkan pembicaraan yang tidak berguna. Ia menukil Ma'ruf al-Karkhi dan Malik bin Dinar tentang akibat buruk pembicaraan semacam itu, kisah ifrit Nabi Sulaiman as. yang heran betapa cepat malaikat menulis dan betapa cepat manusia bosan, serta kisah Luqman yang menahan diri bertanya kepada Nabi Dawud as. dan berkata bahwa diam adalah hikmah yang sedikit pelakunya.",
+        "isi": "Ash-Shafuri menukil asy-Syafi'i, yang ia sebut imamnya, bahwa orang yang ingin hatinya diterangi hendaknya meninggalkan pembicaraan yang tidak berguna, dan bahwa tiga hal menambah akal: duduk bersama ulama, bersama orang saleh, dan meninggalkan pembicaraan yang tidak berguna. Ia menukil Ma'ruf al-Karkhi dan Malik bin Dinar tentang akibat buruk pembicaraan semacam itu, kisah ifrit Nabi Sulaiman as. yang heran betapa cepat malaikat menulis dan betapa cepat manusia di bawahnya mendiktekan ucapan karena tak henti berbicara, serta kisah Luqman yang menahan diri bertanya kepada Nabi Dawud as. dan berkata bahwa diam adalah hikmah yang sedikit pelakunya.",
         "sikap": "reported",
         "jenis": "idea",
         "dasar": [110000313, 110000314, 110000316],
@@ -67,7 +164,7 @@
         }
       },
       {
-        "judul": "Dusta menjauhkan malaikat dan mendamaikan manusia dikecualikan, menurut riwayat yang dinukil penulis",
+        "judul": "Dusta menjauhkan malaikat, tetapi dusta untuk mendamaikan tidak dicatat, menurut riwayat dinukil",
         "isi": "Penulis menukil kisah Anas ra. tentang pemuda yang gugur di Uhud dan sabda bahwa mungkin ia biasa membicarakan yang tidak berguna, ucapan Nabi Isa as. bahwa banyak berdusta menghilangkan keindahan, dan sabda bahwa malaikat menjauh satu mil dari orang yang berdusta karena busuknya; ia lalu merinci ukuran mil dari ar-Raudhah dan Syarh al-Muhadzdzab. Ia menukil bahwa semua dusta dicatat kecuali dusta untuk mendamaikan dua orang, besarnya pahala mendamaikan manusia, dan dari ar-Risalah al-Qusyairiyyah bahwa kejujuran adalah tiang agama.",
         "sikap": "reported",
         "jenis": "idea",
@@ -79,7 +176,7 @@
       },
       {
         "judul": "Kejujuran Syaikh Abdul Qadir membuat para perampok bertaubat, menurut kisah yang dinukil penulis",
-        "isi": "Ash-Shafuri menyebut kisah Nabi Sulaiman as. yang anaknya lahir tidak sempurna lalu sembuh sesudah ia, Ashif, dan ibu anak itu masing-masing mengakui sesuatu dengan jujur. Ia menukil ar-Razi bahwa maksiat hanya datang dari tujuh anggota badan, sesuai tujuh pintu neraka dan tujuh kata kalimat tauhid. Lalu ia menukil cerita Syaikh Abdul Qadir al-Kailani yang dibekali empat puluh dinar oleh ibunya dan berjanji jujur; ketika kafilah dirampok ia mengaku membawa empat puluh dinar, sehingga pemimpin perampok tersentuh karena tidak takut mengkhianati janji Allah, lalu ia dan kawan-kawannya bertaubat dan mengembalikan rampasan.",
+        "isi": "Ash-Shafuri menyebut kisah Nabi Sulaiman as. yang anaknya lahir tidak sempurna lalu sembuh sesudah ia, Ashif, dan ibu anak itu masing-masing mengakui sesuatu dengan jujur. Ia menukil ar-Razi bahwa maksiat hanya datang dari tujuh anggota badan, sesuai tujuh pintu neraka dan tujuh kata kalimat tauhid. Lalu ia menukil cerita Syaikh Abdul Qadir al-Kailani yang dibekali empat puluh dinar oleh ibunya dan berjanji jujur; ketika kafilah dirampok ia mengaku membawa empat puluh dinar, sehingga pemimpin perampok tersentuh dan berkata bahwa pemuda itu takut mengkhianati janji kepada ibunya, sedangkan ia sendiri tidak takut mengkhianati janji kepada Allah; lalu ia dan kawan-kawannya bertaubat dan mengembalikan rampasan.",
         "sikap": "reported",
         "jenis": "idea",
         "dasar": [110000319, 110000320],
@@ -91,60 +188,5 @@
     ],
     "kutipan": [],
     "istilah": []
-  },
-  "asal": {
-    "pembuat": "claude-code",
-    "model": "claude-opus-5-5",
-    "plugin": "surau-redaksi@0.2.3",
-    "skill": "intisari-bab@1",
-    "operator": "agen",
-    "dibuat": "2026-11-28T04:35:00+07:00"
-  },
-  "periksa": {
-    "mandiri": [
-      {
-        "ke": 1,
-        "nilai": "benar",
-        "catatan": "p312: ucapan al-Ghazali (ucapan di telinga lebih berbahaya dari makanan, pendengar sekutu), timah cair, mata yang tidak menangis, kisah panah di thawaf, amrad, dan lathifah Yusuf sesuai teks."
-      },
-      {
-        "ke": 2,
-        "nilai": "benar",
-        "catatan": "p312-p313: firasat asy-Syafi'i (tukang kayu) dan Ahmad (pandai besi), jawaban lelaki itu, dan komentar penulis (pekerjaan tukang kayu lebih tersembunyi dan jaraknya lebih jauh) sesuai teks; sikap penulis."
-      },
-      {
-        "ke": 3,
-        "nilai": "benar",
-        "catatan": "p313: Abu Bakar dan batu (dari Ihya), sumpah Ibnu Mas'ud, kesalahan di lisan, ucapan Isa (sembilan dari sepuluh dalam diam), dan Luqman dengan hati dan lidah sesuai teks."
-      },
-      {
-        "ke": 4,
-        "nilai": "benar",
-        "catatan": "p313-p316: asy-Syafi'i (imam penulis) tentang hati bercahaya dan tiga hal menambah akal, Ma'ruf al-Karkhi, Malik bin Dinar, ifrit Sulaiman, Luqman dan Dawud, dan syair sesuai teks."
-      },
-      {
-        "ke": 5,
-        "nilai": "benar",
-        "catatan": "p317: lima diam imam (urutannya dicek), kaidah asy-Syafi'i tentang orang diam, gadis dan wali mujbir sesuai teks."
-      },
-      {
-        "ke": 6,
-        "nilai": "benar",
-        "catatan": "p317-p318: pemuda Uhud, ucapan Isa tentang dusta, malaikat menjauh satu mil dan ukuran mil, pengecualian dusta untuk mendamaikan, pahala ishlah, dan al-Qusyairi tentang kejujuran sesuai teks."
-      },
-      {
-        "ke": 7,
-        "nilai": "benar",
-        "catatan": "p319-p320: kisah Sulaiman, Ashif, dan ibu anak; ar-Razi tentang tujuh anggota; dan kisah Abdul Qadir dengan empat puluh dinar dan perampok yang bertaubat sesuai teks."
-      }
-    ],
-    "independen": null,
-    "kode": {
-      "aturan": "konten@1",
-      "lolos": true,
-      "sumber_sha256": "f8a78183804fad6eb79b0e06827c34eb56466a8c8db0ce416aba950e23b52eb2",
-      "draf_sha256": "b9d138571fc8d6a72b79fceb852eed56c8e001c2faa13083d226364f57a75b82",
-      "waktu": "2026-11-27T20:53:34.524Z"
-    }
   }
 }

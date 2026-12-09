@@ -6,7 +6,7 @@
   "section_id": 1100021,
   "versi": 1,
   "menggantikan": null,
-  "status": "draf",
+  "status": "siap",
   "isi": {
     "inti": "Ash-Shafuri mencela kesombongan dengan menjelaskan sabda tentang kesombongan seberat zarah, lalu menukil kisah para nabi, Iblis, Fir'aun, dan rangkaian makhluk yang menyombongkan diri lalu ditundukkan Allah.",
     "ringkasan": "Penulis membuka dengan sabda bahwa orang yang di hatinya ada kesombongan seberat zarah tidak masuk surga, lalu menjelaskan maknanya dan menukil sikap rendah hati Nabi saw. Ia menyebut kisah Nabi Sulaiman as., orang sombong di thawaf yang kemudian mengemis, serta keengganan Iblis bersujud kepada Adam. Disusul kisah Yusuf di cermin, Iblis dengan Fir'aun, dan Asiyah dengan Fir'aun. Ia lalu menyampaikan nasihat panjang tentang Arasy, matahari, bulan, dan makhluk lain yang menyombongkan diri lalu ditundukkan, ditutup kisah malaikat yang ingin melihat seluruh Arasy dan keutamaan memuji Allah.",
@@ -138,7 +138,49 @@
         "catatan": "p328-p329: malaikat yang terbang dua puluh ribu lalu tujuh puluh ribu tahun dan baru setengah saat, syafaat pada malam Mikraj, dan riwayat Jabir tentang pujian atas nikmat sesuai teks."
       }
     ],
-    "independen": null,
+    "independen": {
+      "penilai": "agen pemeriksa-konten (claude-sonnet-5-5), konteks segar",
+      "tanggal": "2026-12-09",
+      "draf_sha256": "da8c79d77bbf0d2aaeb4da33af156d5564e9c903c68d2044223430bcd66487fa",
+      "nilai": [
+        {
+          "ke": 1,
+          "nilai": "benar",
+          "catatan": "Penjelasan sabda, definisi, dan nukilan al-Mawardi sesuai p110000322."
+        },
+        {
+          "ke": 2,
+          "nilai": "benar",
+          "catatan": "Kisah Sulaiman dan kayu bakar sesuai p110000322."
+        },
+        {
+          "ke": 3,
+          "nilai": "benar",
+          "catatan": "Kisah thawaf dan riwayat tawadhu sesuai p110000323."
+        },
+        {
+          "ke": 4,
+          "nilai": "kurang",
+          "catatan": "Ucapan Ibnu Uyainah membandingkan maksiat karena syahwat atau kelalaian dengan kesombongan, bukan semua maksiat selain kesombongan."
+        },
+        {
+          "ke": 5,
+          "nilai": "benar",
+          "catatan": "Tiga kisah sesuai p110000323-325."
+        },
+        {
+          "ke": 6,
+          "nilai": "benar",
+          "catatan": "Rangkaian penundukan makhluk sesuai p110000325-327."
+        },
+        {
+          "ke": 7,
+          "nilai": "benar",
+          "catatan": "Kisah malaikat dan riwayat pujian sesuai p110000328-329."
+        }
+      ],
+      "laporan": "Kurang dicatat; boleh terbit (pedoman redaksi lapis 3)"
+    },
     "kode": {
       "aturan": "konten@1",
       "lolos": true,

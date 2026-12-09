@@ -5,7 +5,7 @@
   "lang": "id",
   "versi": 1,
   "menggantikan": null,
-  "status": "draf",
+  "status": "siap",
   "asal": {
     "pembuat": "claude-code",
     "model": "claude-opus-5-5",
@@ -37,7 +37,34 @@
         "catatan": "p579, p582, p590, p591, p597, p598: ketakutan sangat, sembilan syarat dengan satu mil dan tujuan yang benar, berpaling sengaja membatalkan, empat hal wajib menghadap kiblat dan empat boleh berjalan sesuai."
       }
     ],
-    "independen": null,
+    "independen": {
+      "penilai": "agen pemeriksa-konten (claude-sonnet-5-5), konteks segar",
+      "tanggal": "2026-12-09",
+      "draf_sha256": "dda661c477ec5656f2bd32ac4ce7c977c4ca42027fb50ccfc1ec5c184a5cccac",
+      "nilai": [
+        {
+          "ke": 1,
+          "nilai": "kurang",
+          "catatan": "'Shalat pada waktu-waktu itu tidak sah' tanpa batasan sebab."
+        },
+        {
+          "ke": 2,
+          "nilai": "benar",
+          "catatan": "Setia pada p567-p568."
+        },
+        {
+          "ke": 3,
+          "nilai": "kurang",
+          "catatan": "'Keluar dari arahnya' semestinya keluar dari kesejajaran bangunan Ka'bah; p574 tidak ada di dasar."
+        },
+        {
+          "ke": 4,
+          "nilai": "kurang",
+          "catatan": "Isi benar, tetapi dasar tidak memuat p583, p586-p589, p593-p594."
+        }
+      ],
+      "laporan": "1 benar, 3 kurang, 0 salah"
+    },
     "kode": {
       "aturan": "konten@1",
       "lolos": true,

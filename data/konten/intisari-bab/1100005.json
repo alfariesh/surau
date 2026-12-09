@@ -1,15 +1,112 @@
 {
   "format": "surau-konten/1",
-  "jenis": "intisari-bab",
-  "lang": "id",
   "edition_id": 11,
   "section_id": 1100005,
+  "lang": "id",
   "versi": 1,
   "menggantikan": null,
-  "status": "draf",
+  "status": "siap",
+  "asal": {
+    "pembuat": "claude-code",
+    "model": "claude-opus-5-5",
+    "plugin": "surau-redaksi@0.2.3",
+    "skill": "intisari-bab@1",
+    "operator": "agen",
+    "dibuat": "2026-11-28T03:31:40+07:00"
+  },
+  "periksa": {
+    "mandiri": [
+      {
+        "ke": 1,
+        "nilai": "benar",
+        "catatan": "p110000024-p110000025: jawaban penulis (gemetar = zikir keagungan dan siksa, turun saat perselisihan rampasan Badar; tenteram = zikir rahmat bagi yang kembali) dan riwayat orang yang berzikir di tengah orang lalai sesuai teks; isi ayat tidak diparafrasekan lebih dari pokok soal."
+      },
+      {
+        "ke": 2,
+        "nilai": "benar",
+        "catatan": "p110000025-p110000027: tahapan zikir menurut kaum sufi, Abu Sa'id al-Kharraz, jawaban Ibnu ash-Shalah (rutin zikir ma'tsur pagi dan petang), kisah binatang buas, dan putri pemburu di India sesuai teks; kata singa diganti binatang buas karena teks menulis sab'."
+      },
+      {
+        "ke": 3,
+        "nilai": "benar",
+        "catatan": "p110000027-p110000029: an-Nakha'i (derit pintu), pendapat khusus dan umum, as-Subki (lebih kuat dengan ucapan), ar-Razi (dengan keadaan), kisah batu dan istinja, serta burung al-Junaid sesuai teks; urutan pembicara burung dirapikan."
+      },
+      {
+        "ke": 4,
+        "nilai": "benar",
+        "catatan": "p110000030-p110000031: tiga golongan dari sebagian mufasir, tiga cahaya Ibnu Atha'illah, majelis zikir disebut taman surga, Atha (sepuluh majelis), orang di mimbar mutiara, dan al-Hasan al-Bashri sesuai teks."
+      },
+      {
+        "ke": 5,
+        "nilai": "benar",
+        "catatan": "p110000031-p110000032: katak Dawud as. (tujuh puluh tahun, sepuluh malam), katak zaman Yunus as. (empat ribu tahun), lima tulah berurutan dari ar-Razi dan empat puluh hari menurut Wahb sesuai teks; bilangan disalin."
+      },
+      {
+        "ke": 6,
+        "nilai": "benar",
+        "catatan": "p110000033-p110000042: malaikat pengucap tauhid, empat ribu dosa bila dipanjangkan, anjuran an-Nawawi, rahasia huruf (rongga, tanpa titik, dua belas, tujuh), perumpamaan, gigi kunci surga, dan tauhid kulit-isi al-Ghazali sesuai teks; status yang disebut teks tidak disalin."
+      },
+      {
+        "ke": 7,
+        "nilai": "benar",
+        "catatan": "p53: hanya adik yang masuk Islam, sebabnya api membakar tangan; diperbaiki sesuai teks."
+      }
+    ],
+    "independen": {
+      "penilai": "agen pemeriksa-konten (claude-sonnet-5-5), konteks segar",
+      "tanggal": "2026-12-09",
+      "draf_sha256": "790a13f1e407d33d9172703da6f57ba11c15c41fce9b48cb64d52fbacab62a84",
+      "nilai": [
+        {
+          "ke": 1,
+          "nilai": "benar",
+          "catatan": "Jawaban penulis atas dua ayat dan riwayat orang berzikir sesuai p110000024-25."
+        },
+        {
+          "ke": 2,
+          "nilai": "benar",
+          "catatan": "Nukilan sufi, Ibnu ash-Shalah, dan dua kisah sesuai p110000025-27."
+        },
+        {
+          "ke": 3,
+          "nilai": "kurang",
+          "catatan": "Urutan kisah burung al-Junaid terbalik: ucapan tentang lalai disampaikan sesudah burung dilepas."
+        },
+        {
+          "ke": 4,
+          "nilai": "benar",
+          "catatan": "Sesuai p110000030-31; 'dosa seperti tali' setia pada edisi walau mungkin salah titik dari 'gunung'."
+        },
+        {
+          "ke": 5,
+          "nilai": "benar",
+          "catatan": "Kisah katak, bilangan, dan urutan tulah sesuai p110000031-32."
+        },
+        {
+          "ke": 6,
+          "nilai": "benar",
+          "catatan": "Keutamaan, rahasia huruf, perumpamaan, dan tingkatan tauhid sesuai p110000033-42."
+        },
+        {
+          "ke": 7,
+          "nilai": "kurang",
+          "catatan": "Kisah-kisahnya sesuai, tetapi Abu Thalib (tidak masuk Islam) dan soalnya tidak sejalan dengan judul."
+        }
+      ],
+      "laporan": "Kurang dicatat; boleh terbit (pedoman redaksi lapis 3)"
+    },
+    "kode": {
+      "aturan": "konten@1",
+      "lolos": true,
+      "sumber_sha256": "eac6efbc2c0f8c03690a8ce64b55f4a795830240d481eb7e7c8dd5604dfc6972",
+      "draf_sha256": "790a13f1e407d33d9172703da6f57ba11c15c41fce9b48cb64d52fbacab62a84",
+      "waktu": "2026-12-09T01:22:45.700Z"
+    }
+  },
+  "jenis": "intisari-bab",
   "isi": {
     "inti": "Dalam pasal zikir, ash-Shafuri menghimpun riwayat, ucapan ulama, dan kisah tentang keutamaan mengingat Allah, tasbih seluruh makhluk, dan rahasia kalimat tauhid yang mengantar banyak orang kepada Islam.",
-    "ringkasan": "Ash-Shafuri membuka dengan jawaban atas dua ayat tentang hati yang tenteram dan hati yang gemetar ketika zikir, lalu menukil riwayat keutamaan orang yang banyak berzikir dan ucapan kaum sufi. Ia menukil kisah-kisah tentang lalai dari zikir, pendapat ulama tentang tasbih benda-benda, serta keutamaan majelis zikir. Sesudah kisah katak dan tulah yang menimpa kaum Fir'aun, ia memusatkan pembahasan pada kalimat tauhid: keutamaan, rahasia hurufnya, perumpamaannya, tingkatan tauhid, dan banyak kisah orang yang masuk Islam karenanya.",
+    "ringkasan": "Ash-Shafuri membuka dengan jawaban atas dua ayat tentang hati yang tenteram dan hati yang gemetar ketika zikir, lalu menukil riwayat keutamaan orang yang banyak berzikir dan ucapan kaum sufi. Ia menukil kisah-kisah tentang lalai dari zikir, pendapat ulama tentang tasbih benda-benda, serta keutamaan majelis zikir. Sesudah kisah katak dan tulah yang menimpa kaum Fir'aun, ia memusatkan pembahasan pada kalimat tauhid: keutamaan, rahasia hurufnya, perumpamaannya, tingkatan tauhid, dan banyak kisah yang terkait dengannya, termasuk orang yang masuk Islam.",
     "gagasan": [
       {
         "judul": "Zikir rahmat menenteramkan dan zikir keagungan menggetarkan, menurut jawaban penulis",
@@ -78,8 +175,8 @@
         }
       },
       {
-        "judul": "Banyak orang masuk Islam karena kalimat tauhid, menurut kisah-kisah yang dinukil penulis",
-        "isi": "Abu Thalib, dalam kisah yang dinukil penulis, menolak mengucapkan kalimat tauhid karena khawatir dianggap takut. Penulis juga menyebut banyak kisah orang yang masuk Islam karenanya: putri raja Konstantinopel yang dibebaskan al-Junaid dari belenggu, seorang Nasrani dari majelis al-Hasan al-Bashri yang bersyahadat saat sakaratul maut, seorang perempuan yang hendak membeli berhala dari Ibrahim as., penyembah berhala di India yang memanggil ash-Shamad, Abu Dzar ra. dan berhala yang dikencingi rubah, dan dua bersaudara penyembah api di zaman Malik bin Dinar. Semua itu ia sebut sebagai kisah, sebagian dengan menyebut kitab asalnya.",
+        "judul": "Penulis menukil kisah-kisah orang yang akhirnya masuk Islam",
+        "isi": "Abu Thalib, dalam kisah yang dinukil penulis, menolak mengucapkan kalimat tauhid karena khawatir dianggap takut. Penulis juga menukil kisah-kisah orang yang akhirnya masuk Islam: putri raja Konstantinopel yang dibebaskan al-Junaid dari belenggu, seorang Nasrani dari majelis al-Hasan al-Bashri yang bersyahadat saat sakaratul maut, seorang perempuan yang hendak membeli berhala dari Ibrahim as., penyembah berhala di India yang memanggil ash-Shamad, Abu Dzar ra. dan berhala yang dikencingi rubah, dan adik dari dua bersaudara penyembah api di zaman Malik bin Dinar, yang masuk Islam setelah api membakar tangannya, sedangkan kakaknya tidak. Semua itu ia sebut sebagai kisah, sebagian dengan menyebut kitab asalnya.",
         "sikap": "reported",
         "jenis": "idea",
         "dasar": [110000037, 110000042, 110000044, 110000045, 110000046, 110000053],
@@ -91,60 +188,5 @@
     ],
     "kutipan": [],
     "istilah": []
-  },
-  "asal": {
-    "pembuat": "claude-code",
-    "model": "claude-opus-5-5",
-    "plugin": "surau-redaksi@0.2.3",
-    "skill": "intisari-bab@1",
-    "operator": "agen",
-    "dibuat": "2026-11-28T03:31:40+07:00"
-  },
-  "periksa": {
-    "mandiri": [
-      {
-        "ke": 1,
-        "nilai": "benar",
-        "catatan": "p110000024-p110000025: jawaban penulis (gemetar = zikir keagungan dan siksa, turun saat perselisihan rampasan Badar; tenteram = zikir rahmat bagi yang kembali) dan riwayat orang yang berzikir di tengah orang lalai sesuai teks; isi ayat tidak diparafrasekan lebih dari pokok soal."
-      },
-      {
-        "ke": 2,
-        "nilai": "benar",
-        "catatan": "p110000025-p110000027: tahapan zikir menurut kaum sufi, Abu Sa'id al-Kharraz, jawaban Ibnu ash-Shalah (rutin zikir ma'tsur pagi dan petang), kisah binatang buas, dan putri pemburu di India sesuai teks; kata singa diganti binatang buas karena teks menulis sab'."
-      },
-      {
-        "ke": 3,
-        "nilai": "benar",
-        "catatan": "p110000027-p110000029: an-Nakha'i (derit pintu), pendapat khusus dan umum, as-Subki (lebih kuat dengan ucapan), ar-Razi (dengan keadaan), kisah batu dan istinja, serta burung al-Junaid sesuai teks; urutan pembicara burung dirapikan."
-      },
-      {
-        "ke": 4,
-        "nilai": "benar",
-        "catatan": "p110000030-p110000031: tiga golongan dari sebagian mufasir, tiga cahaya Ibnu Atha'illah, majelis zikir disebut taman surga, Atha (sepuluh majelis), orang di mimbar mutiara, dan al-Hasan al-Bashri sesuai teks."
-      },
-      {
-        "ke": 5,
-        "nilai": "benar",
-        "catatan": "p110000031-p110000032: katak Dawud as. (tujuh puluh tahun, sepuluh malam), katak zaman Yunus as. (empat ribu tahun), lima tulah berurutan dari ar-Razi dan empat puluh hari menurut Wahb sesuai teks; bilangan disalin."
-      },
-      {
-        "ke": 6,
-        "nilai": "benar",
-        "catatan": "p110000033-p110000042: malaikat pengucap tauhid, empat ribu dosa bila dipanjangkan, anjuran an-Nawawi, rahasia huruf (rongga, tanpa titik, dua belas, tujuh), perumpamaan, gigi kunci surga, dan tauhid kulit-isi al-Ghazali sesuai teks; status yang disebut teks tidak disalin."
-      },
-      {
-        "ke": 7,
-        "nilai": "benar",
-        "catatan": "p110000037-p110000053: Abu Thalib, putri raja Konstantinopel dan al-Junaid, Nasrani di majelis al-Hasan, perempuan dan Ibrahim as., penyembah berhala di India, Abu Dzar dan rubah, dua bersaudara di zaman Malik bin Dinar sesuai teks; disebut sebagai kisah, bukan fakta."
-      }
-    ],
-    "independen": null,
-    "kode": {
-      "aturan": "konten@1",
-      "lolos": true,
-      "sumber_sha256": "eac6efbc2c0f8c03690a8ce64b55f4a795830240d481eb7e7c8dd5604dfc6972",
-      "draf_sha256": "2aef25fa3fb964beb299fd589e77625ff14fb9e8197da747051a0bef0fd9ffa8",
-      "waktu": "2026-11-27T20:39:08.411Z"
-    }
   }
 }

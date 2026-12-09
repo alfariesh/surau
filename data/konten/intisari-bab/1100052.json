@@ -1,0 +1,150 @@
+{
+  "format": "surau-konten/1",
+  "edition_id": 11,
+  "section_id": 1100052,
+  "lang": "id",
+  "versi": 1,
+  "menggantikan": null,
+  "status": "siap",
+  "asal": {
+    "pembuat": "claude-code",
+    "model": "claude-sonnet-5-5",
+    "plugin": "surau-redaksi@0.1.1",
+    "skill": "intisari-bab@1",
+    "operator": "agen",
+    "dibuat": "2026-12-09T08:22:58+07:00"
+  },
+  "periksa": {
+    "mandiri": [
+      {
+        "ke": 1,
+        "nilai": "benar",
+        "catatan": "p617: keberatan Muktazilah dan dua jawaban yang dinukil ar-Razi sesuai; isi ayat tidak ditulis."
+      },
+      {
+        "ke": 2,
+        "nilai": "benar",
+        "catatan": "p618: nasihat Syaqiq, perumpamaan laut dan sungai, serta kisah susu sesuai."
+      },
+      {
+        "ke": 3,
+        "nilai": "benar",
+        "catatan": "p618, p620: serigala, pilihan bagi istri, pakaian, pengawal, dan madu sesuai."
+      },
+      {
+        "ke": 4,
+        "nilai": "benar",
+        "catatan": "p620: dialog Uzair dan kisah Musa tentang seribu dinar dan orang buta sesuai."
+      },
+      {
+        "ke": 5,
+        "nilai": "benar",
+        "catatan": "p622-p623: ahli ibadah, jari terbakar, tuduhan, gergaji, pembelaan, dan balasan sesuai."
+      }
+    ],
+    "independen": {
+      "penilai": "agen pemeriksa-konten (claude-sonnet-5-5), konteks segar",
+      "tanggal": "2026-12-09",
+      "draf_sha256": "6ace1f9cd8d844c7a07cee60836bb220ef25e6fede6b86549a85e81769341aa5",
+      "nilai": [
+        {
+          "ke": 1,
+          "nilai": "benar",
+          "catatan": "Keberatan Muktazilah dan dua jawaban ar-Razi sesuai p617."
+        },
+        {
+          "ke": 2,
+          "nilai": "benar",
+          "catatan": "Nasihat Syaqiq dan kisah gadis penjual susu sesuai p618."
+        },
+        {
+          "ke": 3,
+          "nilai": "benar",
+          "catatan": "Kisah serigala, kesederhanaan, dan madu sesuai p618 dan p620."
+        },
+        {
+          "ke": 4,
+          "nilai": "benar",
+          "catatan": "Kisah Uzair dan Nabi Musa as. sesuai p620."
+        },
+        {
+          "ke": 5,
+          "nilai": "kurang",
+          "catatan": "Tidak disebut bahwa ahli ibadah itu wafat digergaji, sehingga terkesan ia selamat sesudah dibela."
+        }
+      ],
+      "laporan": "Kurang dicatat; boleh terbit (pedoman redaksi lapis 3)"
+    },
+    "kode": {
+      "aturan": "konten@1",
+      "lolos": true,
+      "sumber_sha256": "ce1a3d8cb7b2a4f44871709019559319b57c7014a196f2460a22631abc6dc43c",
+      "draf_sha256": "6ace1f9cd8d844c7a07cee60836bb220ef25e6fede6b86549a85e81769341aa5",
+      "waktu": "2026-12-09T01:23:04.216Z"
+    }
+  },
+  "jenis": "intisari-bab",
+  "isi": {
+    "inti": "Ash-Shafuri menghimpun nukilan dan kisah tentang keadilan Allah, keadilan pemimpin seperti Umar bin Abdul Aziz, serta kesabaran seorang ahli ibadah yang dituduh secara zalim.",
+    "ringkasan": "Pasal dibuka dengan pembahasan ar-Razi bahwa kezaliman tidak berlaku bagi Allah, diikuti nasihat Syaqiq al-Balkhi kepada Harun ar-Rasyid. Penulis lalu menukil kisah gadis penjual susu yang jujur dan perjalanan keadilan Umar bin Abdul Aziz. Sesudah itu ia menuturkan kisah Uzair dan Nabi Musa as. tentang ketetapan Allah, lalu menutup dengan kisah ahli ibadah yang menahan diri dari zina dan bersabar atas tuduhan.",
+    "gagasan": [
+      {
+        "judul": "Allah tidak disifati zalim, menurut bantahan yang dinukil dari ar-Razi",
+        "isi": "Ash-Shafuri menukil ar-Razi tentang keberatan kaum Muktazilah mengenai makna penafian kezaliman dari Allah. Jawabannya: Allah juga memuji diri dengan menafikan kantuk dan tidur yang mustahil bagi-Nya; dan seandainya Dia menyiksa orang taat, itu tindakan atas milik-Nya sendiri, tetapi Dia tidak melakukannya, sedangkan penyebutan zalim di situ hanya majas karena bentuknya mirip.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [110000617],
+        "soal": {
+          "tanya": "Apa alasan ar-Razi bahwa menyiksa orang taat secara hakikat bukan kezaliman dari Allah?",
+          "jawab": "Karena Allah bertindak atas milik-Nya sendiri, walau Dia tidak melakukannya."
+        }
+      },
+      {
+        "judul": "Pemimpin yang jernih menjernihkan rakyatnya, menurut nasihat yang dinukil penulis",
+        "isi": "Penulis menukil nasihat Syaqiq al-Balkhi kepada Harun ar-Rasyid agar meneladani sifat para khalifah awal: jujur, membedakan yang benar dan batil, malu, serta berilmu dan beramal. Ia menyamakan pemimpin dengan laut dan rakyat dengan sungai. Ia juga menukil kisah gadis yang menolak mencampur susu dengan air walau Umar ra. tidak melihat, lalu dinikahi putra Umar.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [110000618],
+        "soal": {
+          "tanya": "Mengapa gadis itu menolak mencampur susu dengan air dalam kisah yang dinukil penulis?",
+          "jawab": "Karena ia tidak mau taat di depan orang lalu durhaka saat sepi."
+        }
+      },
+      {
+        "judul": "Umar bin Abdul Aziz memimpin dengan adil dan sederhana, menurut kisah yang dinukil penulis",
+        "isi": "Ash-Shafuri menukil bahwa selama pemerintahannya serigala menahan diri dari kambing, dan baru memangsanya saat ia wafat. Ia memberi istrinya pilihan untuk berpisah atau tetap, hanya memiliki satu baju dan satu kain, serta menolak pengawal makanan. Ketika istrinya membelikan madu memakai kuda pos, ia menjualnya, mengembalikan modal, dan memasukkan sisanya ke baitulmal.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [110000618, 110000620],
+        "soal": {
+          "tanya": "Apa yang dilakukan Umar bin Abdul Aziz terhadap madu yang dibeli memakai kuda pos?",
+          "jawab": "Ia menjualnya, mengembalikan modal istrinya, dan menyerahkan sisanya ke baitulmal."
+        }
+      },
+      {
+        "judul": "Ketetapan Allah adil walau sulit dipahami manusia, menurut kisah yang dinukil penulis",
+        "isi": "Penulis menukil dari Wahb bin Munabbih dialog malaikat dengan Uzair yang bertanya mengapa Bani Israil dikuasai musuh: Uzair tidak mampu mengetahui hal yang tampak sekalipun, apalagi ilmu Allah. Ia juga menukil kisah Nabi Musa as. yang melihat anak mengambil kantong dinar dan orang buta dibunuh, lalu diwahyukan bahwa masing-masing menerima haknya atas perbuatan terdahulu.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [110000620],
+        "soal": {
+          "tanya": "Mengapa anak itu dianggap hanya mengambil haknya dalam kisah Nabi Musa as. yang dinukil penulis?",
+          "jawab": "Karena penunggang kuda itu dahulu pernah mengambil seribu dinar dari ayah anak tersebut."
+        }
+      },
+      {
+        "judul": "Takut kepada Tuhan membuahkan balasan mulia, menurut kisah yang dinukil penulis",
+        "isi": "Ash-Shafuri menukil kisah ahli ibadah Bani Israil yang membakar jarinya demi menahan godaan seorang perempuan, yang lalu meninggal. Ia dituduh berzina dan membunuh, dan tetap bersabar saat dihukum gergaji. Allah membuat perempuan itu berbicara membelanya, orang-orang menyesal, dan diturunkan tulisan tentang balasan surga bagi orang yang takut kepada Tuhannya.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [110000622, 110000623],
+        "soal": {
+          "tanya": "Bagaimana ahli ibadah itu menahan godaan dalam kisah yang dinukil penulis?",
+          "jawab": "Ia memasukkan jarinya ke api pelita hingga terbakar."
+        }
+      }
+    ],
+    "kutipan": [],
+    "istilah": []
+  }
+}

@@ -1,0 +1,150 @@
+{
+  "format": "surau-konten/1",
+  "edition_id": 11,
+  "section_id": 1100057,
+  "lang": "id",
+  "versi": 1,
+  "menggantikan": null,
+  "status": "siap",
+  "asal": {
+    "pembuat": "claude-code",
+    "model": "claude-sonnet-5-5",
+    "plugin": "surau-redaksi@0.1.1",
+    "skill": "intisari-bab@1",
+    "operator": "agen",
+    "dibuat": "2026-12-09T08:21:17+07:00"
+  },
+  "periksa": {
+    "mandiri": [
+      {
+        "ke": 1,
+        "nilai": "benar",
+        "catatan": "p649: riwayat belajar ilmu, empat keadaan, dan majelis ilmu sesuai teks; angka seribu sesuai."
+      },
+      {
+        "ke": 2,
+        "nilai": "benar",
+        "catatan": "p650: pilihan Sulaiman, saling memuliakan Ibnu Abbas dan Zaid, serta perumpamaan Isa sesuai teks."
+      },
+      {
+        "ke": 3,
+        "nilai": "benar",
+        "catatan": "p651: doa bagi guru, salawat penghuni langit-bumi dan ikan, khalifah, dan riwayat Ibnu Majah sesuai teks."
+      },
+      {
+        "ke": 4,
+        "nilai": "benar",
+        "catatan": "p653: an-Nasafi, kisah dua malaikat (teks agak rusak, hanya inti yang jelas), dan ilmu sebagai cahaya sesuai teks."
+      },
+      {
+        "ke": 5,
+        "nilai": "benar",
+        "catatan": "p653-p655: tujuh fuqaha, kisah Abu Hanifah-Malik, dan dua masalah sesuai teks; arah tawanan diperiksa (yang bodoh dibebaskan)."
+      }
+    ],
+    "independen": {
+      "penilai": "agen pemeriksa-konten (claude-sonnet-5-5), konteks segar",
+      "tanggal": "2026-12-09",
+      "draf_sha256": "1106fcbb9ffa74bfa86a24a384234df73d0d5bf5397fd2f3a7ad4fb953384626",
+      "nilai": [
+        {
+          "ke": 1,
+          "nilai": "benar",
+          "catatan": "Keutamaan menuntut ilmu dan menghadiri majelis sesuai p649."
+        },
+        {
+          "ke": 2,
+          "nilai": "kurang",
+          "catatan": "Perumpamaan Nabi Isa as. kabur karena akibat di hari kiamat tercampur ke dalam isi perumpamaannya."
+        },
+        {
+          "ke": 3,
+          "nilai": "benar",
+          "catatan": "Doa bagi guru, khalifah Nabi saw., dan riwayat Ibnu Majah sesuai p651."
+        },
+        {
+          "ke": 4,
+          "nilai": "benar",
+          "catatan": "Nukilan an-Nasafi, kisah dua malaikat, dan ilmu sebagai cahaya sesuai p653."
+        },
+        {
+          "ke": 5,
+          "nilai": "benar",
+          "catatan": "Tujuh ahli fikih, kisah Abu Hanifah, dan dua masalah fikih sesuai p653-p655."
+        }
+      ],
+      "laporan": "Kurang dicatat; boleh terbit (pedoman redaksi lapis 3)"
+    },
+    "kode": {
+      "aturan": "konten@1",
+      "lolos": true,
+      "sumber_sha256": "b9434dca527b18dbbc851be5135e76f4d4436ba881d59a11c72907383e48cc26",
+      "draf_sha256": "1106fcbb9ffa74bfa86a24a384234df73d0d5bf5397fd2f3a7ad4fb953384626",
+      "waktu": "2026-12-09T01:21:18.354Z"
+    }
+  },
+  "jenis": "intisari-bab",
+  "isi": {
+    "inti": "Ash-Shafuri menghimpun riwayat, kisah, dan nukilan ulama tentang keutamaan ilmu, guru, dan penuntut ilmu, adab memuliakan ulama, serta celaan bagi ilmu yang tidak diamalkan.",
+    "ringkasan": "Penulis membuka bab dengan ayat tentang orang berilmu, lalu menukil riwayat keutamaan menuntut dan mengajarkan ilmu serta menghadiri majelisnya. Ia menukil kisah saling memuliakan ahli ilmu dan perumpamaan orang yang tidak mengamalkan ilmunya. Sesudah itu ia menukil riwayat bagi para guru, mimpi Abu Hanifah, kisah tentang ulama umat Muhammad saw., nama tujuh ahli fikih Madinah, dan kisah Abu Hanifah dengan Imam Malik, lalu menutup dengan masalah fikih tentang orang berilmu.",
+    "gagasan": [
+      {
+        "judul": "Menuntut dan mengajarkan ilmu bernilai ibadah, menurut riwayat yang dinukil penulis",
+        "isi": "Ash-Shafuri menukil riwayat panjang bahwa mempelajari ilmu karena Allah adalah kebaikan, menuntutnya ibadah, mengulanginya tasbih, membahasnya jihad, dan mengajarkannya sedekah. Ilmu disebut penanda halal dan haram, teman di kala sepi, serta pemimpin amal. Ia juga menukil anjuran menjadi orang berilmu, pelajar, pendengar, atau pecinta ilmu, bukan yang kelima, dan riwayat bahwa menghadiri majelis ilmu lebih utama daripada seribu rakaat, menjenguk seribu orang sakit, dan menyaksikan seribu jenazah.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [110000649],
+        "soal": {
+          "tanya": "Apa saja empat keadaan yang dianjurkan dalam riwayat yang dinukil penulis tentang sikap terhadap ilmu?",
+          "jawab": "Menjadi orang berilmu, pelajar, pendengar, atau pecinta ilmu, bukan yang kelima."
+        }
+      },
+      {
+        "judul": "Ulama dimuliakan dan ilmu mesti diamalkan, menurut kisah yang dinukil penulis",
+        "isi": "Penulis menukil ucapan Ibnu Abbas bahwa Nabi Sulaiman as. diberi pilihan antara ilmu, harta, dan kerajaan, lalu memilih ilmu sehingga diberi harta dan kerajaan pula. Ia menukil kisah Ibnu Abbas ra. memegang sanggurdi Zaid untuk memuliakan ulama, lalu Zaid mencium tangannya sebagai penghormatan kepada ahli bait. Ucapan Nabi Isa as. yang dinukil mengumpamakan orang yang tidak mengamalkan ilmunya dengan orang yang aibnya akhirnya terbongkar pada hari kiamat.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [110000650],
+        "soal": {
+          "tanya": "Apa yang dipilih Nabi Sulaiman as. ketika diberi pilihan, menurut nukilan penulis dari Ibnu Abbas?",
+          "jawab": "Ia memilih ilmu, lalu harta dan kerajaan diberikan bersamanya."
+        }
+      },
+      {
+        "judul": "Para guru dan periwayat hadits didoakan, menurut riwayat yang dinukil penulis",
+        "isi": "Ash-Shafuri menukil doa agar para guru diampuni, diberkahi tubuhnya, dan dipanjangkan umurnya, serta riwayat bahwa penghuni langit dan bumi sampai ikan di laut mendoakan pengajar kebaikan. Ia menukil doa rahmat bagi para khalifah Nabi saw., yaitu mereka yang datang sesudah beliau, meriwayatkan hadits, dan mengajarkannya. Ia juga menukil riwayat Ibnu Majah bahwa menuntut ilmu wajib atas setiap muslim, disertai celaan meletakkan ilmu pada bukan ahlinya.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [110000651],
+        "soal": {
+          "tanya": "Siapa yang disebut khalifah Nabi saw. dalam riwayat yang dinukil penulis?",
+          "jawab": "Orang yang datang sesudah beliau, meriwayatkan haditsnya, dan mengajarkannya kepada manusia."
+        }
+      },
+      {
+        "judul": "Kedudukan ulama umat Muhammad saw. diagungkan, menurut kisah yang dinukil penulis",
+        "isi": "Penulis menukil an-Nasafi tentang ilmu yang diberikan kepada Adam, Sulaiman, dan Yusuf as. beserta buahnya. Ia menukil kisah dua malaikat yang berdebat tentang keutamaan langit dan bumi, lalu mendapat kabar bahwa nama mereka dicatat di antara ulama umat ini. Dalam kisah itu Nabi saw. menyebut seluruh umatnya ulama, dan setiap orang yang bersaksi atas keesaan Allah dibenarkan sebagai alim. Penulis juga menukil ucapan bahwa ilmu adalah cahaya yang dicampakkan ke dalam hati.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [110000653],
+        "soal": {
+          "tanya": "Siapa yang dibenarkan sebagai alim dalam kisah dua malaikat yang dinukil penulis?",
+          "jawab": "Setiap orang yang bersaksi atas keesaan Allah."
+        }
+      },
+      {
+        "judul": "Orang berilmu diberi kekhususan, menurut kisah dan masalah fikih yang dinukil penulis",
+        "isi": "Penulis menyebut nama-nama tujuh ahli fikih Madinah dan menukil kisah Abu Hanifah menghadiri pelajaran Imam Malik tanpa dikenali lalu membalas celaan terhadap orang Irak, hingga Imam Malik memuliakannya. Di akhir bab ia menukil masalah: bila hanya satu tawanan bisa dibebaskan, yang bodoh didahulukan karena dikhawatirkan tergoda dalam agamanya; bila hanya ada satu penutup aurat di pemandian, orang berilmu lebih berhak.",
+        "sikap": "reported",
+        "jenis": "idea",
+        "dasar": [110000653, 110000654, 110000655],
+        "soal": {
+          "tanya": "Mengapa tawanan yang bodoh didahulukan dalam masalah fikih yang dinukil penulis?",
+          "jawab": "Karena dikhawatirkan ia tergoda dalam agamanya, berbeda dengan yang berilmu."
+        }
+      }
+    ],
+    "kutipan": [],
+    "istilah": []
+  }
+}
